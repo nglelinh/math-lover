@@ -6,7 +6,7 @@ NARR = {
         (9.2, 'Mẹo nhỏ: nhìn chữ số cuối. Là không, hai, bốn, sáu, tám thì đó là số chẵn.'),
     ],
     'square-dots': [
-        (0.4, 'Xếp các chấm thành hình vuông, mỗi lần thêm một hình chữ L. Ta được một, bốn, chín, mười sáu, hai mươi lăm chấm.'),
+        (0.4, 'Xếp các chấm thành hình vuông, mỗi lần thêm một hình chữ L: một, bốn, chín, mười sáu, hai mươi lăm.'),
         (11.8, 'Mỗi lần thêm một số lẻ liên tiếp. Đó là các số chính phương!'),
     ],
     'prime-sieve': [
