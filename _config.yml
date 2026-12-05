@@ -7,6 +7,22 @@ imgurl:              /math-lover/img
 paginate:            5
 permalink:           pretty
 
+# Login with Mezon (Cloudflare Pages Functions in functions/; see MEZON_LOGIN.md).
+# Off here so the GitHub Pages build is unchanged; _config.cloudflare.yml turns it on.
+mezon_login:
+  enabled: false
+  auth_base: ""   # "" = same origin (the /auth/* endpoints sit at the site root)
+
+# Files that must not be published as site content.
+exclude:
+  - functions
+  - tests
+  - MEZON_LOGIN.md
+
+# _routes.json is read by Cloudflare Pages (which paths invoke Functions).
+include:
+  - _routes.json
+
 # Multi-language support
 languages:           ["en", "vi"]
 default_lang:        "en"

@@ -72,3 +72,5 @@ toan-tuoi-tho/
 # Python bytecode
 __pycache__/
 *.pyc
+.dev.vars
+.wrangler/
