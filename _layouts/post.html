@@ -94,7 +94,7 @@ layout: default
       {% assign chapter_path = page.lang | default: site.default_lang | append: "/chapter" | append: page.chapter | append: "/" %}
       {% assign chapter_url = "/contents/" | append: chapter_path %}
       <a class="lesson-action-btn lesson-action-btn--primary" href="{{ site.baseurl }}{{ chapter_url }}">
-        {% if page.lang == 'vi' %}⭐ Xem tiến độ của cả chương{% else %}⭐ View chapter progress{% endif %}
+        {% if page.lang == 'vi' %}📚 Về trang chương{% else %}📚 Back to chapter{% endif %}
       </a>
     {% endif %}
     <a class="lesson-action-btn lesson-action-btn--secondary" href="{{ site.baseurl }}{{ page.url }}">
