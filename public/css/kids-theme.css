@@ -149,28 +149,6 @@ a:focus {
   color: rgba(255, 255, 255, 0.9);
 }
 
-.sidebar-nav-progress {
-  font-size: 0.68rem;
-  font-weight: 700;
-  color: rgba(255, 255, 255, 0.95);
-}
-
-.sidebar-nav-progress-track {
-  display: block;
-  width: 100%;
-  height: 0.35rem;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.25);
-  overflow: hidden;
-}
-
-.sidebar-nav-progress-fill {
-  display: block;
-  height: 100%;
-  background: linear-gradient(90deg, var(--kids-accent) 0%, var(--kids-orange) 100%);
-  border-radius: 999px;
-}
-
 .sidebar-nav-subitem {
   padding-left: 1rem;
 }
@@ -179,14 +157,6 @@ a:focus {
   display: flex;
   align-items: center;
   gap: 0.45rem;
-}
-
-.sidebar-nav-subitem-icon {
-  width: 1rem;
-  font-size: 0.85rem;
-  opacity: 0.9;
-  text-align: center;
-  flex: 0 0 auto;
 }
 
 .sidebar-nav-subitem.active {
