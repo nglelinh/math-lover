@@ -1,8 +1,8 @@
 name: Deploy to Cloudflare Pages
 
-# Builds the site for the domain root (with Mezon login) and uploads it plus functions/
-# to the Cloudflare Pages project "math-lover". Skips itself until the repo secret
-# CLOUDFLARE_API_TOKEN exists (token needs "Cloudflare Pages: Edit"). GitHub Pages is unaffected.
+# Builds the site (both configs) and deploys it plus functions/ (Mezon login) to the
+# Cloudflare Pages project "math-lover" as production. Needs repo secrets
+# CLOUDFLARE_API_TOKEN (Cloudflare Pages: Edit) and CLOUDFLARE_ACCOUNT_ID.
 
 on:
   push:
@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: read
+  deployments: write
 
 concurrency:
   group: "cloudflare-pages"
@@ -20,44 +21,41 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     env:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: 406c074371d92830802771075c53b435
+      HAS_CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
     steps:
-      - name: Check for Cloudflare token
-        id: check
-        run: |
-          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
-            echo "::notice::CLOUDFLARE_API_TOKEN is not set; skipping the Cloudflare Pages deploy."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          fi
-
       - name: Checkout
-        if: steps.check.outputs.skip != 'true'
         uses: actions/checkout@v4
 
       - name: Setup Ruby
-        if: steps.check.outputs.skip != 'true'
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.1'
           bundler-cache: true
 
       - name: Build with Jekyll (Cloudflare config)
-        if: steps.check.outputs.skip != 'true'
         run: bundle exec jekyll build --config _config.yml,_config.cloudflare.yml
         env:
           JEKYLL_ENV: production
 
-      - name: Setup Node
-        if: steps.check.outputs.skip != 'true'
-        uses: actions/setup-node@v4
-        with:
-          node-version: '22'
+      - name: Check that no private or student folders are published
+        run: |
+          bad=0
+          for p in 2026 students student-data grades private functions tests .dev.vars; do
+            if [ -e "_site/$p" ]; then echo "::error::_site/$p must not be published"; bad=1; fi
+          done
+          exit $bad
 
       - name: Unit tests for the login functions
-        if: steps.check.outputs.skip != 'true'
         run: node --test tests/mezon-auth/auth.test.mjs
 
-      - name: Deploy (static site + functions/)
-        if: steps.check.outputs.skip != 'true'
-        run: npx --yes wrangler@4 pages deploy _site --project-name math-lover --branch main --commit-dirty=true
+      - name: Deploy to Cloudflare Pages (production)
+        if: env.HAS_CF_TOKEN == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy _site --project-name=math-lover --branch=main --commit-hash=${{ github.sha }}
+
+      - name: Deploy skipped
+        if: env.HAS_CF_TOKEN != 'true'
+        run: echo "::warning::CLOUDFLARE_API_TOKEN is not set; built and checked, but not deployed."

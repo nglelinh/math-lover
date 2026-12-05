@@ -1,13 +1,8 @@
-# Extra config for the Cloudflare Pages build (site served from the domain root, with Mezon login).
+# Config for the Cloudflare Pages build (site served from the domain root, with Mezon login).
 # Build:  bundle exec jekyll build --config _config.yml,_config.cloudflare.yml
-# GitHub Pages keeps using _config.yml alone (baseurl /math-lover, Mezon login off).
-url: "https://math-lover.pages.dev"   # change to your *.pages.dev (or custom) domain
+url: "https://math-lover.pages.dev"
 baseurl: ""
 imgurl: /img
 
 mezon_login:
   enabled: true
-
-# Mezon login replaces the old shared-password gate on Cloudflare (GitHub Pages keeps it).
-access_gate:
-  enabled: false
