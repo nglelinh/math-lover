@@ -1341,7 +1341,7 @@ Câu 2. Tung một đồng xu 5 lần liên tiếp, ta có kết quả như bả
 
 Hỏi tỉ số giữa số lần xuất hiện mặt N và tổng số lần đã tung đồng xu là bao nhiêu?
 
-A. $\frac{2}{3}$                              B. $\frac{2}{5}$                              C. $\frac{3}{2}$                              D. $\frac{3}{5}$
+A. $$\frac{2}{3}$$                              B. $$\frac{2}{5}$$                              C. $$\frac{3}{2}$$                              D. $$\frac{3}{5}$$
 
 Câu 3. Có bao nhiêu số tự nhiên chẵn có hai chữ số mà tổng các chữ số của nó bằng 5?
 A. 1                             B. 2                             C. 3                             D. 4
@@ -1351,7 +1351,7 @@ Hỏi số còn thiếu trong hàng đầu tiên là bao nhiêu?
 
 A. 4                             B. 3                             C. 20                          D. 6
 
-Câu 5. Một kho có 103,5 tấn thóc. Người ta lấy đi $\frac{2}{5}$ số thóc trong kho đó. Số thóc còn lại trong kho là:
+Câu 5. Một kho có 103,5 tấn thóc. Người ta lấy đi $$\frac{2}{5}$$ số thóc trong kho đó. Số thóc còn lại trong kho là:
 
 A. 20,7 tấn                 B. 41,4 tấn                 C. 62,1 tấn                 D. 82,8 tấn
 
@@ -1407,11 +1407,11 @@ Câu 2. Tung một đồng xu 5 lần liên tiếp, ta có kết quả như bả
 
 Hỏi tỉ số giữa số lần xuất hiện mặt N và tổng số lần đã tung đồng xu là bao nhiêu?
 
-A. $\frac{2}{3}$                              B. $\frac{2}{5}$                              C. $\frac{3}{2}$                              D. $\frac{3}{5}$
+A. $$\frac{2}{3}$$                              B. $$\frac{2}{5}$$                              C. $$\frac{3}{2}$$                              D. $$\frac{3}{5}$$
 
 Cách giải:
 
-Tỉ số giữa số lần xuất hiện mặt N và tổng số lần đã tung đồng xu là $\frac{2}{5}$
+Tỉ số giữa số lần xuất hiện mặt N và tổng số lần đã tung đồng xu là $$\frac{2}{5}$$
 
 Đáp án: B
 
@@ -1437,13 +1437,13 @@ Vậy số còn thiếu trong hàng đầu tiên là 20 : 5 = 4
 
 Đáp án: A
 
-Câu 5. Một kho có 103,5 tấn thóc. Người ta lấy đi $\frac{2}{5}$ số thóc trong kho đó. Số thóc còn lại trong kho là:
+Câu 5. Một kho có 103,5 tấn thóc. Người ta lấy đi $$\frac{2}{5}$$ số thóc trong kho đó. Số thóc còn lại trong kho là:
 
 A. 20,7 tấn                 B. 41,4 tấn                 C. 62,1 tấn                 D. 82,8 tấn
 
 Cách giải:
 
-Số tấn thóc đã lấy đi là: $103,5 \times \frac{2}{5} = 41,4$ (tấn)
+Số tấn thóc đã lấy đi là: $$103,5 \times \frac{2}{5} = 41,4$$ (tấn)
 
 Số thóc còn lại trong kho là: 103,5 – 41,4 = 62,1 (tấn)
 
@@ -1454,9 +1454,9 @@ A. 210 m                    B. 250 m                    C. 5500 m               
 
 Cách giải:
 
-Đổi: 8 phút = $\frac{2}{{15}}$ giờ
+Đổi: 8 phút = $$\frac{2}{{15}}$$ giờ
 
-Quãng đường tàu đi được (chiều dài đường hầm và chiều dài tàu) là: $45 \times \frac{2}{{15}} = 6$ (km) = $$\dfrac{6}{000}$$ m
+Quãng đường tàu đi được (chiều dài đường hầm và chiều dài tàu) là: $$45 \times \frac{2}{{15}} = 6$$ (km) = $$\dfrac{6}{000}$$ m
 
 Đường hầm dài là: 6 000 – 150 = 5 850 (m)
 
@@ -1543,7 +1543,7 @@ Thêm được 3 gam muối
 Tổng dung dịch: 60 + 60 = 120 gam
 Tổng muối: 12 + 3 = 15 gam
 
-Tỉ lệ muối là $\frac{{15}}{{120}} = 0,125 = 12,5\% $ (không thoả mãn)
+Tỉ lệ muối là $$\frac{{15}}{{120}} = 0,125 = 12,5\%$$ (không thoả mãn)
 
 Nếu đổ thêm 120 gam:
 
@@ -1551,7 +1551,7 @@ Thêm được 6 gam muối
 Tổng dung dịch: 60 + 120 = 180 gam
 Tổng lượng muối: 12 + 6 = 18 gam
 
-Tỉ lệ muối là $\frac{{18}}{{180}} = 0,1 = 10\% $ (thoả mãn)
+Tỉ lệ muối là $$\frac{{18}}{{180}} = 0,1 = 10\%$$ (thoả mãn)
 
 Đáp số: 120 g
 
@@ -1609,17 +1609,17 @@ Câu 15. Cho hình chữ nhật ABCD với AB = 16 cm và AD = 10 cm. Gọi M, N
 
 Cách giải:
 
-${S_{MDC}} = \frac{1}{2} \times DC \times AD = 80$ cm 2
+$$S_{MDC} = \frac{1}{2} \times DC \times AD = 80$$ cm 2
 
-$SMNC = \frac{1}{2} \times NC \times MB = 20$cm 2
+$$SMNC = \frac{1}{2} \times NC \times MB = 20$$cm 2
 
-Hai tam giác này có chung đáy MC nên tỉ số chiều cao từ D và N xuống đáy MC bằng tỉ số diện tích và bằng $\frac{4}{1}$
+Hai tam giác này có chung đáy MC nên tỉ số chiều cao từ D và N xuống đáy MC bằng tỉ số diện tích và bằng $$\frac{4}{1}$$
 
 Ta có S ABCD = $$160\,\mathrm{cm}^{2}$$ ; S AMD = $$40\,\mathrm{cm}^{2}$$ ; S CND = $$40\,\mathrm{cm}^{2}$$ ; S BMN = $$20\,\mathrm{cm}^{2}$$
 
 S DMN = S ABCD – S AMD – S DCN – S BMN = $$60\,\mathrm{cm}^{2}$$
 
-Hai tam giác DME và NME có chung đáy ME nên tỉ số diện tích bằng tỉ số chiều cao từ D và N xuống đáy ME và bằng $\frac{4}{1}$
+Hai tam giác DME và NME có chung đáy ME nên tỉ số diện tích bằng tỉ số chiều cao từ D và N xuống đáy ME và bằng $$\frac{4}{1}$$
 
 Mà tổng diện tích của 2 tam giác bằng $$60\,\mathrm{cm}^{2}$$  nên S DME = 60 : (4 + 1) x 4 = 48 cm²
 

@@ -324,7 +324,7 @@ Research real pizza prices:
 
 **Calculate price per square inch:**
 - Small: Area = 78.5 sq in, Price per sq in = $8 ÷ 78.5 ≈ $0.10
-- Medium: Area = 113 sq in, Price per sq in ≈ $0.11
+- Medium: Area = 113 sq in, Price per sq in ≈ \$0.11
 - Large: Area = 201 sq in, Price per sq in ≈ $0.08
 
 **Discovery:** Large is usually the best value!
@@ -395,7 +395,7 @@ Research real pizza prices:
 🍕 **October is National Pizza Month in the US**
 - Perfect time to practice pizza fractions!
 
-🍕 **The most expensive pizza costs about $12,000**
+🍕 **The most expensive pizza costs about \$12,000**
 - Cost per slice depends on how you cut it!
 - 8 slices = $1,500 per slice 😱
 

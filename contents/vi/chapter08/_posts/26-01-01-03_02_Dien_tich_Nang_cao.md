@@ -128,7 +128,7 @@ $$64 \div 2 = 32\text{ cm}^2$$
 
 Từ đó:
 
-$$S_{\text{hình thang}} = \frac{(đáy\ lớn + đáy\ nhỏ) \times chiều\ cao}{2}$$
+$$S_{\text{hình thang}} = \frac{(\text{đáy lớn} + \text{đáy nhỏ}) \times \text{chiều cao}}{2}$$
 
 ### 4. Kiểm tra xem kết quả có hợp lý không
 

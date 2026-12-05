@@ -48,7 +48,7 @@ Ví dụ:
 
 ### Toán học
 
-$$Tổng = \sum(giá \times số\_lượng)$$
+$$\text{Tổng} = \sum (\text{giá} \times \text{số lượng})$$
 
 ---
 
@@ -64,7 +64,7 @@ Ví dụ:
 
 ### Toán học
 
-$$Giá/đơn vị = \frac{Giá}{Số lượng}$$
+$$\text{Giá/đơn vị} = \frac{\text{Giá}}{\text{Số lượng}}$$
 
 ---
 
@@ -75,7 +75,7 @@ $$Giá/đơn vị = \frac{Giá}{Số lượng}$$
 Giảm 20%:
 $$Giảm = Giá \times 20\%$$
 
-$$Giá mới = Giá - Giảm$$
+$$\text{Giá mới} = \text{Giá} - \text{Giảm}$$
 
 ### Ví dụ
 
@@ -126,7 +126,7 @@ Nếu giá 1 cái: 20.000
 
 ### Toán học
 
-$$Giá/cái = \frac{Giá \times Số\_mua}{Số\_thực\_nhận}$$
+$$\text{Giá/cái} = \frac{\text{Giá} \times \text{Số mua}}{\text{Số thực nhận}}$$
 
 ---
 

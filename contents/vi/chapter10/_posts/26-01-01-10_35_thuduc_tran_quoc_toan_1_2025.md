@@ -65,7 +65,7 @@ Bạn Thành và bạn Tiên cùng lên một toa tàu điện. Sơ đồ chỗ 
 
 - Số cách sắp xếp chỗ ngồi của bạn Thành và bạn Tiên trên toa tàu là:  4 x 3 = 12  cách.
 
-Tỉ số giữa số cách sắp xếp chỗ ngồi mà bạn Thành và bạn Tiên có thể ngồi cạnh nhau so với tất cả các cách sắp xếp chỗ ngồi của hai bạn này là: $\frac{2}{{12}} = \frac{1}{6}$.
+Tỉ số giữa số cách sắp xếp chỗ ngồi mà bạn Thành và bạn Tiên có thể ngồi cạnh nhau so với tất cả các cách sắp xếp chỗ ngồi của hai bạn này là: $$\frac{2}{{12}} = \frac{1}{6}$$.
 
 Bài 4. (6,0 điểm) Có hai thùng đựng nước dạng hình hộp chữ nhật. Thùng A có chiều dài 50 cm, chiều rộng 30 cm và chiều cao 70 cm. Thùng B có chiều dài 60 cm, chiều rộng 50 cm và chiều cao 55 cm.
 
