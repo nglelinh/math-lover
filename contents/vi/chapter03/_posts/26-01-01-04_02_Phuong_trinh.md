@@ -53,7 +53,9 @@ Em đã biết về biến số. Hôm nay, chúng ta sẽ học cách giải ph�
 
 ### Cách giải
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc:** Chuyển vế, đổi dấu!
+</div>
 
 **Ví dụ:** x + 7 = 15
 - x = 15 - 7

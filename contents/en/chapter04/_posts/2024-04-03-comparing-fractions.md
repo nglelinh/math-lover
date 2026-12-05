@@ -99,7 +99,9 @@ Let's discover the strategies to solve these mysteries!
 
 #### Strategy 1: Same Bottom Number (Same Denominator)
 
+<div class="textbook-statement" markdown="1">
 **Rule:** When fractions have the **same denominator** (bottom number), just compare the numerators (top numbers)!
+</div>
 
 **Example:**
 $$\frac{2}{6} \text{ vs } \frac{5}{6}$$
@@ -120,7 +122,9 @@ Both have 6 on the bottom, so we just compare the tops:
 
 #### Strategy 2: Same Top Number (Same Numerator)
 
+<div class="textbook-statement" markdown="1">
 **Rule:** When fractions have the **same numerator** (top number), the one with the **smaller denominator** is bigger!
+</div>
 
 **Example:**
 $$\frac{1}{3} \text{ vs } \frac{1}{6}$$
@@ -141,7 +145,9 @@ Both have 1 on top, so we compare the bottoms:
 
 #### Strategy 3: Use the 1/2 Benchmark
 
+<div class="textbook-statement" markdown="1">
 **Rule:** Compare both fractions to 1/2 (half).
+</div>
 
 **Questions to ask:**
 - Is this fraction **more than half?**
@@ -167,7 +173,9 @@ $$\frac{3}{4} \text{ vs } \frac{1}{3}$$
 
 #### Strategy 4: Draw It! (Visual Comparison)
 
+<div class="textbook-statement" markdown="1">
 **Rule:** When in doubt, draw both fractions and compare visually!
+</div>
 
 **Steps:**
 1. Draw two shapes the same size (circles, rectangles, squares)

@@ -55,7 +55,9 @@ Em đã biết cộng trừ số thập phân. Hôm nay, chúng ta sẽ học nh
 
 ### Nhân số thập phân với 10, 100, 1000
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc:** Di chuyển dấu phẩy sang phải bấy nhiêu chữ số
+</div>
 
 **Ví dụ:**
 - 3,5 × 10 = 35
@@ -71,7 +73,9 @@ Em đã biết cộng trừ số thập phân. Hôm nay, chúng ta sẽ học nh
 
 ### Chia số thập phân cho 10, 100, 1000
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc:** Di chuyển dấu phẩy sang trái bấy nhiêu chữ số
+</div>
 
 **Ví dụ:**
 - 35 : 10 = 3,5

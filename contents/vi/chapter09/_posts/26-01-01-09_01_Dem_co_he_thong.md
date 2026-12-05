@@ -46,7 +46,9 @@ Em đã biết đếm số, liệt kê đồ vật và chơi các trò có nhi�
 
 ### 2. Đếm bằng danh sách có quy tắc
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc vàng:** chọn thứ tự cố định — ví dụ **chọn áo trước, quần sau**.
+</div>
 
 Với 2 áo (Đỏ, Xanh) và 2 quần (Đen, Trắng):
 
