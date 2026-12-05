@@ -12,6 +12,10 @@ permalink:           pretty
 mezon_login:
   enabled: false
   auth_base: ""   # "" = same origin (the /auth/* endpoints sit at the site root)
+  # Page gate (client-side, _includes/mezon-gate.html). Pages readable without login, matched on page.url;
+  # a trailing * matches a prefix (e.g. "/contents/en/free/*"). The login page is always public, home-page
+  # pagination follows "/", and a page can also set `mezon_public: true` in its front matter.
+  public_paths: ["/", "/index.html", "/404.html"]
 
 # Files that must not be published as site content.
 exclude:
@@ -23,6 +27,7 @@ exclude:
 # _routes.json is read by Cloudflare Pages (which paths invoke Functions).
 include:
   - _routes.json
+  - _redirects
 
 # Multi-language support
 languages:           ["en", "vi"]

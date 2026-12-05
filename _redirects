@@ -1,0 +1,4 @@
+# Cloudflare Pages static redirects (served by the CDN, no Pages Function runs).
+# Old GitHub Pages address https://nglelinh.github.io/math-lover/ -> same page at the domain root.
+/math-lover/*  /:splat  301
+/math-lover  /  301
