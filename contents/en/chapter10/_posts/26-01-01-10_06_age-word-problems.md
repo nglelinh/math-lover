@@ -40,7 +40,7 @@ Age **difference stays constant** over time.
 
 Watch a public video that matches this lesson:
 
-- [Age word problems 3 | Linear equations | Algebra I | Khan Academy](https://www.youtube.com/watch?v=DplUpe3oyWo) — Khan Academy, English. **xem trước**. Watch this first for setting up an equation for an age problem; it supports «10-06 Age Word Problems».
+- [Age word problems 3 &#124; Linear equations &#124; Algebra I &#124; Khan Academy](https://www.youtube.com/watch?v=DplUpe3oyWo) — Khan Academy, English. **xem trước**. Watch this first for setting up an equation for an age problem; it supports «10-06 Age Word Problems».
 - [Algebra Basics: Solving Basic Equations Part 1 - Math Antics](https://www.youtube.com/watch?v=l3XzepN03KQ) — mathantics, English. Watch for solving a one-step equation; it supports «10-06 Age Word Problems».
 - [Algebra Basics: Solving 2-Step Equations - Math Antics](https://www.youtube.com/watch?v=LDIiYKYvvdA) — mathantics, English. Watch for solving a two-step equation; it supports «10-06 Age Word Problems».
 

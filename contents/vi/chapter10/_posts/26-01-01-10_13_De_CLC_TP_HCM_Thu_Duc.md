@@ -328,7 +328,7 @@ Xem thêm trên YouTube để củng cố bài học:
 
 - [Ôn tập về hình học - Toán lớp 4 - Cô Hà Phương (DỄ HIỂU NHẤT)](https://www.youtube.com/watch?v=e7xS59eDyRg) — VietJack Tiểu học & THCS, tiếng Việt. **xem trước**. Xem trước để nắm ôn các hình phẳng trong chương trình lớp 4; phần này gắn với bài «10-13 Đề CLC Thủ Đức & HCM (2023–2025)».
 - [Math Antics - Dollars And Cents](https://www.youtube.com/watch?v=DbYbIB4m3RM) — mathantics, English. Xem để nắm cách tính tiền đô-la và xu; phần này gắn với bài «10-13 Đề CLC Thủ Đức & HCM (2023–2025)».
-- [Divisibility tests for 2, 3, 4, 5, 6, 9, 10 | Factors and multiples | Pre-Algebra | Khan Academy](https://www.youtube.com/watch?v=Df9h5t64NlQ) — Khan Academy, English. Xem để nắm phép thử chia hết, kể cả cộng các chữ số; phần này gắn với bài «10-13 Đề CLC Thủ Đức & HCM (2023–2025)».
+- [Divisibility tests for 2, 3, 4, 5, 6, 9, 10 &#124; Factors and multiples &#124; Pre-Algebra &#124; Khan Academy](https://www.youtube.com/watch?v=Df9h5t64NlQ) — Khan Academy, English. Xem để nắm phép thử chia hết, kể cả cộng các chữ số; phần này gắn với bài «10-13 Đề CLC Thủ Đức & HCM (2023–2025)».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 

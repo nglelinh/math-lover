@@ -69,7 +69,7 @@ Quãng đường AB dài 240 km. 1 xe tải đi từ A đến B, 1 xe khách đi
 
 1. Làm đề **timed** (đúng thời gian nếu đề ghi).
 2. Chữa: khoanh dạng câu (biểu thức / PS / tuổi / chuyển động / hình / logic).
-3. Ghi sổ lỗi: `đề Ngoại ngữ 2023` | dạng | lỗi.
+3. Ghi sổ lỗi: `đề Ngoại ngữ 2023` &#124; dạng &#124; lỗi.
 
 ---
 

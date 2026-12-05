@@ -129,7 +129,7 @@ That is skip counting by 10s, the “magic zero” pattern, written as a loop.
 Watch a public video that matches this lesson:
 
 - [Getting Started with Scratch](https://www.youtube.com/watch?v=9jTPZfhuVro) — Scratch Team, English. **xem trước**. Watch this first for the basic blocks when starting to code; it supports «Optional — Skip Counting Is a Coding Loop».
-- [Intro to multiplication | Multiplication and division | Arithmetic | Khan Academy](https://www.youtube.com/watch?v=RNxwasijbAo) — Khan Academy, English. Watch for multiplication as repeated addition; it supports «Optional — Skip Counting Is a Coding Loop».
+- [Intro to multiplication &#124; Multiplication and division &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=RNxwasijbAo) — Khan Academy, English. Watch for multiplication as repeated addition; it supports «Optional — Skip Counting Is a Coding Loop».
 - [Math Antics - Number Patterns](https://www.youtube.com/watch?v=vV7C7bXm4VI) — mathantics, English. Watch for how to find a number-pattern rule; it supports «Optional — Skip Counting Is a Coding Loop».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*

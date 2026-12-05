@@ -83,7 +83,7 @@ b/ Biết thùng A đang chứa đầy nước và thùng B không chứa nướ
 
 1. Làm đề **timed** (đúng thời gian nếu đề ghi).
 2. Chữa: khoanh dạng câu (biểu thức / PS / tuổi / chuyển động / hình / logic).
-3. Ghi sổ lỗi: `đề Trần Quốc Toản 1 2025` | dạng | lỗi.
+3. Ghi sổ lỗi: `đề Trần Quốc Toản 1 2025` &#124; dạng &#124; lỗi.
 
 ---
 

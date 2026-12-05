@@ -125,7 +125,7 @@ They line up every 24 seconds.
 
 Watch a public video that matches this lesson:
 
-- [Prime numbers | Factors and multiples | Pre-Algebra | Khan Academy](https://www.youtube.com/watch?v=mIStB5X4U8M) — Khan Academy, English. **xem trước**. Watch this first for a prime as a number with only two factors; it supports «Optional — Number Locks, Shared Beats, and Secret Codes».
+- [Prime numbers &#124; Factors and multiples &#124; Pre-Algebra &#124; Khan Academy](https://www.youtube.com/watch?v=mIStB5X4U8M) — Khan Academy, English. **xem trước**. Watch this first for a prime as a number with only two factors; it supports «Optional — Number Locks, Shared Beats, and Secret Codes».
 - [LCM: Prime Factorization Method - Math Antics Extras](https://www.youtube.com/watch?v=SXPsfr-Fnu4) — mathantics, English. Watch for finding a least common multiple with prime factors; it supports «Optional — Number Locks, Shared Beats, and Secret Codes».
 - [GCF: Greatest Common Factor - Math Antics Extras](https://www.youtube.com/watch?v=CUEOL3_Wm3Y) — mathantics, English. Watch for how to find a greatest common factor; it supports «Optional — Number Locks, Shared Beats, and Secret Codes».
 

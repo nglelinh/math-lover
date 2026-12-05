@@ -35,8 +35,8 @@ You finished **Combinatorics and Counting**! Review the four big tools:
 
 Watch a public video that matches this lesson:
 
-- [Probability explained | Independent and dependent events | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. **xem trước**. Watch this first for probability as how likely an outcome is; it supports «Chapter Review — Combinatorics and Counting».
-- [Basic multiplication | Multiplication and division | Arithmetic | Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. Watch for basic multiplication; it supports «Chapter Review — Combinatorics and Counting».
+- [Probability explained &#124; Independent and dependent events &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. **xem trước**. Watch this first for probability as how likely an outcome is; it supports «Chapter Review — Combinatorics and Counting».
+- [Basic multiplication &#124; Multiplication and division &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. Watch for basic multiplication; it supports «Chapter Review — Combinatorics and Counting».
 - [Math Antics - Number Patterns](https://www.youtube.com/watch?v=vV7C7bXm4VI) — mathantics, English. Watch for how to find a number-pattern rule; it supports «Chapter Review — Combinatorics and Counting».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*

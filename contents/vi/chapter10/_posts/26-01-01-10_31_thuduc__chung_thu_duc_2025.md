@@ -107,7 +107,7 @@ Thí sinh trình bày đầy đủ các bước giải của Bài 4 vào chỗ t
 
 1. Làm đề **timed** (đúng thời gian nếu đề ghi).
 2. Chữa: khoanh dạng câu (biểu thức / PS / tuổi / chuyển động / hình / logic).
-3. Ghi sổ lỗi: `đề Thủ Đức (đề chung) 2025` | dạng | lỗi.
+3. Ghi sổ lỗi: `đề Thủ Đức (đề chung) 2025` &#124; dạng &#124; lỗi.
 
 ---
 

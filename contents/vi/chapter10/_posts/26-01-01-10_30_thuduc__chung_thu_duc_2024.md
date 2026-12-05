@@ -141,7 +141,7 @@ Quan sát:
 
 1. Làm đề **timed** (đúng thời gian nếu đề ghi).
 2. Chữa: khoanh dạng câu (biểu thức / PS / tuổi / chuyển động / hình / logic).
-3. Ghi sổ lỗi: `đề Thủ Đức (đề chung) 2024` | dạng | lỗi.
+3. Ghi sổ lỗi: `đề Thủ Đức (đề chung) 2024` &#124; dạng &#124; lỗi.
 
 ---
 

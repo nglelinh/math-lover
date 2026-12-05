@@ -203,7 +203,7 @@ Level 4: If one extra bit doubles the number of patterns, how many patterns can 
 
 Watch a public video that matches this lesson:
 
-- [Introduction to number systems and binary | Pre-Algebra | Khan Academy](https://www.youtube.com/watch?v=ku4KOFQ-bB4) — Khan Academy, English. **xem trước**. Watch this first for number systems and binary; it supports «Binary Codes - How Computers Count».
+- [Introduction to number systems and binary &#124; Pre-Algebra &#124; Khan Academy](https://www.youtube.com/watch?v=ku4KOFQ-bB4) — Khan Academy, English. **xem trước**. Watch this first for number systems and binary; it supports «Binary Codes - How Computers Count».
 - [The binary number system](https://www.youtube.com/watch?v=sXxwr66Y79Y) — Khan Academy Computing, English. Watch for the binary system using the digits 0 and 1; it supports «Binary Codes - How Computers Count».
 - [Math Antics - Decimal Place Value](https://www.youtube.com/watch?v=KG6ILNOiMgM) — mathantics, English. Watch for decimal place value; it supports «Binary Codes - How Computers Count».
 

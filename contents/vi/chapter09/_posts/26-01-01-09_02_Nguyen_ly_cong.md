@@ -120,8 +120,8 @@ Có đúng không: “5 áo và 3 quần → 5 + 3 = 8 bộ đồ”? Giải th�
 
 Xem thêm trên YouTube để củng cố bài học:
 
-- [Basic addition | Addition and subtraction | Arithmetic | Khan Academy](https://www.youtube.com/watch?v=AuX7nPBqDts) — Khan Academy, English. **xem trước**. Xem trước để nắm phép cộng cơ bản từng bước; phần này gắn với bài «09-02 Chọn cái này HOẶC cái kia — Nguyên lý cộng».
-- [Probability explained | Independent and dependent events | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. Xem để nắm xác suất là khả năng một kết quả xảy ra; phần này gắn với bài «09-02 Chọn cái này HOẶC cái kia — Nguyên lý cộng».
+- [Basic addition &#124; Addition and subtraction &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=AuX7nPBqDts) — Khan Academy, English. **xem trước**. Xem trước để nắm phép cộng cơ bản từng bước; phần này gắn với bài «09-02 Chọn cái này HOẶC cái kia — Nguyên lý cộng».
+- [Probability explained &#124; Independent and dependent events &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. Xem để nắm xác suất là khả năng một kết quả xảy ra; phần này gắn với bài «09-02 Chọn cái này HOẶC cái kia — Nguyên lý cộng».
 - [Math Antics - Number Patterns](https://www.youtube.com/watch?v=vV7C7bXm4VI) — mathantics, English. Xem để nắm cách tìm quy luật mẫu hình số; phần này gắn với bài «09-02 Chọn cái này HOẶC cái kia — Nguyên lý cộng».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*

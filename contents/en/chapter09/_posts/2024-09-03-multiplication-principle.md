@@ -44,9 +44,9 @@ $$2 \times 3 \times 2 = 12$$
 
 Watch a public video that matches this lesson:
 
-- [Basic multiplication | Multiplication and division | Arithmetic | Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. **xem trước**. Watch this first for basic multiplication; it supports «This AND That — The Multiplication Principle».
-- [Intro to multiplication | Multiplication and division | Arithmetic | Khan Academy](https://www.youtube.com/watch?v=RNxwasijbAo) — Khan Academy, English. Watch for multiplication as repeated addition; it supports «This AND That — The Multiplication Principle».
-- [Probability explained | Independent and dependent events | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. Watch for probability as how likely an outcome is; it supports «This AND That — The Multiplication Principle».
+- [Basic multiplication &#124; Multiplication and division &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. **xem trước**. Watch this first for basic multiplication; it supports «This AND That — The Multiplication Principle».
+- [Intro to multiplication &#124; Multiplication and division &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=RNxwasijbAo) — Khan Academy, English. Watch for multiplication as repeated addition; it supports «This AND That — The Multiplication Principle».
+- [Probability explained &#124; Independent and dependent events &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. Watch for probability as how likely an outcome is; it supports «This AND That — The Multiplication Principle».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 

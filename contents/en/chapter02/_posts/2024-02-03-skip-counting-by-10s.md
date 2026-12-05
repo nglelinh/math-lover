@@ -155,7 +155,7 @@ Watch a public video that matches this lesson:
 
 - [Multiply and Divide by Powers of 10 - Math Antics Extras](https://www.youtube.com/watch?v=qJB19dAZPpY) — mathantics, English. **xem trước**. Watch this first for multiplying and dividing by 10, 100, and 1000; it supports «Skip Counting by 10s - The Magic of Zero».
 - [Math Antics - Place Value](https://www.youtube.com/watch?v=T5Qf0qSSJFI) — mathantics, English. Watch for what each digit's place is worth; it supports «Skip Counting by 10s - The Magic of Zero».
-- [Basic multiplication | Multiplication and division | Arithmetic | Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. Watch for basic multiplication; it supports «Skip Counting by 10s - The Magic of Zero».
+- [Basic multiplication &#124; Multiplication and division &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. Watch for basic multiplication; it supports «Skip Counting by 10s - The Magic of Zero».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 

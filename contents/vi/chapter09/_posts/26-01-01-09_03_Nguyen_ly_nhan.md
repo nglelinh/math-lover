@@ -127,9 +127,9 @@ Phân biệt: “3 súp hoặc 4 salad” với “3 súp và 4 salad trong mộ
 
 Xem thêm trên YouTube để củng cố bài học:
 
-- [Basic multiplication | Multiplication and division | Arithmetic | Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. **xem trước**. Xem trước để nắm phép nhân cơ bản; phần này gắn với bài «09-03 Chọn bước này VÀ bước kia — Nguyên lý nhân».
-- [Intro to multiplication | Multiplication and division | Arithmetic | Khan Academy](https://www.youtube.com/watch?v=RNxwasijbAo) — Khan Academy, English. Xem để nắm ý nghĩa phép nhân là cộng lặp lại; phần này gắn với bài «09-03 Chọn bước này VÀ bước kia — Nguyên lý nhân».
-- [Probability explained | Independent and dependent events | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. Xem để nắm xác suất là khả năng một kết quả xảy ra; phần này gắn với bài «09-03 Chọn bước này VÀ bước kia — Nguyên lý nhân».
+- [Basic multiplication &#124; Multiplication and division &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. **xem trước**. Xem trước để nắm phép nhân cơ bản; phần này gắn với bài «09-03 Chọn bước này VÀ bước kia — Nguyên lý nhân».
+- [Intro to multiplication &#124; Multiplication and division &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=RNxwasijbAo) — Khan Academy, English. Xem để nắm ý nghĩa phép nhân là cộng lặp lại; phần này gắn với bài «09-03 Chọn bước này VÀ bước kia — Nguyên lý nhân».
+- [Probability explained &#124; Independent and dependent events &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. Xem để nắm xác suất là khả năng một kết quả xảy ra; phần này gắn với bài «09-03 Chọn bước này VÀ bước kia — Nguyên lý nhân».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 

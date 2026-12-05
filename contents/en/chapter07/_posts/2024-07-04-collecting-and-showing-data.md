@@ -180,7 +180,7 @@ Watch a public video that matches this lesson:
 
 - [Math Antics - Data And Graphs](https://www.youtube.com/watch?v=hcgThf5mv38) — mathantics, English. **xem trước**. Watch this first for how to read graphs and data tables; it supports «Collecting and Showing Data - Like a Scientist».
 - [Algebra Basics: Graphing On The Coordinate Plane - Math Antics](https://www.youtube.com/watch?v=9Uc62CuQjc4) — mathantics, English. Watch for reading a point on the coordinate plane; it supports «Collecting and Showing Data - Like a Scientist».
-- [Statistics intro: Mean, median, and mode | Data and statistics | 6th grade | Khan Academy](https://www.youtube.com/watch?v=h8EYEJ32oQ8) — Khan Academy, English. Watch for mean, median, and mode; it supports «Collecting and Showing Data - Like a Scientist».
+- [Statistics intro: Mean, median, and mode &#124; Data and statistics &#124; 6th grade &#124; Khan Academy](https://www.youtube.com/watch?v=h8EYEJ32oQ8) — Khan Academy, English. Watch for mean, median, and mode; it supports «Collecting and Showing Data - Like a Scientist».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 

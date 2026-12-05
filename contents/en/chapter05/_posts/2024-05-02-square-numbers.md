@@ -189,7 +189,7 @@ Watch a public video that matches this lesson:
 
 - [Math Antics - Exponents and Square Roots](https://www.youtube.com/watch?v=B4zejSI8zho) — mathantics, English. **xem trước**. Watch this first for exponents and square roots of square numbers; it supports «Square Numbers - Special Numbers That Make Squares».
 - [Math Antics - Number Patterns](https://www.youtube.com/watch?v=vV7C7bXm4VI) — mathantics, English. Watch for how to find a number-pattern rule; it supports «Square Numbers - Special Numbers That Make Squares».
-- [Basic multiplication | Multiplication and division | Arithmetic | Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. Watch for basic multiplication; it supports «Square Numbers - Special Numbers That Make Squares».
+- [Basic multiplication &#124; Multiplication and division &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. Watch for basic multiplication; it supports «Square Numbers - Special Numbers That Make Squares».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 

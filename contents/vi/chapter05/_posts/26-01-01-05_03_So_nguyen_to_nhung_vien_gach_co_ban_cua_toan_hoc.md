@@ -153,7 +153,7 @@ Số nguyên tố chẵn duy nhất là:
 
 Xem thêm trên YouTube để củng cố bài học:
 
-- [Prime numbers | Factors and multiples | Pre-Algebra | Khan Academy](https://www.youtube.com/watch?v=mIStB5X4U8M) — Khan Academy, English. **xem trước**. Xem trước để nắm số nguyên tố là số chỉ chia hết cho 1 và chính nó; phần này gắn với bài «04-04 Số nguyên tố - Những viên gạch cơ bản của toán học».
+- [Prime numbers &#124; Factors and multiples &#124; Pre-Algebra &#124; Khan Academy](https://www.youtube.com/watch?v=mIStB5X4U8M) — Khan Academy, English. **xem trước**. Xem trước để nắm số nguyên tố là số chỉ chia hết cho 1 và chính nó; phần này gắn với bài «04-04 Số nguyên tố - Những viên gạch cơ bản của toán học».
 - [LCM: Prime Factorization Method - Math Antics Extras](https://www.youtube.com/watch?v=SXPsfr-Fnu4) — mathantics, English. Xem để nắm tìm bội chung bằng phân tích thừa số nguyên tố; phần này gắn với bài «04-04 Số nguyên tố - Những viên gạch cơ bản của toán học».
 - [GCF: Greatest Common Factor - Math Antics Extras](https://www.youtube.com/watch?v=CUEOL3_Wm3Y) — mathantics, English. Xem để nắm cách tìm ước chung lớn nhất; phần này gắn với bài «04-04 Số nguyên tố - Những viên gạch cơ bản của toán học».
 

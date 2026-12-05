@@ -177,8 +177,8 @@ Level 4: A forecast says 70% rain. You pack no umbrella and stay dry. Write two 
 
 Watch a public video that matches this lesson:
 
-- [Finding probability example | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=yUaI0JriZtY) — Khan Academy, English. **xem trước**. Watch this first for a worked probability example; it supports «Chance of Events - How Likely Is It?».
-- [Experimental versus theoretical probability simulation | Probability | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=Nos-xOCpQqg) — Khan Academy, English. Watch for experimental probability versus theoretical probability; it supports «Chance of Events - How Likely Is It?».
+- [Finding probability example &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=yUaI0JriZtY) — Khan Academy, English. **xem trước**. Watch this first for a worked probability example; it supports «Chance of Events - How Likely Is It?».
+- [Experimental versus theoretical probability simulation &#124; Probability &#124; AP Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=Nos-xOCpQqg) — Khan Academy, English. Watch for experimental probability versus theoretical probability; it supports «Chance of Events - How Likely Is It?».
 - [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Watch for percent as parts out of 100; it supports «Chance of Events - How Likely Is It?».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*

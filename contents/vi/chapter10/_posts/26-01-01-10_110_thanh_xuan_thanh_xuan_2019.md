@@ -83,7 +83,7 @@ Bài 12. Cho tam giác ABC. Lấy điểm M trên BC sao cho CM = 2BM; lấy đi
 
 1. Làm đề **timed** (đúng thời gian nếu đề ghi).
 2. Chữa: khoanh dạng câu (biểu thức / PS / tuổi / chuyển động / hình / logic).
-3. Ghi sổ lỗi: `đề Thanh Xuân 2019` | dạng | lỗi.
+3. Ghi sổ lỗi: `đề Thanh Xuân 2019` &#124; dạng &#124; lỗi.
 
 ---
 
@@ -92,7 +92,7 @@ Bài 12. Cho tam giác ABC. Lấy điểm M trên BC sao cho CM = 2BM; lấy đi
 Xem thêm trên YouTube để củng cố bài học:
 
 - [Ôn tập về hình học - Toán lớp 4 - Cô Hà Phương (DỄ HIỂU NHẤT)](https://www.youtube.com/watch?v=e7xS59eDyRg) — VietJack Tiểu học & THCS, tiếng Việt. **xem trước**. Xem trước để nắm ôn các hình phẳng trong chương trình lớp 4; phần này gắn với bài «10-90 Đề Thanh Xuân — 2019».
-- [Age word problems 3 | Linear equations | Algebra I | Khan Academy](https://www.youtube.com/watch?v=DplUpe3oyWo) — Khan Academy, English. Xem để nắm cách lập phương trình cho bài toán tuổi; phần này gắn với bài «10-90 Đề Thanh Xuân — 2019».
+- [Age word problems 3 &#124; Linear equations &#124; Algebra I &#124; Khan Academy](https://www.youtube.com/watch?v=DplUpe3oyWo) — Khan Academy, English. Xem để nắm cách lập phương trình cho bài toán tuổi; phần này gắn với bài «10-90 Đề Thanh Xuân — 2019».
 - [Speed, Distance and Time](https://www.youtube.com/watch?v=o8DSb6D-0fw) — corbettmaths, English. Xem để nắm mối liên hệ quãng đường, vận tốc và thời gian; phần này gắn với bài «10-90 Đề Thanh Xuân — 2019».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*

@@ -108,7 +108,7 @@ Xem thêm trên YouTube để củng cố bài học:
 
 - [Math Antics - Number Patterns](https://www.youtube.com/watch?v=vV7C7bXm4VI) — mathantics, English. **xem trước**. Xem trước để nắm cách tìm quy luật mẫu hình số; phần này gắn với bài «07-54 Bài Học Cuối Cùng - Tạm Biệt».
 - [Algebra Basics: What Is Algebra? - Math Antics](https://www.youtube.com/watch?v=NybHckSEQBI) — mathantics, English. Xem để nắm đại số là dùng một chữ để giữ chỗ cho số chưa biết; phần này gắn với bài «07-54 Bài Học Cuối Cùng - Tạm Biệt».
-- [Toán Lớp 3 - Phương Pháp Chia Tư Duy| #toancohien #hocphepchia #toantuduy #giaitoanthongminh](https://www.youtube.com/watch?v=1MItnAP54bs) — TOÁN CÔ HIỀN, tiếng Việt. Xem để nắm cách chia theo tư duy, không chỉ thuộc lòng; phần này gắn với bài «07-54 Bài Học Cuối Cùng - Tạm Biệt».
+- [Toán Lớp 3 - Phương Pháp Chia Tư Duy&#124; #toancohien #hocphepchia #toantuduy #giaitoanthongminh](https://www.youtube.com/watch?v=1MItnAP54bs) — TOÁN CÔ HIỀN, tiếng Việt. Xem để nắm cách chia theo tư duy, không chỉ thuộc lòng; phần này gắn với bài «07-54 Bài Học Cuối Cùng - Tạm Biệt».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 

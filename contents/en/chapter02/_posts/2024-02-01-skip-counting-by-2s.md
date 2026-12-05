@@ -154,8 +154,8 @@ See how skip counting by 2s is like a shortcut for multiplication?
 
 Watch a public video that matches this lesson:
 
-- [Introduction to even and odd numbers | 3rd grade | Khan Academy](https://www.youtube.com/watch?v=SFRTTUtAjg4) — Khan Academy, English. **xem trước**. Watch this first for how to tell even numbers from odd numbers; it supports «Skip Counting by 2s - The Pattern in Even Numbers».
-- [Intro to multiplication | Multiplication and division | Arithmetic | Khan Academy](https://www.youtube.com/watch?v=RNxwasijbAo) — Khan Academy, English. Watch for multiplication as repeated addition; it supports «Skip Counting by 2s - The Pattern in Even Numbers».
+- [Introduction to even and odd numbers &#124; 3rd grade &#124; Khan Academy](https://www.youtube.com/watch?v=SFRTTUtAjg4) — Khan Academy, English. **xem trước**. Watch this first for how to tell even numbers from odd numbers; it supports «Skip Counting by 2s - The Pattern in Even Numbers».
+- [Intro to multiplication &#124; Multiplication and division &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=RNxwasijbAo) — Khan Academy, English. Watch for multiplication as repeated addition; it supports «Skip Counting by 2s - The Pattern in Even Numbers».
 - [Math Antics - Number Patterns](https://www.youtube.com/watch?v=vV7C7bXm4VI) — mathantics, English. Watch for how to find a number-pattern rule; it supports «Skip Counting by 2s - The Pattern in Even Numbers».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
@@ -235,8 +235,8 @@ But clever shepherds discovered they could count faster by **grouping**!
 
 Ancient people around the world invented tally marks. Instead of writing numbers, they drew lines in groups:
 
-- |||| (4 marks)
-- ~~||||~~ (5 marks, with one across to show a complete group)
+- &#124;&#124;&#124;&#124; (4 marks)
+- ~~&#124;&#124;&#124;&#124;~~ (5 marks, with one across to show a complete group)
 
 Why groups of 5? Because we have 5 fingers on each hand! By grouping tallies by 5s, people could count by skip counting: 5, 10, 15, 20...
 

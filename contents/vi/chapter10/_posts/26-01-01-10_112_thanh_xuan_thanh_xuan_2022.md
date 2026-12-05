@@ -75,7 +75,7 @@ Câu 2. Tính A, biết A = 6 1 × 3 + 6 3 × 5 + . . . + 6 97 × 99
 
 1. Làm đề **timed** (đúng thời gian nếu đề ghi).
 2. Chữa: khoanh dạng câu (biểu thức / PS / tuổi / chuyển động / hình / logic).
-3. Ghi sổ lỗi: `đề Thanh Xuân 2022` | dạng | lỗi.
+3. Ghi sổ lỗi: `đề Thanh Xuân 2022` &#124; dạng &#124; lỗi.
 
 ---
 

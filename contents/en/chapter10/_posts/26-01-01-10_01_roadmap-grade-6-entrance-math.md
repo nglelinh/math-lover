@@ -61,7 +61,7 @@ Watch a public video that matches this lesson:
 ## Exercises
 
 1. List 5 exam topics you will review first.  
-2. Start an error log: **type | mistake | lesson to relearn**.  
+2. Start an error log: **type &#124; mistake &#124; lesson to relearn**.  
 3. Choose one 45-minute practice date on the calendar.
 
 ---

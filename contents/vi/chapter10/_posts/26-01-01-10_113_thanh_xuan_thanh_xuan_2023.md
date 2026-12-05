@@ -59,7 +59,7 @@ Bài 16: Bác Thanh đi từ A đến B. Nếu đi với vận tốc 30km/giờ 
 
 1. Làm đề **timed** (đúng thời gian nếu đề ghi).
 2. Chữa: khoanh dạng câu (biểu thức / PS / tuổi / chuyển động / hình / logic).
-3. Ghi sổ lỗi: `đề Thanh Xuân 2023` | dạng | lỗi.
+3. Ghi sổ lỗi: `đề Thanh Xuân 2023` &#124; dạng &#124; lỗi.
 
 ---
 

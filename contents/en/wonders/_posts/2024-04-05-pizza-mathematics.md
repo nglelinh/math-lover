@@ -409,7 +409,7 @@ Research real pizza prices:
 
 Watch a public video that matches this lesson:
 
-- [Figuring out how much pizza is left | Fractions | 4th grade | Khan Academy](https://www.youtube.com/watch?v=u2hLYcmI5y4) — Khan Academy, English. **xem trước**. Watch this first for writing the pizza that is left as a fraction; it supports «Wonder: Pizza Mathematics - The Perfect Circle for Fractions».
+- [Figuring out how much pizza is left &#124; Fractions &#124; 4th grade &#124; Khan Academy](https://www.youtube.com/watch?v=u2hLYcmI5y4) — Khan Academy, English. **xem trước**. Watch this first for writing the pizza that is left as a fraction; it supports «Wonder: Pizza Mathematics - The Perfect Circle for Fractions».
 - [Math Antics - Fractions Are Parts](https://www.youtube.com/watch?v=CA9XLJpQp3c) — mathantics, English. Watch for fractions as equal parts of a whole; it supports «Wonder: Pizza Mathematics - The Perfect Circle for Fractions».
 - [Math Antics - Circles, Circumference And Area](https://www.youtube.com/watch?v=O-cawByg2aA) — mathantics, English. Watch for circumference and area of a circle; it supports «Wonder: Pizza Mathematics - The Perfect Circle for Fractions».
 

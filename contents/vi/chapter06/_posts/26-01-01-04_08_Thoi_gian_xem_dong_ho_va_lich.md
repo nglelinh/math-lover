@@ -146,7 +146,7 @@ Xem thêm trên YouTube để củng cố bài học:
 
 - [Math Antics - Telling Time](https://www.youtube.com/watch?v=QU-XUmujbuM) — mathantics, English. **xem trước**. Xem trước để nắm cách đọc kim đồng hồ; phần này gắn với bài «05-15 Thời gian - Xem đồng hồ và lịch».
 - [Math Antics - Measuring Distance](https://www.youtube.com/watch?v=dNcJ4-JVN5M) — mathantics, English. Xem để nắm cách đo độ dài; phần này gắn với bài «05-15 Thời gian - Xem đồng hồ và lịch».
-- [Toán Lớp 3 - Phương Pháp Chia Tư Duy| #toancohien #hocphepchia #toantuduy #giaitoanthongminh](https://www.youtube.com/watch?v=1MItnAP54bs) — TOÁN CÔ HIỀN, tiếng Việt. Xem để nắm cách chia theo tư duy, không chỉ thuộc lòng; phần này gắn với bài «05-15 Thời gian - Xem đồng hồ và lịch».
+- [Toán Lớp 3 - Phương Pháp Chia Tư Duy&#124; #toancohien #hocphepchia #toantuduy #giaitoanthongminh](https://www.youtube.com/watch?v=1MItnAP54bs) — TOÁN CÔ HIỀN, tiếng Việt. Xem để nắm cách chia theo tư duy, không chỉ thuộc lòng; phần này gắn với bài «05-15 Thời gian - Xem đồng hồ và lịch».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 

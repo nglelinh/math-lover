@@ -84,8 +84,8 @@ Học kỳ 1, trường THCS Giảng Võ có 55% học sinh đạt loại giỏi
 
 Watch a public video that matches this lesson:
 
-- [Age word problems 3 | Linear equations | Algebra I | Khan Academy](https://www.youtube.com/watch?v=DplUpe3oyWo) — Khan Academy, English. **xem trước**. Watch this first for setting up an equation for an age problem; it supports «10-76 Giang Vo Paper — sample».
-- [Divisibility tests for 2, 3, 4, 5, 6, 9, 10 | Factors and multiples | Pre-Algebra | Khan Academy](https://www.youtube.com/watch?v=Df9h5t64NlQ) — Khan Academy, English. Watch for divisibility tests, including adding the digits; it supports «10-76 Giang Vo Paper — sample».
+- [Age word problems 3 &#124; Linear equations &#124; Algebra I &#124; Khan Academy](https://www.youtube.com/watch?v=DplUpe3oyWo) — Khan Academy, English. **xem trước**. Watch this first for setting up an equation for an age problem; it supports «10-76 Giang Vo Paper — sample».
+- [Divisibility tests for 2, 3, 4, 5, 6, 9, 10 &#124; Factors and multiples &#124; Pre-Algebra &#124; Khan Academy](https://www.youtube.com/watch?v=Df9h5t64NlQ) — Khan Academy, English. Watch for divisibility tests, including adding the digits; it supports «10-76 Giang Vo Paper — sample».
 - [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Watch for percent as parts out of 100; it supports «10-76 Giang Vo Paper — sample».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*

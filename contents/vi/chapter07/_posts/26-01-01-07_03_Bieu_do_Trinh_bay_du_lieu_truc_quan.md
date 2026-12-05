@@ -141,7 +141,7 @@ Vẽ biểu đồ cột về điểm thi của 5 bạn:
 Xem thêm trên YouTube để củng cố bài học:
 
 - [Math Antics - Data And Graphs](https://www.youtube.com/watch?v=hcgThf5mv38) — mathantics, English. **xem trước**. Xem trước để nắm cách đọc biểu đồ và bảng dữ liệu; phần này gắn với bài «08-06 Biểu đồ - Trình bày dữ liệu trực quan».
-- [Probability explained | Independent and dependent events | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. Xem để nắm xác suất là khả năng một kết quả xảy ra; phần này gắn với bài «08-06 Biểu đồ - Trình bày dữ liệu trực quan».
+- [Probability explained &#124; Independent and dependent events &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. Xem để nắm xác suất là khả năng một kết quả xảy ra; phần này gắn với bài «08-06 Biểu đồ - Trình bày dữ liệu trực quan».
 - [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Xem để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «08-06 Biểu đồ - Trình bày dữ liệu trực quan».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*

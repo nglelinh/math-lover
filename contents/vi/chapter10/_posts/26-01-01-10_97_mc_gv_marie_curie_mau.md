@@ -101,7 +101,7 @@ Có 18 hình lập phương như nhau, mỗi hình có cạnh là 1 cm. Xếp t�
 
 1. Làm đề **timed** (đúng thời gian nếu đề ghi).
 2. Chữa: khoanh dạng câu (biểu thức / PS / tuổi / chuyển động / hình / logic).
-3. Ghi sổ lỗi: `đề Marie Curie đề mẫu` | dạng | lỗi.
+3. Ghi sổ lỗi: `đề Marie Curie đề mẫu` &#124; dạng &#124; lỗi.
 
 ---
 

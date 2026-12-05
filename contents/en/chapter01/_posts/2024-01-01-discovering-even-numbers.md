@@ -197,7 +197,7 @@ Level 4 (Creative):
 
 Watch a public video that matches this lesson:
 
-- [Introduction to even and odd numbers | 3rd grade | Khan Academy](https://www.youtube.com/watch?v=SFRTTUtAjg4) — Khan Academy, English. **xem trước**. Watch this first for how to tell even numbers from odd numbers; it supports «Discovering Even Numbers - The Pattern of Pairs».
+- [Introduction to even and odd numbers &#124; 3rd grade &#124; Khan Academy](https://www.youtube.com/watch?v=SFRTTUtAjg4) — Khan Academy, English. **xem trước**. Watch this first for how to tell even numbers from odd numbers; it supports «Discovering Even Numbers - The Pattern of Pairs».
 - [Math Antics - The Number Line](https://www.youtube.com/watch?v=RSJOTBJlKNA) — mathantics, English. Watch for how numbers sit on a number line; it supports «Discovering Even Numbers - The Pattern of Pairs».
 - [Even and Odd Numbers - Math for Kids](https://www.youtube.com/watch?v=eF_FxSW8QwY) — Smile and Learn - English, English. Watch for even and odd numbers with clear pictures; it supports «Discovering Even Numbers - The Pattern of Pairs».
 

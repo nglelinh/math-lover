@@ -601,7 +601,7 @@ Chinese mathematicians invented **counting rods** (算籌 suàn chóu)—small b
 1. **Representing fractions:**
    - Place rods vertically for the numerator (top number)
    - Place rods horizontally for the denominator (bottom number)
-   - Example: 2/3 = || (vertical) over --- (horizontal)
+   - Example: 2/3 = &#124;&#124; (vertical) over --- (horizontal)
 
 2. **Comparing fractions:**
    - They discovered the **cross-multiplication method**!

@@ -41,8 +41,8 @@ When choices branch in several steps, a long list gets messy. A **tree diagram**
 Watch a public video that matches this lesson:
 
 - [Math Antics - Number Patterns](https://www.youtube.com/watch?v=vV7C7bXm4VI) — mathantics, English. **xem trước**. Watch this first for how to find a number-pattern rule; it supports «Tree Diagrams — Draw to Count Safely».
-- [Basic multiplication | Multiplication and division | Arithmetic | Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. Watch for basic multiplication; it supports «Tree Diagrams — Draw to Count Safely».
-- [Probability explained | Independent and dependent events | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. Watch for probability as how likely an outcome is; it supports «Tree Diagrams — Draw to Count Safely».
+- [Basic multiplication &#124; Multiplication and division &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. Watch for basic multiplication; it supports «Tree Diagrams — Draw to Count Safely».
+- [Probability explained &#124; Independent and dependent events &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. Watch for probability as how likely an outcome is; it supports «Tree Diagrams — Draw to Count Safely».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 

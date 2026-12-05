@@ -175,8 +175,8 @@ Level 4: Why might a coach prefer the median of race times if one runner had a b
 
 Watch a public video that matches this lesson:
 
-- [Statistics intro: Mean, median, and mode | Data and statistics | 6th grade | Khan Academy](https://www.youtube.com/watch?v=h8EYEJ32oQ8) — Khan Academy, English. **xem trước**. Watch this first for mean, median, and mode; it supports «Statistics - Collecting and Analyzing Data».
-- [Finding mean, median, and mode | Descriptive statistics | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=k3aKKasOmIw) — Khan Academy, English. Watch for computing mean, median, and mode; it supports «Statistics - Collecting and Analyzing Data».
+- [Statistics intro: Mean, median, and mode &#124; Data and statistics &#124; 6th grade &#124; Khan Academy](https://www.youtube.com/watch?v=h8EYEJ32oQ8) — Khan Academy, English. **xem trước**. Watch this first for mean, median, and mode; it supports «Statistics - Collecting and Analyzing Data».
+- [Finding mean, median, and mode &#124; Descriptive statistics &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=k3aKKasOmIw) — Khan Academy, English. Watch for computing mean, median, and mode; it supports «Statistics - Collecting and Analyzing Data».
 - [Math Antics - Data And Graphs](https://www.youtube.com/watch?v=hcgThf5mv38) — mathantics, English. Watch for how to read graphs and data tables; it supports «Statistics - Collecting and Analyzing Data».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*

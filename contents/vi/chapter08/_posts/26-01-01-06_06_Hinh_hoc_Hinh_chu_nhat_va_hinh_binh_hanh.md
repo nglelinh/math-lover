@@ -142,7 +142,7 @@ Xem thêm trên YouTube để củng cố bài học:
 
 - [Math Antics - Area](https://www.youtube.com/watch?v=xCdxURXMdFY) — mathantics, English. **xem trước**. Xem trước để nắm diện tích là số ô vuông phủ kín hình; phần này gắn với bài «06-04 Hình học - Hình chữ nhật và hình bình hành».
 - [Ôn tập về hình học - Toán lớp 4 - Cô Hà Phương (DỄ HIỂU NHẤT)](https://www.youtube.com/watch?v=e7xS59eDyRg) — VietJack Tiểu học & THCS, tiếng Việt. Xem để nắm ôn các hình phẳng trong chương trình lớp 4; phần này gắn với bài «06-04 Hình học - Hình chữ nhật và hình bình hành».
-- [Review of triangle properties | Special properties and parts of triangles | Geometry | Khan Academy](https://www.youtube.com/watch?v=KUhdMbx5ges) — Khan Academy, English. Xem để nắm các tính chất cơ bản của tam giác; phần này gắn với bài «06-04 Hình học - Hình chữ nhật và hình bình hành».
+- [Review of triangle properties &#124; Special properties and parts of triangles &#124; Geometry &#124; Khan Academy](https://www.youtube.com/watch?v=KUhdMbx5ges) — Khan Academy, English. Xem để nắm các tính chất cơ bản của tam giác; phần này gắn với bài «06-04 Hình học - Hình chữ nhật và hình bình hành».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 

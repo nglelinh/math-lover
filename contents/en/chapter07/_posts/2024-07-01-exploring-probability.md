@@ -171,9 +171,9 @@ Level 4: A box has 4 red, 3 blue, and 2 yellow marbles. Find $$P(\text{red})$$, 
 
 Watch a public video that matches this lesson:
 
-- [Probability explained | Independent and dependent events | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. **xem trước**. Watch this first for probability as how likely an outcome is; it supports «Exploring Probability - The Math of Chance».
-- [Finding probability example | Probability and Statistics | Khan Academy](https://www.youtube.com/watch?v=yUaI0JriZtY) — Khan Academy, English. Watch for a worked probability example; it supports «Exploring Probability - The Math of Chance».
-- [Experimental versus theoretical probability simulation | Probability | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=Nos-xOCpQqg) — Khan Academy, English. Watch for experimental probability versus theoretical probability; it supports «Exploring Probability - The Math of Chance».
+- [Probability explained &#124; Independent and dependent events &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. **xem trước**. Watch this first for probability as how likely an outcome is; it supports «Exploring Probability - The Math of Chance».
+- [Finding probability example &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=yUaI0JriZtY) — Khan Academy, English. Watch for a worked probability example; it supports «Exploring Probability - The Math of Chance».
+- [Experimental versus theoretical probability simulation &#124; Probability &#124; AP Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=Nos-xOCpQqg) — Khan Academy, English. Watch for experimental probability versus theoretical probability; it supports «Exploring Probability - The Math of Chance».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
