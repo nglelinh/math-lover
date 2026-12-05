@@ -27,6 +27,15 @@ Session: HMAC-signed cookie `mz_session` (HttpOnly, Secure, SameSite=Lax, 7 days
 It holds only `user_id`, username, display name and avatar. **Email is never stored.** Users are keyed on `user_id`, not `mezon_id`.
 `id_token` verification is not needed because the profile comes from `/userinfo` over TLS (the docs allow either).
 
+## Current deployment
+
+- Cloudflare Pages project `math-lover` (direct upload), live at <https://math-lover.pages.dev/>.
+- Redeploy from the Mac: `bundle exec jekyll build --config _config.yml,_config.cloudflare.yml && npx wrangler pages deploy _site --project-name math-lover --branch main`
+  (run from the repo root so `functions/` is uploaded too).
+- Automatic deploys: `.github/workflows/cloudflare-pages.yml` runs on every push to `main` once the repo secret
+  `CLOUDFLARE_API_TOKEN` (Cloudflare API token with "Cloudflare Pages: Edit") exists; until then it skips itself.
+- Secrets are set with `npx wrangler pages secret put <NAME> --project-name math-lover` (value from stdin).
+
 ## One-time setup (only the account owner can do this)
 
 1. **Mezon app and redirect URI.** <https://mezon.ai/developers/applications> -> your app -> **OAuth2** tab:

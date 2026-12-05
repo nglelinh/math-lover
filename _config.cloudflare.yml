@@ -8,6 +8,6 @@ imgurl: /img
 mezon_login:
   enabled: true
 
-# The Mezon login replaces the shared-password gate? Uncomment to turn the password gate off here:
-# access_gate:
-#   enabled: false
+# Mezon login replaces the old shared-password gate on Cloudflare (GitHub Pages keeps it).
+access_gate:
+  enabled: false
