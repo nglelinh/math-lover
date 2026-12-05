@@ -22,7 +22,7 @@ exclude:
   - functions
   - tests
   - MEZON_LOGIN.md
-  - 2026
+  - "2026"
 
 # _routes.json is read by Cloudflare Pages (which paths invoke Functions).
 include:
