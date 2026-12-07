@@ -34,7 +34,6 @@ imgurl:              /math-lover/img
 # About/contact
 author:
   name:              Your Name
-  email:             your.email@example.com
 ```
 
 ### Step 2: Configure GitHub Pages
@@ -77,7 +76,6 @@ layout: post
 title: Discovering Even and Odd Numbers
 chapter: '01'
 order: 1
-owner: Your Name
 lang: en
 categories: [chapter01]
 lesson_type: required  # or optional

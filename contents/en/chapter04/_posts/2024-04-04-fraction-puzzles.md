@@ -607,7 +607,7 @@ Puzzles provide safe, engaging practice for all these skills!
 **Activity:**
 
 **Page 1: Title Page**
-- "The Fraction Puzzle Book by [Your Name]"
+- "The Fraction Puzzle Book"
 - Decorate with fraction designs
 
 **Pages 2-10: Your Puzzles**

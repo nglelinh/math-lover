@@ -23,6 +23,11 @@ exclude:
   - tests
   - MEZON_LOGIN.md
   - "2026"
+  - README.md
+  - AGENTS.md
+  - SETUP.md
+  - CONTRIBUTING.md
+  - DEPLOYMENT.md
 
 # _routes.json is read by Cloudflare Pages (which paths invoke Functions).
 include:
@@ -61,9 +66,6 @@ t:
     wonder: "Điều Kỳ Diệu"
     puzzle: "Câu Đố"
     story_arc: "Câu Chuyện"
-# About/contact
-author:
-  name:              Nguyễn Lê Linh
 
 # Gems
 plugins:

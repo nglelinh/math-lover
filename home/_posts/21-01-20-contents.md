@@ -3,7 +3,6 @@ layout: post
 title: contents
 chapter: home
 order: 1
-owner: Nguyen Le Linh
 ---
 
 # Math Lover: khám phá toán cho trẻ 8–12 tuổi
