@@ -1,10 +1,4 @@
 {
-  "contents/vi/chapter00/_posts/21-01-01-00_01_01_Continuity_and_Uniform_Continuity.md": {
-    "template": "number-lab",
-    "mode": "numbers",
-    "container_id": "vi-interactive-21-01-01-00-01-01-continuity-and-uniform-continuity",
-    "guidance": "Em hãy thay đổi số liệu rồi nói lại điều em quan sát được bằng lời của mình."
-  },
   "contents/vi/chapter01/_posts/26-01-01-01_01_Kham_pha_so.md": {
     "template": "number-lab",
     "mode": "parity",
