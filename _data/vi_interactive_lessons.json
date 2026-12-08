@@ -1362,33 +1362,39 @@
     "guidance": "Em đọc đề trong bài, làm timed, rồi chữa các câu sai."
   },
   "contents/vi/chapter11/_posts/2026-12-08-11_01_Vi_tri_Quang_duong_Van_toc_Thoi_gian.md": {
-    "template": "measurement-lab",
+    "template": "motion-lab",
     "container_id": "vi-interactive-11-01",
-    "guidance": "Đổi vận tốc và thời gian rồi kiểm tra quãng đường s = v × t."
+    "guidance": "Kéo vận tốc và thời gian để kiểm tra quãng đường s = v × t và thử câu hỏi nhanh.",
+    "mode": "speed"
   },
   "contents/vi/chapter11/_posts/2026-12-08-11_02_Chuyen_dong_nguoc_chieu_gap_nhau.md": {
-    "template": "challenge-lab",
+    "template": "motion-lab",
     "container_id": "vi-interactive-11-02",
-    "guidance": "Luyện tính tổng vận tốc khi hai xe đi ngược chiều gặp nhau."
+    "guidance": "Thay đổi khoảng cách và vận tốc hai xe đi ngược chiều để tính thời gian gặp nhau.",
+    "mode": "opposite"
   },
   "contents/vi/chapter11/_posts/2026-12-08-11_03_Chuyen_dong_cung_chieu_duoi_kip.md": {
-    "template": "challenge-lab",
+    "template": "motion-lab",
     "container_id": "vi-interactive-11-03",
-    "guidance": "Luyện tính hiệu vận tốc khi hai xe đi cùng chiều đuổi kịp nhau."
+    "guidance": "Thay đổi khoảng cách ban đầu và vận tốc hai xe để tính thời gian đuổi kịp.",
+    "mode": "catchup"
   },
   "contents/vi/chapter11/_posts/2026-12-08-11_04_Chuyen_dong_tren_dong_nuoc.md": {
-    "template": "measurement-lab",
+    "template": "motion-lab",
     "container_id": "vi-interactive-11-04",
-    "guidance": "So sánh vận tốc xuôi dòng và ngược dòng trên dòng nước."
+    "guidance": "Thay đổi vận tốc thuyền và dòng nước để so sánh tốc độ xuôi dòng và ngược dòng.",
+    "mode": "river"
   },
   "contents/vi/chapter11/_posts/2026-12-08-11_05_Tau_hoa_qua_cau_va_ham.md": {
-    "template": "measurement-lab",
+    "template": "motion-lab",
     "container_id": "vi-interactive-11-05",
-    "guidance": "Nhớ cộng thêm chiều dài đoàn tàu khi tính quãng đường qua cầu hoặc hầm."
+    "guidance": "Thay đổi chiều dài cầu và tàu để tính đúng tổng quãng đường tàu phải đi qua.",
+    "mode": "train"
   },
   "contents/vi/chapter11/_posts/2026-12-08-11_06_Van_toc_trung_binh_Tong_hop.md": {
-    "template": "challenge-lab",
+    "template": "motion-lab",
     "container_id": "vi-interactive-11-06",
-    "guidance": "Tính vận tốc trung bình bằng tổng quãng đường chia tổng thời gian."
+    "guidance": "Thử hai chặng đường khác nhau để thấy vì sao v_TB = Tổng quãng đường : Tổng thời gian.",
+    "mode": "average"
   }
 }

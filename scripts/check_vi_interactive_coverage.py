@@ -23,6 +23,7 @@ VALID_TEMPLATES = {
     "sequence-lab",
     "balance-lab",
     "challenge-lab",
+    "motion-lab",
 }
 
 

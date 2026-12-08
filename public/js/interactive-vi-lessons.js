@@ -2165,6 +2165,137 @@
         paint(false);
     }
 
+
+    const MOTION_QUESTIONS = {
+        speed: [
+            { q: 'Xe đi 45 km/giờ trong 2 giờ đi được bao nhiêu km?', c: ['80 km', '90 km', '22,5 km'], a: 1, e: 's = v × t = 45 × 2 = 90 km.' },
+            { q: '36 km/giờ đổi ra m/giây bằng bao nhiêu?', c: ['10 m/giây', '12 m/giây', '3,6 m/giây'], a: 0, e: '36 : 3,6 = 10 m/giây.' }
+        ],
+        opposite: [
+            { q: 'Hai xe cách 120 km đi ngược chiều với v₁ = 25 km/h, v₂ = 35 km/h. Sau bao lâu gặp nhau?', c: ['2 giờ', '3 giờ', '4 giờ'], a: 0, e: 'Tổng vận tốc = 25 + 35 = 60 km/h → 120 : 60 = 2 giờ.' },
+            { q: 'Khi hai xe đi ngược chiều, mỗi giờ khoảng cách giảm đi bằng:', c: ['Hiệu vận tốc', 'Tổng vận tốc', 'Tích vận tốc'], a: 1, e: 'Hai xe tiến lại từ hai phía nên cộng hai vận tốc.' }
+        ],
+        catchup: [
+            { q: 'Xe sau (60 km/h) đuổi xe trước (40 km/h) đang cách 50 km. Bao lâu đuổi kịp?', c: ['2 giờ', '2,5 giờ', '3 giờ'], a: 1, e: 'Hiệu vận tốc = 60 − 40 = 20 km/h → 50 : 20 = 2,5 giờ.' },
+            { q: 'Muốn xe sau đuổi kịp xe trước thì:', c: ['v_sau < v_trước', 'v_sau = v_trước', 'v_sau > v_trước'], a: 2, e: 'Xe sau phải nhanh hơn xe trước.' }
+        ],
+        river: [
+            { q: 'Thuyền có v_riêng = 18 km/h, nước chảy 2 km/h. Vận tốc ngược dòng là:', c: ['20 km/h', '16 km/h', '9 km/h'], a: 1, e: 'v_ngược = 18 − 2 = 16 km/h.' },
+            { q: 'Biết v_xuôi = 24 km/h và v_ngược = 16 km/h. Vận tốc dòng nước là:', c: ['8 km/h', '4 km/h', '20 km/h'], a: 1, e: 'v_nước = (24 − 16) : 2 = 4 km/h.' }
+        ],
+        train: [
+            { q: 'Tàu dài 100 m qua cầu dài 200 m. Tàu phải đi tổng cộng bao nhiêu mét?', c: ['200 m', '100 m', '300 m'], a: 2, e: 'Tổng quãng đường = L_cầu + L_tàu = 200 + 100 = 300 m.' },
+            { q: 'Tàu dài 90 m lướt qua cột đèn trong 6 giây. Vận tốc tàu là:', c: ['15 m/giây', '10 m/giây', '20 m/giây'], a: 0, e: 'v = 90 : 6 = 15 m/giây.' }
+        ],
+        average: [
+            { q: 'Đi 60 km với 30 km/h rồi về 60 km với 60 km/h. Vận tốc trung bình cả đi về là:', c: ['45 km/h', '40 km/h', '50 km/h'], a: 1, e: 'Tổng s = 120 km, tổng t = 2 + 1 = 3 giờ → 120 : 3 = 40 km/h.' },
+            { q: 'Công thức đúng của vận tốc trung bình là:', c: ['(v₁ + v₂) : 2', 'Tổng s : Tổng t', 'Tổng t : Tổng s'], a: 1, e: 'Luôn lấy Tổng quãng đường chia Tổng thời gian.' }
+        ]
+    };
+
+    function renderMotionLab(container, mode) {
+        const m = mode || 'speed';
+        const titles = {
+            speed: ['Máy tính nhanh s = v × t', 'Kéo thanh trượt vận tốc và thời gian rồi trả lời câu hỏi nhanh.'],
+            opposite: ['Phòng thí nghiệm Ngược chiều', 'Kéo khoảng cách S và hai vận tốc v₁, v₂ để xem thời gian gặp nhau.'],
+            catchup: ['Phòng thí nghiệm Đuổi kịp nhau', 'Kéo khoảng cách ban đầu và v₁ > v₂ để tính thời gian đuổi kịp.'],
+            river: ['Phòng thí nghiệm Xuôi – Ngược dòng', 'Thay đổi vận tốc thuyền và dòng nước để so sánh xuôi/ngược dòng.'],
+            train: ['Phòng thí nghiệm Tàu qua Cầu', 'Thay đổi chiều dài cầu, tàu và vận tốc để tính thời gian qua cầu.'],
+            average: ['Phòng thí nghiệm Vận tốc Trung bình', 'Thử hai chặng đường để kiểm chứng v_TB = Tổng s : Tổng t.']
+        };
+        const [title, sub] = titles[m] || titles.speed;
+        const qs = MOTION_QUESTIONS[m] || MOTION_QUESTIONS.speed;
+        let qIdx = 0;
+
+        let controlsHtml = '';
+        if (m === 'speed') {
+            controlsHtml = `
+                <label class="vi-label">Vận tốc v (km/h): <span class="vi-val-v">40</span><input class="vi-in-a" type="range" min="10" max="80" step="5" value="40"></label>
+                <label class="vi-label">Thời gian t (giờ): <span class="vi-val-t">2.5</span><input class="vi-in-b" type="range" min="0.5" max="6" step="0.5" value="2.5"></label>`;
+        } else if (m === 'opposite') {
+            controlsHtml = `
+                <label class="vi-label">Quãng đường S (km): <span class="vi-val-s">180</span><input class="vi-in-s" type="range" min="60" max="300" step="20" value="180"></label>
+                <label class="vi-label">v₁ (km/h): <span class="vi-val-a">40</span><input class="vi-in-a" type="range" min="20" max="80" step="5" value="40"></label>
+                <label class="vi-label">v₂ (km/h): <span class="vi-val-b">50</span><input class="vi-in-b" type="range" min="20" max="80" step="5" value="50"></label>`;
+        } else if (m === 'catchup') {
+            controlsHtml = `
+                <label class="vi-label">Cách nhau S (km): <span class="vi-val-s">60</span><input class="vi-in-s" type="range" min="20" max="140" step="10" value="60"></label>
+                <label class="vi-label">v_sau (km/h): <span class="vi-val-a">60</span><input class="vi-in-a" type="range" min="30" max="90" step="5" value="60"></label>
+                <label class="vi-label">v_trước (km/h): <span class="vi-val-b">40</span><input class="vi-in-b" type="range" min="15" max="70" step="5" value="40"></label>`;
+        } else if (m === 'river') {
+            controlsHtml = `
+                <label class="vi-label">v_thuyền (km/h): <span class="vi-val-a">20</span><input class="vi-in-a" type="range" min="10" max="36" step="2" value="20"></label>
+                <label class="vi-label">v_nước (km/h): <span class="vi-val-b">4</span><input class="vi-in-b" type="range" min="1" max="10" step="1" value="4"></label>`;
+        } else if (m === 'train') {
+            controlsHtml = `
+                <label class="vi-label">Cầu (m): <span class="vi-val-s">200</span><input class="vi-in-s" type="range" min="100" max="400" step="20" value="200"></label>
+                <label class="vi-label">Tàu (m): <span class="vi-val-a">100</span><input class="vi-in-a" type="range" min="40" max="160" step="20" value="100"></label>
+                <label class="vi-label">v_tàu (m/s): <span class="vi-val-b">15</span><input class="vi-in-b" type="range" min="5" max="30" step="5" value="15"></label>`;
+        } else {
+            controlsHtml = `
+                <label class="vi-label">v₁ (km/h, đi 60 km): <span class="vi-val-a">30</span><input class="vi-in-a" type="range" min="15" max="75" step="5" value="30"></label>
+                <label class="vi-label">v₂ (km/h, về 60 km): <span class="vi-val-b">60</span><input class="vi-in-b" type="range" min="15" max="90" step="5" value="60"></label>`;
+        }
+
+        container.innerHTML = cardShell(title, sub, `
+            <div class="vi-controls">${controlsHtml}</div>
+            <div class="vi-output vi-motion-calc"></div>
+            <hr style="margin: 1rem 0; border: 0; border-top: 1px solid #e2e8f0;">
+            <div class="vi-motion-quiz"></div>
+            <div class="vi-choice-row" style="margin-top: 0.5rem;"></div>
+            <button class="vi-button vi-button--secondary vi-motion-next" type="button" style="margin-top: 0.6rem;">Đổi câu hỏi</button>
+        `);
+
+        const calcEl = container.querySelector('.vi-motion-calc');
+        const quizEl = container.querySelector('.vi-motion-quiz');
+        const choicesEl = container.querySelector('.vi-choice-row');
+        const nextBtn = container.querySelector('.vi-motion-next');
+
+        function updateCalc() {
+            const sIn = container.querySelector('.vi-in-s');
+            const aIn = container.querySelector('.vi-in-a');
+            const bIn = container.querySelector('.vi-in-b');
+            const s = sIn ? parseFloat(sIn.value) : 0;
+            const a = aIn ? parseFloat(aIn.value) : 0;
+            const b = bIn ? parseFloat(bIn.value) : 0;
+            if (container.querySelector('.vi-val-s')) container.querySelector('.vi-val-s').textContent = s;
+            if (container.querySelector('.vi-val-a')) container.querySelector('.vi-val-a').textContent = a;
+            if (container.querySelector('.vi-val-b')) container.querySelector('.vi-val-b').textContent = b;
+            if (container.querySelector('.vi-val-v')) container.querySelector('.vi-val-v').textContent = a;
+            if (container.querySelector('.vi-val-t')) container.querySelector('.vi-val-t').textContent = b;
+
+            let msg = '';
+            if (m === 'speed') msg = `Quãng đường s = ${a} × ${b} = <strong>${(a * b).toFixed(1)} km</strong>`;
+            else if (m === 'opposite') msg = `Tổng vận tốc = ${a + b} km/h → Gặp nhau sau <strong>${(s / (a + b)).toFixed(2)} giờ</strong>`;
+            else if (m === 'catchup') msg = a > b ? `Hiệu vận tốc = ${a - b} km/h → Đuổi kịp sau <strong>${(s / (a - b)).toFixed(2)} giờ</strong>` : `v_sau ≤ v_trước nên xe sau không đuổi kịp!`;
+            else if (m === 'river') msg = `Xuôi dòng: <strong>${a + b} km/h</strong> | Ngược dòng: <strong>${a - b} km/h</strong>`;
+            else if (m === 'train') msg = `Tổng quãng đường = ${s} + ${a} = ${s + a} m → Thời gian qua cầu: <strong>${((s + a) / b).toFixed(1)} giây</strong>`;
+            else {
+                const t1 = 60 / a, t2 = 60 / b;
+                msg = `Tổng s = 120 km, tổng t = ${(t1 + t2).toFixed(2)} giờ → <strong>v_TB = ${(120 / (t1 + t2)).toFixed(1)} km/h</strong> (khác ${(a + b) / 2} km/h!)`;
+            }
+            calcEl.innerHTML = `<div class="vi-feedback">${msg}</div>`;
+        }
+
+        function renderQuiz() {
+            const item = qs[qIdx % qs.length];
+            quizEl.innerHTML = `<p class="vi-note"><strong>Câu hỏi nhanh:</strong> ${escapeHtml(item.q)}</p>`;
+            choicesEl.innerHTML = item.c.map((ch, idx) => `<button class="vi-choice" type="button" data-idx="${idx}">${escapeHtml(ch)}</button>`).join('');
+            choicesEl.querySelectorAll('.vi-choice').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const ok = parseInt(btn.dataset.idx, 10) === item.a;
+                    quizEl.innerHTML = `<p class="vi-note"><strong>Câu hỏi nhanh:</strong> ${escapeHtml(item.q)}</p>
+                        <div class="vi-feedback${ok ? '' : ' vi-feedback--warn'}">${ok ? 'Chính xác! ' : 'Chưa đúng. '}${escapeHtml(item.e)}</div>`;
+                });
+            });
+        }
+
+        container.querySelectorAll('input[type="range"]').forEach(el => el.addEventListener('input', updateCalc));
+        nextBtn.addEventListener('click', () => { qIdx++; renderQuiz(); });
+        updateCalc();
+        renderQuiz();
+    }
+
     function initContainer(container) {
         if (!container || container.dataset.viInitialized === 'true') {
             return;
@@ -2189,6 +2320,8 @@
             renderSequenceLab(container, mode);
         } else if (template === 'balance-lab') {
             renderBalanceLab(container);
+        } else if (template === 'motion-lab') {
+            renderMotionLab(container, mode);
         } else {
             renderChallengeLab(container);
         }
