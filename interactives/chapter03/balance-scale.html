@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balanced Scale Equation Explorer</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 6px; }
+  input[type=range] { accent-color: #059669; cursor: pointer; }
+  button { background: #059669; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Mystery Box (x): <input id="xVal" type="range" min="1" max="10" value="4"> <span id="xLbl">4</span></label>
+  <label>Left + : <input id="lAdd" type="range" min="0" max="8" value="3"> <span id="lLbl">3</span></label>
+  <label>Right Total: <input id="rTot" type="range" min="2" max="18" value="9"> <span id="rLbl">9</span></label>
+  <button id="solveBtn">⚖ Auto-Balance</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const xEl = document.getElementById('xVal');
+const lEl = document.getElementById('lAdd');
+const rEl = document.getElementById('rTot');
+const solveBtn = document.getElementById('solveBtn');
+const statusEl = document.getElementById('status');
+
+let angle = 0;
+
+xEl.oninput = () => document.getElementById('xLbl').textContent = xEl.value;
+lEl.oninput = () => document.getElementById('lLbl').textContent = lEl.value;
+rEl.oninput = () => document.getElementById('rLbl').textContent = rEl.value;
+solveBtn.onclick = () => {
+  const targetX = Math.max(1, parseInt(rEl.value, 10) - parseInt(lEl.value, 10));
+  if (targetX <= 10) {
+    xEl.value = targetX;
+    document.getElementById('xLbl').textContent = targetX;
+  } else {
+    lEl.value = parseInt(rEl.value, 10) - parseInt(xEl.value, 10);
+    document.getElementById('lLbl').textContent = lEl.value;
+  }
+};
+
+function draw() {
+  const x = parseInt(xEl.value, 10);
+  const lAdd = parseInt(lEl.value, 10);
+  const left = x + lAdd;
+  const right = parseInt(rEl.value, 10);
+  const diff = right - left;
+  const targetAngle = Math.max(-0.22, Math.min(0.22, diff * 0.035));
+  angle += (targetAngle - angle) * 0.1;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const cx = canvas.width / 2;
+  const baseY = 215;
+
+  // Fulcrum triangle
+  ctx.fillStyle = '#475569';
+  ctx.beginPath();
+  ctx.moveTo(cx - 26, baseY);
+  ctx.lineTo(cx + 26, baseY);
+  ctx.lineTo(cx, baseY - 68);
+  ctx.closePath();
+  ctx.fill();
+
+  const pivotY = baseY - 68;
+  const armLen = 190;
+
+  ctx.save();
+  ctx.translate(cx, pivotY);
+  ctx.rotate(angle);
+
+  // Beam
+  ctx.strokeStyle = left === right ? '#059669' : '#1e293b';
+  ctx.lineWidth = 8;
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  ctx.moveTo(-armLen, 0);
+  ctx.lineTo(armLen, 0);
+  ctx.stroke();
+
+  // Left pan
+  ctx.fillStyle = '#334155';
+  ctx.fillRect(-armLen - 45, -10, 90, 8);
+  // Mystery box x
+  ctx.fillStyle = '#f59e0b';
+  ctx.fillRect(-armLen - 38, -50, 40, 40);
+  ctx.fillStyle = '#fff';
+  ctx.font = 'bold 16px system-ui';
+  ctx.textAlign = 'center';
+  ctx.fillText(`x=${x}`, -armLen - 18, -24);
+
+  // Extra left weight
+  if (lAdd > 0) {
+    ctx.fillStyle = '#3b82f6';
+    ctx.fillRect(-armLen + 6, -42, 34, 32);
+    ctx.fillStyle = '#fff';
+    ctx.font = 'bold 14px system-ui';
+    ctx.fillText(`+${lAdd}`, -armLen + 23, -21);
+  }
+
+  // Right pan
+  ctx.fillStyle = '#334155';
+  ctx.fillRect(armLen - 45, -10, 90, 8);
+  ctx.fillStyle = '#10b981';
+  ctx.fillRect(armLen - 25, -52, 50, 42);
+  ctx.fillStyle = '#fff';
+  ctx.font = 'bold 16px system-ui';
+  ctx.fillText(`${right}`, armLen, -25);
+
+  ctx.restore();
+
+  const eq = left === right;
+  statusEl.style.color = eq ? '#059669' : '#dc2626';
+  statusEl.textContent = eq
+    ? `⚖ BALANCED! ${x} + ${lAdd} = ${right} (x = ${x})`
+    : `Not balanced: ${left} ${left < right ? '<' : '>'} ${right} — adjust x or press Auto-Balance!`;
+
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

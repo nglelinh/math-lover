@@ -82,6 +82,11 @@ Gạch các bội của 2, rồi của 3, của 5, của 7. Những số không 
 ## Hoạt động khám phá
 
 
+
+## Minh họa chuyển động
+
+{% include interactive-frame.html path="interactives/chapter05/sieve-primes.html" title="Minh họa chuyển động: Sàng Eratosthenes tìm số nguyên tố" badge="Hoạt hình" description="Xem thuật toán cổ đại gạch bỏ từng bội số của 2, 3, 5, 7 để lộ ra các số nguyên tố." height="340px" %}
+
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->

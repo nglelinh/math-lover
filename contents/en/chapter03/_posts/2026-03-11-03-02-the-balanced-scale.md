@@ -274,3 +274,8 @@ Do these steps IN ORDER, and keep the equation balanced at each step:
 **Remember:** The balance scale is one of the most important images in all of mathematics. Understanding this concept now will make algebra so much easier later. Keep exploring, keep questioning, and keep that scale balanced!
 
 Happy balancing! 🎉
+
+## Interactive Animation
+
+{% include interactive-frame.html path="interactives/chapter03/balance-scale.html" title="Interactive Animation: Balanced Scale Equation Explorer" badge="Animation" description="Adjust the mystery box x and watch the balance scale level out when both sides match." height="340px" %}
+

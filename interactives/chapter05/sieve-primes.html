@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Sieve of Eratosthenes (1-50)</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  button { background: #2563eb; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  button.secondary { background: #e2e8f0; color: #1e293b; }
+  canvas { width: 100%; height: 250px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 13px; font-weight: 600; color: #334155; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <button id="playBtn">⏸ Pause</button>
+  <button id="resetBtn" class="secondary">↺ Restart Sieve</button>
+  <span style="font-size:12px;color:#475569;">🟢 Prime &nbsp;|&nbsp; ❌ Crossed composite</span>
+</div>
+<canvas id="c" width="760" height="250"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const playBtn = document.getElementById('playBtn');
+const resetBtn = document.getElementById('resetBtn');
+const statusEl = document.getElementById('status');
+
+const primesToSieve = [2, 3, 5, 7];
+const colors = { 2: '#fca5a5', 3: '#fdba74', 5: '#fcd34d', 7: '#c4b5fd' };
+let playing = true;
+let stepIdx = 0;
+let multIdx = 2;
+let timer = 0;
+let crossed = new Map();
+
+function reset() {
+  stepIdx = 0;
+  multIdx = 2;
+  timer = 0;
+  crossed.clear();
+}
+playBtn.onclick = () => { playing = !playing; playBtn.textContent = playing ? '⏸ Pause' : '▶ Play'; };
+resetBtn.onclick = reset;
+
+function draw() {
+  if (playing && stepIdx < primesToSieve.length) {
+    timer++;
+    if (timer % 12 === 0) {
+      const p = primesToSieve[stepIdx];
+      const val = p * multIdx;
+      if (val <= 50) {
+        if (!crossed.has(val)) crossed.set(val, p);
+        multIdx++;
+      } else {
+        stepIdx++;
+        multIdx = 2;
+      }
+    }
+  }
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const cols = 10, rows = 5;
+  const cw = 64, ch = 40;
+  const ox = (canvas.width - cols * cw) / 2;
+  const oy = 18;
+
+  for (let n = 1; n <= 50; n++) {
+    const r = Math.floor((n - 1) / cols);
+    const c = (n - 1) % cols;
+    const x = ox + c * cw + 4;
+    const y = oy + r * ch + 4;
+    const w = cw - 8, h = ch - 8;
+
+    let bg = '#ecfdf5';
+    let textCol = '#065f46';
+    if (n === 1) {
+      bg = '#f1f5f9'; textCol = '#94a3b8';
+    } else if (crossed.has(n)) {
+      bg = colors[crossed.get(n)]; textCol = '#7f1d1d';
+    }
+
+    ctx.fillStyle = bg;
+    ctx.beginPath();
+    ctx.roundRect(x, y, w, h, 6);
+    ctx.fill();
+
+    ctx.fillStyle = textCol;
+    ctx.font = 'bold 14px system-ui';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(n, x + w / 2, y + h / 2);
+
+    if (crossed.has(n)) {
+      ctx.strokeStyle = 'rgba(127,29,29,0.45)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(x + 8, y + 6);
+      ctx.lineTo(x + w - 8, y + h - 6);
+      ctx.stroke();
+    }
+  }
+
+  if (stepIdx < primesToSieve.length) {
+    statusEl.textContent = `Sieving multiples of ${primesToSieve[stepIdx]}...`;
+  } else {
+    statusEl.textContent = `Done! Remaining 15 green numbers are all primes ≤ 50: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47.`;
+  }
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

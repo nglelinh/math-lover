@@ -204,3 +204,8 @@ The sieve on paper (numbers 1–30) is a better activity than a long lecture.
 1. Why is 1 not a prime number?
 2. Why can there be only one even prime?
 3. If 21 is $$3 \times 7$$, is 21 a prime? Is 21 a product of primes?
+
+## Interactive Animation
+
+{% include interactive-frame.html path="interactives/chapter05/sieve-primes.html" title="Interactive Animation: Sieve of Eratosthenes" badge="Animation" description="Watch multiples of 2, 3, 5, and 7 get crossed out step-by-step to reveal all primes." height="340px" %}
+

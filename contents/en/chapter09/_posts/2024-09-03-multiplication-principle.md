@@ -53,3 +53,8 @@ Watch a public video that matches this lesson:
 ## Parent Corner
 
 Drawing a grid before multiplying makes this idea concrete. Encourage “rows × columns” thinking.
+
+## Interactive Animation
+
+{% include interactive-frame.html path="interactives/chapter09/counting-tree.html" title="Interactive Animation: Animated Tree Diagram" badge="Animation" description="Watch the decision tree branch out to count every possible combination." height="340px" %}
+

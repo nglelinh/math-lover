@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rotating 3D Solids & Volume Explorer</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #0f172a; color: #f8fafc; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; background: #1e293b; padding: 10px 12px; border-radius: 10px; border: 1px solid #334155; }
+  button { background: #334155; color: #f8fafc; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  button.active { background: #38bdf8; color: #0f172a; }
+  label { font-size: 13px; font-weight: 600; color: #cbd5e1; display: flex; align-items: center; gap: 6px; margin-left: auto; }
+  canvas { width: 100%; height: 245px; display: block; background: #020617; border-radius: 12px; border: 1px solid #1e293b; }
+  .status { margin-top: 8px; font-size: 13px; font-weight: 600; color: #7dd3fc; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <button id="bCube" class="active">Cube / Prism</button>
+  <button id="bCyl">Cylinder</button>
+  <button id="bCone">Cone</button>
+  <label>Size: <input id="sz" type="range" min="2" max="5" value="3"> <span id="szLbl">3</span></label>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const szEl = document.getElementById('sz');
+const statusEl = document.getElementById('status');
+
+let shape = 'cube';
+let angle = 0;
+
+function setShape(s) {
+  shape = s;
+  ['bCube', 'bCyl', 'bCone'].forEach(id => document.getElementById(id).classList.remove('active'));
+  document.getElementById(s === 'cube' ? 'bCube' : s === 'cyl' ? 'bCyl' : 'bCone').classList.add('active');
+}
+document.getElementById('bCube').onclick = () => setShape('cube');
+document.getElementById('bCyl').onclick = () => setShape('cyl');
+document.getElementById('bCone').onclick = () => setShape('cone');
+szEl.oninput = () => document.getElementById('szLbl').textContent = szEl.value;
+
+function proj(x, y, z) {
+  const ca = Math.cos(angle), sa = Math.sin(angle);
+  const rx = x * ca - z * sa;
+  const rz = x * sa + z * ca;
+  const tilt = 0.42;
+  const ry = y * Math.cos(tilt) - rz * Math.sin(tilt);
+  const scale = 340 / (340 + rz * 0.4);
+  return [250 + rx * scale, 128 - ry * scale];
+}
+
+function draw() {
+  angle += 0.015;
+  const a = parseInt(szEl.value, 10);
+  const s = 26 + a * 10;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  if (shape === 'cube') {
+    const pts = [
+      [-s,-s,-s], [s,-s,-s], [s,s,-s], [-s,s,-s],
+      [-s,-s,s], [s,-s,s], [s,s,s], [-s,s,s]
+    ].map(p => proj(p[0], p[1], p[2]));
+    const edges = [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]];
+    ctx.strokeStyle = '#38bdf8';
+    ctx.lineWidth = 2.5;
+    edges.forEach(([i, j]) => {
+      ctx.beginPath(); ctx.moveTo(pts[i][0], pts[i][1]); ctx.lineTo(pts[j][0], pts[j][1]); ctx.stroke();
+    });
+    pts.forEach(([px, py]) => {
+      ctx.fillStyle = '#fbbf24';
+      ctx.beginPath(); ctx.arc(px, py, 4, 0, Math.PI * 2); ctx.fill();
+    });
+    statusEl.textContent = `Cube side a = ${a} → Volume V = a³ = ${a * a * a} unit cubes | Surface Area = 6a² = ${6 * a * a}`;
+  } else if (shape === 'cyl') {
+    const N = 24;
+    const topPts = [], botPts = [];
+    for (let i = 0; i < N; i++) {
+      const th = (i / N) * Math.PI * 2;
+      topPts.push(proj(s * Math.cos(th), s, s * Math.sin(th)));
+      botPts.push(proj(s * Math.cos(th), -s, s * Math.sin(th)));
+    }
+    ctx.strokeStyle = '#34d399';
+    ctx.lineWidth = 2;
+    for (let i = 0; i < N; i++) {
+      const n = (i + 1) % N;
+      ctx.beginPath(); ctx.moveTo(topPts[i][0], topPts[i][1]); ctx.lineTo(topPts[n][0], topPts[n][1]); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(botPts[i][0], botPts[i][1]); ctx.lineTo(botPts[n][0], botPts[n][1]); ctx.stroke();
+      if (i % 4 === 0) {
+        ctx.beginPath(); ctx.moveTo(topPts[i][0], topPts[i][1]); ctx.lineTo(botPts[i][0], botPts[i][1]); ctx.stroke();
+      }
+    }
+    const vol = (Math.PI * a * a * (2 * a)).toFixed(1);
+    statusEl.textContent = `Cylinder (r = ${a}, h = ${2 * a}) → Volume V = πr²h ≈ ${vol}`;
+  } else {
+    const N = 24;
+    const apex = proj(0, s * 1.2, 0);
+    const botPts = [];
+    for (let i = 0; i < N; i++) {
+      const th = (i / N) * Math.PI * 2;
+      botPts.push(proj(s * Math.cos(th), -s * 0.9, s * Math.sin(th)));
+    }
+    ctx.strokeStyle = '#f472b6';
+    ctx.lineWidth = 2;
+    for (let i = 0; i < N; i++) {
+      const n = (i + 1) % N;
+      ctx.beginPath(); ctx.moveTo(botPts[i][0], botPts[i][1]); ctx.lineTo(botPts[n][0], botPts[n][1]); ctx.stroke();
+      if (i % 3 === 0) {
+        ctx.beginPath(); ctx.moveTo(apex[0], apex[1]); ctx.lineTo(botPts[i][0], botPts[i][1]); ctx.stroke();
+      }
+    }
+    const vol = ((1 / 3) * Math.PI * a * a * (2 * a)).toFixed(1);
+    statusEl.textContent = `Cone (r = ${a}, h = ${2 * a}) → Volume V = ⅓πr²h ≈ ${vol} (⅓ of the cylinder!)`;
+  }
+
+  // Formula box on right
+  ctx.fillStyle = '#1e293b';
+  ctx.strokeStyle = '#334155';
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.roundRect(455, 45, 270, 155, 12);
+  ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#f8fafc';
+  ctx.font = 'bold 17px system-ui';
+  ctx.textAlign = 'left';
+  ctx.fillText(shape === 'cube' ? 'Cube / Rectangular Prism' : shape === 'cyl' ? 'Cylinder (Hình trụ)' : 'Cone (Hình nón)', 475, 82);
+  ctx.font = '14px system-ui';
+  ctx.fillStyle = '#94a3b8';
+  ctx.fillText(shape === 'cube' ? 'V = length × width × height' : shape === 'cyl' ? 'V = π × r² × h' : 'V = (1/3) × π × r² × h', 475, 118);
+  ctx.fillStyle = '#38bdf8';
+  ctx.fillText(`Current scale: ${a} units`, 475, 155);
+
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

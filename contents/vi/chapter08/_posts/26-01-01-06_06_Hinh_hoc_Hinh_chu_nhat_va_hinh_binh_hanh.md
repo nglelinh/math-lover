@@ -74,6 +74,11 @@ Em đã biết về hình vuông và hình tam giác. Hôm nay, chúng ta sẽ h
 ## Hoạt động khám phá
 
 
+
+## Minh họa chuyển động
+
+{% include interactive-frame.html path="interactives/chapter08/geometry-shapes.html" title="Minh họa chuyển động: Cắt ghép Hình bình hành thành Hình chữ nhật" badge="Hoạt hình" description="Kéo thanh trượt Unfold để thấy tam giác trượt sang bên phải tạo thành hình chữ nhật." height="340px" %}
+
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->

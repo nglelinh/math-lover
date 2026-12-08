@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fraction Pizza Slicer & Comparator</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 12px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 5px; }
+  input[type=range] { width: 70px; accent-color: #ea580c; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; text-align: center; color: #1e293b; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Pizza A: <input id="n1" type="range" min="1" max="8" value="1"> / <input id="d1" type="range" min="2" max="8" value="2"> <span id="f1Lbl">1/2</span></label>
+  <label>Pizza B: <input id="n2" type="range" min="1" max="8" value="2"> / <input id="d2" type="range" min="2" max="8" value="4"> <span id="f2Lbl">2/4</span></label>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const n1El = document.getElementById('n1'), d1El = document.getElementById('d1');
+const n2El = document.getElementById('n2'), d2El = document.getElementById('d2');
+const statusEl = document.getElementById('status');
+
+let animFill1 = 0, animFill2 = 0;
+
+function sync() {
+  if (+n1El.value > +d1El.value) n1El.value = d1El.value;
+  if (+n2El.value > +d2El.value) n2El.value = d2El.value;
+  document.getElementById('f1Lbl').textContent = `${n1El.value}/${d1El.value}`;
+  document.getElementById('f2Lbl').textContent = `${n2El.value}/${d2El.value}`;
+}
+[n1El, d1El, n2El, d2El].forEach(el => el.oninput = sync);
+
+function drawPizza(cx, cy, r, num, den, fillRatio, color, label) {
+  ctx.fillStyle = '#fef3c7';
+  ctx.beginPath();
+  ctx.arc(cx, cy, r, 0, Math.PI * 2);
+  ctx.fill();
+
+  const sliceAngle = (Math.PI * 2) / den;
+  const targetAngle = fillRatio * Math.PI * 2;
+
+  // Filled slices
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  ctx.moveTo(cx, cy);
+  ctx.arc(cx, cy, r - 4, -Math.PI / 2, -Math.PI / 2 + targetAngle);
+  ctx.closePath();
+  ctx.fill();
+
+  // Slice lines
+  ctx.strokeStyle = '#92400e';
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.arc(cx, cy, r, 0, Math.PI * 2);
+  ctx.stroke();
+
+  for (let i = 0; i < den; i++) {
+    const a = -Math.PI / 2 + i * sliceAngle;
+    ctx.beginPath();
+    ctx.moveTo(cx, cy);
+    ctx.lineTo(cx + r * Math.cos(a), cy + r * Math.sin(a));
+    ctx.stroke();
+  }
+
+  ctx.fillStyle = '#0f172a';
+  ctx.font = 'bold 16px system-ui';
+  ctx.textAlign = 'center';
+  ctx.fillText(`${label}: ${num}/${den}`, cx, cy + r + 24);
+}
+
+function draw() {
+  const n1 = +n1El.value, d1 = +d1El.value;
+  const n2 = +n2El.value, d2 = +d2El.value;
+  const v1 = n1 / d1, v2 = n2 / d2;
+  animFill1 += (v1 - animFill1) * 0.12;
+  animFill2 += (v2 - animFill2) * 0.12;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  drawPizza(210, 110, 82, n1, d1, animFill1, '#fb923c', 'Pizza A');
+  drawPizza(550, 110, 82, n2, d2, animFill2, '#38bdf8', 'Pizza B');
+
+  const cmp = Math.abs(v1 - v2) < 1e-6 ? '=' : (v1 > v2 ? '>' : '<');
+  ctx.fillStyle = cmp === '=' ? '#059669' : '#1d4ed8';
+  ctx.font = 'bold 42px system-ui';
+  ctx.textAlign = 'center';
+  ctx.fillText(cmp, canvas.width / 2, 122);
+
+  statusEl.textContent = `${n1}/${d1} ${cmp} ${n2}/${d2} (${Math.round(v1 * 100)}% vs ${Math.round(v2 * 100)}%)`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

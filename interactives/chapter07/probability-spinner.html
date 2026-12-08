@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Probability Spinner & Live Frequency Chart</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  button { background: #16a34a; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  button.secondary { background: #e2e8f0; color: #1e293b; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 13px; font-weight: 600; color: #334155; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <button id="spinBtn">🎡 Spin 1x</button>
+  <button id="spin10Btn">⚡ Spin 20x</button>
+  <button id="resetBtn" class="secondary">↺ Reset</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const statusEl = document.getElementById('status');
+
+// 6 sectors: 3 Red (50%), 2 Blue (33.3%), 1 Gold (16.7%)
+const sectors = [
+  { label: 'Red', color: '#ef4444' },
+  { label: 'Red', color: '#ef4444' },
+  { label: 'Blue', color: '#3b82f6' },
+  { label: 'Red', color: '#ef4444' },
+  { label: 'Blue', color: '#3b82f6' },
+  { label: 'Gold', color: '#f59e0b' }
+];
+let counts = { Red: 0, Blue: 0, Gold: 0 };
+let angle = 0;
+let vel = 0;
+let spinning = false;
+
+document.getElementById('spinBtn').onclick = () => {
+  vel = 0.28 + Math.random() * 0.22;
+  spinning = true;
+};
+document.getElementById('spin10Btn').onclick = () => {
+  for (let i = 0; i < 20; i++) {
+    const pick = sectors[Math.floor(Math.random() * sectors.length)];
+    counts[pick.label]++;
+  }
+  vel = 0.32;
+  spinning = true;
+};
+document.getElementById('resetBtn').onclick = () => {
+  counts = { Red: 0, Blue: 0, Gold: 0 };
+  vel = 0; spinning = false;
+};
+
+function draw() {
+  if (spinning) {
+    angle += vel;
+    vel *= 0.965;
+    if (vel < 0.004) {
+      vel = 0;
+      spinning = false;
+      // Pointer is at top (-PI/2)
+      const norm = ((-Math.PI / 2 - angle) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2);
+      const idx = Math.floor(norm / ((Math.PI * 2) / sectors.length));
+      counts[sectors[idx].label]++;
+    }
+  }
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const cx = 175, cy = 126, r = 90;
+  const slice = (Math.PI * 2) / sectors.length;
+  for (let i = 0; i < sectors.length; i++) {
+    const a0 = angle + i * slice;
+    ctx.fillStyle = sectors[i].color;
+    ctx.beginPath();
+    ctx.moveTo(cx, cy);
+    ctx.arc(cx, cy, r, a0, a0 + slice);
+    ctx.closePath();
+    ctx.fill();
+    ctx.strokeStyle = '#fff';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+  }
+  // Pointer
+  ctx.fillStyle = '#0f172a';
+  ctx.beginPath();
+  ctx.moveTo(cx - 10, cy - r - 12);
+  ctx.lineTo(cx + 10, cy - r - 12);
+  ctx.lineTo(cx, cy - r + 6);
+  ctx.closePath();
+  ctx.fill();
+
+  // Live Bar Chart on right
+  const total = counts.Red + counts.Blue + counts.Gold;
+  const bx = 370, by = 195, maxH = 135;
+  const items = [
+    { name: 'Red (3/6)', count: counts.Red, color: '#ef4444', theory: '50%' },
+    { name: 'Blue (2/6)', count: counts.Blue, color: '#3b82f6', theory: '33%' },
+    { name: 'Gold (1/6)', count: counts.Gold, color: '#f59e0b', theory: '17%' }
+  ];
+  const maxC = Math.max(1, counts.Red, counts.Blue, counts.Gold);
+
+  ctx.strokeStyle = '#cbd5e1';
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(bx - 10, by);
+  ctx.lineTo(bx + 330, by);
+  ctx.stroke();
+
+  items.forEach((it, idx) => {
+    const x = bx + 20 + idx * 105;
+    const h = (it.count / maxC) * maxH;
+    ctx.fillStyle = it.color;
+    ctx.beginPath();
+    ctx.roundRect(x, by - h, 56, h, [6, 6, 0, 0]);
+    ctx.fill();
+
+    ctx.fillStyle = '#0f172a';
+    ctx.font = 'bold 13px system-ui';
+    ctx.textAlign = 'center';
+    const pct = total ? Math.round((it.count / total) * 100) : 0;
+    ctx.fillText(`${it.count} (${pct}%)`, x + 28, by - h - 8);
+    ctx.font = '12px system-ui';
+    ctx.fillStyle = '#475569';
+    ctx.fillText(it.name, x + 28, by + 18);
+  });
+
+  statusEl.textContent = `Total spins: ${total} — Try Spin 20x to watch experimental % approach theoretical probability!`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

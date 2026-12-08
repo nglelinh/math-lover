@@ -196,3 +196,8 @@ Play a short coin or die game and write the fraction *before* you play. Then com
 1. You flip a coin 10 times and get heads every time. Should you bet on tails next? Why or why not?
 2. Does $$1/2$$ mean “exactly once every two tries”? What happens in a short experiment?
 3. Which game is easier to call fair — a coin or a die — and how would you prove it?
+
+## Interactive Animation
+
+{% include interactive-frame.html path="interactives/chapter07/probability-spinner.html" title="Interactive Animation: Probability Spinner & Live Bar Chart" badge="Animation" description="Spin 1x or 20x to watch experimental frequencies approach theoretical probability." height="340px" %}
+

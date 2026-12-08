@@ -251,3 +251,8 @@ Math starts with noticing patterns in ordinary life.
 3. Can an even number plus an odd number be even? Test with examples.
 
 Keep asking "why". That is how real mathematical thinking grows.
+
+## Interactive Animation
+
+{% include interactive-frame.html path="interactives/chapter01/number-jump.html" title="Interactive Animation: Number Line Hopper & Even/Odd Pairs" badge="Animation" description="Watch the hopper jump along the number line and group dots into pairs." height="340px" %}
+

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Percent, Decimal & Ratio 100-Grid</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 8px; }
+  input[type=range] { width: 180px; accent-color: #0284c7; cursor: pointer; }
+  button { background: #0284c7; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #0369a1; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Percent (%): <input id="pct" type="range" min="0" max="100" value="35"> <span id="pctLbl">35%</span></label>
+  <button id="preset25">25%</button>
+  <button id="preset50">50%</button>
+  <button id="preset75">75%</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const pctEl = document.getElementById('pct');
+const statusEl = document.getElementById('status');
+
+let current = 35;
+
+function setPct(v) {
+  pctEl.value = v;
+  document.getElementById('pctLbl').textContent = v + '%';
+}
+pctEl.oninput = () => document.getElementById('pctLbl').textContent = pctEl.value + '%';
+document.getElementById('preset25').onclick = () => setPct(25);
+document.getElementById('preset50').onclick = () => setPct(50);
+document.getElementById('preset75').onclick = () => setPct(75);
+
+function gcd(a, b) { return b === 0 ? a : gcd(b, a % b); }
+
+function draw() {
+  const target = parseInt(pctEl.value, 10);
+  current += (target - current) * 0.16;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // 10x10 grid on left
+  const gx = 60, gy = 22, cell = 20;
+  const filled = Math.round(current);
+
+  for (let i = 0; i < 100; i++) {
+    const r = Math.floor(i / 10);
+    const c = i % 10;
+    const x = gx + c * cell;
+    const y = gy + r * cell;
+    ctx.fillStyle = i < filled ? '#0ea5e9' : '#e2e8f0';
+    ctx.beginPath();
+    ctx.roundRect(x + 1.5, y + 1.5, cell - 3, cell - 3, 3);
+    ctx.fill();
+  }
+
+  // Progress bar & conversion card on right
+  const rx = 320;
+  ctx.fillStyle = '#f0f9ff';
+  ctx.strokeStyle = '#bae6fd';
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.roundRect(rx, 26, 390, 192, 12);
+  ctx.fill();
+  ctx.stroke();
+
+  // Animated progress bar
+  ctx.fillStyle = '#e0f2fe';
+  ctx.beginPath();
+  ctx.roundRect(rx + 24, 54, 342, 28, 14);
+  ctx.fill();
+
+  ctx.fillStyle = '#0284c7';
+  ctx.beginPath();
+  ctx.roundRect(rx + 24, 54, Math.max(0, 342 * (current / 100)), 28, 14);
+  ctx.fill();
+
+  const g = gcd(target, 100);
+  const dec = (target / 100).toFixed(2);
+  ctx.fillStyle = '#0f172a';
+  ctx.font = 'bold 20px system-ui';
+  ctx.textAlign = 'left';
+  ctx.fillText(`Percent: ${target}%`, rx + 24, 118);
+  ctx.fillText(`Decimal: ${dec}`, rx + 24, 152);
+  ctx.fillText(`Fraction: ${target}/100 = ${target / g}/${100 / g}`, rx + 24, 186);
+
+  statusEl.textContent = `${target} out of 100 squares = ${target}% = ${dec} = ${target / g}/${100 / g}`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

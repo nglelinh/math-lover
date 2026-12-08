@@ -69,6 +69,11 @@ $$2 \times 3 \times 2 = 12 \text{ cách mặc}$$
 
 Em thử hai trạm: **bảng ô nhân** (hàng × cột) và **đồ thị hai bước** (chọn áo rồi chọn quần).
 
+
+## Minh họa chuyển động
+
+{% include interactive-frame.html path="interactives/chapter09/counting-tree.html" title="Minh họa chuyển động: Cây khả năng & Nguyên lý nhân" badge="Hoạt hình" description="Xem từng nhánh cây khả năng mọc ra để hiểu vì sao ta nhân số lựa chọn ở mỗi bước." height="340px" %}
+
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->

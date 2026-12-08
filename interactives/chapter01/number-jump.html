@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Number Line Hopper & Even/Odd Pairs</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 6px; }
+  input[type=range] { accent-color: #2563eb; cursor: pointer; }
+  button { background: #2563eb; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  button.secondary { background: #e2e8f0; color: #1e293b; }
+  button:hover { opacity: 0.92; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 13px; color: #334155; font-weight: 600; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Start: <input id="startVal" type="range" min="0" max="10" value="2"> <span id="startLbl">2</span></label>
+  <label>Jump (+): <input id="stepVal" type="range" min="1" max="6" value="2"> <span id="stepLbl">2</span></label>
+  <button id="playBtn">⏸ Pause</button>
+  <button id="resetBtn" class="secondary">↺ Reset</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const startEl = document.getElementById('startVal');
+const stepEl = document.getElementById('stepVal');
+const playBtn = document.getElementById('playBtn');
+const resetBtn = document.getElementById('resetBtn');
+const statusEl = document.getElementById('status');
+
+let playing = true;
+let t = 0;
+let hopIndex = 0;
+
+function reset() {
+  hopIndex = 0;
+  t = 0;
+}
+
+startEl.oninput = () => { document.getElementById('startLbl').textContent = startEl.value; reset(); };
+stepEl.oninput = () => { document.getElementById('stepLbl').textContent = stepEl.value; reset(); };
+playBtn.onclick = () => { playing = !playing; playBtn.textContent = playing ? '⏸ Pause' : '▶ Play'; };
+resetBtn.onclick = reset;
+
+function draw() {
+  const start = parseInt(startEl.value, 10);
+  const step = parseInt(stepEl.value, 10);
+  const maxNum = 20;
+  const padX = 36;
+  const lineY = 175;
+  const span = (canvas.width - 2 * padX) / maxNum;
+
+  if (playing) {
+    t += 0.022;
+    if (t >= 1) {
+      t = 0;
+      hopIndex++;
+      if (start + hopIndex * step > maxNum) hopIndex = 0;
+    }
+  }
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Number line
+  ctx.strokeStyle = '#94a3b8';
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.moveTo(padX - 12, lineY);
+  ctx.lineTo(canvas.width - padX + 12, lineY);
+  ctx.stroke();
+
+  const curVal = Math.min(maxNum, start + hopIndex * step);
+  const nextVal = start + (hopIndex + 1) * step;
+  const hasNext = nextVal <= maxNum;
+
+  // Ticks
+  for (let i = 0; i <= maxNum; i++) {
+    const x = padX + i * span;
+    const isHit = (i >= start) && ((i - start) % step === 0) && (i <= curVal);
+    ctx.strokeStyle = isHit ? '#2563eb' : '#cbd5e1';
+    ctx.lineWidth = isHit ? 3 : 2;
+    ctx.beginPath();
+    ctx.moveTo(x, lineY - 8);
+    ctx.lineTo(x, lineY + 8);
+    ctx.stroke();
+
+    ctx.fillStyle = isHit ? '#1d4ed8' : '#64748b';
+    ctx.font = isHit ? 'bold 13px system-ui' : '12px system-ui';
+    ctx.textAlign = 'center';
+    ctx.fillText(i, x, lineY + 25);
+  }
+
+  // Completed arcs
+  for (let k = 0; k < hopIndex; k++) {
+    const x1 = padX + (start + k * step) * span;
+    const x2 = padX + (start + (k + 1) * step) * span;
+    const mx = (x1 + x2) / 2;
+    const h = Math.min(70, 24 + step * 7);
+    ctx.strokeStyle = '#93c5fd';
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.moveTo(x1, lineY - 6);
+    ctx.quadraticCurveTo(mx, lineY - h * 1.6, x2, lineY - 6);
+    ctx.stroke();
+  }
+
+  // Animated current hopper
+  let frogX = padX + curVal * span;
+  let frogY = lineY - 12;
+  if (hasNext) {
+    const x1 = padX + curVal * span;
+    const x2 = padX + nextVal * span;
+    const h = Math.min(70, 24 + step * 7);
+    const ease = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+    frogX = x1 + (x2 - x1) * ease;
+    frogY = (lineY - 12) - Math.sin(ease * Math.PI) * h;
+
+    ctx.strokeStyle = '#2563eb';
+    ctx.lineWidth = 3;
+    ctx.setLineDash([5, 4]);
+    ctx.beginPath();
+    ctx.moveTo(x1, lineY - 6);
+    ctx.quadraticCurveTo((x1 + x2) / 2, lineY - h * 1.6, x2, lineY - 6);
+    ctx.stroke();
+    ctx.setLineDash([]);
+  }
+
+  // Draw glowing frog/orb
+  ctx.fillStyle = '#f59e0b';
+  ctx.beginPath();
+  ctx.arc(frogX, frogY, 12, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.strokeStyle = '#fff';
+  ctx.lineWidth = 2.5;
+  ctx.stroke();
+
+  // Pair dots visualization in top-left for curVal
+  const pairs = Math.floor(curVal / 2);
+  const rem = curVal % 2;
+  ctx.fillStyle = '#1e293b';
+  ctx.font = 'bold 13px system-ui';
+  ctx.textAlign = 'left';
+  ctx.fillText(`Number ${curVal}: ${pairs} pair(s)${rem ? ' + 1 left over (ODD)' : ' (EVEN)'}`, 24, 28);
+
+  for (let p = 0; p < pairs; p++) {
+    const px = 28 + p * 28;
+    ctx.fillStyle = '#10b981';
+    ctx.beginPath(); ctx.arc(px, 50, 6, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(px, 66, 6, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = '#6ee7b7';
+    ctx.lineWidth = 1.5;
+    ctx.strokeRect(px - 9, 41, 18, 34);
+  }
+  if (rem) {
+    const px = 28 + pairs * 28;
+    ctx.fillStyle = '#ef4444';
+    ctx.beginPath(); ctx.arc(px, 58, 7, 0, Math.PI * 2); ctx.fill();
+  }
+
+  statusEl.textContent = `Current: ${curVal} | Step: +${step} | ${curVal % 2 === 0 ? 'Even (Chẵn)' : 'Odd (Lẻ)'}`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

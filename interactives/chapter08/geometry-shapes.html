@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated 2D Geometry Area Proofs</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  button { background: #e2e8f0; color: #1e293b; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  button.active { background: #2563eb; color: #fff; }
+  label { font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 6px; margin-left: auto; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 13px; font-weight: 600; color: #334155; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <button id="mPara" class="active">Parallelogram → Rectangle</button>
+  <button id="mTri">Triangle = ½ Rectangle</button>
+  <button id="mCirc">Circle → Rectangle (πr × r)</button>
+  <label>Unfold: <input id="prog" type="range" min="0" max="100" value="0"> <span id="pLbl">0%</span></label>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const progEl = document.getElementById('prog');
+const statusEl = document.getElementById('status');
+
+let mode = 'para';
+let autoDir = 1;
+let autoT = 0;
+let manual = false;
+
+function setMode(m) {
+  mode = m;
+  ['mPara', 'mTri', 'mCirc'].forEach(id => document.getElementById(id).classList.remove('active'));
+  document.getElementById(m === 'para' ? 'mPara' : m === 'tri' ? 'mTri' : 'mCirc').classList.add('active');
+  manual = false;
+  autoT = 0; autoDir = 1;
+}
+document.getElementById('mPara').onclick = () => setMode('para');
+document.getElementById('mTri').onclick = () => setMode('tri');
+document.getElementById('mCirc').onclick = () => setMode('circ');
+progEl.oninput = () => {
+  manual = true;
+  autoT = progEl.value / 100;
+  document.getElementById('pLbl').textContent = progEl.value + '%';
+};
+
+function draw() {
+  if (!manual) {
+    autoT += 0.008 * autoDir;
+    if (autoT >= 1.15) autoDir = -1;
+    if (autoT <= -0.15) autoDir = 1;
+    const clamped = Math.max(0, Math.min(1, autoT));
+    progEl.value = Math.round(clamped * 100);
+    document.getElementById('pLbl').textContent = progEl.value + '%';
+  }
+  const t = Math.max(0, Math.min(1, parseInt(progEl.value, 10) / 100));
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  if (mode === 'para') {
+    const base = 240, h = 130, skew = 70;
+    const ox = 220, oy = 185;
+    // Main trapezoid body (fixed)
+    ctx.fillStyle = '#93c5fd';
+    ctx.beginPath();
+    ctx.moveTo(ox + skew, oy);
+    ctx.lineTo(ox + base, oy);
+    ctx.lineTo(ox + base + skew, oy - h);
+    ctx.lineTo(ox + skew, oy - h);
+    ctx.closePath();
+    ctx.fill();
+    ctx.strokeStyle = '#1d4ed8';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    // Sliding triangle from left to right
+    const shiftX = t * base;
+    ctx.fillStyle = '#fbbf24';
+    ctx.beginPath();
+    ctx.moveTo(ox + shiftX, oy);
+    ctx.lineTo(ox + skew + shiftX, oy);
+    ctx.lineTo(ox + skew + shiftX, oy - h);
+    ctx.closePath();
+    ctx.fill();
+    ctx.strokeStyle = '#b45309';
+    ctx.stroke();
+
+    statusEl.textContent = `Parallelogram Area = base × height (cut left triangle, slide right → exact rectangle!)`;
+  } else if (mode === 'tri') {
+    const base = 240, h = 135;
+    const ox = 260, oy = 190;
+    // Base triangle
+    ctx.fillStyle = '#60a5fa';
+    ctx.beginPath();
+    ctx.moveTo(ox, oy);
+    ctx.lineTo(ox + base, oy);
+    ctx.lineTo(ox + base * 0.35, oy - h);
+    ctx.closePath();
+    ctx.fill();
+    ctx.strokeStyle = '#1d4ed8';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    // Rotated duplicate triangle forming parallelogram
+    ctx.save();
+    const mx = ox + base * 0.675, my = oy - h * 0.5;
+    ctx.translate(mx, my);
+    ctx.rotate(t * Math.PI);
+    ctx.translate(-mx, -my);
+    ctx.fillStyle = 'rgba(249, 115, 22, 0.72)';
+    ctx.beginPath();
+    ctx.moveTo(ox, oy);
+    ctx.lineTo(ox + base, oy);
+    ctx.lineTo(ox + base * 0.35, oy - h);
+    ctx.closePath();
+    ctx.fill();
+    ctx.strokeStyle = '#c2410c';
+    ctx.stroke();
+    ctx.restore();
+
+    statusEl.textContent = `2 identical triangles form a parallelogram (base × height) → Triangle Area = (base × height) / 2`;
+  } else {
+    // Circle slices unrolling into a rectangle of width PI*r and height r
+    const slices = 16;
+    const r = 72;
+    const da = (Math.PI * 2) / slices;
+    const arcW = r * da;
+    const startX = 190;
+    for (let i = 0; i < slices; i++) {
+      const isTop = i % 2 === 0;
+      const cx0 = 190, cy0 = 122;
+      const a0 = -Math.PI / 2 + i * da;
+      const targetX = startX + 120 + i * (arcW * 0.52);
+      const targetY = isTop ? 158 : 158 - r;
+      const cx = cx0 + (targetX - cx0) * t;
+      const cy = cy0 + (targetY - cy0) * t;
+      const targetAngle = isTop ? -Math.PI / 2 - da / 2 : Math.PI / 2 - da / 2;
+      const ang = a0 + (targetAngle - a0) * t;
+
+      ctx.fillStyle = isTop ? '#38bdf8' : '#fb7185';
+      ctx.beginPath();
+      ctx.moveTo(cx, cy);
+      ctx.arc(cx, cy, r, ang, ang + da);
+      ctx.closePath();
+      ctx.fill();
+      ctx.strokeStyle = '#fff';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    }
+    statusEl.textContent = `Circle slices rearrange into a rectangle of width πr and height r → Area = πr²`;
+  }
+
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

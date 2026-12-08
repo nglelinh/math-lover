@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Tree Diagram & Multiplication Principle</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 6px; }
+  input[type=range] { accent-color: #9333ea; cursor: pointer; }
+  button { background: #9333ea; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #6b21a8; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Step 1 Choices: <input id="aVal" type="range" min="2" max="4" value="3"> <span id="aLbl">3</span></label>
+  <label>Step 2 Choices: <input id="bVal" type="range" min="2" max="4" value="3"> <span id="bLbl">3</span></label>
+  <button id="replayBtn">↺ Replay Tree</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const aEl = document.getElementById('aVal');
+const bEl = document.getElementById('bVal');
+const statusEl = document.getElementById('status');
+
+let progress = 0;
+
+function reset() { progress = 0; }
+aEl.oninput = () => { document.getElementById('aLbl').textContent = aEl.value; reset(); };
+bEl.oninput = () => { document.getElementById('bLbl').textContent = bEl.value; reset(); };
+document.getElementById('replayBtn').onclick = reset;
+
+function draw() {
+  const A = parseInt(aEl.value, 10);
+  const B = parseInt(bEl.value, 10);
+  if (progress < 1) progress = Math.min(1, progress + 0.015);
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const rootX = 80, rootY = canvas.height / 2;
+  const midX = 300, leafX = 560;
+  const p1 = Math.min(1, progress * 2);
+  const p2 = Math.max(0, (progress - 0.5) * 2);
+
+  let leafCount = 0;
+  for (let i = 0; i < A; i++) {
+    const midY = ((i + 0.5) / A) * (canvas.height - 30) + 15;
+    // Draw branch root -> mid
+    ctx.strokeStyle = '#9333ea';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(rootX, rootY);
+    ctx.lineTo(rootX + (midX - rootX) * p1, rootY + (midY - rootY) * p1);
+    ctx.stroke();
+
+    if (p1 > 0.85) {
+      ctx.fillStyle = '#a855f7';
+      ctx.beginPath(); ctx.arc(midX, midY, 10, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#fff'; ctx.font = 'bold 11px system-ui'; ctx.textAlign = 'center';
+      ctx.fillText(`A${i + 1}`, midX, midY + 4);
+    }
+
+    if (p2 > 0) {
+      const bandH = (canvas.height - 30) / A;
+      const bandTop = 15 + i * bandH;
+      for (let j = 0; j < B; j++) {
+        const leafY = bandTop + ((j + 0.5) / B) * bandH;
+        ctx.strokeStyle = '#38bdf8';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(midX, midY);
+        ctx.lineTo(midX + (leafX - midX) * p2, midY + (leafY - midY) * p2);
+        ctx.stroke();
+
+        if (p2 > 0.85) {
+          leafCount++;
+          ctx.fillStyle = '#0284c7';
+          ctx.beginPath(); ctx.arc(leafX, leafY, 7, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#0f172a'; ctx.font = 'bold 12px system-ui'; ctx.textAlign = 'left';
+          ctx.fillText(`(A${i + 1}, B${j + 1})`, leafX + 14, leafY + 4);
+        }
+      }
+    }
+  }
+
+  // Root node
+  ctx.fillStyle = '#f59e0b';
+  ctx.beginPath(); ctx.arc(rootX, rootY, 14, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#fff'; ctx.font = 'bold 11px system-ui'; ctx.textAlign = 'center';
+  ctx.fillText('Start', rootX, rootY + 4);
+
+  statusEl.textContent = `${A} first choices × ${B} second choices = ${A * B} total paths!`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>
