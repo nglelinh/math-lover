@@ -9,6 +9,9 @@ categories: [chapter09]
 lesson_type: optional
 modern_apps: true
 ---
+
+Welcome to **Optional — Character Creators and Password Length**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A game lets you pick **2 hats**, **3 shirts**, and **2 shoes**.
@@ -137,8 +140,14 @@ Watch a public video that matches this lesson:
 
 A music app lets you pick 3 beats and 2 melodies and then shuffle **on or off**. How many different setups? Draw the tree.
 
----
+## Practice Puzzles
 
-## Parent Corner
+1. **Easy:** A game character has $$3$$ hair styles, $$4$$ outfits, and $$2$$ hats. How many looks are possible?
+<details><summary>Answer</summary>3 × 4 × 2 = 24 looks.</details>
 
-Keep password talk about *length of the list*, never about real family passwords. The skill is disciplined counting. If the child already finished Chapter 9, this note is a playground, not extra homework.
+2. **Medium:** A 2-letter PIN uses letters `A, B, C, D` with repeats allowed. How many PINs exist?
+<details><summary>Answer</summary>4 × 4 = 16 PINs.</details>
+
+3. **Challenge:** How many ways can $$3$$ players win Gold, Silver, and Bronze out of $$6$$ finalists?
+<details><summary>Answer</summary>6 × 5 × 4 = 120 ways.</details>
+

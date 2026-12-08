@@ -143,21 +143,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Fractions on the Number Line - Math Antics](https://www.youtube.com/watch?v=pWJzqTYS8no) — mathantics, English. Xem để nắm cách đặt phân số trên trục số; phần này gắn với bài «05-03 Số thập phân - Những con số có phần thập phân».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **số thập phân** - cách viết gọn của phân số có mẫu 10, 100, 1000!
-
-### Gợi ý thảo luận
-
-- Dùng tiền để minh họa số thập phân
-- Tìm ví dụ số thập phân trong cuộc sống
-- So sánh độ dài, cân nặng
-
-### Kỹ năng phát triển
-
-- Tư duy về số
-- So sánh và đối chiếu
-- Ứng dụng thực tế

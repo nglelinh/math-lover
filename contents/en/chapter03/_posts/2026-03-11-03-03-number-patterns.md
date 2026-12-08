@@ -8,6 +8,9 @@ lang: en
 categories: [chapter03]
 lesson_type: required
 ---
+
+Welcome to **03-03 Number Patterns - Finding Rules and Relationships**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Objectives
 
 In this lesson, children will discover patterns in number sequences, learn to identify the "rule" that generates a pattern, understand the relationship between input and output in patterns, and use patterns to predict future numbers.
@@ -288,4 +291,3 @@ Happy pattern hunting! 🎉
 ## Interactive Animation
 
 {% include interactive-frame.html path="interactives/chapter03/pascal-triangle.html" title="Interactive Animation: Pascal's Triangle Explorer" badge="Animation" description="Watch each row build from the two numbers above it and highlight odd-number patterns." height="340px" %}
-

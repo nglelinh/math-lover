@@ -9,6 +9,9 @@ categories: [chapter04, wonder]
 lesson_type: optional
 wonder_topic: Pizza Mathematics
 ---
+
+Welcome to **Wonder: Pizza Mathematics - The Perfect Circle for Fractions**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## The Wonder
 
 Have you ever wondered why pizza is **the perfect shape for teaching fractions**?

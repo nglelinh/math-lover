@@ -145,14 +145,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Algebra Basics: What Is Algebra? - Math Antics](https://www.youtube.com/watch?v=NybHckSEQBI) — mathantics, English. Xem để nắm đại số là dùng một chữ để giữ chỗ cho số chưa biết; phần này gắn với bài «07-08 Phương trình - Tìm số bí mật».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học cách **giải phương trình** - kỹ năng quan trọng trong toán học và khoa học!
-
-### Gợi ý thảo luận
-
-- Luyện tập giải phương trình mỗi ngày
-- Giải thích bằng ví dụ trực quan

@@ -9,6 +9,9 @@ categories: [chapter04]
 lesson_type: required
 story_arc: The Fair Share Kingdom
 ---
+
+Welcome to **Thirds and Sixths - More Ways to Share**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 The Fair Share Kingdom has a new challenge! Three friends arrive at the castle asking for an equal share of one royal pie. The baker knows about halves and quarters, but how do you share fairly among THREE people? Let's discover thirds and sixths!

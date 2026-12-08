@@ -8,6 +8,9 @@ lang: en
 categories: [chapter06]
 lesson_type: required
 ---
+
+Welcome to **Decimal Fractions - Two Ways to Write a Number**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A pizza is cut into 4 equal slices. You eat 1 slice. That is $$1/4$$.
@@ -179,22 +182,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is learning that a fraction and a decimal can be *two labels on the same amount*.
-
-Helpful prompts:
-
-- "Divide the top by the bottom. What do you get?"
-- "How many tenths is that?"
-- "Can you simplify the fraction after you write it?"
-
-Kitchen measuring cups (1/2 cup, 0.5 cup) make the bridge visible.
-
----
-
 ## Thinking Questions
 
 1. When is a decimal easier to say than a fraction? When is a fraction clearer?
 2. Why does dividing the numerator by the denominator give the decimal?
 3. Why can $$0.25$$ become $$1/4$$ after simplifying $$25/100$$?
+
+## Practice Puzzles
+
+1. **Easy:** Write $$\frac{7}{10}$$ as a decimal.
+<details><summary>Answer</summary>0.7.</details>
+
+2. **Medium:** Write $$0{.}25$$ as a simplified fraction.
+<details><summary>Answer</summary>25/100 = 1/4.</details>
+
+3. **Challenge:** Which is larger: $$\frac{3}{5}$$ or $$0{.}58$$?
+<details><summary>Answer</summary>3/5 = 0.60, which is larger than 0.58.</details>
+

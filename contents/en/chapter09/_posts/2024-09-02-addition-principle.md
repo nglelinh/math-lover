@@ -8,6 +8,7 @@ lang: en
 categories: [chapter09]
 lesson_type: required
 ---
+
 At lunch you pick **one** item: soup **or** salad **or** rice — not two mains at once.
 
 When choices **do not overlap**, use the **addition principle**.
@@ -51,7 +52,3 @@ Watch a public video that matches this lesson:
 - [Math Antics - Number Patterns](https://www.youtube.com/watch?v=vV7C7bXm4VI) — mathantics, English. Watch for how to find a number-pattern rule; it supports «Either-Or Choices — The Addition Principle».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-Help your child hear **or** vs **and** in everyday decisions — that language maps directly to add vs multiply.

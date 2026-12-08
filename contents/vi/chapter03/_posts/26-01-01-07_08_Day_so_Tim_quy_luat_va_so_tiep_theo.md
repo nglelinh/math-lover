@@ -124,15 +124,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - The Number Line](https://www.youtube.com/watch?v=RSJOTBJlKNA) — mathantics, English. Xem để nắm cách đặt số trên trục số; phần này gắn với bài «07-10 Dãy số - Tìm quy luật và số tiếp theo».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **dãy số** - cách tìm quy luật và dự đoán!
-
-### Gợi ý thảo luận
-
-- Tìm quy luật trong các dãy số
-- Khám phá dãy Fibonacci trong tự nhiên
-- Tạo dãy số theo quy luật riêng

@@ -10,6 +10,9 @@ lesson_type: required
 exam_school: Marie Curie
 exam_year: 'sample'
 ---
+
+Welcome to **10-77 Marie Curie Paper — sample**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 # Marie Curie entrance paper — **sample**
 
 > Exam year: **sample**  
@@ -87,7 +90,6 @@ Có 18 hình lập phương như nhau, mỗi hình có cạnh là 1 cm. Xếp t�
 
 ![mc_gv-marie-curie-mau-2022-de-1]({{ site.baseurl }}/img/chapter10/mc_gv-marie-curie-mau-2022-de-1.png)
 
-
 ---
 
 ## Practice
@@ -107,7 +109,3 @@ Watch a public video that matches this lesson:
 - [Math Antics - Order Of Operations](https://www.youtube.com/watch?v=dAgfnK528RA) — mathantics, English. Watch for the order of operations inside an expression; it supports «10-77 Marie Curie Paper — sample».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.

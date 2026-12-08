@@ -8,6 +8,9 @@ lang: en
 categories: [chapter05]
 lesson_type: required
 ---
+
+Welcome to **Factors and Multiples - How Numbers Relate**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 You have 12 stickers. You want to share them into equal groups with none left over.
@@ -184,22 +187,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is learning two views of the same relationship: “this divides that” and “that is a skip-count of this.”
-
-Helpful prompts:
-
-- "Can you share these objects into that many equal groups?"
-- "Is this a skip-count of 4? Prove it."
-- "Did you check every pair, or only the small numbers?"
-
-Kitchen sharing (crackers, grapes, napkins) is enough material for a whole practice session.
-
----
-
 ## Thinking Questions
 
 1. Why does a number always have 1 and itself as factors?
 2. Why do multiples go on forever while factors stop?
 3. If 12 is a multiple of 4, what can you say about 4 and 12 using the word “factor”?
+
+## Practice Puzzles
+
+1. **Easy:** List all factors of $$12$$.
+<details><summary>Answer</summary>1, 2, 3, 4, 6, 12.</details>
+
+2. **Medium:** Write the first five multiples of $$7$$.
+<details><summary>Answer</summary>7, 14, 21, 28, 35.</details>
+
+3. **Challenge:** I am a multiple of $$6$$ and a factor of $$36$$, and I am between $$10$$ and $$25$$. Who am I?
+<details><summary>Answer</summary>12 or 18 (both are multiples of 6 and divide 36 evenly).</details>
+

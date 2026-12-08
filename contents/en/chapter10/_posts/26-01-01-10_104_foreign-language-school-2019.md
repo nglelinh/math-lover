@@ -10,6 +10,9 @@ lesson_type: required
 exam_school: Foreign Language School
 exam_year: '2019'
 ---
+
+Welcome to **10-104 Foreign Language School Paper — 2019**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 # Foreign Language School entrance paper — **2019**
 
 > Exam year: **2019**  
@@ -107,7 +110,6 @@ Bài 8. Quãng đường AB dài 60km. Cùng lúc có xe đi từ A và từ B k
 
 ![ngoai_ngu-ngoai-ngu-2019-2019-de-761662]({{ site.baseurl }}/img/chapter10/ngoai_ngu-ngoai-ngu-2019-2019-de-761662.png)
 
-
 ---
 
 ## Practice
@@ -127,7 +129,3 @@ Watch a public video that matches this lesson:
 - [Speed, Distance and Time](https://www.youtube.com/watch?v=o8DSb6D-0fw) — corbettmaths, English. Watch for the link between distance, speed, and time; it supports «10-104 Foreign Language School Paper — 2019».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.

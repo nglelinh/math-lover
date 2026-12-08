@@ -131,15 +131,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Xem để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «08-06 Biểu đồ - Trình bày dữ liệu trực quan».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **biểu đồ** - cách trình bày dữ liệu trực quan!
-
-### Gợi ý thảo luận
-
-- Xem biểu đồ trên báo
-- Cùng con vẽ biểu đồ về hoạt động hàng ngày
-- Thực hành đọc biểu đồ thời tiết

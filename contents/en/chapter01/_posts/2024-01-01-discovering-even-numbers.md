@@ -8,6 +8,9 @@ lang: en
 categories: [chapter01]
 lesson_type: required
 ---
+
+Welcome to **Discovering Even Numbers - The Pattern of Pairs**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 Two children share stickers.
@@ -185,24 +188,6 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-What this lesson builds:
-
-- pattern recognition
-- fairness and equal-group reasoning
-- explanation skills (not just quick answers)
-
-Helpful prompts:
-
-- "How do you know?"
-- "Can you prove it with objects?"
-- "Can you find a counterexample?"
-
-If the child says "because it ends in 2," ask for a pair-model explanation.
-
----
-
 ## Math in History
 
 Ancient Greek mathematicians studied even and odd numbers over 2,000 years ago.
@@ -233,4 +218,15 @@ Keep asking "why". That is how real mathematical thinking grows.
 ## Interactive Animation
 
 {% include interactive-frame.html path="interactives/chapter01/number-jump.html" title="Interactive Animation: Number Line Hopper & Even/Odd Pairs" badge="Animation" description="Watch the hopper jump along the number line and group dots into pairs." height="340px" %}
+
+## Practice Puzzles
+
+1. **Easy:** Which of these numbers are even: $$14, 23, 38, 41, 50$$?
+<details><summary>Answer</summary>14, 38, and 50 (they end in 0, 4, or 8 and pair up with nothing left over).</details>
+
+2. **Medium:** You have $$19$$ socks. Can you match all of them into pairs? How many are left over?
+<details><summary>Answer</summary>9 pairs with 1 sock left over, because 19 is odd.</details>
+
+3. **Challenge:** What do you get when you add two odd numbers together (for example, $$7 + 9$$)? Is the sum always even or always odd?
+<details><summary>Answer</summary>Always even! Each odd number has 1 extra dot, and 1 + 1 makes a new pair.</details>
 

@@ -24,7 +24,6 @@ Hôm nay, ta không học kiến thức mới. Ta sẽ kiểm tra xem **khi nào
 ![On tap Kiem tra]({{ site.baseurl }}/img/chapter_img/chapter02/02_10_on_tap_kiem_tra.svg)
 
 ![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu
@@ -375,19 +374,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Toán Lớp 3 - Phương Pháp Chia Tư Duy&#124; #toancohien #hocphepchia #toantuduy #giaitoanthongminh](https://www.youtube.com/watch?v=1MItnAP54bs) — TOÁN CÔ HIỀN, tiếng Việt. Xem để nắm cách chia theo tư duy, không chỉ thuộc lòng; phần này gắn với bài «02-10 Ôn tập và Kiểm tra - Tổng kết chương 2».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-Bài ôn tập tốt không chỉ kiểm tra "con làm đúng chưa", mà còn giúp con thấy:
-
-- con mạnh ở mảng nào
-- con đang nhầm ở bước nào
-- con có biết chọn chiến lược phù hợp hay chưa
-
-Gợi ý đồng hành:
-
-- hỏi con "Vì sao con chọn cách này?"
-- cho con sửa sai sau khi xem đáp án
-- ưu tiên hiểu bản chất hơn làm thật nhiều bài
-
-Sau chương 2, con đã có nền tảng rất tốt để bước sang chương 3, nơi toán học sẽ nghiêng nhiều hơn về **suy luận, quy luật và giải quyết vấn đề**.

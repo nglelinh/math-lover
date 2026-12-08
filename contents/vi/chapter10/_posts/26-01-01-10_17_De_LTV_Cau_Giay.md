@@ -40,12 +40,9 @@ Bài này chứa **toàn bộ nội dung đề** theo từng năm (câu hỏi + 
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 
-
 1. Chọn **một năm** (ưu tiên gần nhất).  
 2. Làm **timed** toàn bộ đề năm đó.  
 3. Chữa + sổ lỗi (`trường + năm + dạng câu`).
-
-
 
 ---
 
@@ -201,8 +198,6 @@ Tải xuống
 
 ![2012-2013]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2012-2012-2013-de-acc0dd.png)
 
-
-
 ---
 
 # Đề năm **2019** — LTV & Cầu Giấy
@@ -244,8 +239,6 @@ b) Cho MN cắt BC ở D. So sánh BC với CD.
 ![2019]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2019-2019-de-3.png)
 
 ![2019]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2019-2019-de-4.png)
-
-
 
 ---
 
@@ -294,8 +287,6 @@ b) Nam cũng chơi trò chơi đó, nhưng có 5 số 1, 2, 3, 4, 5. Xong Nam nh
 ![2020]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2020-2020-de-4.png)
 
 ![2020]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2020-2020-de-92d6f6.png)
-
-
 
 ---
 
@@ -350,8 +341,6 @@ b) Thầy Tùng yêu cầu chia mỗi túi có 11 viên. Bạn Công nói: “M�
 ![2021]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2021-2021-de-4.png)
 
 ![2021]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2021-2021-de-5.png)
-
-
 
 ---
 
@@ -428,8 +417,6 @@ Bài 2 (1 điểm). Trong kì thi chọn HSG có 2 môn thi là Toán và Tiến
 ![2022]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2022-2022-de-3.png)
 
 ![2022]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2022-2022-de-c86743.png)
-
-
 
 ---
 
@@ -515,8 +502,6 @@ b) Chứng tỏ trong mỗi bộ 5 số thỏa mãn yêu cầu đề bài có í
 
 ![2023]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-5.png)
 
-
-
 ---
 
 # Đề năm **2023-2024** — LTV & Cầu Giấy
@@ -589,20 +574,6 @@ b) Chứng tỏ trong mỗi bộ 5 số thỏa mãn yêu cầu đề bài có í
 
 ### Hình đề năm 2023-2024
 
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-1.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-2.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-3.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-4.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-40e542.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-5.png)
-
-
-
 ---
 
 # Đề năm **2025** — LTV & Cầu Giấy
@@ -660,7 +631,6 @@ a) Tính tổng số thẻ trong hộp.
 
 b) Cần lấy ít nhất bao nhiêu thẻ để chắc chắn lấy được 6 thẻ có ghi số giống nhau?
 
-
 ---
 
 # Đề năm **2025-2026** — LTV & Cầu Giấy
@@ -701,7 +671,6 @@ a) Tính tổng số thẻ trong hộp.
 
 b) Cần lấy ít nhất bao nhiêu thẻ để chắc chắn lấy được 6 thẻ có ghi số giống nhau?
 
-
 ---
 
 # Đề năm **2021** — Lương Thế Vinh
@@ -734,17 +703,7 @@ Bài 10. Cho a = 77… 7 (Có 2022 chữ số 7). Hỏi a không chia hết cho 
 
 ### Hình đề năm 2021
 
-![2021]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2021-2021-de-1.png)
-
-![2021]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2021-2021-de-2.png)
-
-![2021]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2021-2021-de-3.png)
-
-![2021]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2021-2021-de-4.png)
-
 ![2021]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2021-2021-de-caebcf.png)
-
-
 
 ---
 
@@ -795,19 +754,7 @@ Bài 20 : Cho hình chữ nhật ABCD có M là trung điểm AB và điểm N n
 
 ### Hình đề năm 2023
 
-![2023]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-1.png)
-
-![2023]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-2.png)
-
 ![2023]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-2e499d.png)
-
-![2023]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-3.png)
-
-![2023]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-4.png)
-
-![2023]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-5.png)
-
-
 
 ---
 
@@ -858,20 +805,6 @@ Bài 20 : Cho hình chữ nhật ABCD có M là trung điểm AB và điểm N n
 
 ### Hình đề năm 2023-2024
 
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-1.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-2.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-2e499d.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-3.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-4.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ltvcg-2023-2023-de-5.png)
-
-
-
 ---
 
 ## Video tham khảo
@@ -883,7 +816,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Xem để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «10-17 Đề LTV & Cầu Giấy (2012–2026)».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Làm 2–3 năm gần nhất trước; chữa lỗi lặp trước khi sang đề khác.

@@ -143,21 +143,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Toán lớp 4 Bài 53: Khái niệm phân số - Kết nối tri thức (DỄ HIỂU NHẤT)](https://www.youtube.com/watch?v=XBLL9DXfdeM) — VietJack Tiểu học & THCS, tiếng Việt. Xem để nắm khái niệm phân số lớp 4; phần này gắn với bài «03-04 So sánh phân số - Ai lớn hơn, ai nhỏ hơn?».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học cách **so sánh** các phân số - kỹ năng quan trọng trong toán học và cuộc sống!
-
-### Gợi ý thảo luận
-
-- Dùng hình vẽ để so sánh trực quan
-- So sánh phần bánh pizza
-- Tìm ví dụ so sánh trong cuộc sống hàng ngày
-
-### Kỹ năng phát triển
-
-- Tư duy logic
-- So sánh và đối chiếu
-- Ra quyết định

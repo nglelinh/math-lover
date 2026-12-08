@@ -8,6 +8,9 @@ lang: en
 categories: [chapter07]
 lesson_type: required
 ---
+
+Welcome to **Chapter Review - Data, Chance, and Codes**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 This chapter taught three superpowers that work together.
@@ -166,22 +169,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-This review stays inside Chapter 07: chance, data, charts, summaries, and binary. It does not reopen equations, 3-D volume, or sequences from later chapters.
-
-Helpful prompts:
-
-- "Is this a chance question, a data question, or a code question?"
-- "Show me the count before the fraction."
-- "Would a bar, a line, or a pie make this easier?"
-
-A mixed evening — one coin experiment, one family tally, one 8-4-2-1 card game — is a complete recap.
-
----
-
 ## Thinking Questions
 
 1. How are a probability fraction and a pie slice the same idea?
 2. When should you distrust a beautiful chart?
 3. What does binary prove about place value that base ten already whispered?
+
+## Practice Puzzles
+
+1. **Easy:** A die is rolled once. What is $$P(\text{rolling } > 4)$$?
+<details><summary>Answer</summary>2/6 = 1/3 (outcomes 5 and 6).</details>
+
+2. **Medium:** Find the mean of $$12, 15, 18, 23$$.
+<details><summary>Answer</summary>68 ÷ 4 = 17.</details>
+
+3. **Challenge:** Convert binary `11001` to decimal.
+<details><summary>Answer</summary>16 + 8 + 1 = 25.</details>
+

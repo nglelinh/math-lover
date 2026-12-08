@@ -94,9 +94,3 @@ $$\dfrac{487}{340} = a + \dfrac{1}{b}+\dfrac{1}{c}+\dfrac{1}{d}+\dfrac{1}{e}$$ *
 
 ### Bài 4
 Tự lập 1 lưới 3×3 tổng mỗi hàng 12.
-
----
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Ưu tiên chữa lỗi lặp hơn làm dồn nhiều đề mới.

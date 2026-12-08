@@ -10,6 +10,9 @@ lesson_type: required
 story_arc: The Fair Share Kingdom
 puzzle_difficulty: medium
 ---
+
+Welcome to **Fraction Puzzles - Thinking Like a Mathematician**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 The Royal Puzzle Master has arrived in the Fair Share Kingdom! "I challenge the children of the kingdom," he announces. "Solve my fraction riddles and puzzles, and you shall earn the title of **Master Fraction Detective**!" Are you ready for the challenge?
@@ -784,4 +787,3 @@ Congratulations on becoming a **Master Fraction Detective**! 🔍✨
 ## Interactive Animation
 
 {% include interactive-frame.html path="interactives/chapter04/fraction-add-sub.html" title="Interactive Animation: Fraction Bar Addition" badge="Animation" description="Split two fraction bars into a common denominator and watch them combine." height="340px" %}
-

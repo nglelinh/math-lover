@@ -8,6 +8,7 @@ lang: en
 categories: [chapter10]
 lesson_type: required
 ---
+
 CLC exams often open with **“Compute”** or **“compute smartly”**.
 
 ---
@@ -30,7 +31,6 @@ Example: $$2.75 \times 0.99 + 2.75 : 100 = 2.75 \times 1 = 2.75$$
 
 ## Practice
 
-
 1. Compute $$18\times 5 + 18\times 5$$ two ways.  
 2. Fix: $$3+4\times 2$$ is **not** 14.
 
@@ -51,9 +51,3 @@ Watch a public video that matches this lesson:
 1. $$15\times 4 + 15\times 6$$  
 2. $$(96\times 0.25 - 2.1:0.1)+(250\times 0.1-80:4)$$  
 3. $$7.2:0.8\times 0.5=\ldots$$
-
----
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.

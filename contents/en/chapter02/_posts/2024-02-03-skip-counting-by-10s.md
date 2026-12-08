@@ -8,6 +8,9 @@ lang: en
 categories: [chapter02]
 lesson_type: required
 ---
+
+Welcome to **Skip Counting by 10s - The Magic of Zero**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Objectives
 
 In this lesson, children will discover the easiest and most magical skip counting pattern of all - counting by 10s! They'll learn that every number ending in 0 is part of this special pattern, and how this connects to place value. This is the foundation for understanding our decimal number system.
@@ -216,3 +219,15 @@ This is called **place value** - the 0 in "50" tells us there are no ones, and t
 **Remember:** Counting by 10s is like having a superpower - you can count to a million (well, almost!) just by saying numbers 1, 2, 3, 4... with a 0 at the end! The zero is magic!
 
 Keep counting! 🎉
+
+## Practice Puzzles
+
+1. **Easy:** Count by 10s from $$30$$ to $$80$$.
+<details><summary>Answer</summary>30, 40, 50, 60, 70, 80.</details>
+
+2. **Medium:** What is $$10 \times 14$$?
+<details><summary>Answer</summary>140 (attach a zero to the end of 14).</details>
+
+3. **Challenge:** A box holds $$10$$ crayons. How many crayons are in $$12$$ full boxes plus $$4$$ loose crayons?
+<details><summary>Answer</summary>12 × 10 + 4 = 124 crayons.</details>
+

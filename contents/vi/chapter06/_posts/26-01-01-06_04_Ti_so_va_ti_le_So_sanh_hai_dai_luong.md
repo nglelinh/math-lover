@@ -135,21 +135,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Xem để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «05-07 Tỉ số và tỉ lệ - So sánh hai đại lượng».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **tỉ số và tỉ lệ** - cách so sánh hai đại lượng rất quan trọng!
-
-### Gợi ý thảo luận
-
-- Tìm tỉ số trong cuộc sống (nam/nữ, lớn/nhỏ)
-- Xem bản đồ và tìm tỉ lệ
-- Tính toán khi nấu ăn
-
-### Kỹ năng phát triển
-
-- So sánh và đối chiếu
-- Ứng dụng thực tế
-- Tư duy tỉ lệ

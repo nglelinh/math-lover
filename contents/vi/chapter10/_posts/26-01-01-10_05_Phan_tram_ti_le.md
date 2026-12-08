@@ -94,9 +94,3 @@ Thư viện 1000 sách, mỗi năm +10%. Sau 2 năm?
 
 ### Bài 4
 Tỉ số diện tích $$AM:MC = 2:1$$ trên tam giác. Diện tích $$BMC$$ là bao nhiêu phần $$ABC$$?
-
----
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Ưu tiên chữa lỗi lặp hơn làm dồn nhiều đề mới.

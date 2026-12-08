@@ -152,7 +152,6 @@ Nó giống như một khu vườn số học, nơi mỗi hàng lại mở ra m�
 
 ## Hoạt động khám phá
 
-
 ## Minh họa chuyển động
 
 {% include interactive-frame.html path="interactives/chapter03/pascal-triangle.html" title="Minh họa chuyển động: Tam giác Pascal phát sáng" badge="Hoạt hình" description="Xem từng hàng Tam giác Pascal được tạo từ tổng 2 số phía trên và tô màu số lẻ." height="340px" %}
@@ -288,20 +287,6 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - Number Patterns](https://www.youtube.com/watch?v=vV7C7bXm4VI) — mathantics, English. Xem để nắm cách tìm quy luật mẫu hình số; phần này gắn với bài «07-06 Tam giác Pascal - Mẫu hình kỳ diệu».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-Tam giác Pascal là một ví dụ rất đẹp về việc trẻ có thể tiếp cận ý tưởng sâu chỉ bằng phép cộng đơn giản.
-
-Phụ huynh có thể hỗ trợ bằng cách:
-
-- cùng con dựng từng hàng một
-- hỏi "Con thấy gì lặp lại?"
-- khuyến khích con tự tô màu để phát hiện mẫu hình
-
-Mục tiêu không phải là học hết mọi ứng dụng, mà là để con cảm nhận rằng trong toán học, một quy luật nhỏ có thể mở ra rất nhiều điều bất ngờ.
-
----
 
 ## Toán học qua thời gian
 

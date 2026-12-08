@@ -8,6 +8,9 @@ lang: en
 categories: [chapter05]
 lesson_type: required
 ---
+
+Welcome to **Prime Numbers - The Building Blocks of Math**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 Some numbers break into smaller equal pieces. 12 breaks into 2 and 6, or 3 and 4.
@@ -173,20 +176,6 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is learning a classification skill: sort numbers by *how they split*.
-
-Helpful prompts:
-
-- "How many different factor pairs can you find?"
-- "If it is even and bigger than 2, can it be prime?"
-- "Show me the bricks for 24."
-
-The sieve on paper (numbers 1–30) is a better activity than a long lecture.
-
----
-
 ## Thinking Questions
 
 1. Why is 1 not a prime number?
@@ -196,4 +185,15 @@ The sieve on paper (numbers 1–30) is a better activity than a long lecture.
 ## Interactive Animation
 
 {% include interactive-frame.html path="interactives/chapter05/sieve-primes.html" title="Interactive Animation: Sieve of Eratosthenes" badge="Animation" description="Watch multiples of 2, 3, 5, and 7 get crossed out step-by-step to reveal all primes." height="340px" %}
+
+## Practice Puzzles
+
+1. **Easy:** Which of these are prime: $$2, 9, 11, 15, 17$$?
+<details><summary>Answer</summary>2, 11, and 17 (9 = 3×3 and 15 = 3×5 are composite).</details>
+
+2. **Medium:** Why is $$2$$ the only even prime number?
+<details><summary>Answer</summary>Every larger even number is divisible by 2, so it has at least three factors.</details>
+
+3. **Challenge:** Write $$30$$ as a product of prime numbers.
+<details><summary>Answer</summary>30 = 2 × 3 × 5.</details>
 

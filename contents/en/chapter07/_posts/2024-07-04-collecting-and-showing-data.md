@@ -8,6 +8,9 @@ lang: en
 categories: [chapter07]
 lesson_type: required
 ---
+
+Welcome to **Collecting and Showing Data - Like a Scientist**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A scientist does not guess which color the class likes. A scientist *asks*, *writes*, and *looks*.
@@ -173,22 +176,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-This lesson builds the scientist’s loop: *question → collect → picture → conclude*.
-
-Helpful prompts:
-
-- "What question are we asking?"
-- "Did we count everyone once?"
-- "What does the tallest bar claim?"
-
-A family survey (favorite fruit, bedtime, weekend plans) is enough. Resist fixing the child’s guess. Let the table win the argument.
-
----
-
 ## Thinking Questions
 
 1. Why write a table before drawing bars?
 2. What can go wrong if two people get counted twice?
 3. If your guess and the data disagree, which one should you trust — and why?
+
+## Practice Puzzles
+
+1. **Easy:** Count the tally marks `||||  ||||  ||`. What number is it?
+<details><summary>Answer</summary>12.</details>
+
+2. **Medium:** You want to know the favorite fruit of your school. Should you ask only your soccer team or a random mix of classes?
+<details><summary>Answer</summary>A random mix of classes so the sample is fair and unbiased.</details>
+
+3. **Challenge:** A pictograph uses `🍎 = 5 apples`. How many icons represent $$35$$ apples?
+<details><summary>Answer</summary>35 ÷ 5 = 7 icons.</details>
+

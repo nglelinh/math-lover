@@ -11,11 +11,9 @@ lesson_type: required
 ---
 **Dãy số / quy luật** là then chốt TDN, AMS và nhiều đề logic.
 
-
 ![Ảnh trang đề TDN — dạng quy luật]({{ site.baseurl }}/img/chapter10/tdn-2025-de-1.png)
 
 *Ảnh trang đề TDN — dạng quy luật*
-
 
 ---
 
@@ -101,9 +99,3 @@ Dãy lẻ từ 1. Hết bao nhiêu chữ số từ số nhà 1 đến 19?
 
 ### Bài 4
 Tự tạo dãy 6 số và hỏi bạn số hạng thứ 7.
-
----
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Ưu tiên chữa lỗi lặp hơn làm dồn nhiều đề mới.

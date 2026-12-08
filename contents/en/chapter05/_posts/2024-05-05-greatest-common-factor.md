@@ -8,6 +8,9 @@ lang: en
 categories: [chapter05]
 lesson_type: required
 ---
+
+Welcome to **Greatest Common Factor - The Biggest Number That Divides Both**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 Lan has 12 pens and 18 notebooks. She wants to make identical gift packs. Every pack should have the same number of pens and the same number of notebooks, and nothing should be left over.
@@ -186,22 +189,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is learning to find the *largest fair grouping* that works for two amounts at once.
-
-Helpful prompts:
-
-- "List both factor families first. Then circle the twins."
-- "Could there be a larger pack size? Test it."
-- "What is left in each pack after you choose the GCF?"
-
-Snack packing is the perfect home experiment.
-
----
-
 ## Thinking Questions
 
 1. Why is the GCF never larger than the smaller of the two numbers?
 2. If you pick a shared factor that is *not* the greatest, what still works — and what do you lose?
 3. How can prime bricks give the same answer as listing, but with less writing?
+
+## Practice Puzzles
+
+1. **Easy:** Find $$\gcd(12, 18)$$.
+<details><summary>Answer</summary>6.</details>
+
+2. **Medium:** You have $$24$$ red beads and $$36$$ blue beads. What is the greatest number of identical bracelets you can make?
+<details><summary>Answer</summary>gcd(24, 36) = 12 bracelets (2 red and 3 blue beads each).</details>
+
+3. **Challenge:** Find $$\gcd(15, 28)$$.
+<details><summary>Answer</summary>1 (they share no prime factors).</details>
+

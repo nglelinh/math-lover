@@ -8,6 +8,7 @@ lang: en
 categories: [chapter09]
 lesson_type: required
 ---
+
 You open a closet with **3 shirts** and **2 pairs of pants**. How many different outfits are there? If you count randomly, you might skip one or count the same outfit twice.
 
 Today we learn **systematic counting**: list every possibility in an organized way.
@@ -64,7 +65,3 @@ Watch a public video that matches this lesson:
 - [Basic multiplication &#124; Multiplication and division &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. Watch for basic multiplication; it supports «Counting Carefully — No Misses, No Doubles».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-Children are building **counting discipline** — the foundation of combinatorics and probability. Praise clear lists, not just the final number.

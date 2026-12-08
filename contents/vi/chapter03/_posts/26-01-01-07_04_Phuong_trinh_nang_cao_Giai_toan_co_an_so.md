@@ -128,15 +128,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Algebra Basics: What Is Algebra? - Math Antics](https://www.youtube.com/watch?v=NybHckSEQBI) — mathantics, English. Xem để nắm đại số là dùng một chữ để giữ chỗ cho số chưa biết; phần này gắn với bài «07-09 Phương trình nâng cao - Giải toán có ẩn số».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học giải **phương trình** - kỹ năng quan trọng trong toán học!
-
-### Gợi ý thảo luận
-
-- Luyện tập giải phương trình đơn giản
-- Giải toán có lời văn
-- Ứng dụng trong cuộc sống

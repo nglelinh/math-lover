@@ -9,6 +9,9 @@ categories: [chapter04]
 lesson_type: required
 story_arc: The Fair Share Kingdom
 ---
+
+Welcome to **Halves and Quarters - Sharing Fairly**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 Imagine you have one delicious chocolate bar and you want to share it fairly with your best friend. How do you cut it so both of you get exactly the same amount? What if you want to share with 3 friends instead? Welcome to the wonderful world of fractions!

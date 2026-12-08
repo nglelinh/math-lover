@@ -8,6 +8,9 @@ lang: en
 categories: [chapter05]
 lesson_type: required
 ---
+
+Welcome to **Square Numbers - Special Numbers That Make Squares**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 Take 9 buttons. Can you arrange them into a perfect square — the same number of rows and columns?
@@ -184,22 +187,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is learning to connect a *picture* (a square of dots) with a *rule* (a number times itself).
-
-Helpful prompts:
-
-- "Can you build it?"
-- "What is the next square after this one? How many new dots did you add?"
-- "How do you know 50 is not a square without guessing forever?"
-
-Play a “guess the side” game: you say 49, they say 7.
-
----
-
 ## Thinking Questions
 
 1. Why do we call these numbers “square” instead of “box numbers” or “grid numbers”?
 2. If 10 squared is 100, what is 11 squared — and why is the jump 21?
 3. Can a square number also be an odd number? Find three examples.
+
+## Practice Puzzles
+
+1. **Easy:** Find the first five square numbers starting from $$1^2$$.
+<details><summary>Answer</summary>1, 4, 9, 16, 25.</details>
+
+2. **Medium:** A chessboard has $$8$$ rows of $$8$$ squares. How many small squares are on the board?
+<details><summary>Answer</summary>8² = 64 squares.</details>
+
+3. **Challenge:** Notice $$1 + 3 + 5 + 7 = 16 = 4^2$$. What does $$1 + 3 + 5 + 7 + 9 + 11$$ equal?
+<details><summary>Answer</summary>6 odd numbers = 6² = 36!</details>
+

@@ -8,6 +8,7 @@ lang: en
 categories: [chapter10]
 lesson_type: required
 ---
+
 **Selective and specialized** middle schools often use **math entrance tests** (and logic) for grade 6.
 
 This chapter organizes **real exam patterns** into **topics** and **school-focused lessons**.
@@ -41,7 +42,6 @@ Write on every practice sheet: **School + Year** (e.g. **NTT 2023**, **TDN 2024*
 
 ## Practice
 
-
 1. Circle your **3 weakest** topics.  
 2. Pick **target school + backup** with a parent.  
 3. Schedule **one timed paper** this week.
@@ -64,13 +64,6 @@ Watch a public video that matches this lesson:
 2. Start an error log: **type &#124; mistake &#124; lesson to relearn**.  
 3. Choose one 45-minute practice date on the calendar.
 
----
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.
-
 ## Interactive Animation
 
 {% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Interactive Animation: Motion & Catch-Up Simulator" badge="Animation" description="Adjust both speeds and switch between Opposite and Catch-Up modes to see meeting time live." height="340px" %}
-

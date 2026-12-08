@@ -9,79 +9,33 @@ categories:
 - chapter03
 lesson_type: optional
 ---
+
+Toán học là "ngôn ngữ" của Khoa học! Từ việc đo nhiệt độ sôi của nước, tính mật độ dân số đến tốc độ ánh sáng, các nhà khoa học luôn dùng công thức toán học để mô tả thiên nhiên.
+
 ## Mục tiêu
 
-Trong bài học này, các em sẽ khám phá toán học trong các môn khoa học.
+- Đọc các công thức khoa học quen thuộc (nhiệt độ, khối lượng riêng, tốc độ).
+- Vận dụng tỉ lệ và phép tính vào thí nghiệm khoa học nhỏ.
 
----
+## Khám phá toán học
 
-## Giới thiệu
+### 1. Đo nhiệt độ $$^\circ\text{C}$$ và $$^\circ\text{F}$$
+Nước đóng băng ở $$0^\circ\text{C}$$ ($$32^\circ\text{F}$$) và sôi ở $$100^\circ\text{C}$$ ($$212^\circ\text{F}$$). Công thức đổi gần đúng rất dễ nhớ:
+$$F \approx C \times 1{,}8 + 32.$$
 
-<!-- vi-interactive:start -->
-{% include vi-interactive-lesson.html %}
-<!-- vi-interactive:end -->
-Khoa học và toán học đi cùng nhau!
-Hãy cùng khám phá!
+### 2. Độ mặn và nồng độ dung dịch
+Nếu hòa tan $$20\text{ g}$$ muối vào $$180\text{ g}$$ nước, tổng khối lượng nước muối là $$200\text{ g}$$, và tỉ lệ muối là $$\frac{20}{200} = 10\%$$.
 
----
+## Bài tập
 
-## 1. Vật Lý
-### Vận tốc
+1. **Nhận biết:** Dùng công thức $$F = C \times 1{,}8 + 32$$, hãy đổi $$25^\circ\text{C}$$ sang độ F.
+<details><summary>Đáp án</summary>25 × 1,8 + 32 = 45 + 32 = 77°F.</details>
 
-v = s / t
+2. **Thông hiểu:** Pha $$30\text{ g}$$ đường với $$120\text{ g}$$ nước. Đường chiếm bao nhiêu phần trăm khối lượng cốc nước đường?
+<details><summary>Đáp án</summary>Tổng khối lượng = 30 + 120 = 150 g. Tỉ lệ đường = 30 / 150 = 20%.</details>
 
-### Lực
-
-F = m × a
-
----
-
-## 2. Hóa Học
-
-### Phương trình
-
-Cân bằng phương trình hóa học!
-
----
-
-## 3. Sinh Học
-
-### Tế bào
-
-Phân chia tế bào: 1 → 2 → 4 → 8
-
----
-
-## 4. Thiên Văn
-
-### Khoảng cách
-
-Năm ánh sáng = 9.46 nghìn tỷ km
-
----
-
-## 5. Địa Chất
-
-### Động đất
-
-Thang Richter đo cường độ động đất!
-
----
-
-## Bảng Tóm Tắt
-
-| Khoa học | Toán học |
-|---------|----------|
-| Vật lý | Công thức |
-| Hóa | Cân bằng |
-| Sinh | Phân chia |
-| Thiên văn | Khoảng cách |
-
----
-
-**Nhớ rằng:** Khoa học cần toán học! 🔬🧬🎉
-
----
+3. **Vận dụng:** Âm thanh truyền trong không khí với vận tốc khoảng $$340\text{ m/giây}$$. Sau khi thấy tia chớp, em đếm được $$4\text{ giây}$$ mới nghe tiếng sấm. Tia chớp cách chỗ em khoảng bao xa?
+<details><summary>Đáp án</summary>340 × 4 = 1 360 m (khoảng 1,36 km).</details>
 
 ## Video tham khảo
 
@@ -93,3 +47,6 @@ Xem thêm trên YouTube để củng cố bài học:
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 
+<!-- vi-interactive:start -->
+{% include vi-interactive-lesson.html %}
+<!-- vi-interactive:end -->

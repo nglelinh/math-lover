@@ -8,6 +8,9 @@ lang: en
 categories: [chapter07]
 lesson_type: required
 ---
+
+Welcome to **Charts That Show Data Clearly**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 The same four numbers can wear three outfits.
@@ -165,22 +168,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-This lesson is about *presentation as honesty*. A beautiful chart that starts the axis at the wrong place can fool a grown-up.
-
-Helpful prompts:
-
-- "What question is this picture answering?"
-- "Do the bar heights match the table?"
-- "Would a line or a pie do a better job?"
-
-Look at one chart in a newspaper or an app. Ask the child to find the title, the units, and the tallest value.
-
----
-
 ## Thinking Questions
 
 1. When is a line chart kinder to the reader than a bar chart?
 2. Why do bars need equal widths?
 3. How can a chart be neat and still be misleading?
+
+## Practice Puzzles
+
+1. **Easy:** Which chart best shows temperature changing hour by hour: pie chart or line graph?
+<details><summary>Answer</summary>Line graph (shows change over time).</details>
+
+2. **Medium:** Which chart best shows how a $$100\%$$ budget is split into rent, food, and savings?
+<details><summary>Answer</summary>Pie chart.</details>
+
+3. **Challenge:** Can a bar chart compare $$5$$ different classes' book counts clearly?
+<details><summary>Answer</summary>Yes! Bar charts excel at comparing discrete categories.</details>
+

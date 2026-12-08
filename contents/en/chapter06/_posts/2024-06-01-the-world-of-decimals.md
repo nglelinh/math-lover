@@ -8,6 +8,9 @@ lang: en
 categories: [chapter06]
 lesson_type: required
 ---
+
+Welcome to **The World of Decimals - Numbers with a Point**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A juice bottle says 1.5 liters. A race time says 9.25 seconds. A test score says 8.5.
@@ -184,20 +187,6 @@ Watch a public video that matches this lesson:
 - [Math Antics - The Number Line](https://www.youtube.com/watch?v=RSJOTBJlKNA) — mathantics, English. Watch for how numbers sit on a number line; it supports «The World of Decimals - Numbers with a Point».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-This lesson introduces decimals as *another writing of tenths and hundredths*, not as a new kind of number.
-
-Helpful prompts:
-
-- "Show me the tenths place."
-- "Can you draw that as a fraction too?"
-- "What would happen if we forgot the point?"
-
-Look at labels on bottles, scales, and race times. Ask the child to name the whole part and the part after the point.
-
----
 
 ## Thinking Questions
 

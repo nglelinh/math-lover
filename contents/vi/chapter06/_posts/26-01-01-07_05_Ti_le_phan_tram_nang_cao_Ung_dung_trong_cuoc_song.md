@@ -117,15 +117,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - Data And Graphs](https://www.youtube.com/watch?v=hcgThf5mv38) — mathantics, English. Xem để nắm cách đọc biểu đồ và bảng dữ liệu; phần này gắn với bài «05-11 Tỉ lệ phần trăm nâng cao - Ứng dụng trong cuộc sống».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học **phần trăm nâng cao** - ứng dụng quan trọng trong cuộc sống!
-
-### Gợi ý thảo luận
-
-- Cùng con tính tiền khi mua hàng giảm giá
-- Xem hóa đơn và tính phần trăm
-- Thực hành với bài toán tài chính đơn giản

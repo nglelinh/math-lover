@@ -122,7 +122,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - Number Patterns](https://www.youtube.com/watch?v=vV7C7bXm4VI) — mathantics, English. Xem để nắm cách tìm quy luật mẫu hình số; phần này gắn với bài «09-02 Chọn cái này HOẶC cái kia — Nguyên lý cộng».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-Con đang học phân biệt **“một trong nhiều”** với **“nhiều bước liên tiếp”**. Gợi ý dùng từ *hoặc* / *và* khi nói chuyện hằng ngày để củng cố.

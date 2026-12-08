@@ -138,21 +138,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - Number Patterns](https://www.youtube.com/watch?v=vV7C7bXm4VI) — mathantics, English. Xem để nắm cách tìm quy luật mẫu hình số; phần này gắn với bài «04-03 Ước số và Bội số - Tìm hiểu mối quan hệ».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **ước số và bội số** - nền tảng quan trọng của số học!
-
-### Gợi ý thảo luận
-
-- Cùng con tìm ước số của các số trong cuộc sống
-- Luyện tập nhẩm bội số của các số nhỏ
-- Chơi trò chia đều đồ vật để hiểu ước số
-
-### Kỹ năng phát triển
-
-- Tư duy logic
-- Phân tích số
-- Giải quyết vấn đề

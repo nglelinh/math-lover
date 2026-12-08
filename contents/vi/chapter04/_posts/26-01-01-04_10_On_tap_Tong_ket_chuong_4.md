@@ -144,25 +144,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Toán Lớp 3 - Phương Pháp Chia Tư Duy&#124; #toancohien #hocphepchia #toantuduy #giaitoanthongminh](https://www.youtube.com/watch?v=1MItnAP54bs) — TOÁN CÔ HIỀN, tiếng Việt. Xem để nắm cách chia theo tư duy, không chỉ thuộc lòng; phần này gắn với bài «04-10 Ôn tập - Tổng kết chương 4».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều con đã học được
-
-Trong chương 4, con đã học:
-- **Đại số:** Tìm số chưa biết
-- **Số thập phân và phần trăm:** Dùng trong mua bán
-- **Hình học:** Nhận biết và tính toán
-- **Đo lường:** Đo đạc chính xác
-- **Thời gian:** Xem giờ, đọc lịch
-- **Dữ liệu:** Thu thập và biểu diễn thông tin
-
-### Gợi ý hỗ trợ
-
-- Giúp con ôn tập bằng trò chơi
-- Liên hệ toán học với cuộc sống hàng ngày
-- Khuyến khích con tự đặt câu hỏi
-
-### Chuẩn bị cho chương tiếp theo
-
-Chương 5 sẽ là những bài học mới thú vị hơn nữa. Hãy cùng chờ đón nhé!

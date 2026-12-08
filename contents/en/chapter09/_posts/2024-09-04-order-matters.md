@@ -8,6 +8,7 @@ lang: en
 categories: [chapter09]
 lesson_type: required
 ---
+
 Three friends **An, Bo, Chi** line up for a photo. **ABC** is different from **ACB** — order matters!
 
 We are counting **permutations** (ordered arrangements).
@@ -53,7 +54,3 @@ Watch a public video that matches this lesson:
 - [Fibonacci Mystery - Numberphile](https://www.youtube.com/watch?v=Nu-lW-Ifyec) — Numberphile, English. Watch for the add-the-two-previous-numbers Fibonacci rule; it supports «Order Matters — Simple Permutations».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-Use three small toys and physically rearrange them — listing by hand beats memorizing a formula.

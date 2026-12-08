@@ -8,6 +8,9 @@ lang: en
 categories: [chapter07]
 lesson_type: required
 ---
+
+Welcome to **Exploring Probability - The Math of Chance**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A friend holds out a coin. “Heads I win, tails you win.”
@@ -163,20 +166,6 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-This lesson treats chance as a *fair count*, not as luck or superstition.
-
-Helpful prompts:
-
-- "How many ways can this happen? How many ways can anything happen?"
-- "If we tried this a hundred times, about how often would we see it?"
-- "Is this closer to impossible, fifty-fifty, or certain?"
-
-Play a short coin or die game and write the fraction *before* you play. Then compare the list of results with the fraction.
-
----
-
 ## Thinking Questions
 
 1. You flip a coin 10 times and get heads every time. Should you bet on tails next? Why or why not?
@@ -186,4 +175,15 @@ Play a short coin or die game and write the fraction *before* you play. Then com
 ## Interactive Animation
 
 {% include interactive-frame.html path="interactives/chapter07/probability-spinner.html" title="Interactive Animation: Probability Spinner & Live Bar Chart" badge="Animation" description="Spin 1x or 20x to watch experimental frequencies approach theoretical probability." height="340px" %}
+
+## Practice Puzzles
+
+1. **Easy:** Classify as *Impossible*, *Possible*, or *Certain*: "Tomorrow the sun rises in the east."
+<details><summary>Answer</summary>Certain.</details>
+
+2. **Medium:** A bag has $$4$$ green marbles and $$1$$ yellow marble. Which color are you more likely to pick?
+<details><summary>Answer</summary>Green (4/5 chance vs 1/5).</details>
+
+3. **Challenge:** A fair 6-sided die is rolled. What is the probability of rolling an even number?
+<details><summary>Answer</summary>3/6 = 1/2.</details>
 

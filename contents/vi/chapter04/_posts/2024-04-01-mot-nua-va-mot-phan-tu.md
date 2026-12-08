@@ -326,40 +326,6 @@ Bây giờ hãy sáng tạo!
     - Mỗi bạn nhận được bao nhiêu pizza?
     - Vẽ câu trả lời bằng phân số!
 
----
-
-## Góc Phụ Huynh
-
-### Tại Sao Điều Này Quan Trọng
-
-Hiểu phân số là nền tảng cho:
-
-- **Suy luận tỷ lệ**: So sánh kích thước và lượng
-- **Kỹ năng thực tế**: Nấu ăn (1/2 chén), thời gian (một phần tư giờ), tiền (đồng 5 nghìn = 1/4 của 20 nghìn)
-- **Toán học nâng cao**: Số thập phân, phần trăm, tỷ số đều xây dựng trên phân số
-- **Chia sẻ công bằng**: Hiểu về bình đẳng và phép chia
-- **Suy luận không gian**: Hình dung các phần và tổng thể
-
-### Cách Hướng Dẫn Cuộc Trò Chuyện
-
-- **Dùng đồ vật thật**: "Hãy cắt quả táo này làm đôi—cả hai phần có bằng nhau không?"
-- **So sánh kích thước**: "Cái nào nhiều hơn—một nửa bánh quy hay một phần tư bánh quy?"
-- **Làm cụ thể**: Để con thực sự gấp, cắt và chia trước khi làm bài tập trên giấy
-- **Khen ngợi khám phá**: "Con nhận ra 2 phần tư tạo nên một nửa—thật tuyệt vời!"
-- **Dùng ngôn ngữ phân số**: Nói "một nửa" và "một phần tư" trong cuộc sống hàng ngày
-
-### Điều Gì Đang Xảy Ra Trong Não Con
-
-Ở độ tuổi này, trẻ đang phát triển:
-- **Quan hệ phần-tổng thể**: Hiểu rằng các phần có thể tạo nên tổng thể
-- **Bảo toàn**: Nhận ra rằng 1 tổng thể = 2 nửa = 4 phần tư
-- **Suy luận thị giác-không gian**: Thấy cách các hình có thể chia đều
-- **Khái niệm công bằng**: Dùng toán để giải quyết vấn đề chia sẻ
-
-Bài học này xây dựng những kỹ năng này qua trải nghiệm thực hành, cụ thể!
-
----
-
 ## Video tham khảo
 
 Xem thêm trên YouTube để củng cố bài học:

@@ -91,7 +91,6 @@ Bốn bóng đèn có thể đếm từ 0 đến 15. Bóng sáng là 1, bóng t�
 
 ## Hoạt động khám phá
 
-
 ## Minh họa chuyển động
 
 {% include interactive-frame.html path="interactives/chapter07/binary-bits.html" title="Minh họa chuyển động: Thẻ Nhị phân 8-bit của Máy tính" badge="Hoạt hình" description="Kéo số thập phân 0–255 để thấy các thẻ bit 128, 64, 32, 16, 8, 4, 2, 1 bật/tắt." height="340px" %}
@@ -160,15 +159,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - Decimal Place Value](https://www.youtube.com/watch?v=KG6ILNOiMgM) — mathantics, English. Xem để nắm hàng của số thập phân; phần này gắn với bài «08-07 Toán học trong tin học - Mã nhị phân».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **mã nhị phân** - cách máy tính "nghĩ" và làm việc!
-
-### Gợi ý thảo luận
-
-- Giải thích cách máy tính lưu trữ ảnh
-- Chơi trò đổi số nhị phân
-- Tìm hiểu về bit và byte

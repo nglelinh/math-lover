@@ -9,59 +9,36 @@ categories:
 - chapter03
 lesson_type: optional
 ---
+
+Trong một nhà kho siêu thị hay bưu điện lớn, hàng nghìn thùng hàng cần được xếp gọn vào kệ sao cho **tận dụng tối đa thể tích** và **tính tồn kho chính xác** từng giây!
+
 ## Mục tiêu
 
-Trong bài học này, các em sẽ khám phá toán học trong kho hàng.
+- Tính số thùng hàng xếp vừa một kệ hoặc một thùng chứa lớn (thể tích & chia hết).
+- Tính lượng hàng nhập – xuất – tồn kho mỗi ngày.
 
----
+## Khám phá toán học
 
-## Giới thiệu
+### 1. Công thức Tồn kho
+$$\text{Tồn cuối} = \text{Tồn đầu} + \text{Nhập thêm} - \text{Xuất ra}.$$
 
-<!-- vi-interactive:start -->
-{% include vi-interactive-lesson.html %}
-<!-- vi-interactive:end -->
-Kho hàng cần đếm và sắp xếp hàng hóa!
-Hãy cùng khám phá!
+### 2. Xếp hộp vào thùng lớn
+Một thùng lớn dài $$60\text{ cm}$$, rộng $$40\text{ cm}$$, cao $$40\text{ cm}$$. Xếp các hộp nhỏ kích thước $$20\text{ cm} \times 20\text{ cm} \times 10\text{ cm}$$:
+- Theo chiều dài: $$60 : 20 = 3$$ hộp.
+- Theo chiều rộng: $$40 : 20 = 2$$ hộp.
+- Theo chiều cao: $$40 : 10 = 4$$ tầng.
+- Tổng cộng: $$3 \times 2 \times 4 = 24\text{ hộp}$$!
 
----
+## Bài tập
 
-## 1. Đếm Hàng
-### Số lượng
+1. **Nhận biết:** Đầu ngày trong kho có $$250$$ thùng sữa. Nhập thêm $$120$$ thùng và bán đi $$180$$ thùng. Cuối ngày còn lại bao nhiêu thùng?
+<details><summary>Đáp án</summary>250 + 120 − 180 = 190 thùng.</details>
 
-![Hình lập phương — khối 3D]({{ site.baseurl }}/img/generated/cube-3d.svg)
-Đếm số sản phẩm trong kho!
+2. **Thông hiểu:** Một kệ hàng có $$4$$ tầng, mỗi tầng xếp được $$15$$ hộp bánh. Cửa hàng có $$5$$ kệ như thế thì xếp được tối đa bao nhiêu hộp bánh?
+<details><summary>Đáp án</summary>4 × 15 × 5 = 300 hộp.</details>
 
----
-
-## 2. Sắp Xếp
-
-### Xếp hàng
-
-Xếp hàng hóa theo vị trí!
-
----
-
-## 3. Tính Diện Tích
-
-### Kho
-
-Tính diện tích để xếp hàng!
-
----
-
-## Bảng Tóm Tắt
-
-| Kho | Toán học |
-|-----|----------|
-| Đếm | Cộng |
-| Sắp xếp | Vị trí |
-| Diện tích | Nhân |
-
----
-
-**Nhớ rằng:** Kho hàng cần toán học để hoạt động hiệu quả! 📦🏭🎉
-
----
+3. **Vận dụng:** Một thùng chứa hình hộp chữ nhật kích thước $$80\text{ cm} \times 60\text{ cm} \times 40\text{ cm}$$. Có thể xếp tối đa bao nhiêu hộp lập phương cạnh $$20\text{ cm}$$ vào thùng?
+<details><summary>Đáp án</summary>(80 : 20) × (60 : 20) × (40 : 20) = 4 × 3 × 2 = 24 hộp.</details>
 
 ## Video tham khảo
 
@@ -73,3 +50,6 @@ Xem thêm trên YouTube để củng cố bài học:
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 
+<!-- vi-interactive:start -->
+{% include vi-interactive-lesson.html %}
+<!-- vi-interactive:end -->

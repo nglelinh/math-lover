@@ -8,6 +8,7 @@ lang: en
 categories: [chapter10]
 lesson_type: required
 ---
+
 **Logic and unknowns** appear in TDN/Thu Duc and Hanoi equation items.
 
 ---
@@ -30,7 +31,6 @@ $$3A=30\Rightarrow A=10$$; then split $$B+C$$ and $$B-C$$.
 
 ## Practice
 
-
 1. Solve the A,B,C system.  
 2. Count 3-token placements.
 
@@ -50,9 +50,3 @@ Watch a public video that matches this lesson:
 
 1. Solve the multi-term equation for $$x$$.  
 2. Build a 3×3 grid with row sum 12.
-
----
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.

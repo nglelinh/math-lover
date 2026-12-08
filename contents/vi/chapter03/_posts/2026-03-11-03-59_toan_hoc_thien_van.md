@@ -9,58 +9,31 @@ categories:
 - chapter03
 lesson_type: optional
 ---
+
+Khoảng cách ngoài vũ trụ lớn đến mức dùng ki-lô-mét cũng thấy quá nhỏ bé! Các nhà thiên văn học phải dùng những con số cực lớn và khái niệm **năm ánh sáng** để đo bầu trời.
+
 ## Mục tiêu
 
-Trong bài học này, các em sẽ khám phá toán học trong thiên văn học.
+- Làm quen với các số lớn (triệu, tỉ) và tỉ lệ kích thước trong Hệ Mặt Trời.
+- Tính thời gian ánh sáng đi từ Mặt Trời tới Trái Đất.
 
----
+## Khám phá toán học
 
-## Giới thiệu
+### 1. Ánh sáng đi nhanh cỡ nào?
+Ánh sáng đi với tốc độ khoảng **$$300\,000\text{ km/giây}$$** (trong $$1$$ giây đi được hơn $$7$$ vòng quanh Trái Đất!).
+Khoảng cách từ Mặt Trời tới Trái Đất là khoảng **$$150\,000\,000\text{ km}$$**. Vậy thời gian ánh sáng đi tới chúng ta là:
+$$150\,000\,000 : 300\,000 = 500\text{ giây} = 8\text{ phút } 20\text{ giây}!$$
 
-<!-- vi-interactive:start -->
-{% include vi-interactive-lesson.html %}
-<!-- vi-interactive:end -->
-Thiên văn học nghiên cứu các ngôi sao!
-Hãy cùng khám phá!
+## Bài tập
 
----
+1. **Nhận biết:** Ánh sáng đi $$300\,000\text{ km}$$ mỗi giây. Trong $$3$$ giây ánh sáng đi được bao nhiêu ki-lô-mét?
+<details><summary>Đáp án</summary>300 000 × 3 = 900 000 km.</details>
 
-## 1. Khoảng Cách
-### Năm ánh sáng
+2. **Thông hiểu:** Mặt Trăng cách Trái Đất khoảng $$384\,000\text{ km}$$. Một con tàu vũ trụ bay với vận tốc $$8\text{ km/giây}$$ mất bao nhiêu giây (hoặc giờ) để tới nơi?
+<details><summary>Đáp án</summary>384 000 : 8 = 48 000 giây = 800 phút ≈ 13 giờ 20 phút.</details>
 
-1 năm ánh sáng = 9.46 nghìn tỷ km!
-
----
-
-## 2. Quỹ Đạo
-
-### Các hành tinh
-
-Quay quanh Mặt Trời theo quỹ đạo!
-
----
-
-## 3. Sao
-
-### Số sao
-
-Dải Ngân Hà có khoảng 100-400 tỷ ngôi sao!
-
----
-
-## Bảng Tóm Tắt
-
-| Thiên văn | Toán học |
-|-----------|----------|
-| Khoảng cách | Năm ánh sáng |
-| Quỹ đạo | Hình ellipse |
-| Sao | Số đếm |
-
----
-
-**Nhớ rằng:** Vũ trụ rộng lớn được khám phá bằng toán học! ⭐🌌🚀
-
----
+3. **Vận dụng:** Sao Hỏa quay quanh Mặt Trời mất $$687$$ ngày Trái Đất, còn Trái Đất mất $$365$$ ngày. Khi Trái Đất quay hết $$2$$ năm ($$730$$ ngày), Sao Hỏa đã quay được hơn hay chưa đủ $$1$$ vòng?
+<details><summary>Đáp án</summary>Hơn 1 vòng (vì 730 > 687, dư ra 43 ngày).</details>
 
 ## Video tham khảo
 
@@ -72,3 +45,6 @@ Xem thêm trên YouTube để củng cố bài học:
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 
+<!-- vi-interactive:start -->
+{% include vi-interactive-lesson.html %}
+<!-- vi-interactive:end -->

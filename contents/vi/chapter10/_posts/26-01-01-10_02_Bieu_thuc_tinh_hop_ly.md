@@ -102,9 +102,3 @@ Tính: $$(96 \times 0{,}25 - 2{,}1 : 0{,}1) + (250 \times 0{,}1 - 80 : 4)$$
 
 ### Bài 4
 Tự viết 1 biểu thức “bẫy” cho bạn (có nhân và cộng).
-
----
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Ưu tiên chữa lỗi lặp hơn làm dồn nhiều đề mới.

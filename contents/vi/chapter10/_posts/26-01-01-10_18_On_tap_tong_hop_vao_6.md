@@ -55,7 +55,6 @@ Toàn bộ 10-01 → 10-17 và chương 01–09.
 - Từng năm đề: bài **10-20+** (sidebar)
 - Chuyên đề dạng: **10-02 → 10-11**
 
-
 ---
 
 ## Hoạt động khám phá
@@ -108,9 +107,3 @@ Chữa + sổ lỗi (tối thiểu 5 dòng).
 
 ### Bài 4
 Viết thư ngắn cho chính mình ngày thi: 5 điều nhớ.
-
----
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Ưu tiên chữa lỗi lặp hơn làm dồn nhiều đề mới.

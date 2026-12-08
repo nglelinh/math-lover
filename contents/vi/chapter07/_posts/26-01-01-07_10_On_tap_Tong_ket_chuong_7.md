@@ -149,27 +149,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Multiply and Divide by Powers of 10 - Math Antics Extras](https://www.youtube.com/watch?v=qJB19dAZPpY) — mathantics, English. Xem để nắm nhân và chia cho 10, 100, 1000; phần này gắn với bài «08-10 Ôn tập - Tổng kết chương 8».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều con đã học được
-
-Trong chương 8, con đã học:
-- **Xác suất:** Đo lường khả năng
-- **Thống kê:** Phân tích dữ liệu
-- **Biểu đồ:** Trình bày trực quan
-- **Phương trình:** Giải toán có ẩn
-- **Phần trăm nâng cao:** Ứng dụng tài chính
-- **Hình học không gian:** Hình cầu, nón, trụ
-- **Dãy số:** Tìm quy luật
-- **Mã nhị phân:** Cách máy tính làm việc
-
-### Gợi ý hỗ trợ
-
-- Giúp con ôn tập bằng trò chơi
-- Liên hệ toán học với công nghệ
-- Khuyến khích con tự đặt câu hỏi
-
-### Chuẩn bị cho chương tiếp theo
-
-Chương 8 sẽ là những bài học mới thú vị hơn nữa. Hãy cùng chờ đón nhé!

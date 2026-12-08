@@ -9,6 +9,9 @@ categories: [chapter06]
 lesson_type: optional
 modern_apps: true
 ---
+
+Welcome to **Optional — Maps, GPS Pins, and Charts in the News**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A paper map says **1 cm : 100 m**.
@@ -137,8 +140,14 @@ Watch a public video that matches this lesson:
 
 A news chart says 25% of 40 children chose mango. How many children is that? Draw a bar that would make this look “huge” by a sneaky axis — then draw a fair bar.
 
----
+## Practice Puzzles
 
-## Parent Corner
+1. **Easy:** On a $$1 : 50{,}000$$ map, $$2\text{ cm}$$ equals how many kilometers?
+<details><summary>Answer</summary>100,000 cm = 1 km.</details>
 
-This optional note stitches Chapter 6 to daily maps and news. Keep GPS language ordinary: pins, grids, distances. Ask “What is 100 here?” whenever a percent appears.
+2. **Medium:** A pie chart shows $$45\%$$ prefer soccer and $$30\%$$ prefer swimming. What percent prefer other sports?
+<details><summary>Answer</summary>100% − 75% = 25%.</details>
+
+3. **Challenge:** A bar grows from $$40$$ to $$60$$. What is the percentage increase?
+<details><summary>Answer</summary>20 ÷ 40 = 50% increase.</details>
+

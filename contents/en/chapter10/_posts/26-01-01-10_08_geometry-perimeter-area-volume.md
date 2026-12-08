@@ -8,6 +8,7 @@ lang: en
 categories: [chapter10]
 lesson_type: required
 ---
+
 CLC geometry focuses on **rectangles, squares, triangles, trapezoids, boxes**.
 
 ---
@@ -29,7 +30,6 @@ Same height → area ratio equals base ratio.
 
 ## Practice
 
-
 1. Cube edge 5: volume and total surface.  
 2. Rectangle area 48 — find a side if the other is known.
 
@@ -50,9 +50,3 @@ Watch a public video that matches this lesson:
 1. Trapezoid area formula.  
 2. Box $$12\times 9\times 6$$ — smallest equal cubes to pack.  
 3. Triangle area 90 with $$AM=2\,MC$$ — area of $$BMC$$.
-
----
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.

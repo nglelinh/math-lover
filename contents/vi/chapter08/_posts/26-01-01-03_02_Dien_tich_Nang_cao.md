@@ -262,20 +262,6 @@ Xem thêm trên YouTube để củng cố bài học:
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 
-## Góc cha mẹ
-
-Bài học này giúp con chuyển từ "nhớ công thức" sang "hiểu công thức từ đâu ra".
-
-Phụ huynh có thể hỗ trợ bằng cách:
-
-- cho con cắt ghép giấy thật
-- hỏi "Tại sao phải chia 2?"
-- để con giải thích bằng hình vẽ thay vì chỉ nói đáp án
-
-Khi con hiểu được mối liên hệ giữa hình chữ nhật, tam giác và hình thang, việc ghi nhớ công thức sẽ nhẹ nhàng hơn rất nhiều.
-
----
-
 ## Toán học qua thời gian
 
 Cách đây hàng nghìn năm, người Ai Cập cổ đại đã phải đo lại ruộng đất sau mỗi mùa lũ. Việc đó khiến con người nghĩ rất nhiều về hình dạng, độ dài và diện tích.

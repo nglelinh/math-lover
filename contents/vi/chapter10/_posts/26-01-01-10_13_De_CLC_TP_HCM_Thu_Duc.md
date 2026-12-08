@@ -32,12 +32,9 @@ Bài này chứa **toàn bộ nội dung đề** theo từng năm (câu hỏi + 
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 
-
 1. Chọn **một năm** (ưu tiên gần nhất).  
 2. Làm **timed** toàn bộ đề năm đó.  
 3. Chữa + sổ lỗi (`trường + năm + dạng câu`).
-
-
 
 ---
 
@@ -75,8 +72,6 @@ Bài 1. (3 điểm)
 ![2023]({{ site.baseurl }}/img/chapter10/hub-thuduc-2023-2023-scan-de-thi-vao-lop-6-mon-toan-truong-tran-quoc-toan-1-nam-2023-1.png)
 
 ![2023]({{ site.baseurl }}/img/chapter10/hub-thuduc-2023-2023-scan-de-thi-vao-lop-6-mon-toan-truong-tran-quoc-toan-1-nam-2023-283115.png)
-
-
 
 ---
 
@@ -172,8 +167,6 @@ Quan sát:
 
 ![2024]({{ site.baseurl }}/img/chapter10/hub-thuduc-2024-2024-toan-logic-trang-02.png)
 
-
-
 ---
 
 # Đề năm **2025** — CLC Thủ Đức & HCM
@@ -233,8 +226,6 @@ Thí sinh trình bày đầy đủ các bước giải của Bài 4 vào chỗ t
 ![2025]({{ site.baseurl }}/img/chapter10/hub-thuduc-2025-2025-dap-an-10e5c4.png)
 
 ![2025]({{ site.baseurl }}/img/chapter10/hub-thuduc-2025-2025-dap-an-18b8ee.png)
-
-
 
 ---
 
@@ -318,8 +309,6 @@ Hỏi phải mở rộng cạnh đáy thêm **mấy mét** nữa để được 
 
 ![2024]({{ site.baseurl }}/img/chapter10/hub-thuduc-2024-2024-toan-embed-03.png)
 
-
-
 ---
 
 ## Video tham khảo
@@ -331,7 +320,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Divisibility tests for 2, 3, 4, 5, 6, 9, 10 &#124; Factors and multiples &#124; Pre-Algebra &#124; Khan Academy](https://www.youtube.com/watch?v=Df9h5t64NlQ) — Khan Academy, English. Xem để nắm phép thử chia hết, kể cả cộng các chữ số; phần này gắn với bài «10-13 Đề CLC Thủ Đức & HCM (2023–2025)».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Làm 2–3 năm gần nhất trước; chữa lỗi lặp trước khi sang đề khác.

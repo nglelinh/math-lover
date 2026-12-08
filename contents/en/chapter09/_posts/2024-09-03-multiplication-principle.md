@@ -8,6 +8,7 @@ lang: en
 categories: [chapter09]
 lesson_type: required
 ---
+
 Pick **one shirt**, **then** pick **one pair of pants**. Every shirt works with every pair.
 
 This is the **multiplication principle**: for sequential steps, **multiply** the number of choices at each step.
@@ -50,11 +51,6 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-Drawing a grid before multiplying makes this idea concrete. Encourage “rows × columns” thinking.
-
 ## Interactive Animation
 
 {% include interactive-frame.html path="interactives/chapter09/counting-tree.html" title="Interactive Animation: Animated Tree Diagram" badge="Animation" description="Watch the decision tree branch out to count every possible combination." height="340px" %}
-

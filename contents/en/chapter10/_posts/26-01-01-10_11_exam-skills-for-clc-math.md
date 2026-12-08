@@ -8,6 +8,7 @@ lang: en
 categories: [chapter10]
 lesson_type: required
 ---
+
 Knowing topics is not enough — you need **exam strategy**.
 
 ---
@@ -29,7 +30,6 @@ Never spend 15 minutes stuck on one item early.
 
 ## Practice
 
-
 1. 20-minute speed round on easy items.  
 2. Write 3 recurring errors in a log.
 
@@ -49,9 +49,3 @@ Watch a public video that matches this lesson:
 1. Weekly plan: 3 topic sessions + 1 timed paper.  
 2. One full 45-minute mock.  
 3. Five-item pre-exam checklist.
-
----
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.

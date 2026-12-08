@@ -9,6 +9,9 @@ categories: [chapter04]
 lesson_type: required
 story_arc: The Fair Share Kingdom
 ---
+
+Welcome to **Comparing Fractions - Which is Bigger?**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 In the Fair Share Kingdom, two children are arguing! One has 1/3 of a pie and says "Mine is bigger!" The other has 2/6 of a pie and says "No, mine is bigger!" Queen Balance smiles—she knows a mathematical secret. Can you help solve this mystery?
@@ -727,4 +730,3 @@ Happy comparing! 🎉
 ## Interactive Animation
 
 {% include interactive-frame.html path="interactives/chapter04/fraction-pizza.html" title="Interactive Animation: Fraction Pizza Comparator" badge="Animation" description="Slice two pizzas and watch their percentages and comparison symbol update live." height="340px" %}
-

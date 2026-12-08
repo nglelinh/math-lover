@@ -97,9 +97,3 @@ Trong 1..100, còn bao nhiêu số **không** chia hết cho 3 và **không** ch
 
 ### Bài 4
 Tìm BCNN của 12 và 18.
-
----
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Ưu tiên chữa lỗi lặp hơn làm dồn nhiều đề mới.

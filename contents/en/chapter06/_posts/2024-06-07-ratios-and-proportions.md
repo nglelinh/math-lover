@@ -8,6 +8,9 @@ lang: en
 categories: [chapter06]
 lesson_type: required
 ---
+
+Welcome to **Ratios and Proportions - When Two Comparisons Match**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A map says $$1 : 100000$$. One centimeter on paper stands for a kilometer outside.
@@ -161,22 +164,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is learning that a proportion is *two ratios that tell the same story*.
-
-Helpful prompts:
-
-- "Can you simplify both sides first?"
-- "Do the cross products match?"
-- "If we triple one part, must we triple the other?"
-
-Look at a map legend or a “mix 1 to 2” garden fertilizer label.
-
----
-
 ## Thinking Questions
 
 1. Why does the order in a ratio matter?
 2. How can two different-looking pairs, such as $$2 : 4$$ and $$3 : 6$$, still form a proportion?
 3. When would a recipe *break* a proportion — for example, if you add a fixed pinch of salt?
+
+## Practice Puzzles
+
+1. **Easy:** Find $$x$$ in $$\frac{3}{4} = \frac{x}{20}$$.
+<details><summary>Answer</summary>x = 15.</details>
+
+2. **Medium:** If $$5$$ notebooks cost $$40{,}000$$ VND, how much do $$8$$ notebooks cost?
+<details><summary>Answer</summary>8,000 × 8 = 64,000 VND.</details>
+
+3. **Challenge:** A map scale is $$1 : 10{,}000$$. A road measures $$3\text{ cm}$$ on the map. How many meters long is it in real life?
+<details><summary>Answer</summary>3 × 10,000 = 30,000 cm = 300 m.</details>
+

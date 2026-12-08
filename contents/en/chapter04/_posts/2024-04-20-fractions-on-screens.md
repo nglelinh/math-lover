@@ -9,6 +9,9 @@ categories: [chapter04]
 lesson_type: optional
 modern_apps: true
 ---
+
+Welcome to **Optional — Fractions on Screens and Progress Bars**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A game heart bar is not “a little full.” It is **3 of 4 equal blocks**.
@@ -131,8 +134,14 @@ Watch a public video that matches this lesson:
 
 A pixel picture is 8 tiles wide. Four tiles are colored. Write two fractions that name the same colored share, then draw both.
 
----
+## Practice Puzzles
 
-## Parent Corner
+1. **Easy:** A download bar is $$\frac{3}{4}$$ full. What percentage is that?
+<details><summary>Answer</summary>75%.</details>
 
-This note sits beside the pizza wonder; it does not replace it. Screens give children daily fraction pictures. Ask “how many equal parts is the whole?” before reading any percent on a battery.
+2. **Medium:** A video is $$20$$ minutes long and you have watched $$\frac{1}{5}$$ of it. How many minutes have you watched?
+<details><summary>Answer</summary>20 ÷ 5 = 4 minutes.</details>
+
+3. **Challenge:** A battery shows $$60\%$$. Write that as a simplified fraction.
+<details><summary>Answer</summary>60/100 = 3/5.</details>
+

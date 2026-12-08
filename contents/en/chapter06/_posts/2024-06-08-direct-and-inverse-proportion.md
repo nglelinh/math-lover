@@ -8,6 +8,9 @@ lang: en
 categories: [chapter06]
 lesson_type: required
 ---
+
+Welcome to **Direct and Inverse Proportion - Growing Together or Opposite**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 Buy more notebooks, pay more money. The two amounts rise together.
@@ -164,22 +167,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is learning to ask *how two quantities move together*, not only to pick an operation.
-
-Helpful prompts:
-
-- "If we double this, what happens to that?"
-- "Is the *product* staying the same, or the *rate* staying the same?"
-- "What would break the story? Tired workers? A sale that changes the price?"
-
-Cooking (direct) and car trips (inverse) are everyday labs.
-
----
-
 ## Thinking Questions
 
 1. Why is “more people, less time” not a direct proportion?
 2. How can you check a direct-proportion answer by finding the unit rate first?
 3. When would more workers *not* shorten a job — and what does that teach about hidden assumptions?
+
+## Practice Puzzles
+
+1. **Easy:** $$3$$ workers paint a wall in $$4$$ hours. How long does it take $$6$$ workers at the same pace?
+<details><summary>Answer</summary>Inverse proportion: twice as many workers take half the time → 2 hours.</details>
+
+2. **Medium:** A car uses $$6$$ liters of fuel per $$100\text{ km}$$. How many liters does it need for $$250\text{ km}$$?
+<details><summary>Answer</summary>Direct proportion: 6 × 2.5 = 15 liters.</details>
+
+3. **Challenge:** A camp has food for $$20$$ hikers for $$9$$ days. If $$5$$ fewer hikers come, how many days will the food last?
+<details><summary>Answer</summary>20 × 9 ÷ 15 = 12 days.</details>
+

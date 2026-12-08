@@ -36,12 +36,9 @@ Bài này chứa **toàn bộ nội dung đề** theo từng năm (câu hỏi + 
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 
-
 1. Chọn **một năm** (ưu tiên gần nhất).  
 2. Làm **timed** toàn bộ đề năm đó.  
 3. Chữa + sổ lỗi (`trường + năm + dạng câu`).
-
-
 
 ---
 
@@ -82,7 +79,6 @@ Không cần trình bày lời giải, thể hiện trên hình vẽ cách chia 
 Tải xuống
 
 -->
-
 
 ---
 
@@ -497,8 +493,6 @@ D. 1 000 $$000\,\mathrm{cm}^{3}$$
 ![2020]({{ site.baseurl }}/img/chapter10/hub-mcgv-2020-2020-de-3.png)
 
 ![2020]({{ site.baseurl }}/img/chapter10/hub-mcgv-2020-2020-de-4.png)
-
-
 
 ---
 
@@ -920,8 +914,6 @@ D. 9 20
 
 ![2022]({{ site.baseurl }}/img/chapter10/hub-mcgv-2022-2022-de-4.png)
 
-
-
 ---
 
 # Đề năm **2023** — Marie Curie & Giảng Võ
@@ -1340,8 +1332,6 @@ D. 305,6
 
 ![2023]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-5.png)
 
-
-
 ---
 
 # Đề năm **2023-2024** — Marie Curie & Giảng Võ
@@ -1748,20 +1738,6 @@ D. 305,6
 
 ### Hình đề năm 2023-2024
 
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-1.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-10.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-2.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-3.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-4.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-5.png)
-
-
-
 ---
 
 # Đề năm **mẫu** — Marie Curie & Giảng Võ
@@ -1801,7 +1777,6 @@ c. Tính tỉ số $$\frac{AD}{AB}$$ ?
 Câu 5 : (Không bắt buộc, nếu làm đúng sẽ thêm 1 điểm vượt khung)
 
 Có 18 hình lập phương như nhau, mỗi hình có cạnh là 1 cm. Xếp tất cả 18 hình này thành một hình hộp chữ nhật. Hỏi có thể xếp được những kiểu hình hộp chữ nhật khác nhau nào? Tính thể tích của mỗi hình hộp chữ nhật ấy?
-
 
 ---
 
@@ -1844,7 +1819,6 @@ Cho tam giác ABC có diện tích $$480\,\mathrm{cm}^{2}$$ . M là điểm chí
 Tải xuống
 
 -->
-
 
 ---
 
@@ -1895,7 +1869,6 @@ BÀI 8
 
 Học kỳ 1, trường THCS Giảng Võ có 55% học sinh đạt loại giỏi. Kết thúc học kỳ 2, có thêm 268 học sinh đạt loại giỏi nên tỷ lệ học sinh giỏi của học kỳ 2 là 63%. Hỏi trường THCS Giảng Võ có bao nhiêu học sinh. (số học sinh của trường không thay đổi)
 
-
 ---
 
 ## Video tham khảo
@@ -1907,7 +1880,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Age word problems 3 &#124; Linear equations &#124; Algebra I &#124; Khan Academy](https://www.youtube.com/watch?v=DplUpe3oyWo) — Khan Academy, English. Xem để nắm cách lập phương trình cho bài toán tuổi; phần này gắn với bài «10-16 Đề Marie Curie & Giảng Võ (2009–2024)».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Làm 2–3 năm gần nhất trước; chữa lỗi lặp trước khi sang đề khác.

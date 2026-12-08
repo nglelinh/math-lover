@@ -153,24 +153,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - Telling Time](https://www.youtube.com/watch?v=QU-XUmujbuM) — mathantics, English. Xem để nắm cách đọc kim đồng hồ; phần này gắn với bài «05-17 Ôn tập - Tổng kết chương 5».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều con đã học được
-
-Trong chương 5, con đã học:
-
-- **Số thập phân:** đọc, viết và tính toán
-- **Tỉ lệ và phần trăm:** so sánh và ứng dụng
-- **Đo lường:** chiều dài, thời gian, tiền trong các tình huống quen thuộc
-- **Bài toán nhiều bước:** kết hợp nhiều ý tưởng trong cùng một lời giải
-
-### Gợi ý hỗ trợ
-
-- cho con đọc hóa đơn, đồng hồ, lịch hoặc bảng giá thật
-- hỏi con vì sao chọn phép tính đó
-- khuyến khích con ước lượng trước khi bấm máy tính
-
-### Chuẩn bị cho chương tiếp theo
-
-Chương 6 sẽ đưa con sang hình học, hình khối và tư duy không gian.

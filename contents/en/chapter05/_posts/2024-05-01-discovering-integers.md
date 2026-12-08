@@ -8,6 +8,9 @@ lang: en
 categories: [chapter05]
 lesson_type: required
 ---
+
+Welcome to **Discovering Integers - Negative and Positive Numbers**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 Yesterday the thermometer said 5 degrees. Today it says it is 2 degrees *below* zero.
@@ -36,7 +39,6 @@ You already know the counting numbers: 0, 1, 2, 3, and so on.
 
 You also know how to move forward and backward on a number line. Today we keep walking *left of zero* and give those places real names.
 
-![Even and odd marks on a number line]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle
@@ -189,20 +191,6 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-This lesson introduces integers as *positions and changes*, not as a new set of memorized symbols.
-
-Helpful prompts:
-
-- "Show me on a number line."
-- "Is that colder or warmer? How do you know?"
-- "What would the opposite of this number look like?"
-
-Watch weather reports together and name the numbers that sit below zero.
-
----
-
 ## Thinking Questions
 
 1. Why do we need numbers smaller than zero?
@@ -212,4 +200,15 @@ Watch weather reports together and name the numbers that sit below zero.
 ## Interactive Animation
 
 {% include interactive-frame.html path="interactives/chapter05/integer-thermometer.html" title="Interactive Animation: Integer Thermometer" badge="Animation" description="Slide starting temperature and change to watch jumps above and below 0°C." height="340px" %}
+
+## Practice Puzzles
+
+1. **Easy:** Which temperature is colder: $$-5^\circ\text{C}$$ or $$-2^\circ\text{C}$$?
+<details><summary>Answer</summary>−5°C is colder (further below zero).</details>
+
+2. **Medium:** An elevator starts at floor $$-2$$ and goes up $$6$$ floors. Which floor does it reach?
+<details><summary>Answer</summary>−2 + 6 = floor 4.</details>
+
+3. **Challenge:** Morning temperature is $$-3^\circ\text{C}$$ and afternoon temperature is $$8^\circ\text{C}$$. By how many degrees did it warm up?
+<details><summary>Answer</summary>3 degrees to reach 0°C, plus 8 degrees = 11°C warmer.</details>
 

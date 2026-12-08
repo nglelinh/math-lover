@@ -8,6 +8,7 @@ lang: en
 categories: [chapter09]
 lesson_type: required
 ---
+
 Pick **2 fruits** from apple, banana, orange for a smoothie. Apple+orange is the same group as orange+apple — order does not matter.
 
 This is a **combination**: choose a set, ignore order.
@@ -49,7 +50,3 @@ Watch a public video that matches this lesson:
 - [Math Antics - Number Patterns](https://www.youtube.com/watch?v=vV7C7bXm4VI) — mathantics, English. Watch for how to find a number-pattern rule; it supports «Order Does Not Matter — Simple Combinations».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-Combinations are tricky because we must **merge** AB and BA. Listing first prevents the “divide by 2” rule from feeling magical.

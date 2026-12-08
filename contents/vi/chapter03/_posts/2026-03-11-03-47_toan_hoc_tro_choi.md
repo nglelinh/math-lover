@@ -9,126 +9,34 @@ categories:
 - chapter03
 lesson_type: optional
 ---
+
+Đằng sau mỗi trò chơi cờ vua, tung xúc xắc hay trò chơi điện tử đều ẩn chứa những quy luật toán học thông minh: đếm nước đi, tính xác suất thắng và tìm chiến thuật chắc chắn thắng!
+
 ## Mục tiêu
 
-Trong bài học này, các em sẽ khám phá toán học trong các trò chơi, hiểu được cách toán học giúp trò chơi thú vị.
+- Áp dụng tư duy đếm và xác suất đơn giản vào trò chơi.
+- Khám phá chiến thuật thắng trong trò chơi bốc sỏi (trò chơi Nim).
 
----
+## Khám phá toán học
 
-## Giới thiệu
+### 1. Xác suất khi tung hai viên xúc xắc
+Mỗi viên xúc xắc có $$6$$ mặt ($$1$$ đến $$6$$), nên tung $$2$$ viên có $$6 \times 6 = 36$$ kết quả. Tổng bằng $$7$$ dễ ra nhất vì có tận $$6$$ cặp: $$(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$$.
 
-<!-- vi-interactive:start -->
-{% include vi-interactive-lesson.html %}
-<!-- vi-interactive:end -->
-Các em thích chơi trò chơi không?
-Mọi trò chơi đều có toán học!
+### 2. Chiến thuật trò chơi bốc sỏi
+Trên bàn có $$10$$ viên sỏi. Hai bạn lần lượt bốc $$1$$ hoặc $$2$$ viên; ai bốc viên cuối cùng sẽ **thắng**.
+- Nếu đến lượt bạn còn **$$3$$ viên**, đối thủ bốc $$1$$ thì bạn bốc $$2$$; đối thủ bốc $$2$$ thì bạn bốc $$1$$ $$\implies$$ bạn thắng!
+- Tương tự, các mốc an toàn là **$$3, 6, 9$$** (bội của $$3$$). Người đi trước chỉ cần bốc **$$1$$ viên** để đưa về mốc $$9$$!
 
-Hãy cùng khám phá!
+## Bài tập
 
----
+1. **Nhận biết:** Tung $$1$$ đồng xu $$1$$ lần. Khả năng ra mặt ngửa là bao nhiêu?
+<details><summary>Đáp án</summary>1/2 (50%).</details>
 
-## 1. Xúc Xắc
-### Xác suất
+2. **Thông hiểu:** Trong hộp có $$3$$ thẻ đỏ và $$5$$ thẻ xanh. Rút ngẫu nhiên $$1$$ thẻ, xác suất rút được thẻ đỏ là bao nhiêu?
+<details><summary>Đáp án</summary>3 / (3 + 5) = 3/8.</details>
 
-![Xúc xắc — thí nghiệm xác suất]({{ site.baseurl }}/img/generated/dice-chance.svg)
-Xúc xắc 6 mặt:
-- Xác suất ra 1: 1/6
-
-### Ví dụ
-
-- Tung 2 xúc xắc
-- Tổng có thể: 2-12
-- Xác suất ra 7: 6/36 = 1/6
-
----
-
-## 2. Bài
-
-### Xác suất rút bài
-
-- Bộ bài: 52 lá
-- Rút 1 lá: 1/52
-
-### Ví dụ
-
-- Rút Át: 4/52 = 1/13
-
----
-
-## 3. Cờ Vua
-
-### Số nước đi
-
-- Vua: 8 nước
-- Hậu: 27 nước
-- Xe: 14 nước
-
----
-
-## 4. Sudoku
-
-### Luật chơi
-
-- 9×9 ô
-- Mỗi hàng: 1-9
-- Mỗi cột: 1-9
-- Mỗi ô 3×3: 1-9
-
----
-
-## 5. Game Online
-
-### Điểm kinh nghiệm
-
-- Giết quái: +100 XP
-- Làm quest: +500 XP
-- Lên cấp: 1000 XP
-- Cần: 10000 XP = 10 cấp
-
----
-
-## 6. Xếp Hình
-
-### Tetris
-
-- 7 hình
-- Mỗi hình: 4 ô
-- Xếp đầy 1 hàng = 10 điểm
-
----
-
-## 7. Cờ Caro
-
-### Chiến thuật
-
-- 5 con liên tiếp = thắng
-- Tính toán nước đi
-
----
-
-## 8. Rubik
-
-### Số trạng thái
-
-Rubik 3×3 có:
-- 43.252.003.274.489.856.000 trạng thái!
-
----
-
-## Bảng Tóm Tắt
-
-| Trò chơi | Toán học |
-|----------|----------|
-| Xúc xắc | Xác suất |
-| Bài | Tỷ lệ |
-| Cờ | Chiến thuật |
-| Sudoku | Logic |
-
----
-
-**Nhớ rằng:** Trò chơi vui hơn khi hiểu toán học! 🎲🎮🎉
-
----
+3. **Vận dụng:** Trò chơi bốc sỏi có $$13$$ viên, mỗi lượt bốc $$1, 2$$ hoặc $$3$$ viên, ai bốc viên cuối thắng. Người đi trước nên bốc mấy viên ở lượt đầu để chắc thắng?
+<details><summary>Đáp án</summary>Mốc an toàn là bội của (1 + 3) = 4, tức là 4, 8, 12. Người đi trước bốc 1 viên để còn lại 12 viên!</details>
 
 ## Video tham khảo
 
@@ -140,3 +48,6 @@ Xem thêm trên YouTube để củng cố bài học:
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 
+<!-- vi-interactive:start -->
+{% include vi-interactive-lesson.html %}
+<!-- vi-interactive:end -->

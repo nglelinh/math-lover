@@ -96,9 +96,3 @@ Số thứ nhất bằng $$\dfrac{1}{3}$$ số thứ hai; số thứ ba gấp đ
 
 ### Bài 4
 Viết $$0{,}36$$ thành phân số tối giản.
-
----
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Ưu tiên chữa lỗi lặp hơn làm dồn nhiều đề mới.

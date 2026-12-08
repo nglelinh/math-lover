@@ -148,21 +148,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Xem để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «05-05 Nhân chia số thập phân - Nhân và chia các số có phẩy».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học cách **nhân và chia số thập phân** - kỹ năng quan trọng trong cuộc sống!
-
-### Gợi ý thảo luận
-
-- Thực hành với tiền thật
-- Tính tiền mua nhiều sản phẩm
-- Chia đều chi phí
-
-### Kỹ năng phát triển
-
-- Tính toán nhanh
-- Ứng dụng thực tế
-- Tư duy logic

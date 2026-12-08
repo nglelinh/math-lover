@@ -10,6 +10,9 @@ lesson_type: required
 exam_school: Giang Vo
 exam_year: 'sample'
 ---
+
+Welcome to **10-76 Giang Vo Paper — sample**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 # Giang Vo entrance paper — **sample**
 
 > Exam year: **sample**  
@@ -89,7 +92,3 @@ Watch a public video that matches this lesson:
 - [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Watch for percent as parts out of 100; it supports «10-76 Giang Vo Paper — sample».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.

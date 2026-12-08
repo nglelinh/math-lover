@@ -131,15 +131,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - Area](https://www.youtube.com/watch?v=xCdxURXMdFY) — mathantics, English. Xem để nắm diện tích là số ô vuông phủ kín hình; phần này gắn với bài «06-12 Hình trụ - Đo lường và ứng dụng».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **hình trụ** - hình rất phổ biến trong cuộc sống!
-
-### Gợi ý thảo luận
-
-- Tìm các đồ vật hình trụ
-- Đo và tính thể tích lon nước
-- Thực hành với giấy cuốn

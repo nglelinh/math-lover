@@ -8,6 +8,9 @@ lang: en
 categories: [chapter07]
 lesson_type: required
 ---
+
+Welcome to **Chance of Events - How Likely Is It?**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 The weather app says “70% chance of rain.”
@@ -172,22 +175,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-This lesson stretches probability from games into *decisions*. The child should hear that a percent is a long-run story, not a guarantee about tomorrow.
-
-Helpful prompts:
-
-- "Is that certain, likely, or just possible?"
-- "What would we count if we wanted a fraction?"
-- "If it does not rain, does that erase the 70%?"
-
-Watch a forecast together and pack (or skip) the umbrella on purpose. The next day, talk about the difference between one outcome and the chance number.
-
----
-
 ## Thinking Questions
 
 1. Why can a fair coin still give seven heads in ten flips?
 2. When is “70% chance of rain” more useful than the word “maybe”?
 3. Can two events both be possible and still have very different probabilities?
+
+## Practice Puzzles
+
+1. **Easy:** A spinner has $$8$$ equal slices: $$3$$ red, $$5$$ blue. What is $$P(\text{Red})$$?
+<details><summary>Answer</summary>3/8.</details>
+
+2. **Medium:** You flip a fair coin twice. List all $$4$$ possible outcomes.
+<details><summary>Answer</summary>HH, HT, TH, TT.</details>
+
+3. **Challenge:** If $$P(\text{Rain}) = 0{.}35$$, what is the probability it does NOT rain?
+<details><summary>Answer</summary>1 − 0.35 = 0.65 (65%).</details>
+

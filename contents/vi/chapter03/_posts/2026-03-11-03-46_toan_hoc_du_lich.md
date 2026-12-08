@@ -9,123 +9,36 @@ categories:
 - chapter03
 lesson_type: optional
 ---
+
+Mỗi chuyến đi chơi xa đều là một bài toán thực tế thú vị: từ tính giờ khởi hành, ước lượng quãng đường, đến chia ngân sách vé xe, khách sạn và ăn uống sao cho vừa vui vừa tiết kiệm!
+
 ## Mục tiêu
 
-Trong bài học này, các em sẽ khám phá toán học trong du lịch, hiểu được cách tính chi phí và lập kế hoạch cho chuyến đi.
+- Tính tổng chi phí đi lại, lưu trú và ăn uống cho một chuyến du lịch gia đình.
+- Lập lịch trình hợp lý dựa trên thời gian di chuyển và khoảng cách.
 
----
+## Khám phá toán học
 
-## Giới thiệu
+### 1. Lập ngân sách chuyến đi
+Giả sử gia đình $$4$$ người đi du lịch $$3$$ ngày $$2$$ đêm:
+- **Vé xe khứ hồi:** $$450\,000 \times 4 = 1\,800\,000\text{ đồng}$$.
+- **Khách sạn ($$2$$ đêm, $$1$$ phòng gia đình):** $$650\,000 \times 2 = 1\,300\,000\text{ đồng}$$.
+- **Ăn uống & vé tham quan ($$3$$ ngày):** $$500\,000 \times 3 = 1\,500\,000\text{ đồng}$$.
+- **Tổng chi phí dự kiến:** $$1\,800\,000 + 1\,300\,000 + 1\,500\,000 = 4\,600\,000\text{ đồng}$$.
 
-<!-- vi-interactive:start -->
-{% include vi-interactive-lesson.html %}
-<!-- vi-interactive:end -->
-Các em thích đi du lịch không?
-Du lịch cần rất nhiều toán học để lập kế hoạch!
+### 2. Tính thời gian di chuyển
+Nếu xe chạy đều với vận tốc $$60\text{ km/giờ}$$ trên quãng đường $$150\text{ km}$$, thời gian đi là $$150 : 60 = 2{,}5\text{ giờ}$$ ($$2\text{ giờ } 30\text{ phút}$$). Xuất phát lúc $$7\text{ giờ}$$ sáng thì $$9\text{ giờ } 30\text{ phút}$$ sẽ tới nơi!
 
-Hãy cùng khám phá!
+## Bài tập
 
----
+1. **Nhận biết:** Một phòng khách sạn giá $$550\,000\text{ đồng/đêm}$$. Ở $$3$$ đêm hết bao nhiêu tiền?
+<details><summary>Đáp án</summary>550 000 × 3 = 1 650 000 đồng.</details>
 
-## 1. Tính Chi Phí Đi Lại
-### Ví dụ
+2. **Thông hiểu:** Nhóm $$5$$ bạn góp đều tiền thuê xe du lịch hết $$1\,250\,000\text{ đồng}$$ và tiền vé tham quan $$150\,000\text{ đồng/người}$$. Mỗi bạn cần đóng bao nhiêu?
+<details><summary>Đáp án</summary>Tiền xe mỗi bạn: 1 250 000 : 5 = 250 000 đồng. Tổng mỗi bạn: 250 000 + 150 000 = 400 000 đồng.</details>
 
-- Vé máy bay: 1.500.000 đ
-- Taxi sân bay: 200.000 đ
-- Tổng: 1.700.000 đ
-
----
-
-## 2. Tính Chi Phí Lưu Trú
-
-### Ví dụ
-
-- Khách sạn: 500.000 đ/đêm
-- Ở 3 đêm: 500.000 × 3 = 1.500.000 đ
-
----
-
-## 3. Tính Chi Phí Ăn Uống
-
-### Ví dụ
-
-- Ăn sáng: 50.000 đ
-- Ăn trưa: 100.000 đ
-- Ăn tối: 150.000 đ
-- 1 ngày: 300.000 đ
-- 5 ngày: 1.500.000 đ
-
----
-
-## 4. Tính Lịch Trình
-
-### Ví dụ
-
-- Bay: 2 giờ
-- Khám phá: 4 giờ
-- Nghỉ ngơi: 2 giờ
-- 1 ngày: 8 giờ hoạt động
-
----
-
-## 5. Quy Đổi Tiền Tệ
-
-### Tỷ giá
-
-1 USD = 24.000 VND
-
-### Ví dụ
-
-- 100 USD = 100 × 24.000 = 2.400.000 VND
-
----
-
-## 6. Tính Khoảng Cách
-
-### Ví dụ
-
-- Hà Nội đến Đà Nẵng: 760 km
-- Đi ô tô: 100 km/h
-- Thời gian: 760 ÷ 100 = 7.6 giờ
-
----
-
-## 7. Tính Thời Gian Chênh Lệch
-
-### Ví dụ
-
-- Việt Nam: +7 GMT
-- Nhật Bản: +9 GMT
-- Chênh lệch: 2 giờ
-
----
-
-## 8. Lập Ngân Sách
-
-### Ví dụ
-
-- Đi lại: 3.000.000 đ
-- Lưu trú: 2.000.000 đ
-- Ăn uống: 1.500.000 đ
-- Mua sắm: 1.000.000 đ
-- **Tổng: 7.500.000 đ**
-
----
-
-## Bảng Tóm Tắt
-
-| Du lịch | Toán học |
-|---------|----------|
-| Chi phí | Cộng, nhân |
-| Khoảng cách | Chia |
-| Tiền tệ | Nhân tỷ giá |
-| Thời gian | Cộng, trừ |
-
----
-
-**Nhớ rằng:** Du lịch thông minh cần biết tính toán! ✈️🌴🎉
-
----
+3. **Vận dụng:** Một chuyến tàu xuất phát lúc $$8\text{ giờ } 15\text{ phút}$$ và đi hết $$3\text{ giờ } 50\text{ phút}$$. Tàu đến ga lúc mấy giờ?
+<details><summary>Đáp án</summary>8 giờ 15 phút + 3 giờ 50 phút = 11 giờ 65 phút = 12 giờ 05 phút.</details>
 
 ## Video tham khảo
 
@@ -137,3 +50,6 @@ Xem thêm trên YouTube để củng cố bài học:
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 
+<!-- vi-interactive:start -->
+{% include vi-interactive-lesson.html %}
+<!-- vi-interactive:end -->

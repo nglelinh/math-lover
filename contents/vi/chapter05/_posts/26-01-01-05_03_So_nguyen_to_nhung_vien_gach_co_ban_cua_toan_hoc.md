@@ -146,21 +146,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [GCF: Greatest Common Factor - Math Antics Extras](https://www.youtube.com/watch?v=CUEOL3_Wm3Y) — mathantics, English. Xem để nắm cách tìm ước chung lớn nhất; phần này gắn với bài «04-04 Số nguyên tố - Những viên gạch cơ bản của toán học».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **số nguyên tố** - những viên gạch cơ bản xây dựng nên mọi số!
-
-### Gợi ý thảo luận
-
-- Cùng con tìm các số nguyên tố nhỏ
-- Giải thích tại sao 1 không phải số nguyên tố
-- Cho con xem video về sàng Eratosthenes
-
-### Kỹ năng phát triển
-
-- Tư duy phân tích
-- Kiên nhẫn
-- Khám phá quy luật

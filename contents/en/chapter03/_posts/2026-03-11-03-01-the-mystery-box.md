@@ -8,6 +8,9 @@ lang: en
 categories: [chapter03]
 lesson_type: required
 ---
+
+Welcome to **03-01 The Mystery Box - Introduction to Variables**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Objectives
 
 In this lesson, children will discover that letters can represent mystery numbers, understand the concept of a variable as an unknown value, and develop algebraic thinking by learning to think about "what number makes this true?"

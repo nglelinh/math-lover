@@ -126,21 +126,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Ôn tập về hình học - Toán lớp 4 - Cô Hà Phương (DỄ HIỂU NHẤT)](https://www.youtube.com/watch?v=e7xS59eDyRg) — VietJack Tiểu học & THCS, tiếng Việt. Xem để nắm ôn các hình phẳng trong chương trình lớp 4; phần này gắn với bài «06-03 Hình học - Hình tam giác và hình vuông».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **hình học cơ bản** - nền tảng quan trọng cho toán học và cuộc sống!
-
-### Gợi ý thảo luận
-
-- Cùng con tìm hình tam giác và hình vuông trong nhà
-- Cho con dùng thước đo các vật dụng
-- Chơi trò "đoán hình" với đồ vật
-
-### Kỹ năng phát triển
-
-- Quan sát và phân loại
-- Đo lường chính xác
-- Tư duy không gian

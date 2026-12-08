@@ -80,7 +80,6 @@ Tìm 3 phân số bằng với:
 - 2/5 → 4/10, 6/15, 8/20
 - 3/4 → 6/8, 9/12, 15/20
 
-![Biểu đồ tròn — 1/2 và 2/4 là cùng một phần]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ### Hoạt động 2: Rút gọn phân số
 
 Rút gọn các phân số:
@@ -144,21 +143,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Fractions on the Number Line - Math Antics](https://www.youtube.com/watch?v=pWJzqTYS8no) — mathantics, English. Xem để nắm cách đặt phân số trên trục số; phần này gắn với bài «03-03 Phân số bằng nhau - Khi nào hai phân số bằng nhau?».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **tính chất đặc biệt** của phân số - cùng một giá trị có thể viết bằng nhiều cách!
-
-### Gợi ý thảo luận
-
-- Dùng hình vẽ để minh họa phân số bằng nhau
-- Cùng con rút gọn phân số trong nấu ăn
-- Tìm ví dụ phân số bằng nhau trong cuộc sống
-
-### Kỹ năng phát triển
-
-- Tư duy trừu tượng
-- Quan sát quy luật
-- Linh hoạt trong tính toán

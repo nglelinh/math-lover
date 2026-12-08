@@ -9,6 +9,9 @@ categories: [chapter02]
 lesson_type: optional
 modern_apps: true
 ---
+
+Welcome to **Optional — Skip Counting Is a Coding Loop**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A cartoon cat takes 5 steps, then 5 more, then 5 more.
@@ -135,8 +138,14 @@ Watch a public video that matches this lesson:
 
 A dance puzzle repeats “move 3 steps” eight times from 0. Where does the dancer finish? Can you show it two ways: a list and a multiplication?
 
----
+## Practice Puzzles
 
-## Parent Corner
+1. **Easy:** A loop repeats $$6$$ times and adds $$2$$ each time starting from $$0$$. What is the final total?
+<details><summary>Answer</summary>6 × 2 = 12.</details>
 
-The goal is the *aha*: computers are not magicians; they are patient skip-counters. Stay with one short puzzle. Ask “What will happen if we repeat one more time?” before pressing the green flag.
+2. **Medium:** Write the sequence printed by a loop that starts at $$5$$ and adds $$5$$ four times.
+<details><summary>Answer</summary>5, 10, 15, 20, 25.</details>
+
+3. **Challenge:** How many steps does a loop take to count by $$10$$s from $$10$$ to $$100$$?
+<details><summary>Answer</summary>10 steps.</details>
+

@@ -8,6 +8,7 @@ lang: en
 categories: [chapter10]
 lesson_type: required
 ---
+
 Almost every grade-6 entrance paper has **fractions or decimals**.
 
 ---
@@ -30,7 +31,6 @@ Word problem model: “$$\dfrac{3}{5}$$ of 360 balls are blue” → blue $$216$
 
 ## Practice
 
-
 1. Order $$\dfrac{5}{8},\dfrac{11}{12},\dfrac{7}{8},\dfrac{9}{10}$$.  
 2. Convert $$0.36$$ to a simplified fraction.
 
@@ -51,9 +51,3 @@ Watch a public video that matches this lesson:
 1. Compare $$\dfrac{5}{6}$$ and $$\dfrac{7}{8}$$.  
 2. Three numbers sum to $$2022$$; first is $$\dfrac{1}{3}$$ of second; third is double the first. Largest number?  
 3. Unit conversion: area units mixed $$\mathrm{dm}^2$$ and $$\mathrm{cm}^2$$.
-
----
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.

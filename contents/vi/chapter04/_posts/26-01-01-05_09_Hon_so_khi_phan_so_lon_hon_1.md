@@ -144,21 +144,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Toán lớp 4 Bài 53: Khái niệm phân số - Kết nối tri thức (DỄ HIỂU NHẤT)](https://www.youtube.com/watch?v=XBLL9DXfdeM) — VietJack Tiểu học & THCS, tiếng Việt. Xem để nắm khái niệm phân số lớp 4; phần này gắn với bài «03-06 Hỗn số - Khi phân số lớn hơn 1».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **hỗn số** - cách biểu diễn các số lớn hơn 1 một cách gọn gàng!
-
-### Gợi ý thảo luận
-
-- Dùng hình vẽ để minh họa hỗn số
-- Tìm ví dụ hỗn số trong cuộc sống
-- Luyện tập chuyển đổi qua lại
-
-### Kỹ năng phát triển
-
-- Tư duy linh hoạt
-- Chuyển đổi giữa các dạng
-- Ứng dụng thực tế

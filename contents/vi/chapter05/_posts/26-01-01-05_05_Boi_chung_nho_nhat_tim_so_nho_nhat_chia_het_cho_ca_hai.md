@@ -145,21 +145,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Toán lớp 3 : Bài 51. CHIA SỐ CÓ BA CHỮ SỐ CHO SỐ CÓ MỘT CHỮ SỐ](https://www.youtube.com/watch?v=8neRbeLtUY4) — Cô Giáo Nga Tiểu Học, tiếng Việt. Xem để nắm chia số có ba chữ số; phần này gắn với bài «04-06 Bội chung nhỏ nhất - Tìm số nhỏ nhất chia hết cho cả hai».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học cách tìm **số nhỏ nhất** chia hết cho nhiều số - rất hữu ích trong cuộc sống!
-
-### Gợi ý thảo luận
-
-- Cùng con tìm ví dụ BCNN trong thực tế
-- Giải thích ứng dụng trong lịch trình
-- Chơi trò tính chu kỳ lặp lại
-
-### Kỹ năng phát triển
-
-- Tư duy logic
-- Lập kế hoạch
-- Giải quyết vấn đề

@@ -8,6 +8,9 @@ lang: en
 categories: [chapter10]
 lesson_type: required
 ---
+
+Welcome to **10-13 Thu Duc & HCMC CLC Papers (2023–2025)**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 # **Thu Duc & HCMC CLC** papers — 2023–2025
 
 This lesson contains the **full paper text for each year** (questions + figures). Scroll to the year you need.
@@ -24,8 +27,6 @@ This lesson contains the **full paper text for each year** (questions + figures)
 - Practice the correct **exam year**
 - Compare patterns across years
 - Label work: `Thu Duc & HCMC CLC + year`
-
-
 
 ---
 
@@ -63,8 +64,6 @@ Bài 1. (3 điểm)
 ![2023]({{ site.baseurl }}/img/chapter10/hub-thuduc-2023-2023-scan-de-thi-vao-lop-6-mon-toan-truong-tran-quoc-toan-1-nam-2023-1.png)
 
 ![2023]({{ site.baseurl }}/img/chapter10/hub-thuduc-2023-2023-scan-de-thi-vao-lop-6-mon-toan-truong-tran-quoc-toan-1-nam-2023-283115.png)
-
-
 
 ---
 
@@ -160,8 +159,6 @@ Quan sát:
 
 ![2024]({{ site.baseurl }}/img/chapter10/hub-thuduc-2024-2024-toan-logic-trang-02.png)
 
-
-
 ---
 
 # Exam year **2025** — CLC Thủ Đức & HCM
@@ -221,8 +218,6 @@ Thí sinh trình bày đầy đủ các bước giải của Bài 4 vào chỗ t
 ![2025]({{ site.baseurl }}/img/chapter10/hub-thuduc-2025-2025-dap-an-10e5c4.png)
 
 ![2025]({{ site.baseurl }}/img/chapter10/hub-thuduc-2025-2025-dap-an-18b8ee.png)
-
-
 
 ---
 
@@ -306,8 +301,6 @@ Hỏi phải mở rộng cạnh đáy thêm **mấy mét** nữa để được 
 
 ![2024]({{ site.baseurl }}/img/chapter10/hub-thuduc-2024-2024-toan-embed-03.png)
 
-
-
 ---
 
 ## Video tham khảo
@@ -319,7 +312,3 @@ Watch a public video that matches this lesson:
 - [Divisibility tests for 2, 3, 4, 5, 6, 9, 10 &#124; Factors and multiples &#124; Pre-Algebra &#124; Khan Academy](https://www.youtube.com/watch?v=Df9h5t64NlQ) — Khan Academy, English. Watch for divisibility tests, including adding the digits; it supports «10-13 Thu Duc & HCMC CLC Papers (2023–2025)».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-Label every sheet with **school + year**. Start with the most recent 2–3 years.

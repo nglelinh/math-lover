@@ -144,21 +144,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Toán lớp 3 : Bài 51. CHIA SỐ CÓ BA CHỮ SỐ CHO SỐ CÓ MỘT CHỮ SỐ](https://www.youtube.com/watch?v=8neRbeLtUY4) — Cô Giáo Nga Tiểu Học, tiếng Việt. Xem để nắm chia số có ba chữ số; phần này gắn với bài «04-05 Ước chung lớn nhất - Tìm số lớn nhất chia hết cho cả hai».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học cách tìm **số lớn nhất** có thể chia đều cho nhiều số - rất hữu ích trong cuộc sống!
-
-### Gợi ý thảo luận
-
-- Cùng con chia đều đồ vật trong nhà
-- Giải thích ứng dụng trong nấu ăn (chia công thức)
-- Tìm ví dụ UCLN trong thực tế
-
-### Kỹ năng phát triển
-
-- Tư duy logic
-- Giải quyết vấn đề
-- Ứng dụng thực tế

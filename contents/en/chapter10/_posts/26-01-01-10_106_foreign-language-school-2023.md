@@ -10,6 +10,9 @@ lesson_type: required
 exam_school: Foreign Language School
 exam_year: '2023'
 ---
+
+Welcome to **10-106 Foreign Language School Paper — 2023**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 # Foreign Language School entrance paper — **2023**
 
 > Exam year: **2023**  
@@ -55,7 +58,6 @@ Quãng đường AB dài 240 km. 1 xe tải đi từ A đến B, 1 xe khách đi
 
 ![ngoai_ngu-ngoai-ngu-2023-2023-de-786374]({{ site.baseurl }}/img/chapter10/ngoai_ngu-ngoai-ngu-2023-2023-de-786374.png)
 
-
 ---
 
 ## Practice
@@ -75,7 +77,3 @@ Watch a public video that matches this lesson:
 - [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Watch for percent as parts out of 100; it supports «10-106 Foreign Language School Paper — 2023».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.

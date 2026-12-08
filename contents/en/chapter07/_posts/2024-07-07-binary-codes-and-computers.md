@@ -8,6 +8,9 @@ lang: en
 categories: [chapter07]
 lesson_type: required
 ---
+
+Welcome to **Binary Codes - How Computers Count**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A light switch has two states: off and on.
@@ -195,20 +198,6 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-This is an applications lesson: the same place-value idea, with 2 playing the role of 10.
-
-Helpful prompts:
-
-- "Which power-of-two blocks do we need?"
-- "Did we read the remainders from the last one back to the first?"
-- "What does a single bit mean in a light-switch story?"
-
-You can play “on/off cards” with four cards labeled 8, 4, 2, and 1. Flip cards face-up to build numbers from 0 to 15.
-
----
-
 ## Thinking Questions
 
 1. Why is 2 written as $$10$$ in binary, not as “2”?
@@ -218,4 +207,15 @@ You can play “on/off cards” with four cards labeled 8, 4, 2, and 1. Flip car
 ## Interactive Animation
 
 {% include interactive-frame.html path="interactives/chapter07/binary-bits.html" title="Interactive Animation: 8-Bit Binary Computer Cards" badge="Animation" description="Slide any number 0–255 or press Count Up to watch binary switches flip ON and OFF." height="340px" %}
+
+## Practice Puzzles
+
+1. **Easy:** Convert binary `101` to decimal.
+<details><summary>Answer</summary>4 + 0 + 1 = 5.</details>
+
+2. **Medium:** Convert decimal $$19$$ to binary.
+<details><summary>Answer</summary>19 = 16 + 2 + 1 → 10011.</details>
+
+3. **Challenge:** What is the largest decimal number you can make with $$4$$ bits (`1111`)?
+<details><summary>Answer</summary>8 + 4 + 2 + 1 = 15.</details>
 

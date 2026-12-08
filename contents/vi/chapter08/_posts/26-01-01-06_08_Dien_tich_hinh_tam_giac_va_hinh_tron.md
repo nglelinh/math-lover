@@ -136,21 +136,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Ôn tập về hình học - Toán lớp 4 - Cô Hà Phương (DỄ HIỂU NHẤT)](https://www.youtube.com/watch?v=e7xS59eDyRg) — VietJack Tiểu học & THCS, tiếng Việt. Xem để nắm ôn các hình phẳng trong chương trình lớp 4; phần này gắn với bài «06-08 Diện tích hình tam giác và hình tròn».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học tính diện tích **hình tam giác và hình tròn** - hai hình rất phổ biến!
-
-### Gợi ý thảo luận
-
-- Tìm các hình trong thực tế
-- Đo và tính diện tích đồ vật tròn
-- Giải thích ý nghĩa của số Pi
-
-### Kỹ năng phát triển
-
-- Tính toán chính xác
-- Ứng dụng công thức
-- Tư duy không gian

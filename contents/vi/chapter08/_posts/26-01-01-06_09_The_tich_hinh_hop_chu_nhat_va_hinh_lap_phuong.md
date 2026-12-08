@@ -136,21 +136,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - Circles, Circumference And Area](https://www.youtube.com/watch?v=O-cawByg2aA) — mathantics, English. Xem để nắm chu vi và diện tích hình tròn; phần này gắn với bài «06-10 Thể tích hình hộp chữ nhật và hình lập phương».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **thể tích** - cách đo lường không gian 3 chiều!
-
-### Gợi ý thảo luận
-
-- Tìm hình hộp trong nhà
-- Đo kích thước và tính thể tích
-- So sánh dung tích các đồ vật
-
-### Kỹ năng phát triển
-
-- Tư duy không gian
-- Tính toán chính xác
-- Ứng dụng thực tế

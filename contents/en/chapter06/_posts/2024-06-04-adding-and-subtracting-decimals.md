@@ -8,6 +8,9 @@ lang: en
 categories: [chapter06]
 lesson_type: required
 ---
+
+Welcome to **Adding and Subtracting Decimals - Keep the Points in Line**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 At the market you buy 1.25 kg of tomatoes and 0.5 kg of cucumbers.
@@ -167,22 +170,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is learning that decimal addition is *whole-number addition with honest columns*.
-
-Helpful prompts:
-
-- "Are the points stacked?"
-- "Do you need a zero to fill a hole?"
-- "Can you check by estimating? Is 8.5 minus 3.25 near 5?"
-
-Adding two prices on a receipt is perfect practice.
-
----
-
 ## Thinking Questions
 
 1. Why must the decimal points sit in a straight line?
 2. When do extra zeros help, and when are they optional?
 3. How can an estimate tell you that $$5.3 + 2.75 = 7.05$$ is too small?
+
+## Practice Puzzles
+
+1. **Easy:** Compute $$2{.}4 + 1{.}35$$.
+<details><summary>Answer</summary>3.75.</details>
+
+2. **Medium:** Compute $$10 - 3{.}65$$.
+<details><summary>Answer</summary>6.35.</details>
+
+3. **Challenge:** A book costs $$4{.}75$$ and a pen costs $$1{.}85$$. How much change do you get from $$10$$?
+<details><summary>Answer</summary>10 − (4.75 + 1.85) = 10 − 6.60 = 3.40.</details>
+

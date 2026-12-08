@@ -145,21 +145,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Xem để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «08-03 Dữ liệu - Thu thập và biểu diễn thông tin».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **thống kê** - cách hiểu thông tin xung quanh và đưa ra quyết định!
-
-### Gợi ý thảo luận
-
-- Cùng con thu thập dữ liệu về gia đình (tuổi, sở thích...)
-- Xem biểu đồ thời tiết trên TV
-- Cho con tự vẽ biểu đồ về điểm học tập
-
-### Kỹ năng phát triển
-
-- Thu thập thông tin
-- Phân tích dữ liệu
-- Đưa ra kết luận

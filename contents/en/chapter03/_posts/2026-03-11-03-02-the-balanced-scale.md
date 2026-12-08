@@ -8,6 +8,9 @@ lang: en
 categories: [chapter03]
 lesson_type: required
 ---
+
+Welcome to **03-02 The Balanced Scale - Understanding Equations**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Objectives
 
 In this lesson, children will understand that equations are like balance scales—both sides must have the same value, explore the concept of equality as a relationship (not just an operation), and learn to keep equations balanced by doing the same operation on both sides.
@@ -267,4 +270,3 @@ Happy balancing! 🎉
 ## Interactive Animation
 
 {% include interactive-frame.html path="interactives/chapter03/balance-scale.html" title="Interactive Animation: Balanced Scale Equation Explorer" badge="Animation" description="Adjust the mystery box x and watch the balance scale level out when both sides match." height="340px" %}
-

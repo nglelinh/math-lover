@@ -129,15 +129,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Basic multiplication &#124; Multiplication and division &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. Xem để nắm phép nhân cơ bản; phần này gắn với bài «09-01 Đếm có hệ thống — Không bỏ sót, không đếm trùng».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học **kỷ luật khi đếm** — nền tảng của tổ hợp và xác suất. Không cần thuộc công thức; chỉ cần thói quen liệt kê có quy tắc.
-
-### Gợi ý thảo luận
-
-- Cùng con lập bảng “áo + quần” với quần áo thật trong nhà
-- Chơi trò “liệt kê hết” khi chọn phim hoặc món ăn
-- Hỏi: “Em làm sao biết đã đủ?”

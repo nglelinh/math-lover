@@ -8,6 +8,9 @@ lang: en
 categories: [chapter10]
 lesson_type: required
 ---
+
+Welcome to **10-16 Marie Curie & Giang Vo Papers (2009–2024)**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 # **Marie Curie & Giang Vo** papers — 2009–2024
 
 This lesson contains the **full paper text for each year** (questions + figures). Scroll to the year you need.
@@ -28,8 +31,6 @@ This lesson contains the **full paper text for each year** (questions + figures)
 - Practice the correct **exam year**
 - Compare patterns across years
 - Label work: `Marie Curie & Giang Vo + year`
-
-
 
 ---
 
@@ -70,7 +71,6 @@ Không cần trình bày lời giải, thể hiện trên hình vẽ cách chia 
 Tải xuống
 
 -->
-
 
 ---
 
@@ -485,8 +485,6 @@ D. 1 000 $$000\,\mathrm{cm}^{3}$$
 ![2020]({{ site.baseurl }}/img/chapter10/hub-mcgv-2020-2020-de-3.png)
 
 ![2020]({{ site.baseurl }}/img/chapter10/hub-mcgv-2020-2020-de-4.png)
-
-
 
 ---
 
@@ -908,8 +906,6 @@ D. 9 20
 
 ![2022]({{ site.baseurl }}/img/chapter10/hub-mcgv-2022-2022-de-4.png)
 
-
-
 ---
 
 # Exam year **2023** — Marie Curie & Giảng Võ
@@ -1328,8 +1324,6 @@ D. 305,6
 
 ![2023]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-5.png)
 
-
-
 ---
 
 # Exam year **2023-2024** — Marie Curie & Giảng Võ
@@ -1736,20 +1730,6 @@ D. 305,6
 
 ### Figures (2023-2024)
 
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-1.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-10.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-2.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-3.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-4.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-mcgv-2023-2023-de-5.png)
-
-
-
 ---
 
 # Exam year **mẫu** — Marie Curie & Giảng Võ
@@ -1789,7 +1769,6 @@ c. Tính tỉ số $$\frac{AD}{AB}$$ ?
 Câu 5 : (Không bắt buộc, nếu làm đúng sẽ thêm 1 điểm vượt khung)
 
 Có 18 hình lập phương như nhau, mỗi hình có cạnh là 1 cm. Xếp tất cả 18 hình này thành một hình hộp chữ nhật. Hỏi có thể xếp được những kiểu hình hộp chữ nhật khác nhau nào? Tính thể tích của mỗi hình hộp chữ nhật ấy?
-
 
 ---
 
@@ -1832,7 +1811,6 @@ Cho tam giác ABC có diện tích $$480\,\mathrm{cm}^{2}$$ . M là điểm chí
 Tải xuống
 
 -->
-
 
 ---
 
@@ -1883,7 +1861,6 @@ BÀI 8
 
 Học kỳ 1, trường THCS Giảng Võ có 55% học sinh đạt loại giỏi. Kết thúc học kỳ 2, có thêm 268 học sinh đạt loại giỏi nên tỷ lệ học sinh giỏi của học kỳ 2 là 63%. Hỏi trường THCS Giảng Võ có bao nhiêu học sinh. (số học sinh của trường không thay đổi)
 
-
 ---
 
 ## Video tham khảo
@@ -1895,7 +1872,3 @@ Watch a public video that matches this lesson:
 - [Age word problems 3 &#124; Linear equations &#124; Algebra I &#124; Khan Academy](https://www.youtube.com/watch?v=DplUpe3oyWo) — Khan Academy, English. Watch for setting up an equation for an age problem; it supports «10-16 Marie Curie & Giang Vo Papers (2009–2024)».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-Label every sheet with **school + year**. Start with the most recent 2–3 years.

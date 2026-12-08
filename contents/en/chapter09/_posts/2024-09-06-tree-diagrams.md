@@ -8,6 +8,7 @@ lang: en
 categories: [chapter09]
 lesson_type: required
 ---
+
 When choices branch in several steps, a long list gets messy. A **tree diagram** shows every path from start to finish.
 
 ---
@@ -45,7 +46,3 @@ Watch a public video that matches this lesson:
 - [Probability explained &#124; Independent and dependent events &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. Watch for probability as how likely an outcome is; it supports «Tree Diagrams — Draw to Count Safely».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-Tree drawing on grid paper is excellent practice — it links pictures to the multiply/add rules.

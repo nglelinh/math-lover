@@ -124,14 +124,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Xem để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «04-04 Tỷ lệ thuận nghịch - Hai đại lượng».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **tỷ lệ thuận và nghịch** - hai loại quan hệ quan trọng trong toán học và khoa học!
-
-### Gợi ý thảo luận
-
-- Tìm ví dụ tỷ lệ trong cuộc sống
-- Xem video về tỷ lệ trong tự nhiên

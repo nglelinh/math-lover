@@ -194,15 +194,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Ôn tập về hình học - Toán lớp 4 - Cô Hà Phương (DỄ HIỂU NHẤT)](https://www.youtube.com/watch?v=e7xS59eDyRg) — VietJack Tiểu học & THCS, tiếng Việt. Xem để nắm ôn các hình phẳng trong chương trình lớp 4; phần này gắn với bài «06-06 Khám phá chu vi và diện tích - Đo lường hình phẳng».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Bài học này giúp con hiểu về **chu vi** và **diện tích** - hai khái niệm quan trọng trong toán học và đo lường.
-
-### Gợi ý thảo luận
-
-- Đo kích thước bàn học, sân trường
-- Tính diện tích phòng
-- So sánh các hình

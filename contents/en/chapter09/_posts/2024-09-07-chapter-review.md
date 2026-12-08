@@ -8,6 +8,7 @@ lang: en
 categories: [chapter09]
 lesson_type: required
 ---
+
 You finished **Combinatorics and Counting**! Review the four big tools:
 
 | Situation | Keyword | Tool |
@@ -41,6 +42,14 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
+## Practice Puzzles
 
-This chapter bridges probability, later combinatorics, and computer science (counting branches). Celebrate explanations, not only final answers.
+1. **Easy:** You have $$4$$ shirts and $$3$$ shorts. How many outfits can you wear?
+<details><summary>Answer</summary>4 × 3 = 12 outfits.</details>
+
+2. **Medium:** How many 2-digit numbers can be formed from digits $$1, 2, 3, 4$$ without repeating digits?
+<details><summary>Answer</summary>4 × 3 = 12 numbers.</details>
+
+3. **Challenge:** $$5$$ friends shake hands once with each other. How many handshakes happen in total?
+<details><summary>Answer</summary>(5 × 4) ÷ 2 = 10 handshakes.</details>
+

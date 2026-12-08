@@ -8,6 +8,7 @@ lang: en
 categories: [chapter10]
 lesson_type: required
 ---
+
 **Divisibility** appears heavily in NTT, AMS, Archimedes…
 
 ---
@@ -29,7 +30,6 @@ Turn off multiples of 3 then of 5 → inclusion–exclusion for how many stay on
 
 ## Practice
 
-
 1. Two-digit numbers divisible by 7 with digit sum 6.  
 2. Count multiples of 2 or 3 in 1..20.
 
@@ -50,9 +50,3 @@ Watch a public video that matches this lesson:
 1. $$\overline{ab}$$ divisible by 7, $$a+b=6$$.  
 2. $$\overline{224ab}$$ divisible by 2, 3, 5 — find $$a\times b$$.  
 3. LCM of 12 and 18.
-
----
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.

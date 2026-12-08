@@ -8,6 +8,9 @@ lang: en
 categories: [chapter06]
 lesson_type: required
 ---
+
+Welcome to **Advanced Percent - Increase, Decrease, and Interest Over Time**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A bicycle costs 2,500,000 dong. It is 20% off.
@@ -162,22 +165,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is connecting *percent change* with *time*.
-
-Helpful prompts:
-
-- "Are we adding the change or subtracting it?"
-- "What is the original?"
-- "Is this one year or several years?"
-
-A real sale flyer plus a toy “savings book” is enough. Stay with simple interest unless the child asks about compounding.
-
----
-
 ## Thinking Questions
 
 1. How can “keep 75%” replace “take 25% off”?
 2. Why do we multiply by the number of years in simple interest?
 3. If a price rises 10% and later falls 10%, do we return to the start? Try 1,000,000 dong.
+
+## Practice Puzzles
+
+1. **Easy:** A town's population of $$10{,}000$$ grows by $$15\%$$. What is the new population?
+<details><summary>Answer</summary>11,500.</details>
+
+2. **Medium:** A price rises from $$80$$ to $$100$$. By what percent did it increase?
+<details><summary>Answer</summary>(20 ÷ 80) × 100% = 25%.</details>
+
+3. **Challenge:** A item of $$100$$ goes up $$10\%$$, then goes down $$10\%$$. What is the final price?
+<details><summary>Answer</summary>100 → 110 → 99 (not 100!).</details>
+

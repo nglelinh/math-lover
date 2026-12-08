@@ -123,14 +123,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Toán lớp 4 Bài 53: Khái niệm phân số - Kết nối tri thức (DỄ HIỂU NHẤT)](https://www.youtube.com/watch?v=XBLL9DXfdeM) — VietJack Tiểu học & THCS, tiếng Việt. Xem để nắm khái niệm phân số lớp 4; phần này gắn với bài «05-02 Phân số thập phân - Hai cách viết số».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học cách **đổi giữa phân số và số thập phân** - hai cách biểu diễn cùng một giá trị!
-
-### Gợi ý thảo luận
-
-- Luyện tập đổi qua lại
-- Dùng ví dụ trong cuộc sống (tiền, đo lường)

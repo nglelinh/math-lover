@@ -123,14 +123,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - The Number Line](https://www.youtube.com/watch?v=RSJOTBJlKNA) — mathantics, English. Xem để nắm cách đặt số trên trục số; phần này gắn với bài «04-01 Đại số sơ bộ - Giới thiệu về biến số».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **biến số** - khái niệm cơ bản của đại số. Đây là bước đầu tiên để học toán cao cấp hơn!
-
-### Gợi ý thảo luận
-
-- Giải thích bằng ví dụ thực tế
-- Cho con làm quen với việc dùng chữ thay số

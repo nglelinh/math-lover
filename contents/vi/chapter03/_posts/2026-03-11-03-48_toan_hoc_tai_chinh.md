@@ -9,124 +9,38 @@ categories:
 - chapter03
 lesson_type: optional
 ---
+
+Quản lý tiền tiêu vặt, so sánh giá khuyến mãi hay gửi tiết kiệm đều cần đến Toán học! Hiểu rõ thu – chi và phần trăm giúp em trở thành người tiêu dùng thông minh ngay từ nhỏ.
+
 ## Mục tiêu
 
-Trong bài học này, các em sẽ khám phá toán học trong tài chính, hiểu được cách tính lãi suất và quản lý tiền.
+- Lập bảng thu – chi cá nhân và tính số tiền tiết kiệm.
+- Tính giá sau khi giảm phần trăm và so sánh hai ưu đãi mua sắm.
 
----
+## Khám phá toán học
 
-## Giới thiệu
+### 1. Quy tắc tiết kiệm 50 – 30 – 20
+Nếu em có $$200\,000\text{ đồng}$$ tiền thưởng:
+- $$50\%$$ dùng cho việc cần thiết (sách vở): $$100\,000\text{ đồng}$$.
+- $$30\%$$ cho sở thích (đồ chơi, truyện): $$60\,000\text{ đồng}$$.
+- $$20\%$$ bỏ vào ống heo tiết kiệm: $$40\,000\text{ đồng}$$.
 
-<!-- vi-interactive:start -->
-{% include vi-interactive-lesson.html %}
-<!-- vi-interactive:end -->
-Tiền rất quan trọng trong cuộc sống!
-Tài chính cần nhiều toán học!
+### 2. So sánh hai kiểu giảm giá
+Một chiếc ba lô giá $$300\,000\text{ đồng}$$.
+- Cửa hàng A: giảm $$20\%$$ $$\implies$$ còn $$300\,000 \times 80\% = 240\,000\text{ đồng}$$.
+- Cửa hàng B: giảm trực tiếp $$50\,000\text{ đồng}$$ $$\implies$$ còn $$250\,000\text{ đồng}$$.
+Vậy chọn cửa hàng A rẻ hơn $$10\,000\text{ đồng}$$!
 
-Hãy cùng khám phá!
+## Bài tập
 
----
+1. **Nhận biết:** Mỗi tuần em tiết kiệm $$15\,000\text{ đồng}$$. Sau $$8$$ tuần em có bao nhiêu tiền?
+<details><summary>Đáp án</summary>15 000 × 8 = 120 000 đồng.</details>
 
-## 1. Tiết Kiệm
-### Lãi suất
+2. **Thông hiểu:** Một quyển sách giá bìa $$80\,000\text{ đồng}$$ được giảm $$15\%$$. Em phải trả bao nhiêu tiền?
+<details><summary>Đáp án</summary>Tiền giảm: 80 000 × 15% = 12 000 đồng. Giá sau giảm: 80 000 − 12 000 = 68 000 đồng.</details>
 
-Gửi tiết kiệm 1.000.000 đ, lãi 10%/năm:
-- Lãi = 1.000.000 × 10% = 100.000 đ/năm
-
----
-
-## 2. Vay Tiền
-
-### Lãi vay
-
-Vay 1.000.000 đ, lãi 20%/năm:
-- Lãi = 1.000.000 × 20% = 200.000 đ/năm
-
----
-
-## 3. Chi Tiêu
-
-### Tính chi tiêu
-
-- Tiền nhà: 5.000.000 đ
-- Tiền điện nước: 1.000.000 đ
-- Tiền ăn: 3.000.000 đ
-- Tổng: 9.000.000 đ
-
----
-
-## 4. Lập Ngân Sách
-
-### Thu chi
-
-- Thu nhập: 15.000.000 đ
-- Chi tiêu: 9.000.000 đ
-- Tiết kiệm: 6.000.000 đ
-
----
-
-## 5. Tính Tỷ Lệ
-
-### Tỷ lệ tiết kiệm
-
-Tỷ lệ = Tiết kiệm / Thu nhập × 100%
-= 6.000.000 / 15.000.000 × 100% = 40%
-
----
-
-## 6. Mua Trả Góp
-
-### Tính tiền
-
-- Giá tiền: 10.000.000 đ
-- Trả trước: 2.000.000 đ
-- Còn: 8.000.000 đ
-- Trả 8 tháng: 8.000.000 ÷ 8 = 1.000.000 đ/tháng
-
----
-
-## 7. Tính Giảm Giá
-
-### Giá sau giảm
-
-- Giá gốc: 500.000 đ
-- Giảm 30%: 500.000 × 30% = 150.000 đ
-- Giá mới: 500.000 - 150.000 = 350.000 đ
-
----
-
-## 8. So Sánh Giá
-
-### Tính giá/đơn vị
-
-- Gói A: 100.000 đ / 500g = 200 đ/g
-- Gói B: 80.000 đ / 400g = 200 đ/g
-- Giá như nhau!
-
----
-
-## Bảng Tóm Tắt
-
-| Tài chính | Toán học |
-|-----------|----------|
-| Lãi suất | Phần trăm |
-| Chi tiêu | Cộng |
-| Tiết kiệm | Chia |
-| Giảm giá | Phần trăm |
-
----
-
-## Em Có Biết?
-
-- **Ngân hàng** dùng toán học để tính lãi!
-- **Kế toán** dùng cộng trừ mỗi ngày!
-- **Đầu tư** cần tính toán rủi ro!
-
----
-
-**Nhớ rằng:** Quản lý tiền cần biết toán học! 💰🏦🎉
-
----
+3. **Vận dụng:** Một món đồ chơi tăng giá $$20\%$$ từ mức $$100\,000\text{ đồng}$$, sau đó lại giảm $$20\%$$. Giá cuối cùng là bao nhiêu?
+<details><summary>Đáp án</summary>Sau tăng 20%: 120 000 đồng. Sau giảm 20%: 120 000 × 80% = 96 000 đồng (rẻ hơn giá ban đầu!).</details>
 
 ## Video tham khảo
 
@@ -138,3 +52,6 @@ Xem thêm trên YouTube để củng cố bài học:
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 
+<!-- vi-interactive:start -->
+{% include vi-interactive-lesson.html %}
+<!-- vi-interactive:end -->

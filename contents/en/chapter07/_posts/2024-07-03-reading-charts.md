@@ -8,6 +8,9 @@ lang: en
 categories: [chapter07]
 lesson_type: required
 ---
+
+Welcome to **Reading Charts - Talking with Pictures**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A page full of numbers is hard to hear. A picture of those numbers can shout.
@@ -178,22 +181,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-This lesson is about *reading a picture of numbers*, not about drawing a perfect poster.
-
-Helpful prompts:
-
-- "What is this chart trying to compare?"
-- "Where is the biggest piece? How do you know?"
-- "Would a list of numbers have been slower?"
-
-Look at a weather graph or a simple news chart together. Ask the child to say one sentence the picture is claiming — then check the axis labels.
-
----
-
 ## Thinking Questions
 
 1. Why use a chart instead of only saying the numbers out loud?
 2. What job is a bar chart especially good at?
 3. What makes a chart easy to read — title, labels, or honest bar heights?
+
+## Practice Puzzles
+
+1. **Easy:** In a bar chart, why should the vertical axis start at $$0$$?
+<details><summary>Answer</summary>So bar heights fairly reflect the true ratios without exaggerating differences.</details>
+
+2. **Medium:** A line graph shows temperature rising from $$22^\circ\text{C}$$ at 8 AM to $$30^\circ\text{C}$$ at noon. What is the average rise per hour?
+<details><summary>Answer</summary>(30 − 22) ÷ 4 = 2°C per hour.</details>
+
+3. **Challenge:** On a pie chart of $$40$$ students, a $$90^\circ$$ slice represents how many students?
+<details><summary>Answer</summary>90/360 = 1/4 → 10 students.</details>
+

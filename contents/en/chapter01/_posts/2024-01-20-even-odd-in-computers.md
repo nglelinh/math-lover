@@ -9,6 +9,9 @@ categories: [chapter01]
 lesson_type: optional
 modern_apps: true
 ---
+
+Welcome to **Optional — Even and Odd Inside Computers**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A night-light is either **on** or **off**. There is no “a little bit on.”
@@ -131,8 +134,14 @@ Watch a public video that matches this lesson:
 
 Using cards 8, 4, 2, and 1, make 11. Is 11 odd? How does the 1-card tell you without dividing?
 
----
+## Practice Puzzles
 
-## Parent Corner
+1. **Easy:** Look only at the last bit: is the binary number `10110` even or odd?
+<details><summary>Answer</summary>Even, because it ends in 0.</details>
 
-This note does not teach programming. It shows that pairing is a tool computers still use. Praise “I can show the leftover,” not memorizing the word *bit*. If the child wants more, try CS Unplugged cards or a free Hour of Code puzzle — no account required for many activities.
+2. **Medium:** Convert `1011` from binary (columns $$8, 4, 2, 1$$) to decimal. Is it even or odd?
+<details><summary>Answer</summary>8 + 0 + 2 + 1 = 11 (odd, matching the final bit 1).</details>
+
+3. **Challenge:** Write the decimal number $$14$$ in binary using $$8, 4, 2, 1$$ cards.
+<details><summary>Answer</summary>14 = 8 + 4 + 2 + 0 → 1110.</details>
+

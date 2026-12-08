@@ -135,21 +135,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Review of triangle properties &#124; Special properties and parts of triangles &#124; Geometry &#124; Khan Academy](https://www.youtube.com/watch?v=KUhdMbx5ges) — Khan Academy, English. Xem để nắm các tính chất cơ bản của tam giác; phần này gắn với bài «06-04 Hình học - Hình chữ nhật và hình bình hành».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **hình chữ nhật và hình bình hành** - hai hình rất phổ biến trong cuộc sống!
-
-### Gợi ý thảo luận
-
-- Tìm các hình trong nhà
-- Đo kích thước đồ vật
-- Vẽ và tính diện tích
-
-### Kỹ năng phát triển
-
-- Quan sát hình dạng
-- Tính toán diện tích
-- Tư duy không gian

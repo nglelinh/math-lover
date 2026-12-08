@@ -8,6 +8,9 @@ lang: en
 categories: [chapter02]
 lesson_type: required
 ---
+
+Welcome to **Skip Counting by 5s - The Handy Five Times Table**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Objectives
 
 In this lesson, children will discover skip counting by 5s - one of the most useful patterns in mathematics! They'll learn that counting by 5s helps us count money, tell time on analog clocks, and makes multiplication much easier. This lesson builds on skip counting by 2s and extends pattern recognition skills.
@@ -220,3 +223,15 @@ Can you discover why the even number trick works?
 **Remember:** Skip counting by 5s is like having a magic key - it opens doors to understanding money, clocks, and multiplication! Keep practicing and you'll see 5s everywhere!
 
 Happy counting! 🎉
+
+## Practice Puzzles
+
+1. **Easy:** Fill in the blanks: $$5, 10, 15, \_\_\_, 25, \_\_\_$$.
+<details><summary>Answer</summary>20 and 30.</details>
+
+2. **Medium:** A clock's minute hand points to the $$7$$. How many minutes past the hour is it?
+<details><summary>Answer</summary>7 × 5 = 35 minutes.</details>
+
+3. **Challenge:** How many $$5$$-cent coins make $$45$$ cents?
+<details><summary>Answer</summary>45 ÷ 5 = 9 coins.</details>
+

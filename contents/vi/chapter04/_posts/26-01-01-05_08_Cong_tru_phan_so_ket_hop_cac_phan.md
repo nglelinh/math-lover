@@ -71,7 +71,6 @@ Tương tự cộng, trừ tử số khi đã cùng mẫu!
 
 ## Hoạt động khám phá
 
-
 ## Minh họa chuyển động
 
 {% include interactive-frame.html path="interactives/chapter04/fraction-add-sub.html" title="Minh họa chuyển động: Thanh ghép Cộng Phân số" badge="Hoạt hình" description="Chia nhỏ hai thanh phân số về cùng mẫu số chung rồi ghép lại thành tổng." height="340px" %}
@@ -146,21 +145,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Toán lớp 4 Bài 53: Khái niệm phân số - Kết nối tri thức (DỄ HIỂU NHẤT)](https://www.youtube.com/watch?v=XBLL9DXfdeM) — VietJack Tiểu học & THCS, tiếng Việt. Xem để nắm khái niệm phân số lớp 4; phần này gắn với bài «03-05 Cộng trừ phân số - Kết hợp các phần».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học cách **cộng và trừ phân số** - kỹ năng quan trọng trong toán học!
-
-### Gợi ý thảo luận
-
-- Dùng hình vẽ để minh họa
-- Thực hành với đồ vật thật (pizza, bánh)
-- Luyện tập quy đồng mẫu số
-
-### Kỹ năng phát triển
-
-- Tính toán cẩn thận
-- Tư duy logic
-- Áp dụng thực tế

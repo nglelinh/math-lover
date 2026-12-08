@@ -9,6 +9,9 @@ categories: [chapter05]
 lesson_type: optional
 modern_apps: true
 ---
+
+Welcome to **Optional — Number Locks, Shared Beats, and Secret Codes**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 Two sprites dance in a game. The red one hops every 4 beats. The blue one hops every 6 beats. They start together.
@@ -135,8 +138,14 @@ Watch a public video that matches this lesson:
 
 Three school bells: every 4, 6, and 10 minutes. When do all three ring together again? Show the lists or the prime bricks.
 
----
+## Practice Puzzles
 
-## Parent Corner
+1. **Easy:** Two lighthouse beacons flash every $$4$$ seconds and $$6$$ seconds. When do they flash together?
+<details><summary>Answer</summary>Every lcm(4, 6) = 12 seconds.</details>
 
-Keep “secret codes” playful. Do not introduce scary security jargon. The thinking skill is structure: primes, shared factors, shared multiples. Vietnamese Chapter 5 already teaches the tools; this English note only points to games and simple locks.
+2. **Medium:** A 3-digit lock uses digits $$1$$–$$5$$ with repeats allowed. How many codes exist?
+<details><summary>Answer</summary>5 × 5 × 5 = 125 codes.</details>
+
+3. **Challenge:** A number leaves remainder $$1$$ when divided by $$2, 3, 4$$ and is larger than $$1$$. What is the smallest such number?
+<details><summary>Answer</summary>lcm(2, 3, 4) + 1 = 12 + 1 = 13.</details>
+

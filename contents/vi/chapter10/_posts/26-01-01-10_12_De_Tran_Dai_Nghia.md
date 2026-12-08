@@ -33,12 +33,9 @@ Bài này chứa **toàn bộ nội dung đề** theo từng năm (câu hỏi + 
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 
-
 1. Chọn **một năm** (ưu tiên gần nhất).  
 2. Làm **timed** toàn bộ đề năm đó.  
 3. Chữa + sổ lỗi (`trường + năm + dạng câu`).
-
-
 
 ---
 
@@ -69,8 +66,6 @@ b) Sau khi hai xe gặp nhau tại C, xe máy quay về A, còn ô tô tiế
 ![2022]({{ site.baseurl }}/img/chapter10/hub-tdn-2022-2022-de-2.png)
 
 ![2022]({{ site.baseurl }}/img/chapter10/hub-tdn-2022-2022-de-ac5eda.png)
-
-
 
 ---
 
@@ -115,8 +110,6 @@ b) Tính diện tích của mảnh đất lúc đầu.
 ![2023]({{ site.baseurl }}/img/chapter10/hub-tdn-2023-2023-de-2.png)
 
 ![2023]({{ site.baseurl }}/img/chapter10/hub-tdn-2023-2023-de-3.png)
-
-
 
 ---
 
@@ -201,8 +194,6 @@ Học sinh cần **trình bày đầy đủ** các bước giải.
 
 ![2024]({{ site.baseurl }}/img/chapter10/hub-tdn-2024-2024-de-1.png)
 
-
-
 ---
 
 # Đề năm **2025** — Trần Đại Nghĩa
@@ -278,8 +269,6 @@ Hãy tính diện tích của hình chữ nhật.
 
 ![2025]({{ site.baseurl }}/img/chapter10/hub-tdn-2025-2025-de-2.png)
 
-
-
 ---
 
 # Đề năm **2026** — Trần Đại Nghĩa
@@ -333,7 +322,6 @@ Sau cả 3 lần đổi, đội A có **35 người**.
 
 **Hỏi:** lúc đầu đội A có bao nhiêu người?
 
-
 ---
 
 ## Video tham khảo
@@ -345,7 +333,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Speed, Distance and Time](https://www.youtube.com/watch?v=o8DSb6D-0fw) — corbettmaths, English. Xem để nắm mối liên hệ quãng đường, vận tốc và thời gian; phần này gắn với bài «10-12 Đề Trần Đại Nghĩa (2022–2026)».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Làm 2–3 năm gần nhất trước; chữa lỗi lặp trước khi sang đề khác.

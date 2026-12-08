@@ -10,6 +10,9 @@ lesson_type: required
 exam_school: Foreign Language School
 exam_year: '2021'
 ---
+
+Welcome to **10-105 Foreign Language School Paper — 2021**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 # Foreign Language School entrance paper — **2021**
 
 > Exam year: **2021**  
@@ -97,7 +100,6 @@ D. 40 phút
 
 ![ngoai_ngu-ngoai-ngu-2021-2021-de-5]({{ site.baseurl }}/img/chapter10/ngoai_ngu-ngoai-ngu-2021-2021-de-5.png)
 
-
 ---
 
 ## Practice
@@ -117,7 +119,3 @@ Watch a public video that matches this lesson:
 - [What Are Fractions? - Math Antics](https://www.youtube.com/watch?v=I1u3pM9g9o8) — mathantics, English. Watch for what a fraction means; it supports «10-105 Foreign Language School Paper — 2021».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.

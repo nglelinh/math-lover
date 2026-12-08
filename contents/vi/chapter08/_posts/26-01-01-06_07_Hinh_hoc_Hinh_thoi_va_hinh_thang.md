@@ -138,21 +138,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Review of triangle properties &#124; Special properties and parts of triangles &#124; Geometry &#124; Khan Academy](https://www.youtube.com/watch?v=KUhdMbx5ges) — Khan Academy, English. Xem để nắm các tính chất cơ bản của tam giác; phần này gắn với bài «06-05 Hình học - Hình thoi và hình thang».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **hình thoi và hình thang** - hai hình đẹp và thú vị!
-
-### Gợi ý thảo luận
-
-- Tìm các hình trong thực tế
-- Vẽ và trang trí hình thoi
-- Phân biệt các loại hình tứ giác
-
-### Kỹ năng phát triển
-
-- Quan sát hình dạng
-- Phân loại hình học
-- Tính toán diện tích

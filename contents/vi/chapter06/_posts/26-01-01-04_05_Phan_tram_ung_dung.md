@@ -110,14 +110,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - Data And Graphs](https://www.youtube.com/watch?v=hcgThf5mv38) — mathantics, English. Xem để nắm cách đọc biểu đồ và bảng dữ liệu; phần này gắn với bài «05-10 Phần trăm ứng dụng - Trong cuộc sống».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học cách dùng **phần trăm trong cuộc sống** - rất quan trọng trong mua bán và tài chính!
-
-### Gợi ý thảo luận
-
-- Cùng con tính tiền khi mua hàng
-- Xem hóa đơn có % giảm giá

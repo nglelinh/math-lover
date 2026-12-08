@@ -10,6 +10,9 @@ lesson_type: required
 exam_school: Amsterdam (AMS)
 exam_year: 'sample'
 ---
+
+Welcome to **10-69 Amsterdam (AMS) Paper — sample**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 # Amsterdam (AMS) entrance paper — **sample**
 
 > Exam year: **sample**  
@@ -83,7 +86,6 @@ Bài 2: Cho tam giác ABC có diện tích $$600\,\mathrm{cm}^{2}$$ . Trên cạ
 
 ![ams-ams-mau-2020-de-3]({{ site.baseurl }}/img/chapter10/ams-ams-mau-2020-de-3.png)
 
-
 ---
 
 ## Practice
@@ -103,7 +105,3 @@ Watch a public video that matches this lesson:
 - [Speed, Distance and Time](https://www.youtube.com/watch?v=o8DSb6D-0fw) — corbettmaths, English. Watch for the link between distance, speed, and time; it supports «10-69 Amsterdam (AMS) Paper — sample».
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.

@@ -8,6 +8,9 @@ lang: en
 categories: [chapter06]
 lesson_type: required
 ---
+
+Welcome to **Multiplying and Dividing Decimals - Sliding the Point**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 Four friends each get 2.5 slices of cake. How much cake is that?
@@ -183,22 +186,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is learning that the digits of a product or quotient come from whole-number arithmetic; the point is placed by *place value*.
-
-Helpful prompts:
-
-- "How many digits sit after the point?"
-- "Can you check by thinking in tenths?"
-- "What happens if you slide the point the wrong way?"
-
-Doubling a recipe or finding the cost of several identical items is enough practice.
-
----
-
 ## Thinking Questions
 
 1. Why can we ignore the point *during* the multiplication, then put it back?
 2. How is dividing by 10 the opposite of multiplying by 10?
 3. If $$1.25 \times 8 = 10$$, what does that tell you about $$10 \div 8$$?
+
+## Practice Puzzles
+
+1. **Easy:** Compute $$3{.}45 \times 100$$.
+<details><summary>Answer</summary>345 (shift the decimal point 2 places right).</details>
+
+2. **Medium:** Compute $$1{.}5 \times 0{.}4$$.
+<details><summary>Answer</summary>0.60 = 0.6.</details>
+
+3. **Challenge:** A ribbon $$7{.}5\text{ m}$$ long is cut into $$5$$ equal pieces. How long is each piece?
+<details><summary>Answer</summary>7.5 ÷ 5 = 1.5 m.</details>
+

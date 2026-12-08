@@ -8,6 +8,9 @@ lang: en
 categories: [chapter02]
 lesson_type: required
 ---
+
+Welcome to **Skip Counting by 2s - The Pattern in Even Numbers**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Objectives
 
 In this lesson, children will discover the magic of skip counting by 2s. Building on what they learned about even numbers, they'll see how counting by 2s is like taking "big steps" through the number line. This skill is the foundation for multiplication and helps children see patterns in numbers.

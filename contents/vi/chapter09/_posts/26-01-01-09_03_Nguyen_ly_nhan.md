@@ -132,7 +132,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Probability explained &#124; Independent and dependent events &#124; Probability and Statistics &#124; Khan Academy](https://www.youtube.com/watch?v=uzkc-qNVoOk) — Khan Academy, English. Xem để nắm xác suất là khả năng một kết quả xảy ra; phần này gắn với bài «09-03 Chọn bước này VÀ bước kia — Nguyên lý nhân».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-Đây là bài quan trọng nhất của chương. Nhiều bài “đếm nhanh” ở lớp sau đều là nhân có hệ thống. Khuyến khích con vẽ bảng trước khi nhân.

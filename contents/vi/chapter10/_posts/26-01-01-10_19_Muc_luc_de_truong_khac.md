@@ -48,12 +48,9 @@ Bài này chứa **toàn bộ nội dung đề** theo từng năm (câu hỏi + 
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 
-
 1. Chọn **một năm** (ưu tiên gần nhất).  
 2. Làm **timed** toàn bộ đề năm đó.  
 3. Chữa + sổ lỗi (`trường + năm + dạng câu`).
-
-
 
 ---
 
@@ -100,8 +97,6 @@ Bài 12. Cho tam giác ABC. Lấy điểm M trên BC sao cho CM = 2BM; lấy đi
 ![2019]({{ site.baseurl }}/img/chapter10/hub-other-2019-2019-de-4.png)
 
 ![2019]({{ site.baseurl }}/img/chapter10/hub-other-2019-2019-de-5.png)
-
-
 
 ---
 
@@ -187,8 +182,6 @@ Câu 10. Một người đi xe máy từ địa điểm A đến địa điểm 
 
 ![2021]({{ site.baseurl }}/img/chapter10/hub-other-2021-2021-de-8c1ec5.png)
 
-
-
 ---
 
 # Đề năm **2022** — Thanh Xuân
@@ -229,8 +222,6 @@ Câu 2. Tính A, biết A = 6 1 × 3 + 6 3 × 5 + . . . + 6 97 × 99
 
 ![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-a517b9.png)
 
-
-
 ---
 
 # Đề năm **2023** — Thanh Xuân
@@ -252,8 +243,6 @@ Bài 16: Bác Thanh đi từ A đến B. Nếu đi với vận tốc 30km/giờ 
 ![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-4.png)
 
 ![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-5.png)
-
-
 
 ---
 
@@ -381,20 +370,6 @@ Câu 16 . Bác Thanh đi từ A đến B. Nếu đi với vận tốc 30 km/gi�
 
 ### Hình đề năm 2023-2024
 
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-1.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-1ca57b.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-2.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-3.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-4.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-5.png)
-
-
-
 ---
 
 # Đề năm **2024** — Thanh Xuân
@@ -491,8 +466,6 @@ Bài 16. Xe thứ nhất đi từ A đến B mất 6 giờ. Xe thứ hai đi t�
 
 ![2024]({{ site.baseurl }}/img/chapter10/hub-other-2024-2024-de-5.png)
 
-
-
 ---
 
 # Đề năm **2020** — Archimedes
@@ -544,8 +517,6 @@ Câu 17. Khi viết thêm số 9 vào bên phải của một số thì được
 ![2020]({{ site.baseurl }}/img/chapter10/hub-other-2020-2020-de-3-2.png)
 
 ![2020]({{ site.baseurl }}/img/chapter10/hub-other-2020-2020-de-3.png)
-
-
 
 ---
 
@@ -602,18 +573,6 @@ Câu 14. Cho số A = 206920692069…2069 (A gồm 250 số 2069 viết liền n
 ### Hình đề năm 2021
 
 ![2021]({{ site.baseurl }}/img/chapter10/hub-other-2021-2021-de-0faa86.png)
-
-![2021]({{ site.baseurl }}/img/chapter10/hub-other-2021-2021-de-1.png)
-
-![2021]({{ site.baseurl }}/img/chapter10/hub-other-2021-2021-de-2.png)
-
-![2021]({{ site.baseurl }}/img/chapter10/hub-other-2021-2021-de-3.png)
-
-![2021]({{ site.baseurl }}/img/chapter10/hub-other-2021-2021-de-4.png)
-
-![2021]({{ site.baseurl }}/img/chapter10/hub-other-2021-2021-de-5.png)
-
-
 
 ---
 
@@ -1119,8 +1078,6 @@ D. 144
 
 ### Hình đề năm 2022
 
-![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-1.png)
-
 ![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-10.png)
 
 ![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-11.png)
@@ -1130,8 +1087,6 @@ D. 144
 ![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-13.png)
 
 ![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-14.png)
-
-
 
 ---
 
@@ -1251,8 +1206,6 @@ Bài 50. Cho 22 tấm thẻ được viết các số tự nhiên liên tiếp t
 
 ### Hình đề năm 2024
 
-![2024]({{ site.baseurl }}/img/chapter10/hub-other-2024-2024-de-1.png)
-
 ![2024]({{ site.baseurl }}/img/chapter10/hub-other-2024-2024-de-10.png)
 
 ![2024]({{ site.baseurl }}/img/chapter10/hub-other-2024-2024-de-11.png)
@@ -1262,8 +1215,6 @@ Bài 50. Cho 22 tấm thẻ được viết các số tự nhiên liên tiếp t
 ![2024]({{ site.baseurl }}/img/chapter10/hub-other-2024-2024-de-13.png)
 
 ![2024]({{ site.baseurl }}/img/chapter10/hub-other-2024-2024-de-14.png)
-
-
 
 ---
 
@@ -1301,19 +1252,11 @@ Bài 12 . Cho 9 thanh: thanh 1 dài 1cm; thanh 2 dài 2cm; thanh 3 dài 3cm; ...
 
 ### Hình đề năm 2020
 
-![2020]({{ site.baseurl }}/img/chapter10/hub-other-2020-2020-de-1.png)
-
-![2020]({{ site.baseurl }}/img/chapter10/hub-other-2020-2020-de-2.png)
-
-![2020]({{ site.baseurl }}/img/chapter10/hub-other-2020-2020-de-3.png)
-
 ![2020]({{ site.baseurl }}/img/chapter10/hub-other-2020-2020-de-4.png)
 
 ![2020]({{ site.baseurl }}/img/chapter10/hub-other-2020-2020-de-5.png)
 
 ![2020]({{ site.baseurl }}/img/chapter10/hub-other-2020-2020-de-6.png)
-
-
 
 ---
 
@@ -1361,19 +1304,9 @@ c) Tính tỉ số S NDP S NPC
 
 ### Hình đề năm 2022
 
-![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-1.png)
-
-![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-2.png)
-
-![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-3.png)
-
-![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-4.png)
-
 ![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-5.png)
 
 ![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-6.png)
-
-
 
 ---
 
@@ -1423,19 +1356,7 @@ c) So sánh BK/KC
 
 ### Hình đề năm 2023
 
-![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-1.png)
-
-![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-2.png)
-
-![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-3.png)
-
-![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-4.png)
-
-![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-5.png)
-
 ![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-56ca87.png)
-
-
 
 ---
 
@@ -1482,20 +1403,6 @@ b) Tính tỉ số diện tích hai tam giác ABI và BIC
 c) So sánh BK/KC
 
 ### Hình đề năm 2023-2024
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-1.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-2.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-3.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-4.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-5.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-56ca87.png)
-
-
 
 ---
 
@@ -1571,19 +1478,7 @@ Bài 8. Quãng đường AB dài 60km. Cùng lúc có xe đi từ A và từ B k
 
 ### Hình đề năm 2019
 
-![2019]({{ site.baseurl }}/img/chapter10/hub-other-2019-2019-de-1.png)
-
-![2019]({{ site.baseurl }}/img/chapter10/hub-other-2019-2019-de-2.png)
-
-![2019]({{ site.baseurl }}/img/chapter10/hub-other-2019-2019-de-3.png)
-
-![2019]({{ site.baseurl }}/img/chapter10/hub-other-2019-2019-de-4.png)
-
-![2019]({{ site.baseurl }}/img/chapter10/hub-other-2019-2019-de-5.png)
-
 ![2019]({{ site.baseurl }}/img/chapter10/hub-other-2019-2019-de-761662.png)
-
-
 
 ---
 
@@ -1651,18 +1546,6 @@ D. 40 phút
 
 ### Hình đề năm 2021
 
-![2021]({{ site.baseurl }}/img/chapter10/hub-other-2021-2021-de-1.png)
-
-![2021]({{ site.baseurl }}/img/chapter10/hub-other-2021-2021-de-2.png)
-
-![2021]({{ site.baseurl }}/img/chapter10/hub-other-2021-2021-de-3.png)
-
-![2021]({{ site.baseurl }}/img/chapter10/hub-other-2021-2021-de-4.png)
-
-![2021]({{ site.baseurl }}/img/chapter10/hub-other-2021-2021-de-5.png)
-
-
-
 ---
 
 # Đề năm **2023** — Ngoại ngữ
@@ -1685,19 +1568,7 @@ Quãng đường AB dài 240 km. 1 xe tải đi từ A đến B, 1 xe khách đi
 
 ### Hình đề năm 2023
 
-![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-1.png)
-
-![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-2.png)
-
-![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-3.png)
-
-![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-4.png)
-
-![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-5.png)
-
 ![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-786374.png)
-
-
 
 ---
 
@@ -1868,20 +1739,6 @@ c) Tính diện tích tam giác ABI.
 --- HẾT ---
 
 ### Hình đề năm 2022
-
-![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-1.png)
-
-![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-10.png)
-
-![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-11.png)
-
-![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-12.png)
-
-![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-2.png)
-
-![2022]({{ site.baseurl }}/img/chapter10/hub-other-2022-2022-de-3.png)
-
-
 
 ---
 
@@ -2063,8 +1920,6 @@ c) Biết IC = 32 cm, tính độ dài đoạn thẳng OC.
 
 ### Hình đề năm 2023
 
-![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-1.png)
-
 ![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-10.png)
 
 ![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-11.png)
@@ -2074,8 +1929,6 @@ c) Biết IC = 32 cm, tính độ dài đoạn thẳng OC.
 ![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-13.png)
 
 ![2023]({{ site.baseurl }}/img/chapter10/hub-other-2023-2023-de-14.png)
-
-
 
 ---
 
@@ -2241,20 +2094,6 @@ b) AC cắt MD tại N. Biết diện tích tam giác AND là $$5\,\mathrm{cm}^{
 
 ### Hình đề năm 2024
 
-![2024]({{ site.baseurl }}/img/chapter10/hub-other-2024-2024-de-1.png)
-
-![2024]({{ site.baseurl }}/img/chapter10/hub-other-2024-2024-de-10.png)
-
-![2024]({{ site.baseurl }}/img/chapter10/hub-other-2024-2024-de-11.png)
-
-![2024]({{ site.baseurl }}/img/chapter10/hub-other-2024-2024-de-12.png)
-
-![2024]({{ site.baseurl }}/img/chapter10/hub-other-2024-2024-de-13.png)
-
-![2024]({{ site.baseurl }}/img/chapter10/hub-other-2024-2024-de-2.png)
-
-
-
 ---
 
 ## Video tham khảo
@@ -2266,7 +2105,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Xem để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «10-19 Đề Các trường khác (đa năm)».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Làm 2–3 năm gần nhất trước; chữa lỗi lặp trước khi sang đề khác.

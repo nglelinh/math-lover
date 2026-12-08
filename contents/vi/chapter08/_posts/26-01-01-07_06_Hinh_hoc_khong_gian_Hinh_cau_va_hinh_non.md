@@ -135,15 +135,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - Area](https://www.youtube.com/watch?v=xCdxURXMdFY) — mathantics, English. Xem để nắm diện tích là số ô vuông phủ kín hình; phần này gắn với bài «06-11 Hình học không gian - Hình cầu và hình nón».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **hình cầu và hình nón** - hai hình không gian thú vị!
-
-### Gợi ý thảo luận
-
-- Tìm các đồ vật hình cầu và hình nón
-- Thực hành với đất nặn
-- Liên hệ với các đồ vật trong nhà

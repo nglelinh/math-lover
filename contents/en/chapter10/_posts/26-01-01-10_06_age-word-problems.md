@@ -8,6 +8,7 @@ lang: en
 categories: [chapter10]
 lesson_type: required
 ---
+
 **Age problems** are staples of Hanoi CLC papers.
 
 ---
@@ -30,7 +31,6 @@ Age **difference stays constant** over time.
 
 ## Practice
 
-
 1. Siblings sum to 20; older by 4 — younger age?  
 2. Draw a timeline for “in 5 years”.
 
@@ -50,9 +50,3 @@ Watch a public video that matches this lesson:
 
 1. Mother older by 36 and 4× child. Child’s age?  
 2. Invent one age problem for a partner.
-
----
-
-## Parent Corner
-
-Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.

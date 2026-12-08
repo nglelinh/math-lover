@@ -8,6 +8,9 @@ lang: en
 categories: [chapter07]
 lesson_type: required
 ---
+
+Welcome to **Statistics - Collecting and Analyzing Data**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 Five quiz scores sit on the table: 7, 8, 6, 9, 8.
@@ -175,22 +178,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is learning that “average” is not one magic word. Mean, median, and mode are three different cameras pointed at the same list.
-
-Helpful prompts:
-
-- "Did you sort before you hunted for the middle?"
-- "Is that the fair share, the middle, or the most common?"
-- "Would one unusual number pull the mean away from the cluster?"
-
-Sports pages and weather tables are full of these three ideas. Pick one list and compute all three together.
-
----
-
 ## Thinking Questions
 
 1. Can the mean sit where no actual score sits? Give an example.
 2. When is the mode more useful than the mean?
 3. If every height is different, what should we say about the mode?
+
+## Practice Puzzles
+
+1. **Easy:** Find the mean (average) of $$6, 8, 10, 12$$.
+<details><summary>Answer</summary>36 ÷ 4 = 9.</details>
+
+2. **Medium:** Find the median and mode of $$3, 5, 5, 7, 10$$.
+<details><summary>Answer</summary>Median = 5; Mode = 5.</details>
+
+3. **Challenge:** The average of $$4$$ tests is $$85$$. What score on the 5th test raises the average to $$87$$?
+<details><summary>Answer</summary>Total needed = 5 × 87 = 435. Current = 4 × 85 = 340. 5th test = 435 − 340 = 95!</details>
+

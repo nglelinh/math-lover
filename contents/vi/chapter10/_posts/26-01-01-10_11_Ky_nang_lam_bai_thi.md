@@ -105,9 +105,3 @@ Làm 1 đề 45' và chấm bằng đáp án (nếu có) hoặc cha mẹ/gia sư
 
 ### Bài 4
 Viết “checklist trước giờ thi” 5 ý.
-
----
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Ưu tiên chữa lỗi lặp hơn làm dồn nhiều đề mới.

@@ -8,6 +8,9 @@ lang: en
 categories: [chapter06]
 lesson_type: required
 ---
+
+Welcome to **Decimal Place Value - Reading, Writing, and Comparing**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 Which is larger: $$7.01$$ or $$7.1$$?
@@ -173,22 +176,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is learning to *read places*, not to count how many digits “look bigger.”
-
-Helpful prompts:
-
-- "Line up the points."
-- "Can you give both numbers the same number of decimal places?"
-- "Show me tenths versus hundredths."
-
-A meter stick marked in tenths of a meter, or a kitchen scale, makes the places real.
-
----
-
 ## Thinking Questions
 
 1. Why is $$7.1$$ larger than $$7.01$$ even though 7.01 has more digits?
 2. Why can we write extra zeros on the right of a decimal without changing its value?
 3. How would you explain $$0.07$$ to someone who wants to write it as $$0.7$$?
+
+## Practice Puzzles
+
+1. **Easy:** In $$14{.}38$$, which digit is in the hundredths place?
+<details><summary>Answer</summary>8.</details>
+
+2. **Medium:** Order from least to greatest: $$0{.}5, 0{.}45, 0{.}505$$.
+<details><summary>Answer</summary>0.45 < 0.5 < 0.505.</details>
+
+3. **Challenge:** Round $$7{.}648$$ to the nearest tenth.
+<details><summary>Answer</summary>7.6.</details>
+

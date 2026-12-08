@@ -9,6 +9,9 @@ categories: [chapter03]
 lesson_type: optional
 modern_apps: true
 ---
+
+Welcome to **Optional — The Mystery Box Is a Game Score**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 In the mystery-box lesson, a letter hid a number: $$n + 3 = 7$$.
@@ -132,8 +135,14 @@ Watch a public video that matches this lesson:
 
 A jumping game starts with `score = 0` and `level = 1`. Every 5 stars, level increases by 1. After 12 stars, what is level? Use a table, not a guess.
 
----
+## Practice Puzzles
 
-## Parent Corner
+1. **Easy:** In a game, `score = coins * 10`. If you collect $$7$$ coins, what is `score`?
+<details><summary>Answer</summary>7 × 10 = 70.</details>
 
-This is optional enrichment, not a new algebra chapter. If Vietnamese Chapter 3 already has programming stories, this English note is only a short bridge: mystery box ↔ score box. Celebrate clear “the box now holds…” sentences.
+2. **Medium:** Your player starts with `lives = 3`. You lose $$1$$ life, then find a bonus `+2` lives. What is `lives` now?
+<details><summary>Answer</summary>3 − 1 + 2 = 4 lives.</details>
+
+3. **Challenge:** If `total = 5 * stars + 20` and `total = 45`, how many `stars` did you collect?
+<details><summary>Answer</summary>5 * stars = 45 − 20 = 25 → stars = 5.</details>
+

@@ -9,6 +9,9 @@ categories: [chapter07]
 lesson_type: optional
 modern_apps: true
 ---
+
+Welcome to **Optional — Data in Daily Life, Chance in Games, Computer Bits**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A news chart, a board-game die, and a light switch walk into the same afternoon.
@@ -144,8 +147,14 @@ Watch a public video that matches this lesson:
 
 Build 22 with cards 16, 8, 4, 2, 1. Then design a 2-question class poll and sketch the bars before you collect real votes. Did the picture match?
 
----
+## Practice Puzzles
 
-## Parent Corner
+1. **Easy:** With $$1$$ byte ($$8$$ bits), how many possible `0/1` patterns exist?
+<details><summary>Answer</summary>2⁸ = 256 patterns (0 to 255).</details>
 
-Vietnamese Chapter 7 and the English core path already cover probability, charts, and binary. This note is a short daily-life companion, not a replacement. Keep games about fairness, not prizes.
+2. **Medium:** A loot box has a $$5\%$$ chance of a rare item. Out of $$100$$ openings, how many rare items do you expect on average?
+<details><summary>Answer</summary>5 rare items.</details>
+
+3. **Challenge:** Why does a larger sample size (like $$1000$$ flips instead of $$10$$) give a more reliable percentage?
+<details><summary>Answer</summary>Random luck averages out over many trials (Law of Large Numbers).</details>
+

@@ -100,9 +100,3 @@ Tam giác $$S=90$$; $$AM=2\,MC$$. $$S_{BMC}=?$$
 
 ### Bài 4
 Vẽ và tính diện tích phần tô đậm trên 1 hình tự tạo (HV nhỏ trong HV lớn).
-
----
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Ưu tiên chữa lỗi lặp hơn làm dồn nhiều đề mới.

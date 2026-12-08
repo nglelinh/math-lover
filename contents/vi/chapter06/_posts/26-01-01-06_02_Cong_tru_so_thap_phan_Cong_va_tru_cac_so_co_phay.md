@@ -142,21 +142,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Fractions on the Number Line - Math Antics](https://www.youtube.com/watch?v=pWJzqTYS8no) — mathantics, English. Xem để nắm cách đặt phân số trên trục số; phần này gắn với bài «05-04 Cộng trừ số thập phân - Cộng và trừ các số có phẩy».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học cách **cộng và trừ số thập phân** - kỹ năng quan trọng trong cuộc sống!
-
-### Gợi ý thảo luận
-
-- Thực hành với tiền thật
-- Tính tổng hóa đơn mua sắm
-- Đo và cộng chiều dài
-
-### Kỹ năng phát triển
-
-- Tính toán cẩn thận
-- Ứng dụng thực tế
-- Giải quyết vấn đề

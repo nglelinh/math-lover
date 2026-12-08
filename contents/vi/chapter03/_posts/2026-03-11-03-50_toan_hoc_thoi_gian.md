@@ -9,103 +9,35 @@ categories:
 - chapter03
 lesson_type: optional
 ---
+
+Thời gian trôi đều đặn từng giây, từng phút, nhưng việc tính khoảng thời gian giữa hai mốc giờ hay đổi múi giờ giữa các quốc gia lại là một bài toán rất thú vị!
+
 ## Mục tiêu
 
-Trong bài học này, các em sẽ khám phá toán học trong việc đo và quản lý thời gian.
+- Cộng, trừ số đo thời gian (giờ, phút, giây) và tính khoảng thời gian.
+- Hiểu sự chênh lệch múi giờ giữa các thành phố trên thế giới.
 
----
+## Khám phá toán học
 
-## Giới thiệu
+### 1. Cộng và trừ thời gian theo hệ 60
+Khác với số thập phân hệ $$10$$, $$1\text{ giờ} = 60\text{ phút}$$ và $$1\text{ phút} = 60\text{ giây}$$.
+Ví dụ: từ $$7\text{ giờ } 45\text{ phút}$$ đến $$9\text{ giờ } 10\text{ phút}$$:
+- Đổi $$9\text{ giờ } 10\text{ phút} = 8\text{ giờ } 70\text{ phút}$$.
+- Lấy $$8\text{ giờ } 70\text{ phút} - 7\text{ giờ } 45\text{ phút} = 1\text{ giờ } 25\text{ phút}$$.
 
-<!-- vi-interactive:start -->
-{% include vi-interactive-lesson.html %}
-<!-- vi-interactive:end -->
-Thời gian rất quan trọng!
-Toán học giúp chúng ta đo và quản lý thời gian!
+### 2. Múi giờ thế giới
+Việt Nam ở múi giờ **UTC+7**, còn Nhật Bản ở **UTC+9** (nhanh hơn Việt Nam $$2$$ giờ). Khi ở Hà Nội là $$8\text{ giờ}$$ sáng thì ở Tokyo đã là $$10\text{ giờ}$$ sáng!
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
-Hãy cùng khám phá!
+## Bài tập
 
----
+1. **Nhận biết:** $$2\text{ giờ } 40\text{ phút}$$ bằng bao nhiêu phút?
+<details><summary>Đáp án</summary>2 × 60 + 40 = 160 phút.</details>
 
-## 1. Đơn Vị Thời Gian
-### Các đơn vị
+2. **Thông hiểu:** Em bắt đầu học bài lúc $$19\text{ giờ } 35\text{ phút}$$ và học xong lúc $$21\text{ giờ } 15\text{ phút}$$. Em đã học trong bao lâu?
+<details><summary>Đáp án</summary>20h75 − 19h35 = 1 giờ 40 phút.</details>
 
-![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
-- 1 phút = 60 giây
-- 1 giờ = 60 phút = 3600 giây
-- 1 ngày = 24 giờ
-- 1 tuần = 7 ngày
-- 1 năm = 365 ngày
-
----
-
-## 2. Tính Thời Gian
-
-### Ví dụ
-
-- Bắt đầu: 8:00
-- Kết thúc: 10:30
-- Thời gian: 2 giờ 30 phút
-
----
-
-## 3. Đổi Phút Ra Giây
-
-### Ví dụ
-
-5 phút = 5 × 60 = 300 giây
-
----
-
-## 4. Tính Ngày Trong Tháng
-
-| Tháng | Số ngày |
-|-------|---------|
-| 1,3,5,7,8,10,12 | 31 |
-| 4,6,9,11 | 30 |
-| 2 | 28 (29 năm nhuận) |
-
----
-
-## 5. Năm Nhuận
-
-### Quy tắc
-
-- Chia hết cho 4 = năm nhuận
-- Trừ năm chia hết cho 100
-- Trừ năm chia hết cho 400
-
-### Ví dụ
-
-- 2020: Năm nhuận ✓
-- 1900: Không nhuận ✓
-- 2000: Năm nhuận ✓
-
----
-
-## 6. Tính Tuổi
-
-### Ví dụ
-
-Sinh năm 2015, năm 2026:
-- Tuổi = 2026 - 2015 = 11 tuổi
-
----
-
-## Bảng Tóm Tắt
-
-| Thời gian | Toán học |
-|-----------|----------|
-| Phút | × 60 |
-| Giờ | × 3600 |
-| Ngày | Cộng |
-
----
-
-**Nhớ rằng:** Quản lý thời gian cần toán học! ⏰📅🎉
-
----
+3. **Vận dụng:** Một chuyến bay từ Hà Nội (UTC+7) cất cánh lúc $$9\text{ giờ}$$ sáng theo giờ Hà Nội và bay mất $$5\text{ giờ}$$ để đến Tokyo (UTC+9). Khi máy bay hạ cánh, đồng hồ ở Tokyo chỉ mấy giờ?
+<details><summary>Đáp án</summary>Giờ Hà Nội lúc hạ cánh: 9 + 5 = 14 giờ. Giờ Tokyo nhanh hơn 2 giờ → 14 + 2 = 16 giờ (4 giờ chiều).</details>
 
 ## Video tham khảo
 
@@ -117,3 +49,6 @@ Xem thêm trên YouTube để củng cố bài học:
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 
+<!-- vi-interactive:start -->
+{% include vi-interactive-lesson.html %}
+<!-- vi-interactive:end -->

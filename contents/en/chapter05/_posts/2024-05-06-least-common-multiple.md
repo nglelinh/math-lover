@@ -8,6 +8,9 @@ lang: en
 categories: [chapter05]
 lesson_type: required
 ---
+
+Welcome to **Least Common Multiple - The Smallest Shared Multiple**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 Two friends first visit the library on the same day. One comes back every 4 days. The other comes back every 6 days.
@@ -186,22 +189,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is learning to find the *next time two repeating schedules line up*.
-
-Helpful prompts:
-
-- "Write both skip-count lists. Do not stop at the first five if they have not met yet."
-- "Is that the smallest meeting, or just a later meeting?"
-- "Could you add the two numbers instead? Why does that fail for 4 and 6?"
-
-Family calendars (swim lesson every 3 days, library every 4 days) make the idea stick.
-
----
-
 ## Thinking Questions
 
 1. Why is the LCM never smaller than the larger of the two numbers?
 2. When is the LCM simply the product of the two numbers?
 3. How are GCF and LCM partners — one keeps the shared bricks, the other keeps every brick?
+
+## Practice Puzzles
+
+1. **Easy:** Find $$\text{lcm}(4, 6)$$.
+<details><summary>Answer</summary>12.</details>
+
+2. **Medium:** Bus A arrives every $$8$$ minutes and Bus B every $$12$$ minutes. If both arrive at 8:00 AM, when do they next arrive together?
+<details><summary>Answer</summary>lcm(8, 12) = 24 minutes → 8:24 AM.</details>
+
+3. **Challenge:** Find $$\text{lcm}(6, 9, 15)$$.
+<details><summary>Answer</summary>90.</details>
+

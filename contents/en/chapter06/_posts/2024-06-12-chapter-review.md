@@ -8,6 +8,9 @@ lang: en
 categories: [chapter06]
 lesson_type: required
 ---
+
+Welcome to **Chapter Review - Decimals, Ratios, and Percent**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A receipt, a recipe, and a sale sign walk into the same kitchen.
@@ -160,24 +163,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-This review is about *choosing a tool*, not racing through every exercise.
-
-Helpful prompts:
-
-- "Which trail is this — decimal, ratio, or percent?"
-- "Can you estimate before you compute?"
-- "Did you answer the question that was asked — discount, new price, or unit price?"
-
-A real receipt plus a recipe card is a complete exam.
-
-What comes next: later chapters move into data, geometry, and (in Chapter 11) everyday time, money, and measurement.
-
----
-
 ## Thinking Questions
 
 1. When do you line up decimal points, and when do you slide them?
 2. How can a unit rate turn a ratio story into ordinary multiplication?
 3. Why must you know the *original* before a percent off makes sense?
+
+## Practice Puzzles
+
+1. **Easy:** Express $$\frac{3}{8}$$ as a decimal and percentage.
+<details><summary>Answer</summary>0.375 and 37.5%.</details>
+
+2. **Medium:** A recipe uses $$2$$ cups of flour for $$5$$ pancakes. How many cups for $$15$$ pancakes?
+<details><summary>Answer</summary>6 cups.</details>
+
+3. **Challenge:** After a $$20\%$$ discount, a backpack costs $$240{,}000$$ VND. What was its original price?
+<details><summary>Answer</summary>240,000 ÷ 0.8 = 300,000 VND.</details>
+

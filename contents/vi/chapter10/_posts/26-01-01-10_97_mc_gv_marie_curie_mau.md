@@ -89,7 +89,6 @@ Có 18 hình lập phương như nhau, mỗi hình có cạnh là 1 cm. Xếp t�
 
 ![mc_gv-marie-curie-mau-2022-de-1]({{ site.baseurl }}/img/chapter10/mc_gv-marie-curie-mau-2022-de-1.png)
 
-
 ---
 
 ## Hoạt động
@@ -97,7 +96,6 @@ Có 18 hình lập phương như nhau, mỗi hình có cạnh là 1 cm. Xếp t�
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
-
 
 1. Làm đề **timed** (đúng thời gian nếu đề ghi).
 2. Chữa: khoanh dạng câu (biểu thức / PS / tuổi / chuyển động / hình / logic).
@@ -120,9 +118,3 @@ Xem thêm trên YouTube để củng cố bài học:
 1. Chọn **3 câu sai** — làm lại sau 2 ngày.
 2. Tìm 1 câu cùng dạng trong chuyên đề 10-02 → 10-11.
 3. Viết 5 dòng: em học được gì từ đề **đề mẫu**?
-
----
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Ưu tiên chữa lỗi lặp hơn làm dồn nhiều đề mới.

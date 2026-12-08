@@ -124,15 +124,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - Number Patterns](https://www.youtube.com/watch?v=vV7C7bXm4VI) — mathantics, English. Xem để nắm cách tìm quy luật mẫu hình số; phần này gắn với bài «08-02 Xác suất - Khả năng xảy ra của sự kiện».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **xác suất** - cách đo lường khả năng xảy ra của sự kiện!
-
-### Gợi ý thảo luận
-
-- Chơi trò tung đồng xu để hiểu xác suất
-- Xem dự báo thời tiết và thảo luận về xác suất
-- Tìm ví dụ xác suất trong cuộc sống

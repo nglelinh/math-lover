@@ -45,12 +45,9 @@ Bài này chứa **toàn bộ nội dung đề** theo từng năm (câu hỏi + 
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 
-
 1. Chọn **một năm** (ưu tiên gần nhất).  
 2. Làm **timed** toàn bộ đề năm đó.  
 3. Chữa + sổ lỗi (`trường + năm + dạng câu`).
-
-
 
 ---
 
@@ -89,7 +86,6 @@ Bài 2. Bạn Xuân mua sách toán và văn hết 70500 đồng, bạn Hạ mua
 Tải xuống
 
 -->
-
 
 ---
 
@@ -173,8 +169,6 @@ Tải xuống
 
 ![2006]({{ site.baseurl }}/img/chapter10/hub-ams-2006-2006-2014-de-4355e3.png)
 
-
-
 ---
 
 # Đề năm **2007** — Amsterdam (AMS)
@@ -211,7 +205,6 @@ Tải xuống
 
 -->
 
-
 ---
 
 # Đề năm **2008** — Amsterdam (AMS)
@@ -247,7 +240,6 @@ Bài 2. Cho hình thang ABCD; MA = MC; MN song song BD (xem hình vẽ). Giải 
 Tải xuống
 
 -->
-
 
 ---
 
@@ -336,7 +328,6 @@ Tính độ dài quãng đường AB.
 Tải xuống
 
 -->
-
 
 ---
 
@@ -430,7 +421,6 @@ Tải xuống
 
 -->
 
-
 ---
 
 # Đề năm **2011** — Amsterdam (AMS)
@@ -466,7 +456,6 @@ Bài 2. Cho bốn số tự nhiên bất kỳ a, b, c, d (a > b > c > d). Chứn
 Tải xuống
 
 -->
-
 
 ---
 
@@ -556,7 +545,6 @@ Tải xuống
 
 -->
 
-
 ---
 
 # Đề năm **2013** — Amsterdam (AMS)
@@ -594,7 +582,6 @@ Bài 2. Tìm số có bốn chữ số . Biết
 Tải xuống
 
 -->
-
 
 ---
 
@@ -643,8 +630,6 @@ Tải xuống
 ![2014]({{ site.baseurl }}/img/chapter10/hub-ams-2014-2006-2014-de-391379.png)
 
 ![2014]({{ site.baseurl }}/img/chapter10/hub-ams-2014-2006-2014-de-4355e3.png)
-
-
 
 ---
 
@@ -702,8 +687,6 @@ Bài 15. Lúc 6 giờ 30 phút sáng, một người đi bộ trên quãng đư�
 
 ![2020]({{ site.baseurl }}/img/chapter10/hub-ams-2020-2020-de-589e5c.png)
 
-
-
 ---
 
 # Đề năm **2020-2021** — Amsterdam (AMS)
@@ -715,20 +698,6 @@ Bài 14. Cho hình chữ nhật ABCD (như hình vẽ). M là một điểm trê
 Bài 15. Lúc 6 giờ 30 phút sáng, một người đi bộ trên quãng đường từ A đến B dài 10 km gồm 3 đoạn: đoạn lên dốc đi với vận tốc 3 km/giờ, đoạn xuống dốc đi với vận tốc 6 km/giờ, và một đoạn đường bằng dài 6 km. Khi đến B, người đó quay lại A ngay theo đường cũ và về tới A lúc 11 giờ 30 phút sáng cùng ngày. Tính thời gian người đó đi trên đoạn đường bằng cả đi lẫn về.
 
 ### Hình đề năm 2020-2021
-
-![2020-2021]({{ site.baseurl }}/img/chapter10/hub-ams-2020-2020-de-1.png)
-
-![2020-2021]({{ site.baseurl }}/img/chapter10/hub-ams-2020-2020-de-2.png)
-
-![2020-2021]({{ site.baseurl }}/img/chapter10/hub-ams-2020-2020-de-3.png)
-
-![2020-2021]({{ site.baseurl }}/img/chapter10/hub-ams-2020-2020-de-4.png)
-
-![2020-2021]({{ site.baseurl }}/img/chapter10/hub-ams-2020-2020-de-5.png)
-
-![2020-2021]({{ site.baseurl }}/img/chapter10/hub-ams-2020-2020-de-589e5c.png)
-
-
 
 ---
 
@@ -792,8 +761,6 @@ b) Tính tỉ số S A B N D S B N C
 
 ![2022]({{ site.baseurl }}/img/chapter10/hub-ams-2022-2022-de-5.png)
 
-
-
 ---
 
 # Đề năm **2022-2023** — Amsterdam (AMS)
@@ -841,20 +808,6 @@ a) So sánh diện tích hai tam giác BDN và BDM.
 b) Tính tỉ số S A B N D S B N C
 
 ### Hình đề năm 2022-2023
-
-![2022-2023]({{ site.baseurl }}/img/chapter10/hub-ams-2022-2022-de-1.png)
-
-![2022-2023]({{ site.baseurl }}/img/chapter10/hub-ams-2022-2022-de-141662.png)
-
-![2022-2023]({{ site.baseurl }}/img/chapter10/hub-ams-2022-2022-de-2.png)
-
-![2022-2023]({{ site.baseurl }}/img/chapter10/hub-ams-2022-2022-de-3.png)
-
-![2022-2023]({{ site.baseurl }}/img/chapter10/hub-ams-2022-2022-de-4.png)
-
-![2022-2023]({{ site.baseurl }}/img/chapter10/hub-ams-2022-2022-de-5.png)
-
-
 
 ---
 
@@ -914,8 +867,6 @@ Bài 3. Đăng và Khoa chạy trên một đường tròn khép kín, hai bạn
 
 ![2023]({{ site.baseurl }}/img/chapter10/hub-ams-2023-2023-de-4.png)
 
-
-
 ---
 
 # Đề năm **2023-2024** — Amsterdam (AMS)
@@ -972,20 +923,6 @@ Bài 3. Đăng và Khoa chạy trên một đường tròn khép kín, hai bạn
 
 ### Hình đề năm 2023-2024
 
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ams-2023-2023-2024-de-237338.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ams-2023-2023-2024-de-90b2a3.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ams-2023-2023-de-1.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ams-2023-2023-de-2.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ams-2023-2023-de-3.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ams-2023-2023-de-4.png)
-
-
-
 ---
 
 # Đề năm **mẫu** — Amsterdam (AMS)
@@ -1022,7 +959,6 @@ Bài 1: Chứng minh nếu có n số tự nhiên có tích bằng n và có t�
 
 Bài 2: Cho tam giác ABC có diện tích $$600\,\mathrm{cm}^{2}$$ . Trên cạnh BC lấy các điểm M và N sao cho BM = CN = (1/4)BC. Trên cạnh AB lấy điểm E, trên cạnh AC lấy điểm F sao cho ACME là hình thang có đáy là AC và ME; ABNF là hình thang có đáy là AB và NF. Kéo dài EM và FN cắt nhau tại K. Tính diện tích hình thang ABKC.
 
-
 ---
 
 ## Video tham khảo
@@ -1034,7 +970,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Divisibility tests for 2, 3, 4, 5, 6, 9, 10 &#124; Factors and multiples &#124; Pre-Algebra &#124; Khan Academy](https://www.youtube.com/watch?v=Df9h5t64NlQ) — Khan Academy, English. Xem để nắm phép thử chia hết, kể cả cộng các chữ số; phần này gắn với bài «10-15 Đề Amsterdam (AMS) (2005–2024)».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Làm 2–3 năm gần nhất trước; chữa lỗi lặp trước khi sang đề khác.

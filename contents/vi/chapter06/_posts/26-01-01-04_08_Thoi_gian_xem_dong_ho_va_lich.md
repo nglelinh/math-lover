@@ -135,21 +135,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Toán Lớp 3 - Phương Pháp Chia Tư Duy&#124; #toancohien #hocphepchia #toantuduy #giaitoanthongminh](https://www.youtube.com/watch?v=1MItnAP54bs) — TOÁN CÔ HIỀN, tiếng Việt. Xem để nắm cách chia theo tư duy, không chỉ thuộc lòng; phần này gắn với bài «05-15 Thời gian - Xem đồng hồ và lịch».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **thời gian** - cách tổ chức cuộc sống và làm việc hiệu quả!
-
-### Gợi ý thảo luận
-
-- Cùng con lập thời gian biểu mỗi ngày
-- Cho con xem lịch và đánh dấu ngày đặc biệt
-- Tập tính giờ đi học, giờ chơi
-
-### Kỹ năng phát triển
-
-- Quản lý thời gian
-- Tư duy logic
-- Lập kế hoạch

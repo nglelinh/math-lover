@@ -9,114 +9,34 @@ categories:
 - chapter03
 lesson_type: optional
 ---
+
+Khi xem một bộ phim hoạt hình mượt mà trên màn hình, thực chất mắt em đang nhìn thấy hàng chục bức ảnh tĩnh lướt qua mỗi giây — đó chính là toán học của **tốc độ khung hình** và **tỉ lệ màn hình**!
+
 ## Mục tiêu
 
-Trong bài học này, các em sẽ khám phá toán học trong làm phim, hiểu được cách toán học tạo ra hiệu ứng đặc biệt.
+- Hiểu khái niệm **khung hình trên giây (FPS)** và tính tổng số khung hình của một đoạn phim.
+- Tính thời lượng phim và tỉ lệ khung hình chữ nhật.
 
----
+## Khám phá toán học
 
-## Giới thiệu
+### 1. Tốc độ khung hình (FPS)
+Phim hoạt hình thường chiếu ở mức **$$24\text{ khung hình/giây}$$** (24 FPS), còn trò chơi điện tử mượt chạy ở **$$60\text{ FPS}$$**.
+Một đoạn hoạt hình dài $$10\text{ giây}$$ ở $$24\text{ FPS}$$ cần:
+$$24 \times 10 = 240\text{ bức ảnh}$$!
 
-<!-- vi-interactive:start -->
-{% include vi-interactive-lesson.html %}
-<!-- vi-interactive:end -->
-Các em thích xem phim không?
-Phim ảnh dùng rất nhiều toán học!
+### 2. Tỉ lệ màn hình 16 : 9
+Màn hình TV hiện đại có tỉ lệ chiều rộng : chiều cao là $$16 : 9$$. Nếu chiều rộng là $$160\text{ cm}$$ thì chiều cao là $$90\text{ cm}$$.
 
-Hãy cùng khám phá!
+## Bài tập
 
----
+1. **Nhận biết:** Một đoạn video dài $$5\text{ giây}$$ chạy ở tốc độ $$30\text{ khung hình/giây}$$ có tất cả bao nhiêu khung hình?
+<details><summary>Đáp án</summary>30 × 5 = 150 khung hình.</details>
 
-## 1. Quay Phim
-### Tốc độ khung hình
+2. **Thông hiểu:** Một bộ phim dài $$1\text{ giờ } 45\text{ phút}$$ bắt đầu chiếu lúc $$19\text{ giờ } 20\text{ phút}$$. Phim kết thúc lúc mấy giờ?
+<details><summary>Đáp án</summary>19h20 + 1h45 = 20h65 = 21 giờ 05 phút.</details>
 
-![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
-- Phim thường: 24 khung/giây
-- Phim chậm: 60 khung/giây
-
-### Toán học
-
-1 phim 120 phút = 120 × 60 × 24 = 172.800 khung hình
-
----
-
-## 2. Hiệu Ứng Đặc Biệt
-
-### CGI
-
-Dùng máy tính tạo hình 3D
-
-### Toán học
-
-- Tọa độ 3D
-- Đổ bóng
-- Phản chiếu
-
----
-
-## 3. Âm Thanh
-
-### Âm thanh vòm
-
-- 5.1 kênh
-- 7.1 kênh
-
-### Toán học
-
-Tính toán độ trễ của âm thanh
-
----
-
-## 4. Quay Chuyển Cảnh
-
-### Góc máy
-
-- Góc rộng: 180°
-- Góc hẹp: 30°
-
-### Toán học
-
-Tính góc nghiêng
-
----
-
-## 5. Màu Sắc
-
-### Độ sâu màu
-
-- 8-bit: 256 màu
-- 16-bit: 65.536 màu
-- 24-bit: 16.7 triệu màu
-
----
-
-## 6. Chiếu Phim
-
-### Tỷ lệ màn hình
-
-- 16:9 (HD)
-- 21:9 (Cinematic)
-
-### Toán học
-
-Tính tỷ lệ chiều cao/chiều rộng
-
----
-
-## Bảng Tóm Tắt
-
-| Phim ảnh | Toán học |
-|----------|----------|
-| Khung hình | Nhân |
-| CGI | Tọa độ |
-| Âm thanh | Tính toán |
-| Màu sắc | Lũy thừa |
-
----
-
-**Nhớ rằng:** Phim ảnh đẹp nhờ toán học! 🎬🎥🎉
-
----
+3. **Vận dụng:** Một bức ảnh có tỉ lệ $$4 : 3$$ và chiều cao là $$600\text{ pixel}$$. Chiều rộng của bức ảnh là bao nhiêu pixel?
+<details><summary>Đáp án</summary>Chiều rộng = (600 : 3) × 4 = 800 pixel.</details>
 
 ## Video tham khảo
 
@@ -128,3 +48,6 @@ Xem thêm trên YouTube để củng cố bài học:
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 
+<!-- vi-interactive:start -->
+{% include vi-interactive-lesson.html %}
+<!-- vi-interactive:end -->

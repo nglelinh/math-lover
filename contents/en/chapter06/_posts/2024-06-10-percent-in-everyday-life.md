@@ -8,6 +8,9 @@ lang: en
 categories: [chapter06]
 lesson_type: required
 ---
+
+Welcome to **Percent in Everyday Life - Sales and Simple Interest**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A jacket tag says 150,000 dong. A sticker says “30% off.”
@@ -154,22 +157,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is practicing *three-box thinking*: original, percent change, new amount.
-
-Helpful prompts:
-
-- "What is the 20% of?"
-- "Did you find the discount, or the price you pay?"
-- "Can you check with 10% first?"
-
-Read a real receipt together. Ignore extra fees for now; hunt only the percent and the original.
-
----
-
 ## Thinking Questions
 
 1. Why is the discount not the same as the new price?
 2. Why do we compute interest from the starting amount in this lesson?
 3. When would “30% off” be a worse deal than “20% off”?
+
+## Practice Puzzles
+
+1. **Easy:** A shirt costs $$200{,}000$$ VND and is $$10\%$$ off. How much is the discount?
+<details><summary>Answer</summary>20,000 VND (sale price 180,000 VND).</details>
+
+2. **Medium:** A jacket originally $$500{,}000$$ VND is $$30\%$$ off. What is the sale price?
+<details><summary>Answer</summary>500,000 × 70% = 350,000 VND.</details>
+
+3. **Challenge:** You deposit $$1{,}000{,}000$$ VND at $$6\%$$ simple interest per year. How much interest do you earn in $$1$$ year?
+<details><summary>Answer</summary>60,000 VND.</details>
+

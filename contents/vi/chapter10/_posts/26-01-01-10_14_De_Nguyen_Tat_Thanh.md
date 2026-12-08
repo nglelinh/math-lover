@@ -50,12 +50,9 @@ Bài này chứa **toàn bộ nội dung đề** theo từng năm (câu hỏi + 
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 
-
 1. Chọn **một năm** (ưu tiên gần nhất).  
 2. Làm **timed** toàn bộ đề năm đó.  
 3. Chữa + sổ lỗi (`trường + năm + dạng câu`).
-
-
 
 ---
 
@@ -89,7 +86,6 @@ Tải xuống
 
 -->
 
-
 ---
 
 # Đề năm **2008** — Nguyễn Tất Thành
@@ -117,7 +113,6 @@ Lớp 6A có 5 tổ đi trồng cây, số người trong mỗi tổ bằng nhau
 Tải xuống
 
 -->
-
 
 ---
 
@@ -151,7 +146,6 @@ Tải xuống
 
 -->
 
-
 ---
 
 # Đề năm **2010** — Nguyễn Tất Thành
@@ -183,7 +177,6 @@ Người ta quan sát một xe lửa đi qua một chiếc cầu dài 60m mất 
 Tải xuống
 
 -->
-
 
 ---
 
@@ -221,7 +214,6 @@ Tải xuống
 
 -->
 
-
 ---
 
 # Đề năm **2012** — Nguyễn Tất Thành
@@ -251,7 +243,6 @@ Một tàu thủy vượt sông với vận tốc không đổi, xuôi dòng kh�
 Tải xuống
 
 -->
-
 
 ---
 
@@ -289,7 +280,6 @@ Tải xuống
 
 -->
 
-
 ---
 
 # Đề năm **2014** — Nguyễn Tất Thành
@@ -323,7 +313,6 @@ Một mảnh đất hình chữ nhật có diện tích là $$300\,\mathrm{m}^{2
 Tải xuống
 
 -->
-
 
 ---
 
@@ -405,8 +394,6 @@ Câu 12 .   Mỗi sáng Nam cùng anh chạy bộ quanh bờ hồ Nghĩa Tân.  
 
 ![2018]({{ site.baseurl }}/img/chapter10/hub-ntt-2018-2018-de-3.png)
 
-
-
 ---
 
 # Đề năm **2018-2019** — Nguyễn Tất Thành
@@ -470,20 +457,6 @@ Trong số học sinh tham gia dự án chăm sóc hoa, cây cảnh ở khuôn v
 Câu 12 .   Mỗi sáng Nam cùng anh chạy bộ quanh bờ hồ Nghĩa Tân.  Hai anh  em  chạy cùng chiều với  vận tốc không đổi, xuất phát cùng một lúc, từ cùng một điểm thì  sau 45 phút lại gặp nhau. Tính vận tốc trung bình của Nam. Biết rằng một vòng quanh bờ  hồ dài 3km, Nam chạy chậm hơn anh và nếu chạy ngược chiều thì sau 10 phút lại gặp nhau.
 
 ### Hình đề năm 2018-2019
-
-![2018-2019]({{ site.baseurl }}/img/chapter10/hub-ntt-2018-2018-de-1.jpg)
-
-![2018-2019]({{ site.baseurl }}/img/chapter10/hub-ntt-2018-2018-de-1.png)
-
-![2018-2019]({{ site.baseurl }}/img/chapter10/hub-ntt-2018-2018-de-2.jpg)
-
-![2018-2019]({{ site.baseurl }}/img/chapter10/hub-ntt-2018-2018-de-2.png)
-
-![2018-2019]({{ site.baseurl }}/img/chapter10/hub-ntt-2018-2018-de-3.jpg)
-
-![2018-2019]({{ site.baseurl }}/img/chapter10/hub-ntt-2018-2018-de-3.png)
-
-
 
 ---
 
@@ -557,8 +530,6 @@ b) Vào lúc mấy giờ thì khoảng cách giữa ô tô và taxi bằng kho�
 
 ![2019]({{ site.baseurl }}/img/chapter10/hub-ntt-2019-2019-de-4.png)
 
-
-
 ---
 
 # Đề năm **2019-2020** — Nguyễn Tất Thành
@@ -621,16 +592,6 @@ b) Vào lúc mấy giờ thì khoảng cách giữa ô tô và taxi bằng kho�
 
 ### Hình đề năm 2019-2020
 
-![2019-2020]({{ site.baseurl }}/img/chapter10/hub-ntt-2019-2019-de-1.png)
-
-![2019-2020]({{ site.baseurl }}/img/chapter10/hub-ntt-2019-2019-de-2.png)
-
-![2019-2020]({{ site.baseurl }}/img/chapter10/hub-ntt-2019-2019-de-3.png)
-
-![2019-2020]({{ site.baseurl }}/img/chapter10/hub-ntt-2019-2019-de-4.png)
-
-
-
 ---
 
 # Đề năm **2020** — Nguyễn Tất Thành
@@ -691,8 +652,6 @@ b) Biết năm mà Lào tham gia sau Việt Nam nhưng trước 2010. Biết t�
 
 ![2020]({{ site.baseurl }}/img/chapter10/hub-ntt-2020-2020-2021-dap-an-d191d7.jpg)
 
-
-
 ---
 
 # Đề năm **2020-2021** — Nguyễn Tất Thành
@@ -741,18 +700,6 @@ b) Biết năm mà Lào tham gia sau Việt Nam nhưng trước 2010. Biết t�
 
 ### Hình đề năm 2020-2021
 
-![2020-2021]({{ site.baseurl }}/img/chapter10/hub-ntt-2020-2020-de-1.png)
-
-![2020-2021]({{ site.baseurl }}/img/chapter10/hub-ntt-2020-2020-de-2.png)
-
-![2020-2021]({{ site.baseurl }}/img/chapter10/hub-ntt-2020-2020-de-3.png)
-
-![2020-2021]({{ site.baseurl }}/img/chapter10/hub-ntt-2020-2020-de-4.png)
-
-![2020-2021]({{ site.baseurl }}/img/chapter10/hub-ntt-2020-2020-2021-dap-an-d191d7.jpg)
-
-
-
 ---
 
 # Đề năm **2021** — Nguyễn Tất Thành
@@ -799,8 +746,6 @@ b) Thực tế khi đi đến C, xe đã gặp trục trặc nên phải dừng 
 
 ![2021]({{ site.baseurl }}/img/chapter10/hub-ntt-2021-2021-de-a9ceda.jpg)
 
-
-
 ---
 
 # Đề năm **2021-2022** — Nguyễn Tất Thành
@@ -832,20 +777,6 @@ a) Nếu đi theo dự định thì ô tô đến B khi nào?
 b) Thực tế khi đi đến C, xe đã gặp trục trặc nên phải dừng lại và sửa chữa 5 phút. Sau khi sửa xong thì ô tô đi với vận tốc 60km/giờ và đến B sớm hơn dự kiến 5 phút. Tính quãng đường AC.
 
 ### Hình đề năm 2021-2022
-
-![2021-2022]({{ site.baseurl }}/img/chapter10/hub-ntt-2021-2021-de-1.png)
-
-![2021-2022]({{ site.baseurl }}/img/chapter10/hub-ntt-2021-2021-de-2.png)
-
-![2021-2022]({{ site.baseurl }}/img/chapter10/hub-ntt-2021-2021-de-3.png)
-
-![2021-2022]({{ site.baseurl }}/img/chapter10/hub-ntt-2021-2021-de-4.png)
-
-![2021-2022]({{ site.baseurl }}/img/chapter10/hub-ntt-2021-2020-2021-dap-an-d191d7.jpg)
-
-![2021-2022]({{ site.baseurl }}/img/chapter10/hub-ntt-2021-2021-de-a9ceda.jpg)
-
-
 
 ---
 
@@ -931,8 +862,6 @@ b) Tính quãng đường từ bến A đến bến B.
 
 ![2022]({{ site.baseurl }}/img/chapter10/hub-ntt-2022-2022-de-e493b0.png)
 
-
-
 ---
 
 # Đề năm **2022-2023** — Nguyễn Tất Thành
@@ -1004,18 +933,6 @@ a) Tính vận tốc của thuyền khi đi ngược dòng.
 b) Tính quãng đường từ bến A đến bến B.
 
 ### Hình đề năm 2022-2023
-
-![2022-2023]({{ site.baseurl }}/img/chapter10/hub-ntt-2022-2022-de-1.png)
-
-![2022-2023]({{ site.baseurl }}/img/chapter10/hub-ntt-2022-2022-de-2.png)
-
-![2022-2023]({{ site.baseurl }}/img/chapter10/hub-ntt-2022-2022-de-3.png)
-
-![2022-2023]({{ site.baseurl }}/img/chapter10/hub-ntt-2022-2022-de-ce00d2.jpg)
-
-![2022-2023]({{ site.baseurl }}/img/chapter10/hub-ntt-2022-2022-de-e493b0.png)
-
-
 
 ---
 
@@ -1113,8 +1030,6 @@ Biết diện tích hình chữ nhật ABCD là $$144\,\mathrm{cm}^{2}$$, tính:
 
 ![2023]({{ site.baseurl }}/img/chapter10/hub-ntt-2023-2023-de-4.png)
 
-
-
 ---
 
 # Đề năm **2023-2024** — Nguyễn Tất Thành
@@ -1198,20 +1113,6 @@ Biết diện tích hình chữ nhật ABCD là $$144\,\mathrm{cm}^{2}$$, tính:
 2. Diện tích tứ giác AEGD.
 
 ### Hình đề năm 2023-2024
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ntt-2023-2023-de-0a5a77.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ntt-2023-2023-de-0c2fca.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ntt-2023-2023-de-1.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ntt-2023-2023-de-2.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ntt-2023-2023-de-3.png)
-
-![2023-2024]({{ site.baseurl }}/img/chapter10/hub-ntt-2023-2023-de-4.png)
-
-
 
 ---
 
@@ -1324,8 +1225,6 @@ Biết diện tích hình tam giác ABC bằng 60cm.
 ![2024]({{ site.baseurl }}/img/chapter10/hub-ntt-2024-2024-de-4.png)
 
 ![2024]({{ site.baseurl }}/img/chapter10/hub-ntt-2024-2024-de-47c395.png)
-
-
 
 ---
 
@@ -1683,8 +1582,6 @@ Cho nửa hình tròn có đường kính 40cm, người thợ mộc cắt 2 n�
 
 ![2025]({{ site.baseurl }}/img/chapter10/hub-ntt-2025-2025-loigiaihay-trang-06.png)
 
-
-
 ---
 
 ## Video tham khảo
@@ -1696,7 +1593,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Speed, Distance and Time](https://www.youtube.com/watch?v=o8DSb6D-0fw) — corbettmaths, English. Xem để nắm mối liên hệ quãng đường, vận tốc và thời gian; phần này gắn với bài «10-14 Đề Nguyễn Tất Thành (2007–2025)».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Làm 2–3 năm gần nhất trước; chữa lỗi lặp trước khi sang đề khác.

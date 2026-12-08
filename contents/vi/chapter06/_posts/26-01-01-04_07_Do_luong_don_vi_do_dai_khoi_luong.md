@@ -136,21 +136,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Math Antics - Area](https://www.youtube.com/watch?v=xCdxURXMdFY) — mathantics, English. Xem để nắm diện tích là số ô vuông phủ kín hình; phần này gắn với bài «05-13 Đo lường - Đơn vị đo độ dài và khối lượng».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **đo lường** - kỹ năng quan trọng trong khoa học và đời sống!
-
-### Gợi ý thảo luận
-
-- Cùng con đo các vật trong nhà
-- So sánh cân nặng các đồ vật
-- Tìm hiểu cân điện tử hoạt động thế nào
-
-### Kỹ năng phát triển
-
-- Đo lường chính xác
-- Ước lượng hợp lý
-- Tư duy thực tế

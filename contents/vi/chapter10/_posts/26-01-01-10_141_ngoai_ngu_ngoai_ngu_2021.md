@@ -99,7 +99,6 @@ D. 40 phút
 
 ![ngoai_ngu-ngoai-ngu-2021-2021-de-5]({{ site.baseurl }}/img/chapter10/ngoai_ngu-ngoai-ngu-2021-2021-de-5.png)
 
-
 ---
 
 ## Hoạt động
@@ -107,7 +106,6 @@ D. 40 phút
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
-
 
 1. Làm đề **timed** (đúng thời gian nếu đề ghi).
 2. Chữa: khoanh dạng câu (biểu thức / PS / tuổi / chuyển động / hình / logic).
@@ -130,9 +128,3 @@ Xem thêm trên YouTube để củng cố bài học:
 1. Chọn **3 câu sai** — làm lại sau 2 ngày.
 2. Tìm 1 câu cùng dạng trong chuyên đề 10-02 → 10-11.
 3. Viết 5 dòng: em học được gì từ đề **2021**?
-
----
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Ưu tiên chữa lỗi lặp hơn làm dồn nhiều đề mới.

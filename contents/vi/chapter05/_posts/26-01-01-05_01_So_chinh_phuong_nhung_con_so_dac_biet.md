@@ -139,21 +139,3 @@ Xem thêm trên YouTube để củng cố bài học:
 - [Basic multiplication &#124; Multiplication and division &#124; Arithmetic &#124; Khan Academy](https://www.youtube.com/watch?v=mvOkMYCygps) — Khan Academy, English. Xem để nắm phép nhân cơ bản; phần này gắn với bài «04-02 Số chính phương - Những con số đặc biệt».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
-
-## Góc cha mẹ
-
-### Điều em đang khám phá
-
-Con đang học về **số chính phương** - những con số tạo thành hình vuông hoàn hảo!
-
-### Gợi ý thảo luận
-
-- Cùng con tìm các số chính phương trong cuộc sống
-- Vẽ hình vuông với các chấm để hiểu rõ hơn
-- Chơi trò đoán số chính phương
-
-### Kỹ năng phát triển
-
-- Nhận biết mẫu hình
-- Tư duy không gian
-- Ghi nhớ các số đặc biệt

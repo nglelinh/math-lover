@@ -92,9 +92,3 @@ Hiện nay mẹ gấp đôi tổng hai con. Sau 5 năm… *(tự thêm số li�
 
 ### Bài 4
 Tự đặt 1 bài tuổi cho bạn.
-
----
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Ưu tiên chữa lỗi lặp hơn làm dồn nhiều đề mới.

@@ -15,7 +15,6 @@ Chương này **gom dạng đề thật** — Hà Nội, TP.HCM, cả nước �
 
 ---
 
-
 ## Mục tiêu
 
 - biết đề CLC thường kiểm tra những dạng nào
@@ -73,7 +72,6 @@ Không ghi mơ hồ “đề cũ” / “đề HCM”. Bài 10-12 → 10-17 có 
 
 ## Hoạt động khám phá
 
-
 ## Minh họa chuyển động
 
 {% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Minh họa: Bài toán Chuyển động" badge="Hoạt hình" height="340px" %}
@@ -129,9 +127,3 @@ Viết sổ lỗi 3 cột: **dạng** | **lỗi** | **bài ôn lại**.
 
 ### Bài 3
 Chọn 1 đề 45 phút (NTT hoặc Giảng Võ) để làm tuần này — ghi ngày vào lịch.
-
----
-
-## Góc cha mẹ
-
-Cùng con ghi rõ **trường + năm đề** trên mỗi bài làm. Ưu tiên chữa lỗi lặp hơn làm dồn nhiều đề mới.

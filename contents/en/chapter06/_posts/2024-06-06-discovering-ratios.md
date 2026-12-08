@@ -8,6 +8,9 @@ lang: en
 categories: [chapter06]
 lesson_type: required
 ---
+
+Welcome to **Discovering Ratios - Comparing by Dividing**! In this discovery lesson, we explore key ideas step by step with visual intuition and hands-on puzzles.
+
 ## Hook
 
 A class has 15 boys and 10 girls.
@@ -179,22 +182,20 @@ Watch a public video that matches this lesson:
 
 *Videos: YouTube — educational channels; each link checked with oEmbed.*
 
-## Parent Corner
-
-The child is learning to compare by *sharing out*, not only by finding a difference.
-
-Helpful prompts:
-
-- "Can you say that as 'for every'?"
-- "What number divides both parts?"
-- "If we keep the ratio and change one number, what happens to the other?"
-
-Sale signs, recipes, and class votes are good hunting grounds.
-
----
-
 ## Thinking Questions
 
 1. How is $$1 : 2$$ different from $$2 : 1$$?
 2. What does 50% mean in ratio language?
 3. When is a ratio more useful than a subtraction comparison?
+
+## Practice Puzzles
+
+1. **Easy:** A basket has $$4$$ apples and $$6$$ oranges. Write the simplified ratio of apples to oranges.
+<details><summary>Answer</summary>4 : 6 = 2 : 3.</details>
+
+2. **Medium:** In a class of $$30$$ students, the ratio of boys to girls is $$2 : 3$$. How many boys are there?
+<details><summary>Answer</summary>30 ÷ (2 + 3) × 2 = 12 boys.</details>
+
+3. **Challenge:** Paint is mixed in ratio $$3 : 5$$ (blue : white). If you use $$12$$ cups of blue, how many cups of white do you need?
+<details><summary>Answer</summary>12 ÷ 3 × 5 = 20 cups of white.</details>
+
