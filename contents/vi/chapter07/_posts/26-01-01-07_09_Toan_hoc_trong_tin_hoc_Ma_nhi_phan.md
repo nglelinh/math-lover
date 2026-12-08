@@ -93,7 +93,7 @@ Bốn bóng đèn có thể đếm từ 0 đến 15. Bóng sáng là 1, bóng t�
 
 ## Minh họa chuyển động
 
-{% include interactive-frame.html path="interactives/chapter07/binary-bits.html" title="Minh họa chuyển động: Thẻ Nhị phân 8-bit của Máy tính" badge="Hoạt hình" description="Kéo số thập phân 0–255 để thấy các thẻ bit 128, 64, 32, 16, 8, 4, 2, 1 bật/tắt." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter07/binary-bits.html" title="Minh họa chuyển động: Thẻ Nhị phân 8-bit của Máy tính" badge="Hoạt hình" description="Kéo số thập phân 0–255 để thấy các thẻ bit 128, 64, 32, 16, 8, 4, 2, 1 bật/tắt." height="450px" %}
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

@@ -20,7 +20,7 @@ Every soup can, water pipe, and pencil is a **cylinder**! If you peel the paper 
 
 Switch between **Cylinder** and **Cone** in the 3D viewer to compare their shapes and volume formulas:
 
-{% include interactive-frame.html path="interactives/chapter08/solids-3d.html" title="Interactive Animation: Cylinder & Cone 3D" badge="3D Animation" description="Compare rotating Cylinder (πr²h) and Cone (⅓πr²h) models." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter08/solids-3d.html" title="Interactive Animation: Cylinder & Cone 3D" badge="3D Animation" description="Compare rotating Cylinder (πr²h) and Cone (⅓πr²h) models." height="450px" %}
 
 ## Core Formulas
 

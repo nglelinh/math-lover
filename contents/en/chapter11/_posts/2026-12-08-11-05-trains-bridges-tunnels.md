@@ -19,7 +19,7 @@ When an $$80\text{ m}$$ train crosses a $$200\text{ m}$$ bridge, how far does th
 
 Adjust the bridge and train lengths and watch the golden nose and blue tail:
 
-{% include interactive-frame.html path="interactives/chapter11/train-bridge.html" title="Interactive Animation: Train Crossing a Bridge" badge="Animation" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter11/train-bridge.html" title="Interactive Animation: Train Crossing a Bridge" badge="Animation" height="450px" %}
 
 ## Core Rules
 

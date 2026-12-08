@@ -20,7 +20,7 @@ Khi một chiếc xe đạp đi đều trên đường thẳng, **vị trí** c�
 
 Hãy kéo thanh trượt vận tốc $$v$$ và thời gian $$t$$ để xem chấm tròn chuyển động trên đường thẳng và đường đồ thị **Vị trí – Thời gian** tự vẽ:
 
-{% include interactive-frame.html path="interactives/chapter11/position-time-graph.html" title="Minh họa: Vị trí, Vận tốc & Thời gian" badge="Hoạt hình" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter11/position-time-graph.html" title="Minh họa: Vị trí, Vận tốc & Thời gian" badge="Hoạt hình" height="450px" %}
 
 ## Quy tắc cốt lõi
 

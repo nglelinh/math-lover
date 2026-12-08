@@ -65,7 +65,7 @@ Khi mẫu số giống nhau, phân số nào có **tử số lớn hơn** thì l
 
 ## Minh họa chuyển động
 
-{% include interactive-frame.html path="interactives/chapter04/fraction-pizza.html" title="Minh họa chuyển động: So sánh hai phân số trực quan" badge="Hoạt hình" description="Cắt bánh trực tiếp và quan sát tỉ lệ phần trăm để so sánh nhanh." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter04/fraction-pizza.html" title="Minh họa chuyển động: So sánh hai phân số trực quan" badge="Hoạt hình" description="Cắt bánh trực tiếp và quan sát tỉ lệ phần trăm để so sánh nhanh." height="450px" %}
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

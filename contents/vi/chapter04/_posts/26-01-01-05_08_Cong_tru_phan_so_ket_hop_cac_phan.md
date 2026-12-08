@@ -73,7 +73,7 @@ Tương tự cộng, trừ tử số khi đã cùng mẫu!
 
 ## Minh họa chuyển động
 
-{% include interactive-frame.html path="interactives/chapter04/fraction-add-sub.html" title="Minh họa chuyển động: Thanh ghép Cộng Phân số" badge="Hoạt hình" description="Chia nhỏ hai thanh phân số về cùng mẫu số chung rồi ghép lại thành tổng." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter04/fraction-add-sub.html" title="Minh họa chuyển động: Thanh ghép Cộng Phân số" badge="Hoạt hình" description="Chia nhỏ hai thanh phân số về cùng mẫu số chung rồi ghép lại thành tổng." height="450px" %}
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

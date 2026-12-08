@@ -20,7 +20,7 @@ Hai bạn đi từ hai đầu đoạn đường hướng về phía nhau. Mỗi 
 
 Chọn chế độ **Opposite (Ngược chiều)**, thay đổi vận tốc $$v_1, v_2$$ để xem hai xe tiến lại gần nhau và gặp nhau đúng lúc nào:
 
-{% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Minh họa: Hai xe đi ngược chiều gặp nhau" badge="Hoạt hình" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Minh họa: Hai xe đi ngược chiều gặp nhau" badge="Hoạt hình" height="450px" %}
 
 ## Quy tắc cốt lõi
 

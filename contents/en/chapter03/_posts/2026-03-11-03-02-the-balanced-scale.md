@@ -269,4 +269,4 @@ Happy balancing! 🎉
 
 ## Interactive Animation
 
-{% include interactive-frame.html path="interactives/chapter03/balance-scale.html" title="Interactive Animation: Balanced Scale Equation Explorer" badge="Animation" description="Adjust the mystery box x and watch the balance scale level out when both sides match." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter03/balance-scale.html" title="Interactive Animation: Balanced Scale Equation Explorer" badge="Animation" description="Adjust the mystery box x and watch the balance scale level out when both sides match." height="450px" %}

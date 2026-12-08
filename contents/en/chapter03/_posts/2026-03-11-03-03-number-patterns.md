@@ -290,4 +290,4 @@ Happy pattern hunting! 🎉
 
 ## Interactive Animation
 
-{% include interactive-frame.html path="interactives/chapter03/pascal-triangle.html" title="Interactive Animation: Pascal's Triangle Explorer" badge="Animation" description="Watch each row build from the two numbers above it and highlight odd-number patterns." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter03/pascal-triangle.html" title="Interactive Animation: Pascal's Triangle Explorer" badge="Animation" description="Watch each row build from the two numbers above it and highlight odd-number patterns." height="450px" %}

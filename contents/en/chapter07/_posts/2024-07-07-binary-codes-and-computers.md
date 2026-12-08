@@ -206,7 +206,7 @@ Watch a public video that matches this lesson:
 
 ## Interactive Animation
 
-{% include interactive-frame.html path="interactives/chapter07/binary-bits.html" title="Interactive Animation: 8-Bit Binary Computer Cards" badge="Animation" description="Slide any number 0–255 or press Count Up to watch binary switches flip ON and OFF." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter07/binary-bits.html" title="Interactive Animation: 8-Bit Binary Computer Cards" badge="Animation" description="Slide any number 0–255 or press Count Up to watch binary switches flip ON and OFF." height="450px" %}
 
 ## Practice Puzzles
 

@@ -154,7 +154,7 @@ Nó giống như một khu vườn số học, nơi mỗi hàng lại mở ra m�
 
 ## Minh họa chuyển động
 
-{% include interactive-frame.html path="interactives/chapter03/pascal-triangle.html" title="Minh họa chuyển động: Tam giác Pascal phát sáng" badge="Hoạt hình" description="Xem từng hàng Tam giác Pascal được tạo từ tổng 2 số phía trên và tô màu số lẻ." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter03/pascal-triangle.html" title="Minh họa chuyển động: Tam giác Pascal phát sáng" badge="Hoạt hình" description="Xem từng hàng Tam giác Pascal được tạo từ tổng 2 số phía trên và tô màu số lẻ." height="450px" %}
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

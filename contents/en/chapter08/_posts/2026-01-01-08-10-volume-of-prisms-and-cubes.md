@@ -20,7 +20,7 @@ lesson_type: required
 
 Use the **Size** slider to see how a cube's volume $$V = a^3$$ grows much faster than its side length $$a$$:
 
-{% include interactive-frame.html path="interactives/chapter08/solids-3d.html" title="Interactive Animation: Cube & Volume" badge="3D Animation" description="Resize the rotating cube to compare side length, surface area (6a²), and volume (a³)." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter08/solids-3d.html" title="Interactive Animation: Cube & Volume" badge="3D Animation" description="Resize the rotating cube to compare side length, surface area (6a²), and volume (a³)." height="450px" %}
 
 ## Core Formulas
 

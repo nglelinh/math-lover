@@ -15,7 +15,7 @@ Shared work and pipe-filling problems appear in over **one-third of Grade 6 entr
 
 Adjust the fill times of **Pipe A** and **Pipe B** to watch how fast they fill the tank together:
 
-{% include interactive-frame.html path="interactives/chapter10/pipes-work.html" title="Interactive Animation: Pipes & Shared Work" badge="Animation" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter10/pipes-work.html" title="Interactive Animation: Pipes & Shared Work" badge="Animation" height="450px" %}
 
 ## Core Rules
 

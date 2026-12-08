@@ -20,7 +20,7 @@ Two friends start at opposite ends of a road and travel toward each other. Every
 
 Adjust $$v_1$$ and $$v_2$$ in **Opposite** mode to watch the two cars meet:
 
-{% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Interactive Animation: Opposite Motion" badge="Animation" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Interactive Animation: Opposite Motion" badge="Animation" height="450px" %}
 
 ## Core Formula
 

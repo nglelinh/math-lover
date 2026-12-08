@@ -20,7 +20,7 @@ Why is $$3 \times 4$$ always equal to $$4 \times 3$$? If you arrange 12 dots in 
 
 Adjust **Rows** and **Cols** or press **Swap (Commutative)** to see why $$a \times b$$ and $$b \times a$$ have the exact same dots!
 
-{% include interactive-frame.html path="interactives/chapter02/array-multiply.html" title="Interactive Animation: Multiplication Array Explorer" badge="Animation" description="Change rows and columns to see multiplication arrays and fair division in action." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter02/array-multiply.html" title="Interactive Animation: Multiplication Array Explorer" badge="Animation" description="Change rows and columns to see multiplication arrays and fair division in action." height="450px" %}
 
 ## Practice Puzzles
 

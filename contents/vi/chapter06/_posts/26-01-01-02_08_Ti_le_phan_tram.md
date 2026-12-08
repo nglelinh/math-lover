@@ -107,7 +107,7 @@ Ký hiệu **%** xuất phát từ tiếng Latin: **"per centum"** nghĩa là **
 
 ## Minh họa chuyển động
 
-{% include interactive-frame.html path="interactives/chapter06/decimal-percent.html" title="Minh họa chuyển động: Lưới 100 ô — Phần trăm, Số thập phân & Phân số" badge="Hoạt hình" description="Kéo thanh trượt phần trăm để thấy cả ba cách viết chuyển đổi mượt mà cùng lúc." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter06/decimal-percent.html" title="Minh họa chuyển động: Lưới 100 ô — Phần trăm, Số thập phân & Phân số" badge="Hoạt hình" description="Kéo thanh trượt phần trăm để thấy cả ba cách viết chuyển đổi mượt mà cùng lúc." height="450px" %}
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

@@ -20,7 +20,7 @@ When a bicycle rolls steadily along a straight road, its **position** changes wi
 
 Slide **v** and **t** to watch the runner move along the track while the **Position–Time graph** draws live:
 
-{% include interactive-frame.html path="interactives/chapter11/position-time-graph.html" title="Interactive Animation: Position, Speed & Time" badge="Animation" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter11/position-time-graph.html" title="Interactive Animation: Position, Speed & Time" badge="Animation" height="450px" %}
 
 ## Core Formulas
 

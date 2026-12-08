@@ -34,7 +34,7 @@ After this lesson, young explorers will be able to:
 
 Watch how shapes transform and fit together smoothly! Drag the **Unfold** slider or switch between Parallelogram, Triangle, and Circle:
 
-{% include interactive-frame.html path="interactives/chapter08/geometry-shapes.html" title="Interactive Animation: 2D Shape & Area Explorer" badge="Animation" description="Watch how parallelograms, triangles, and circles transform smoothly to reveal their area formulas." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter08/geometry-shapes.html" title="Interactive Animation: 2D Shape & Area Explorer" badge="Animation" description="Watch how parallelograms, triangles, and circles transform smoothly to reveal their area formulas." height="450px" %}
 
 ## Practice Puzzles
 

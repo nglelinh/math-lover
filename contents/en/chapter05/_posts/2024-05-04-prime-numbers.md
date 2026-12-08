@@ -184,7 +184,7 @@ Watch a public video that matches this lesson:
 
 ## Interactive Animation
 
-{% include interactive-frame.html path="interactives/chapter05/sieve-primes.html" title="Interactive Animation: Sieve of Eratosthenes" badge="Animation" description="Watch multiples of 2, 3, 5, and 7 get crossed out step-by-step to reveal all primes." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter05/sieve-primes.html" title="Interactive Animation: Sieve of Eratosthenes" badge="Animation" description="Watch multiples of 2, 3, 5, and 7 get crossed out step-by-step to reveal all primes." height="450px" %}
 
 ## Practice Puzzles
 

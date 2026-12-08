@@ -79,7 +79,7 @@ Chiếc cân vẫn thăng bằng khi ta làm giống nhau ở cả hai bên. L�
 
 ## Minh họa chuyển động
 
-{% include interactive-frame.html path="interactives/chapter03/balance-scale.html" title="Minh họa chuyển động: Cân thăng bằng tìm ẩn số x" badge="Hoạt hình" description="Kéo thanh trượt hộp bí mật x hoặc bấm Tự cân bằng để giữ hai đĩa cân ngang nhau." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter03/balance-scale.html" title="Minh họa chuyển động: Cân thăng bằng tìm ẩn số x" badge="Hoạt hình" description="Kéo thanh trượt hộp bí mật x hoặc bấm Tự cân bằng để giữ hai đĩa cân ngang nhau." height="450px" %}
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

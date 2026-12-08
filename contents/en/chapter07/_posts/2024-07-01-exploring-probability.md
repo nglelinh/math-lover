@@ -174,7 +174,7 @@ Watch a public video that matches this lesson:
 
 ## Interactive Animation
 
-{% include interactive-frame.html path="interactives/chapter07/probability-spinner.html" title="Interactive Animation: Probability Spinner & Live Bar Chart" badge="Animation" description="Spin 1x or 20x to watch experimental frequencies approach theoretical probability." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter07/probability-spinner.html" title="Interactive Animation: Probability Spinner & Live Bar Chart" badge="Animation" description="Spin 1x or 20x to watch experimental frequencies approach theoretical probability." height="450px" %}
 
 ## Practice Puzzles
 

@@ -15,7 +15,7 @@ lesson_type: required
 
 Thử kéo thanh trượt **Base Split (BM : MC)** và trượt đỉnh **A** sang trái/phải để thấy chiều cao không đổi và tỉ lệ diện tích luôn bằng đúng tỉ lệ hai đáy:
 
-{% include interactive-frame.html path="interactives/chapter10/triangle-ratio.html" title="Minh họa: Tỉ lệ diện tích Tam giác chung chiều cao" badge="Hoạt hình" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter10/triangle-ratio.html" title="Minh họa: Tỉ lệ diện tích Tam giác chung chiều cao" badge="Hoạt hình" height="450px" %}
 
 ## Quy tắc cốt lõi
 

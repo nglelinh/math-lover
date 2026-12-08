@@ -20,7 +20,7 @@ Flat drawings live on paper (2D), while real objects—dice, cereal boxes, soda 
 
 Spin the 3D Cube, Cylinder, and Cone in real time and change their size with the slider:
 
-{% include interactive-frame.html path="interactives/chapter08/solids-3d.html" title="Interactive Animation: Rotating 3D Solids" badge="3D Animation" description="Watch 3D solids rotate smoothly and compare cubes, cylinders, and cones." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter08/solids-3d.html" title="Interactive Animation: Rotating 3D Solids" badge="3D Animation" description="Watch 3D solids rotate smoothly and compare cubes, cylinders, and cones." height="450px" %}
 
 ## Core Ideas
 

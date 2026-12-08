@@ -69,7 +69,7 @@ Trong đó d = 2r là đường kính
 
 ## Minh họa chuyển động
 
-{% include interactive-frame.html path="interactives/chapter08/geometry-shapes.html" title="Minh họa chuyển động: Chứng minh diện tích Tam giác & Hình tròn" badge="Hoạt hình" description="Chuyển giữa Tam giác và Hình tròn để thấy các múi hình tròn xếp thành hình chữ nhật πr × r." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter08/geometry-shapes.html" title="Minh họa chuyển động: Chứng minh diện tích Tam giác & Hình tròn" badge="Hoạt hình" description="Chuyển giữa Tam giác và Hình tròn để thấy các múi hình tròn xếp thành hình chữ nhật πr × r." height="450px" %}
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

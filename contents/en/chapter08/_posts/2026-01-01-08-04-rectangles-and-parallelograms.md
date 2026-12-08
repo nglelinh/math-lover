@@ -21,7 +21,7 @@ If you gently push the top of a rectangular picture frame sideways, it leans ove
 
 Watch the yellow triangle slide from the left side of the parallelogram to the right side, turning it into an exact rectangle:
 
-{% include interactive-frame.html path="interactives/chapter08/geometry-shapes.html" title="Interactive Animation: Parallelogram to Rectangle" badge="Animation" description="Slide the Unfold bar to see why Parallelogram Area = base × height." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter08/geometry-shapes.html" title="Interactive Animation: Parallelogram to Rectangle" badge="Animation" description="Slide the Unfold bar to see why Parallelogram Area = base × height." height="450px" %}
 
 ## Core Formulas
 

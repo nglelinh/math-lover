@@ -20,7 +20,7 @@ Why is the area of a triangle $$\frac{1}{2} \times \text{base} \times \text{heig
 
 Switch to **Triangle = ½ Rectangle** or **Circle → Rectangle (πr × r)** and watch how slices rearrange into a rectangle!
 
-{% include interactive-frame.html path="interactives/chapter08/geometry-shapes.html" title="Interactive Animation: Triangle & Circle Area" badge="Animation" description="Watch a triangle double into a parallelogram, and watch circle wedges unroll into a πr × r rectangle." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter08/geometry-shapes.html" title="Interactive Animation: Triangle & Circle Area" badge="Animation" description="Watch a triangle double into a parallelogram, and watch circle wedges unroll into a πr × r rectangle." height="450px" %}
 
 ## Core Formulas
 

@@ -15,7 +15,7 @@ lesson_type: required
 
 Slide **Base Split (BM : MC)** and move vertex **A** horizontally to see that the height stays constant and the area ratio always equals the base ratio:
 
-{% include interactive-frame.html path="interactives/chapter10/triangle-ratio.html" title="Interactive Animation: Triangle Area Ratios" badge="Animation" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter10/triangle-ratio.html" title="Interactive Animation: Triangle Area Ratios" badge="Animation" height="450px" %}
 
 ## Core Rules
 

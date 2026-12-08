@@ -729,4 +729,4 @@ Happy comparing! 🎉
 
 ## Interactive Animation
 
-{% include interactive-frame.html path="interactives/chapter04/fraction-pizza.html" title="Interactive Animation: Fraction Pizza Comparator" badge="Animation" description="Slice two pizzas and watch their percentages and comparison symbol update live." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter04/fraction-pizza.html" title="Interactive Animation: Fraction Pizza Comparator" badge="Animation" description="Slice two pizzas and watch their percentages and comparison symbol update live." height="450px" %}

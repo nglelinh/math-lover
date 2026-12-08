@@ -20,7 +20,7 @@ Bạn A xuất phát trước, bạn B xuất phát sau trên cùng một con đ
 
 Bấm nút **Mode** để chuyển sang **Catch-Up (Cùng chiều)** và thử đặt $$v_1 > v_2$$ để xem xe xanh đuổi kịp xe đỏ:
 
-{% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Minh họa: Đuổi kịp nhau (Cùng chiều)" badge="Hoạt hình" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Minh họa: Đuổi kịp nhau (Cùng chiều)" badge="Hoạt hình" height="450px" %}
 
 ## Quy tắc cốt lõi
 

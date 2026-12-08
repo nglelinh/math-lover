@@ -74,7 +74,7 @@ Không ghi mơ hồ “đề cũ” / “đề HCM”. Bài 10-12 → 10-17 có 
 
 ## Minh họa chuyển động
 
-{% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Minh họa: Bài toán Chuyển động" badge="Hoạt hình" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Minh họa: Bài toán Chuyển động" badge="Hoạt hình" height="450px" %}
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

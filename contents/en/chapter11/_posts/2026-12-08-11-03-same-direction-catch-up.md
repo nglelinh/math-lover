@@ -20,7 +20,7 @@ When a faster car chases a slower car moving in the same direction, every hour i
 
 Click **Mode** to switch to **Catch-Up** and set $$v_1 > v_2$$ to watch Car 1 overtake Car 2:
 
-{% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Interactive Animation: Catch-Up Motion" badge="Animation" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Interactive Animation: Catch-Up Motion" badge="Animation" height="450px" %}
 
 ## Core Formula
 

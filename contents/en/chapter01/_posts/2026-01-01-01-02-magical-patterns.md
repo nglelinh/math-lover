@@ -20,7 +20,7 @@ Nature loves **patterns**—from zebra stripes and beehive hexagons to the rhyth
 
 Watch the glowing hopper jump along the number line! Change **Start** and **Jump (+)** to create your own growing number pattern:
 
-{% include interactive-frame.html path="interactives/chapter01/number-jump.html" title="Interactive Animation: Number Line Pattern Hopper" badge="Animation" description="Adjust the starting number and jump size to watch patterns grow along the number line." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter01/number-jump.html" title="Interactive Animation: Number Line Pattern Hopper" badge="Animation" description="Adjust the starting number and jump size to watch patterns grow along the number line." height="450px" %}
 
 ## Practice Puzzles
 

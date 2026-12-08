@@ -199,7 +199,7 @@ Watch a public video that matches this lesson:
 
 ## Interactive Animation
 
-{% include interactive-frame.html path="interactives/chapter05/integer-thermometer.html" title="Interactive Animation: Integer Thermometer" badge="Animation" description="Slide starting temperature and change to watch jumps above and below 0°C." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter05/integer-thermometer.html" title="Interactive Animation: Integer Thermometer" badge="Animation" description="Slide starting temperature and change to watch jumps above and below 0°C." height="450px" %}
 
 ## Practice Puzzles
 

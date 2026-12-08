@@ -786,4 +786,4 @@ Congratulations on becoming a **Master Fraction Detective**! 🔍✨
 
 ## Interactive Animation
 
-{% include interactive-frame.html path="interactives/chapter04/fraction-add-sub.html" title="Interactive Animation: Fraction Bar Addition" badge="Animation" description="Split two fraction bars into a common denominator and watch them combine." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter04/fraction-add-sub.html" title="Interactive Animation: Fraction Bar Addition" badge="Animation" description="Split two fraction bars into a common denominator and watch them combine." height="450px" %}

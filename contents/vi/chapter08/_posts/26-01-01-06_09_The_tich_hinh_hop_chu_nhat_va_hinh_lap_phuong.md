@@ -69,7 +69,7 @@ Em đã biết tính diện tích. Hôm nay, chúng ta sẽ học cách đo khô
 
 ## Minh họa chuyển động
 
-{% include interactive-frame.html path="interactives/chapter08/solids-3d.html" title="Minh họa chuyển động: Hình lập phương xoay 3D & Thể tích a³" badge="Hoạt hình" description="Kéo thanh kích thước để thấy thể tích lập phương tăng theo lập phương cạnh." height="340px" %}
+{% include interactive-frame.html path="interactives/chapter08/solids-3d.html" title="Minh họa chuyển động: Hình lập phương xoay 3D & Thể tích a³" badge="Hoạt hình" description="Kéo thanh kích thước để thấy thể tích lập phương tăng theo lập phương cạnh." height="450px" %}
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

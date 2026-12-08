@@ -20,7 +20,7 @@ Khi ca nô chạy **xuôi dòng**, dòng nước đẩy thêm nên ca nô đi nh
 
 Thay đổi **v_boat** và **v_water** để xem chiếc thuyền xuôi dòng lao đi nhanh hơn hẳn thuyền ngược dòng:
 
-{% include interactive-frame.html path="interactives/chapter11/river-boat.html" title="Minh họa: Thuyền Xuôi dòng & Ngược dòng" badge="Hoạt hình" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter11/river-boat.html" title="Minh họa: Thuyền Xuôi dòng & Ngược dòng" badge="Hoạt hình" height="450px" %}
 
 ## Quy tắc cốt lõi
 

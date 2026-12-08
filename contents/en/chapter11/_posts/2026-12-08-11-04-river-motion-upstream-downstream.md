@@ -20,7 +20,7 @@ When a boat sails **downstream** (with the current), the river pushes it forward
 
 Slide **v_boat** and **v_water** to watch the downstream and upstream boats race:
 
-{% include interactive-frame.html path="interactives/chapter11/river-boat.html" title="Interactive Animation: River Boat" badge="Animation" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter11/river-boat.html" title="Interactive Animation: River Boat" badge="Animation" height="450px" %}
 
 ## Core Formulas
 

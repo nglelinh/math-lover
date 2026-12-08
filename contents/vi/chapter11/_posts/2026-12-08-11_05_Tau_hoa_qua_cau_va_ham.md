@@ -19,7 +19,7 @@ Một đoàn tàu dài $$80\text{ m}$$ chạy qua cây cầu dài $$200\text{ m}
 
 Hãy quan sát điểm sáng vàng (**đầu tàu**) và điểm sáng xanh (**đuôi tàu**) khi đi hết cây cầu:
 
-{% include interactive-frame.html path="interactives/chapter11/train-bridge.html" title="Minh họa: Tàu hỏa qua Cầu" badge="Hoạt hình" height="340px" %}
+{% include interactive-frame.html path="interactives/chapter11/train-bridge.html" title="Minh họa: Tàu hỏa qua Cầu" badge="Hoạt hình" height="450px" %}
 
 ## Quy tắc cốt lõi
 
