@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pipes & Shared Work Tank</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 6px; }
+  input[type=range] { width: 85px; accent-color: #0284c7; cursor: pointer; }
+  button { background: #0284c7; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #0369a1; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Pipe A (h): <input id="tA" type="range" min="2" max="10" value="3"> <span id="aL">3</span></label>
+  <label>Pipe B (h): <input id="tB" type="range" min="2" max="10" value="6"> <span id="bL">6</span></label>
+  <button id="replayBtn">↺ Replay</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const aEl = document.getElementById('tA'), bEl = document.getElementById('tB');
+const statusEl = document.getElementById('status');
+
+let tCur = 0;
+function reset() { tCur = 0; }
+aEl.oninput = () => { document.getElementById('aL').textContent = aEl.value; reset(); };
+bEl.oninput = () => { document.getElementById('bL').textContent = bEl.value; reset(); };
+document.getElementById('replayBtn').onclick = reset;
+
+function draw() {
+  const A = parseInt(aEl.value, 10);
+  const B = parseInt(bEl.value, 10);
+  const rate = 1 / A + 1 / B;
+  const fullT = 1 / rate;
+  if (tCur < fullT) tCur = Math.min(fullT, tCur + 0.02);
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Tank
+  const tx = 130, ty = 55, tw = 220, th = 160;
+  const fillA = Math.min(1, tCur / A);
+  const fillB = Math.min(1, tCur / B);
+  const totalFill = Math.min(1, fillA + fillB);
+
+  // Water layers (A = sky blue, B = teal)
+  const hTotal = totalFill * th;
+  const hA = (fillA / Math.max(0.001, totalFill)) * hTotal;
+  const hB = hTotal - hA;
+
+  ctx.fillStyle = '#38bdf8';
+  ctx.fillRect(tx, ty + th - hA, tw, hA);
+  ctx.fillStyle = '#14b8a6';
+  ctx.fillRect(tx, ty + th - hA - hB, tw, hB);
+
+  ctx.strokeStyle = '#334155'; ctx.lineWidth = 4;
+  ctx.strokeRect(tx, ty, tw, th);
+
+  // Pipes
+  ctx.fillStyle = '#0284c7';
+  ctx.fillRect(tx - 40, 26, 65, 16);
+  ctx.fillStyle = '#0d9488';
+  ctx.fillRect(tx + tw - 25, 26, 65, 16);
+  if (totalFill < 0.999) {
+    ctx.fillStyle = '#7dd3fc';
+    ctx.fillRect(tx + 14, 42, 8, th - hTotal + 13);
+    ctx.fillStyle = '#5eead4';
+    ctx.fillRect(tx + tw - 22, 42, 8, th - hTotal + 13);
+  }
+
+  // Info on right
+  ctx.fillStyle = '#f0f9ff';
+  ctx.strokeStyle = '#bae6fd';
+  ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.roundRect(410, 48, 300, 165, 12); ctx.fill(); ctx.stroke();
+
+  ctx.fillStyle = '#0369a1'; ctx.font = 'bold 17px system-ui'; ctx.textAlign = 'left';
+  ctx.fillText(`Pipe A: 1/${A} / h`, 432, 84);
+  ctx.fillStyle = '#0f766e';
+  ctx.fillText(`Pipe B: 1/${B} / h`, 432, 114);
+  ctx.fillStyle = '#0f172a';
+  ctx.fillText(`Together: 1/${A} + 1/${B}`, 432, 148);
+  ctx.fillStyle = '#2563eb'; ctx.font = 'bold 20px system-ui';
+  ctx.fillText(`Full in ${fullT.toFixed(2)} h`, 432, 186);
+
+  statusEl.textContent = `t = ${tCur.toFixed(2)} h  |  ${Math.round(totalFill * 100)}%`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+<script>
+if (window.self === window.top) {
+  document.documentElement.style.minHeight = '100%';
+  document.body.style.maxWidth = '960px';
+  document.body.style.margin = '24px auto';
+  document.body.style.padding = '20px';
+  const c = document.querySelector('canvas');
+  if (c) { c.style.height = 'auto'; c.style.maxHeight = '72vh'; }
+}
+</script>
+</body>
+</html>

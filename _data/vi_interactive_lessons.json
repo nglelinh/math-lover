@@ -1396,5 +1396,20 @@
     "container_id": "vi-interactive-11-06",
     "guidance": "Thử hai chặng đường khác nhau để thấy vì sao v_TB = Tổng quãng đường : Tổng thời gian.",
     "mode": "average"
+  },
+  "contents/vi/chapter10/_posts/26-01-01-10_11a_Cong_viec_chung_Voi_nuoc.md": {
+    "template": "fraction-lab",
+    "container_id": "vi-interactive-10-11a",
+    "guidance": "Quy về phần bể chảy được trong 1 giờ rồi cộng trừ các phân số."
+  },
+  "contents/vi/chapter10/_posts/26-01-01-10_11b_Gia_thiet_tam_Khu_the.md": {
+    "template": "balance-lab",
+    "container_id": "vi-interactive-10-11b",
+    "guidance": "Giữ thăng bằng hai vế khi khử – thế hoặc đổi cặp trong giả thiết tạm."
+  },
+  "contents/vi/chapter10/_posts/26-01-01-10_11c_Ti_le_dien_tich_Tam_giac.md": {
+    "template": "geometry-lab",
+    "container_id": "vi-interactive-10-11c",
+    "guidance": "Quan sát đáy và chiều cao để suy ra tỉ số diện tích tam giác."
   }
 }

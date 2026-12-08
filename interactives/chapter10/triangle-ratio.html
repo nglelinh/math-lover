@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Triangle Area Ratio Explorer</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 6px; }
+  input[type=range] { width: 130px; accent-color: #2563eb; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #1d4ed8; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Base Split (BM : MC): <input id="ratio" type="range" min="1" max="5" value="2"> <span id="rL">2 : 4</span></label>
+  <label>Slide Top Vertex A: <input id="ax" type="range" min="140" max="620" value="320"></label>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const ratioEl = document.getElementById('ratio');
+const axEl = document.getElementById('ax');
+const statusEl = document.getElementById('status');
+
+function sync() {
+  const b1 = parseInt(ratioEl.value, 10);
+  const b2 = 6 - b1;
+  document.getElementById('rL').textContent = `${b1} : ${b2}`;
+}
+ratioEl.oninput = sync;
+
+function draw() {
+  const b1 = parseInt(ratioEl.value, 10);
+  const b2 = 6 - b1;
+  const ax = parseInt(axEl.value, 10), ay = 42;
+  const bx = 130, by = 198, cx = 630, cy = 198;
+  const mx = bx + (b1 / 6) * (cx - bx);
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Parallel top guide line showing constant height
+  ctx.strokeStyle = '#cbd5e1'; ctx.setLineDash([6, 4]); ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(80, ay); ctx.lineTo(680, ay); ctx.stroke();
+  ctx.setLineDash([]);
+
+  // Left triangle ABM
+  ctx.fillStyle = 'rgba(56, 189, 248, 0.35)';
+  ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.lineTo(mx, by); ctx.closePath(); ctx.fill();
+  ctx.strokeStyle = '#0284c7'; ctx.lineWidth = 2.5; ctx.stroke();
+
+  // Right triangle AMC
+  ctx.fillStyle = 'rgba(251, 146, 60, 0.35)';
+  ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(mx, by); ctx.lineTo(cx, cy); ctx.closePath(); ctx.fill();
+  ctx.strokeStyle = '#ea580c'; ctx.lineWidth = 2.5; ctx.stroke();
+
+  // Height line
+  ctx.strokeStyle = '#16a34a'; ctx.setLineDash([4, 3]); ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(ax, by); ctx.stroke();
+  ctx.setLineDash([]);
+
+  // Labels
+  ctx.fillStyle = '#0f172a'; ctx.font = 'bold 14px system-ui'; ctx.textAlign = 'center';
+  ctx.fillText('A', ax, ay - 10);
+  ctx.fillText('B', bx, by + 20);
+  ctx.fillText('M', mx, by + 20);
+  ctx.fillText('C', cx, by + 20);
+  ctx.fillStyle = '#15803d';
+  ctx.fillText('h', ax + 12, (ay + by) / 2);
+
+  statusEl.textContent = `S(ABM) / S(AMC) = BM / MC = ${b1} / ${b2}`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+<script>
+if (window.self === window.top) {
+  document.documentElement.style.minHeight = '100%';
+  document.body.style.maxWidth = '960px';
+  document.body.style.margin = '24px auto';
+  document.body.style.padding = '20px';
+  const c = document.querySelector('canvas');
+  if (c) { c.style.height = 'auto'; c.style.maxHeight = '72vh'; }
+}
+</script>
+</body>
+</html>
