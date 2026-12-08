@@ -37,10 +37,6 @@ You already break numbers into prime bricks, find greatest common factors, and f
 
 Today those tools show up in repeating animations and in simple “number locks.”
 
-![An open combination padlock](https://upload.wikimedia.org/wikipedia/commons/b/be/Combination_Lock.svg)
-
-*Image: Wikimedia Commons*
-
 ---
 
 ## Discovery Puzzle
@@ -73,10 +69,6 @@ If 12 songs and 18 songs go into folders of the same size, the largest folder th
 A prime has only the boring factor pair $$1 \times p$$. Computers sometimes lock a message by mixing two large primes. You do **not** need the adult details. The kid idea is enough: **a number made from huge prime bricks is annoying to un-bake**, the way 15 un-bakes easily into 3 and 5 but a giant mystery number does not.
 
 Khan Academy’s prime videos and the sieve picture show the same bricks you already used.
-
-![A factor tree breaking a number into primes](https://upload.wikimedia.org/wikipedia/commons/6/6c/Factor_tree_of_36.png)
-
-*Image: Wikimedia Commons — math diagram*
 
 ---
 

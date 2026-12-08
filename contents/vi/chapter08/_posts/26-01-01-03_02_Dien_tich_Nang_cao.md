@@ -26,11 +26,7 @@ Hôm nay, chúng ta sẽ khám phá điều đó với tam giác và hình thang
 
 ![Dien tich Nang cao]({{ site.baseurl }}/img/chapter_img/chapter03/03_02_dien_tich_nang_cao.svg)
 
-
-![Hình tam giác](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Triangle.svg/960px-Triangle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 ---
 
 ## Mục tiêu
@@ -51,11 +47,7 @@ Em đã biết tính:
 - diện tích hình chữ nhật
 Kiến thức đó rất quan trọng, vì hôm nay ta sẽ dùng hình chữ nhật để hiểu các hình mới.
 
-
-![Hình vuông — bốn cạnh bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Square_%28geometry%29.svg/960px-Square_%28geometry%29.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình vuông — bốn cạnh bằng nhau]({{ site.baseurl }}/img/generated/square-symmetry.svg)
 Ý tưởng lớn của bài này là:
 
 **nhiều công thức hình học thật ra được tạo ra từ việc cắt, ghép và so sánh với hình quen thuộc.**
@@ -148,18 +140,13 @@ Biết tự kiểm tra như vậy giúp em ít nhầm công thức hơn.
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 ### Hoạt động A: Cắt đôi hình chữ nhật
 Chuẩn bị:
 
-
-![Hình tròn — tất cả điểm cách tâm bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Circle.svg/960px-Circle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tròn — tất cả điểm cách tâm bằng nhau]({{ site.baseurl }}/img/generated/circle-parts.svg)
 - giấy kẻ ô vuông
 - kéo
 - bút chì
@@ -262,7 +249,6 @@ Mức 4:
 1. Vì sao diện tích tam giác lại phải chia 2, còn hình bình hành thì không?
 2. Nếu chiều cao tăng gấp đôi còn đáy giữ nguyên, diện tích thay đổi thế nào?
 3. Em thấy hình học dễ hiểu hơn khi học bằng công thức hay bằng cắt ghép? Vì sao?
-
 
 ---
 

@@ -164,7 +164,7 @@ function draw() {
     ctx.beginPath(); ctx.arc(px, 58, 7, 0, Math.PI * 2); ctx.fill();
   }
 
-  statusEl.textContent = `Current: ${curVal} | Step: +${step} | ${curVal % 2 === 0 ? 'Even (Chẵn)' : 'Odd (Lẻ)'}`;
+  statusEl.textContent = `${curVal}  (${curVal % 2 === 0 ? 'Even / Chẵn' : 'Odd / Lẻ'})`;
   requestAnimationFrame(draw);
 }
 requestAnimationFrame(draw);

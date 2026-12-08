@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Integer Thermometer</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 6px; }
+  input[type=range] { accent-color: #0284c7; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Start Temp (°C): <input id="startT" type="range" min="-8" max="8" value="-3"> <span id="sLbl">-3</span></label>
+  <label>Change (°C): <input id="deltaT" type="range" min="-6" max="10" value="5"> <span id="dLbl">+5</span></label>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const sEl = document.getElementById('startT');
+const dEl = document.getElementById('deltaT');
+const statusEl = document.getElementById('status');
+
+let curTemp = -3;
+
+function sync() {
+  document.getElementById('sLbl').textContent = sEl.value;
+  const d = parseInt(dEl.value, 10);
+  document.getElementById('dLbl').textContent = (d >= 0 ? '+' : '') + d;
+}
+sEl.oninput = sync; dEl.oninput = sync;
+
+function draw() {
+  const s = parseInt(sEl.value, 10);
+  const d = parseInt(dEl.value, 10);
+  const target = s + d;
+  curTemp += (target - curTemp) * 0.12;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Horizontal integer number line (-12 to +14)
+  const padX = 50, lineY = 125;
+  const minV = -12, maxV = 14;
+  const span = (canvas.width - 2 * padX) / (maxV - minV);
+  const xOf = v => padX + (v - minV) * span;
+
+  // Cold vs Warm background
+  ctx.fillStyle = 'rgba(56, 189, 248, 0.12)';
+  ctx.fillRect(padX - 10, 45, xOf(0) - padX + 10, 125);
+  ctx.fillStyle = 'rgba(251, 146, 60, 0.12)';
+  ctx.fillRect(xOf(0), 45, canvas.width - padX - xOf(0) + 10, 125);
+
+  ctx.strokeStyle = '#64748b'; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(padX - 10, lineY); ctx.lineTo(canvas.width - padX + 10, lineY); ctx.stroke();
+
+  for (let v = minV; v <= maxV; v++) {
+    const x = xOf(v);
+    ctx.strokeStyle = v === 0 ? '#0f172a' : '#94a3b8';
+    ctx.lineWidth = v === 0 ? 3 : 1.5;
+    ctx.beginPath(); ctx.moveTo(x, lineY - (v === 0 ? 14 : 7)); ctx.lineTo(x, lineY + (v === 0 ? 14 : 7)); ctx.stroke();
+    if (v % 2 === 0 || v === 0) {
+      ctx.fillStyle = v < 0 ? '#0369a1' : (v > 0 ? '#c2410c' : '#0f172a');
+      ctx.font = v === 0 ? 'bold 13px system-ui' : '11px system-ui';
+      ctx.textAlign = 'center';
+      ctx.fillText(v, x, lineY + 28);
+    }
+  }
+
+  // Jump arc from s to target
+  const x1 = xOf(s), x2 = xOf(curTemp);
+  ctx.strokeStyle = d >= 0 ? '#ea580c' : '#0284c7';
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.moveTo(x1, lineY - 12);
+  ctx.quadraticCurveTo((x1 + x2) / 2, lineY - 75, x2, lineY - 12);
+  ctx.stroke();
+
+  // Start & Current markers
+  ctx.fillStyle = '#64748b';
+  ctx.beginPath(); ctx.arc(x1, lineY, 7, 0, Math.PI * 2); ctx.fill();
+
+  ctx.fillStyle = target < 0 ? '#0284c7' : (target > 0 ? '#ea580c' : '#10b981');
+  ctx.beginPath(); ctx.arc(x2, lineY, 11, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#fff'; ctx.font = 'bold 11px system-ui'; ctx.textAlign = 'center';
+  ctx.fillText(Math.round(curTemp), x2, lineY + 4);
+
+  statusEl.style.color = target < 0 ? '#0369a1' : '#c2410c';
+  statusEl.textContent = `(${s}) ${d >= 0 ? '+' : '−'} ${Math.abs(d)} = ${target}°C (${target < 0 ? 'Below Zero ❄️' : target === 0 ? 'Freezing Point 0°C' : 'Above Zero ☀️'})`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

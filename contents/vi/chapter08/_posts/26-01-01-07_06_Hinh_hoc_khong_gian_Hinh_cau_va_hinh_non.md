@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá hai hình không gian thú vị - hình cầu và hình nón!
 ![Hinh cau hinh non]({{ site.baseurl }}/img/chapter_img/chapter07/06_sphere_cone.svg)
 
-
-![Hình tam giác](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Triangle.svg/960px-Triangle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết về hình hộp chữ nhật và hình lập phương. Hôm nay, chúng ta sẽ học thêm về các hình mới nhé!
 
-![Hình vuông — bốn cạnh bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Square_%28geometry%29.svg/960px-Square_%28geometry%29.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Hình vuông — bốn cạnh bằng nhau]({{ site.baseurl }}/img/generated/square-symmetry.svg)
 ---
 
 ## Khám phá toán học
@@ -83,18 +75,13 @@ V = (1/3) × 3.14 × 2² × 6
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 ### Hoạt động 1: Nhận biết hình
 Tìm các đồ vật có dạng hình cầu và hình nón trong nhà.
 
-
-![Hình tròn — tất cả điểm cách tâm bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Circle.svg/960px-Circle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tròn — tất cả điểm cách tâm bằng nhau]({{ site.baseurl }}/img/generated/circle-parts.svg)
 ### Hoạt động 2: Tính thể tích hình cầu
 
 Tính thể tích hình cầu có bán kính 6cm.
@@ -136,7 +123,6 @@ b) r = 5cm
 
 a) r = 4cm, h = 9cm
 b) r = 3cm, h = 12cm
-
 
 ---
 

@@ -37,10 +37,7 @@ You already know how to list multiples and how to find a GCF.
 
 Today we flip the question. Instead of “largest number that divides both,” we ask “smallest number that both divide.”
 
-![A number line for lining up skip-counts](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A number line for lining up skip-counts]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle
@@ -93,10 +90,6 @@ $$\mathrm{LCM} = 2 \times 2 \times 3 = 12$$
 
 Compare with GCF: GCF keeps the *smaller* shared count. LCM keeps the *larger* overall count. That is why the two ideas are partners.
 
-![Skip-counting patterns along a path](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Academ_Arithmetic_progressions_along_a_knotted_loop.svg/960px-Academ_Arithmetic_progressions_along_a_knotted_loop.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
 ---
 
 ### Short video: When do two friends meet again?
@@ -107,11 +100,9 @@ Compare with GCF: GCF keeps the *smaller* shared count. LCM keeps the *larger* o
 
 One friend visits the library every 4 days and the other every 6 days. Watch the jumps to see the first day they meet: the least common multiple.
 
-
 ### Try it yourself: When do they meet again?
 
 <div class="mlx-explainer" data-mlx="jumper" data-mode="lcm" data-lang="en"></div>
-
 
 ## Guided Discovery Activities
 

@@ -17,17 +17,11 @@ Trong bài học này, các em sẽ khám phá toán học trong làm phim, hi�
 
 ## Giới thiệu
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 Các em thích xem phim không?
 Phim ảnh dùng rất nhiều toán học!
-
-
-![Máy ảnh — toán trong phim ảnh](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Camera.jpg/960px-Camera.jpg)
-
-*Ảnh: Wikimedia Commons*
 
 Hãy cùng khám phá!
 
@@ -36,11 +30,7 @@ Hãy cùng khám phá!
 ## 1. Quay Phim
 ### Tốc độ khung hình
 
-
-![Biểu đồ tròn — phần trăm](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 - Phim thường: 24 khung/giây
 - Phim chậm: 60 khung/giây
 
@@ -125,7 +115,6 @@ Tính tỷ lệ chiều cao/chiều rộng
 ---
 
 **Nhớ rằng:** Phim ảnh đẹp nhờ toán học! 🎬🎥🎉
-
 
 ---
 

@@ -36,10 +36,7 @@ You already know how to add and subtract decimals and how to multiply whole numb
 
 Today the new move is: compute with the digits, then place the point by *counting decimal places*.
 
-![A number line for scaling hops](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A number line for scaling hops]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle
@@ -102,10 +99,7 @@ $$275 \div 100 = 2.75$$
 
 $$125 \div 1000 = 0.125$$
 
-![An abacus for place-value slides](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![An abacus for place-value slides]({{ site.baseurl }}/img/generated/abacus.svg)
 ---
 
 ## Guided Discovery Activities
@@ -115,10 +109,6 @@ $$125 \div 1000 = 0.125$$
 - $$2.5 \times 4 = 10$$
 - $$1.25 \times 8 = 10$$
 - $$3.2 \times 5 = 16$$
-
-![A market stall for “buy several” stories](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Safe_vegetables_in_Vietnam_VOA.jpg/960px-Safe_vegetables_in_Vietnam_VOA.jpg)
-
-*Image: Wikimedia Commons*
 
 ### Activity 2: Divide
 

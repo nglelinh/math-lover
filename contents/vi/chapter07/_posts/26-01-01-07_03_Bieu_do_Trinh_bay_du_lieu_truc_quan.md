@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách trình bày dữ liệu một cách trực quan và dễ hiểu!
 ![Bieu do]({{ site.baseurl }}/img/chapter_img/chapter07/03_charts.svg)
 
-
-![Biểu đồ cột — so sánh dữ liệu](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ cột — so sánh dữ liệu]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết về biểu đồ cột. Hôm nay, chúng ta sẽ học thêm nhiều loại biểu đồ nhé!
 
-![Biểu đồ tròn — phần trăm](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Khám phá toán học
@@ -73,7 +65,6 @@ Số học sinh yêu thích các môn thể thao:
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -85,11 +76,7 @@ Cho biểu đồ nhiệt độ trong tuần:
 - Thứ Năm: 26°C
 - Thứ Sáu: 28°C
 
-
-![Xúc xắc — thí nghiệm xác suất](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Dice.svg/960px-Dice.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Xúc xắc — thí nghiệm xác suất]({{ site.baseurl }}/img/generated/dice-chance.svg)
 Trả lời: Ngày nào nóng nhất?
 
 ### Hoạt động 2: Vẽ biểu đồ
@@ -132,7 +119,6 @@ Trả lời: Tháng nào bán nhiều nhất?
 
 Vẽ biểu đồ cột về điểm thi của 5 bạn:
 7, 8, 6, 9, 8 điểm
-
 
 ---
 

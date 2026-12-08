@@ -24,22 +24,12 @@ Các em đã nhìn thấy những công trình kiến trúc đẹp chưa?
 - Nhà thờ Notre Dame
 **Tất cả đều có toán học!**
 
-
-![Tòa nhà — toán trong kiến trúc](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Building.jpg/960px-Building.jpg)
-
-*Ảnh: Wikimedia Commons*
-
 Hãy cùng khám phá!
 
 ---
 
 ## 1. Kim Tự Tháp Ai Cập
 ### Hình dạng
-
-
-![Cây cầu — toán trong kiến trúc](https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Bridge_over_the_Sukhona_River_at_Sokol%2C_June_2008.jpg/960px-Bridge_over_the_Sukhona_River_at_Sokol%2C_June_2008.jpg)
-
-*Ảnh: Wikimedia Commons*
 
 Kim tự tháp có:
 - Đáy hình vuông
@@ -229,7 +219,6 @@ Nhiều công trình có **đối xứng** để cân bằng!
 - **CAD** (Computer Aided Design) dùng toán học để vẽ!
 - **3D printing** dùng tọa độ để in!
 
-
 ---
 
 ## Video tham khảo
@@ -253,7 +242,6 @@ Xem thêm trên YouTube để củng cố bài học:
 ---
 
 ## Hoạt Động
-
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học về tỷ số và cách tính phần trăm trong cuộc sống!
 ![Ti le phan tram]({{ site.baseurl }}/img/chapter_img/chapter02/02_08_ti_le_phan_tram.svg)
 
-
-![Biểu đồ tròn — phần trăm](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết về tỷ lệ. Hôm nay, chúng ta sẽ học sâu hơn nhé!
 
-![Biểu đồ cột — so sánh dữ liệu](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Biểu đồ cột — so sánh dữ liệu]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Toán học qua các thời đại
@@ -45,11 +37,6 @@ Em đã biết về tỷ lệ. Hôm nay, chúng ta sẽ học sâu hơn nhé!
 ### 🕰️ Ai phát minh ra phần trăm?
 **Phần trăm (%)** được sử dụng lần đầu bởi nhà toán học người Ý **Leonardo Fibonacci** vào năm **1202**.
 **Câu chuyện thú vị:** Fibonacci đi khắp nơi học toán và mang kiến thức toán học của người Ả Rập về châu Âu. Ông cũng nổi tiếng với **dãy Fibonacci** mà chúng ta đã học ở bài trước!
-
-
-![Xoắn ốc Fibonacci](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Fibonacci_spiral_2019.svg/960px-Fibonacci_spiral_2019.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
 
 ### 📜 Tại sao lại là "%" ?
 
@@ -118,8 +105,6 @@ Ký hiệu **%** xuất phát từ tiếng Latin: **"per centum"** nghĩa là **
 
 ## Hoạt động khám phá
 
-
-
 ## Minh họa chuyển động
 
 {% include interactive-frame.html path="interactives/chapter06/decimal-percent.html" title="Minh họa chuyển động: Lưới 100 ô — Phần trăm, Số thập phân & Phân số" badge="Hoạt hình" description="Kéo thanh trượt phần trăm để thấy cả ba cách viết chuyển đổi mượt mà cùng lúc." height="340px" %}
@@ -165,7 +150,6 @@ Giá 100.000 đ, tăng 10%. Giá mới?
 2. Tại sao dùng phần trăm?
 
 3. Giảm 50% và giảm 50.000 đ khác gì?
-
 
 ---
 

@@ -16,10 +16,6 @@ Does that mean it *will* rain? Does it mean you should leave the umbrella at hom
 
 The number is a promise about *how often* rain happens in weather like today’s — not a yes-or-no command.
 
-![Clouds that remind us of a weather forecast](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Cloud.jpg/960px-Cloud.jpg)
-
-*Image: Wikimedia Commons*
-
 ---
 
 ## Objectives
@@ -91,10 +87,7 @@ The true chance of heads is $$1/2$$. Ten flips can still come up 7 heads. That d
 
 A longer experiment usually sits closer to the true fraction. One day of weather is like one flip: the 70% can be honest and still miss tomorrow.
 
-![Dice for counting favorable faces](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Dice.svg/960px-Dice.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![Dice for counting favorable faces]({{ site.baseurl }}/img/generated/dice-chance.svg)
 ---
 
 ## Guided Discovery Activities
@@ -152,10 +145,6 @@ $$P(\text{red}) = \frac{4}{10} = \frac{2}{5}$$
 Chance became serious mathematics when people asked a gambling question: if a game stops early, how should the prize be split?
 
 **Blaise Pascal** (1623–1662) and **Pierre de Fermat** wrote letters that turned “luck” into careful counting. **Pierre-Simon Laplace** (1749–1827) later called probability the number of favorable cases over the number of possible cases — the same idea you are using.
-
-![Pascal’s triangle, a number pattern linked to counting chances](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Pascal_triangle.svg/960px-Pascal_triangle.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
 
 Today the same counting hides inside weather models, medical trials, and insurance. A “70% chance of rain” is a grandchild of those old letters.
 

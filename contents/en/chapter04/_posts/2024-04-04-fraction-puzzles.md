@@ -20,11 +20,7 @@ The Royal Puzzle Master has arrived in the Fair Share Kingdom! "I challenge the 
 
 In this lesson, children will apply everything they've learned about fractions through engaging puzzles, riddles, and creative challenges. They'll develop problem-solving strategies, recognize patterns, think flexibly about fractions, and build confidence in their mathematical reasoning. This is where all their fraction knowledge comes together!
 
-![Pie chart for percentages](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
+![Pie chart for percentages]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Prerequisites
@@ -35,11 +31,7 @@ Before starting this lesson, children should be comfortable with:
 - Recognizing equivalent fractions (like 1/2 = 2/4)
 - Basic fraction operations in context
 
-![Balance scale for equations](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
+![Balance scale for equations]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Story Opening
@@ -527,7 +519,6 @@ Find these fractions in your house or neighborhood:
 
 Take photos or draw what you find!
 
-
 ---
 
 ## Video tham khảo
@@ -789,3 +780,8 @@ You're not just learning fractions—you're learning to think like a mathematici
 Create the hardest fraction puzzle you can imagine. Then solve it yourself. Share both the puzzle and the solution with your family or friends. Can they figure it out?
 
 Congratulations on becoming a **Master Fraction Detective**! 🔍✨
+
+## Interactive Animation
+
+{% include interactive-frame.html path="interactives/chapter04/fraction-add-sub.html" title="Interactive Animation: Fraction Bar Addition" badge="Animation" description="Split two fraction bars into a common denominator and watch them combine." height="340px" %}
+

@@ -75,7 +75,7 @@ function draw() {
       ctx.fillStyle = '#fbbf24';
       ctx.beginPath(); ctx.arc(px, py, 4, 0, Math.PI * 2); ctx.fill();
     });
-    statusEl.textContent = `Cube side a = ${a} → Volume V = a³ = ${a * a * a} unit cubes | Surface Area = 6a² = ${6 * a * a}`;
+    statusEl.textContent = `a = ${a}  |  V = ${a * a * a}  |  S = ${6 * a * a}`;
   } else if (shape === 'cyl') {
     const N = 24;
     const topPts = [], botPts = [];

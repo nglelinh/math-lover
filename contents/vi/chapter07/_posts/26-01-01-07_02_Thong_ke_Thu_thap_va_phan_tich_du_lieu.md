@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách thu thập và phân tích dữ liệu như các nhà khoa học!
 ![Thong ke]({{ site.baseurl }}/img/chapter_img/chapter07/02_statistics.svg)
 
-
-![Biểu đồ cột — so sánh dữ liệu](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ cột — so sánh dữ liệu]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết về biểu đồ và số liệu. Hôm nay, chúng ta sẽ học sâu hơn về thống kê nhé!
 
-![Biểu đồ tròn — phần trăm](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Khám phá toán học
@@ -70,7 +62,6 @@ Trung bình = Tổng / Số lượng
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -78,11 +69,7 @@ Trung bình = Tổng / Số lượng
 Khảo sát chiều cao (cm) của 10 bạn trong lớp:
 145, 150, 142, 155, 148, 151, 147, 153, 149, 146
 
-
-![Xúc xắc — thí nghiệm xác suất](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Dice.svg/960px-Dice.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Xúc xắc — thí nghiệm xác suất]({{ site.baseurl }}/img/generated/dice-chance.svg)
 ### Hoạt động 2: Tính trung bình
 
 Tính chiều cao trung bình của 10 bạn trên.
@@ -126,7 +113,6 @@ Tính trung bình cộng?
 
 Số liệu: 12, 15, 14, 18, 16, 14
 Tìm trung vị?
-
 
 ---
 

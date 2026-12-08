@@ -16,10 +16,7 @@ Is today warmer or colder? How many degrees did the temperature change?
 
 Numbers smaller than zero are not a trick. They are a new part of the number family.
 
-![A number line labeled from negative nine to positive nine](https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Number-line.svg/960px-Number-line.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A number line labeled from negative nine to positive nine]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Objectives
@@ -39,10 +36,7 @@ You already know the counting numbers: 0, 1, 2, 3, and so on.
 
 You also know how to move forward and backward on a number line. Today we keep walking *left of zero* and give those places real names.
 
-![Even and odd marks on a number line](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/EvenOddNumberLine.svg/960px-EvenOddNumberLine.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![Even and odd marks on a number line]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle
@@ -112,10 +106,6 @@ Think of “minus a debt” as “the debt is cancelled,” so you gain.
 - 100 m above sea level: $$+100$$
 - 50 m below sea level: $$-50$$
 
-![An outdoor thermometer showing a temperature far below zero](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Extreme_low_temperature_at_Fairbanks%2C_Alaska.jpg/960px-Extreme_low_temperature_at_Fairbanks%2C_Alaska.jpg)
-
-*Image: Wikimedia Commons*
-
 ---
 
 ## Guided Discovery Activities
@@ -131,7 +121,6 @@ Walk the number line from 5 down to -2. Count every step.
 If you only compute $$5 - 2 = 3$$, you miss the walk through zero. The true change is
 
 $$5 - (-2) = 7$$
-
 
 ### Activity 2: Pocket money and a debt
 
@@ -219,3 +208,8 @@ Watch weather reports together and name the numbers that sit below zero.
 1. Why do we need numbers smaller than zero?
 2. Which is larger, -10 or 10? How can you prove it without a calculator?
 3. If the temperature rises from $$-5^{\circ}\mathrm{C}$$ to $$3^{\circ}\mathrm{C}$$, how many degrees did it rise? Why is the answer 8, not 2?
+
+## Interactive Animation
+
+{% include interactive-frame.html path="interactives/chapter05/integer-thermometer.html" title="Interactive Animation: Integer Thermometer" badge="Animation" description="Slide starting temperature and change to watch jumps above and below 0°C." height="340px" %}
+

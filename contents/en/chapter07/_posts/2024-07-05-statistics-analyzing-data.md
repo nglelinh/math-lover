@@ -37,10 +37,7 @@ You already know how to add, divide, put numbers in order, and draw a bar chart.
 
 Today we squeeze a whole list into a few honest numbers — without throwing the list away.
 
-![A bar chart of compared values](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A bar chart of compared values]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Discovery Puzzle
@@ -87,10 +84,7 @@ If there are two middle numbers (an even count), the median is the mean of those
 
 A list can have no mode (every value appears once) or more than one mode.
 
-![A pie chart for seeing which share is largest](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A pie chart for seeing which share is largest]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Guided Discovery Activities

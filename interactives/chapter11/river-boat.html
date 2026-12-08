@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>River Boat Downstream vs Upstream</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 6px; }
+  input[type=range] { width: 90px; accent-color: #0284c7; cursor: pointer; }
+  button { background: #0284c7; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #e0f2fe; border-radius: 12px; border: 1px solid #bae6fd; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #0369a1; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>v_boat: <input id="vb" type="range" min="10" max="30" step="2" value="20"> <span id="vbL">20</span></label>
+  <label>v_water: <input id="vw" type="range" min="2" max="8" step="1" value="4"> <span id="vwL">4</span></label>
+  <button id="replayBtn">↺ Replay</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const vbEl = document.getElementById('vb'), vwEl = document.getElementById('vw');
+const statusEl = document.getElementById('status');
+
+let wave = 0;
+let xDown = 80, xUp = 680;
+
+function reset() { xDown = 80; xUp = 680; }
+vbEl.oninput = () => { document.getElementById('vbL').textContent = vbEl.value; reset(); };
+vwEl.oninput = () => { document.getElementById('vwL').textContent = vwEl.value; reset(); };
+document.getElementById('replayBtn').onclick = reset;
+
+function drawBoat(x, y, dir, color, label) {
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  ctx.moveTo(x - 24, y);
+  ctx.lineTo(x + 24, y);
+  ctx.lineTo(x + 16, y + 16);
+  ctx.lineTo(x - 16, y + 16);
+  ctx.closePath();
+  ctx.fill();
+  ctx.fillStyle = '#fff';
+  ctx.beginPath();
+  ctx.moveTo(x, y - 20);
+  ctx.lineTo(x + dir * 18, y - 3);
+  ctx.lineTo(x, y - 3);
+  ctx.closePath();
+  ctx.fill();
+  ctx.fillStyle = '#0f172a'; ctx.font = 'bold 12px system-ui'; ctx.textAlign = 'center';
+  ctx.fillText(label, x, y + 32);
+}
+
+function draw() {
+  const vb = parseInt(vbEl.value, 10);
+  const vw = parseInt(vwEl.value, 10);
+  const vDown = vb + vw;
+  const vUp = vb - vw;
+
+  wave += vw * 0.45;
+  xDown += vDown * 0.08;
+  xUp -= vUp * 0.08;
+  if (xDown > 710) xDown = 60;
+  if (xUp < 50) xUp = 700;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Flowing water lines
+  ctx.strokeStyle = 'rgba(2, 132, 199, 0.25)';
+  ctx.lineWidth = 3;
+  for (let row = 0; row < 5; row++) {
+    const y = 35 + row * 45;
+    for (let i = -1; i < 10; i++) {
+      const wx = ((i * 90 + wave) % 810) - 40;
+      ctx.beginPath(); ctx.moveTo(wx, y); ctx.lineTo(wx + 34, y); ctx.stroke();
+    }
+  }
+
+  // Water current arrow
+  ctx.fillStyle = '#0369a1'; ctx.font = 'bold 13px system-ui'; ctx.textAlign = 'center';
+  ctx.fillText(`River Current → (${vw} km/h)`, canvas.width / 2, 24);
+
+  drawBoat(xDown, 78, 1, '#10b981', `Downstream: ${vb} + ${vw} = ${vDown}`);
+  drawBoat(xUp, 170, -1, '#f97316', `Upstream: ${vb} − ${vw} = ${vUp}`);
+
+  statusEl.textContent = `v_down = ${vDown} km/h  |  v_up = ${vUp} km/h`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

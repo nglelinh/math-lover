@@ -56,3 +56,8 @@ Watch a public video that matches this lesson:
 ## Parent Corner
 
 Label every sheet with **school + year**. Fix repeated mistakes before starting new papers.
+
+## Interactive Animation
+
+{% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Interactive Animation: Opposite & Catch-Up Motion" badge="Animation" height="340px" %}
+

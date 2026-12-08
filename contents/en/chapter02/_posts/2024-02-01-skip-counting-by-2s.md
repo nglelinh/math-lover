@@ -12,11 +12,6 @@ lesson_type: required
 
 In this lesson, children will discover the magic of skip counting by 2s. Building on what they learned about even numbers, they'll see how counting by 2s is like taking "big steps" through the number line. This skill is the foundation for multiplication and helps children see patterns in numbers.
 
-![Arithmetic progression diagram](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Academ_Arithmetic_progressions_along_a_knotted_loop.svg/960px-Academ_Arithmetic_progressions_along_a_knotted_loop.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
 ---
 
 ## Prerequisites
@@ -26,11 +21,7 @@ Before starting this lesson, children should be comfortable with:
 - Understanding even numbers (from Chapter 01)
 - Basic addition
 
-![Number line showing even and odd numbers](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/EvenOddNumberLine.svg/960px-EvenOddNumberLine.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
+![Number line showing even and odd numbers]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Introduction
@@ -146,7 +137,6 @@ So **7 pairs of socks = 14 socks**!
 We skip counted by 2s seven times and got 14. That's the same as saying "7 times 2" or "7 × 2"!
 
 See how skip counting by 2s is like a shortcut for multiplication?
-
 
 ---
 

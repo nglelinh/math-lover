@@ -30,11 +30,6 @@ Hôm nay, chúng ta sẽ làm quen với một trong những bức tranh số n�
 
 ![Tam giac Pascal]({{ site.baseurl }}/img/chapter_img/chapter03/03_05_tam_giac_pascal.svg)
 
-
-![Tam giác Pascal — mẫu hình số](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Pascal_triangle.svg/960px-Pascal_triangle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
 ---
 
 ## Mục tiêu
@@ -54,12 +49,6 @@ Em đã biết cộng số và đã học về quy luật.
 Tam giác Pascal là nơi hai kỹ năng đó gặp nhau:
 - cộng để tạo hàng mới
 - quan sát để phát hiện mẫu hình
-
-
-![Số tam giác — xếp chấm thành tam giác](https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Triangular_number_10_with_triangle.svg/960px-Triangular_number_10_with_triangle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
 
 ---
 
@@ -164,16 +153,15 @@ Nó giống như một khu vườn số học, nơi mỗi hàng lại mở ra m�
 ## Hoạt động khám phá
 
 
+## Minh họa chuyển động
+
+{% include interactive-frame.html path="interactives/chapter03/pascal-triangle.html" title="Minh họa chuyển động: Tam giác Pascal phát sáng" badge="Hoạt hình" description="Xem từng hàng Tam giác Pascal được tạo từ tổng 2 số phía trên và tô màu số lẻ." height="340px" %}
+
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 ### Hoạt động A: Xây tam giác bằng hạt đậu
 Chuẩn bị:
-
-
-![Cấp số cộng — tăng đều từng bước](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Academ_Arithmetic_progressions_along_a_knotted_loop.svg/960px-Academ_Arithmetic_progressions_along_a_knotted_loop.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
 
 - hạt đậu hoặc viên sỏi nhỏ
 - giấy
@@ -288,7 +276,6 @@ Mức 4:
 1. Vì sao tam giác Pascal vừa là bài học về phép cộng, vừa là bài học về quy luật?
 2. Em thấy quy luật nào đẹp nhất: đối xứng, tổng mỗi hàng hay các đường chéo?
 3. Nếu tiếp tục viết thêm 10 hàng nữa, em đoán sẽ còn phát hiện ra điều gì?
-
 
 ---
 

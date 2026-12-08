@@ -37,10 +37,6 @@ $$237 = 2 \times 100 + 3 \times 10 + 7 \times 1$$
 
 Today the places become ones, twos, fours, eights, … — powers of two instead of powers of ten.
 
-![A powers chart — each step multiplies by 2](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Powers_chart.png/960px-Powers_chart.png)
-
-*Image: Wikimedia Commons — math diagram*
-
 ---
 
 ## Discovery Puzzle
@@ -90,10 +86,6 @@ Check with places:
 
 $$1 \times 8 + 1 \times 4 + 0 \times 2 + 1 \times 1 = 13$$
 
-![Binary decomposition of a number into powers of two](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Binary_decomposition.png/960px-Binary_decomposition.png)
-
-*Image: Wikimedia Commons — math diagram*
-
 ### Why machines use binary
 
 Electric circuits are happy with two clear states:
@@ -113,11 +105,9 @@ Ten different voltages would be easier to confuse. Two voltages are sturdy.
 
 Four light bulbs can count from 0 to 15. A lit bulb is 1 and an unlit bulb is 0. Computers use only 0 and 1.
 
-
 ### Try it yourself: Light up the number
 
 <div class="mlx-explainer" data-mlx="binary" data-lang="en"></div>
-
 
 ## Guided Discovery Activities
 
@@ -146,10 +136,6 @@ One byte can store any whole number from 0 to 255, because
 $$2^{8} = 256$$
 
 different patterns (including 00000000).
-
-![Programming code as a reminder that machines store messages in bits](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Programming_code.jpg/960px-Programming_code.jpg)
-
-*Image: Wikimedia Commons*
 
 ---
 
@@ -228,3 +214,8 @@ You can play “on/off cards” with four cards labeled 8, 4, 2, and 1. Flip car
 1. Why is 2 written as $$10$$ in binary, not as “2”?
 2. How is a computer’s 0 and 1 like a light switch?
 3. If every extra bit doubles the patterns, why do photos take so many bytes?
+
+## Interactive Animation
+
+{% include interactive-frame.html path="interactives/chapter07/binary-bits.html" title="Interactive Animation: 8-Bit Binary Computer Cards" badge="Animation" description="Slide any number 0–255 or press Count Up to watch binary switches flip ON and OFF." height="340px" %}
+

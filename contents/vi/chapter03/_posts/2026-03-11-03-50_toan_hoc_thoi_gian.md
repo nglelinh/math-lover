@@ -17,18 +17,13 @@ Trong bài học này, các em sẽ khám phá toán học trong việc đo và 
 
 ## Giới thiệu
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 Thời gian rất quan trọng!
 Toán học giúp chúng ta đo và quản lý thời gian!
 
-
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 Hãy cùng khám phá!
 
 ---
@@ -36,11 +31,7 @@ Hãy cùng khám phá!
 ## 1. Đơn Vị Thời Gian
 ### Các đơn vị
 
-
-![Bàn tính — cộng trừ nhanh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 - 1 phút = 60 giây
 - 1 giờ = 60 phút = 3600 giây
 - 1 ngày = 24 giờ
@@ -113,7 +104,6 @@ Sinh năm 2015, năm 2026:
 ---
 
 **Nhớ rằng:** Quản lý thời gian cần toán học! ⏰📅🎉
-
 
 ---
 

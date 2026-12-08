@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 165">
+  <rect width="540" height="165" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <polygon points="90,30 40,120 140,120" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <text x="90" y="145" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">Equilateral (60°-60°-60°)</text>
+  <polygon points="270,25 230,120 310,120" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+  <text x="270" y="145" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#92400e" text-anchor="middle">Isosceles (2 equal sides)</text>
+  <polygon points="410,35 410,120 500,120" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+  <rect x="410" y="106" width="14" height="14" fill="none" stroke="#16a34a" stroke-width="2"/>
+  <text x="455" y="145" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#166534" text-anchor="middle">Right (90° corner)</text>
+</svg>

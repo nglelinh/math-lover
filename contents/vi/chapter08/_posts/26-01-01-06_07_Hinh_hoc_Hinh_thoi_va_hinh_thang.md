@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá thêm hai hình học thú vị - hình thoi và hình thang!
 ![Hinh thoi hinh thang]({{ site.baseurl }}/img/chapter_img/chapter06/07_rhombus_trapezoid.svg)
 
-
-![Hình tam giác](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Triangle.svg/960px-Triangle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết về hình chữ nhật và hình bình hành. Hôm nay, chúng ta sẽ học thêm về các hình mới nhé!
 
-![Hình vuông — bốn cạnh bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Square_%28geometry%29.svg/960px-Square_%28geometry%29.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Hình vuông — bốn cạnh bằng nhau]({{ site.baseurl }}/img/generated/square-symmetry.svg)
 ---
 
 ## Khám phá toán học
@@ -79,18 +71,13 @@ Em đã biết về hình chữ nhật và hình bình hành. Hôm nay, chúng t
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 ### Hoạt động 1: Nhận biết hình
 Trong các hình sau, hình nào là hình thoi, hình nào là hình thang?
 
-
-![Hình tròn — tất cả điểm cách tâm bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Circle.svg/960px-Circle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tròn — tất cả điểm cách tâm bằng nhau]({{ site.baseurl }}/img/generated/circle-parts.svg)
 ### Hoạt động 2: Tính diện tích hình thoi
 
 Tính diện tích hình thoi có đường chéo 10cm và 6cm.
@@ -139,7 +126,6 @@ Hình thoi có:
    A. 2 cạnh bằng nhau
    B. 3 cạnh bằng nhau
    C. 4 cạnh bằng nhau
-
 
 ---
 

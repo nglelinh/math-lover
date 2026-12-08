@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá mối quan hệ đặc biệt giữa hai đại lượng khi chúng thay đổi cùng nhau!
 ![Ti le thuan nghich]({{ site.baseurl }}/img/chapter_img/chapter06/05_direct_inverse_proportion.svg)
 
-
-![Biểu đồ tròn — phần trăm](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết về tỉ số và tỉ lệ. Hôm nay, chúng ta sẽ học về hai loại tỉ lệ đặc biệt nhé!
 
-![Biểu đồ cột — so sánh dữ liệu](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Biểu đồ cột — so sánh dữ liệu]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Khám phá toán học
@@ -75,7 +67,6 @@ Em đã biết về tỉ số và tỉ lệ. Hôm nay, chúng ta sẽ học về
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -83,11 +74,6 @@ Em đã biết về tỉ số và tỉ lệ. Hôm nay, chúng ta sẽ học về
 Xác định loại tỉ lệ:
 - Số bạn và số kẹo chia → Tỉ lệ thuận
 - Số người làm và thời gian → Tỉ lệ nghịch
-
-
-![Hình chữ nhật](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rectangle.svg/960px-Rectangle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
 
 ### Hoạt động 2: Giải toán tỉ lệ thuận
 
@@ -142,7 +128,6 @@ b) 6 người làm xong trong 10 ngày. 3 người làm xong trong bao nhiêu ng
 
 Tốc độ và thời gian là:
    A. Tỉ lệ thuận   B. Tỉ lệ nghịch   C. Không có tỉ lệ
-
 
 ---
 

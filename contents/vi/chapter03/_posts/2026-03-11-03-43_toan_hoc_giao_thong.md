@@ -21,21 +21,10 @@ Các em đã bao giờ đi ô tô, xe buýt, hoặc máy bay chưa?
 Tất cả phương tiện giao thông đều cần toán học!
 Hãy cùng khám phá!
 
-
-![Đèn giao thông — toán trong giao thông](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Traffic_light.jpg/960px-Traffic_light.jpg)
-
-*Ảnh: Wikimedia Commons*
-
-
 ---
 
 ## 1. Tính Vận Tốc
 ### Vận tốc
-
-
-![Con đường — khoảng cách và tốc độ](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Road_in_Pyongyang.jpg/960px-Road_in_Pyongyang.jpg)
-
-*Ảnh: Wikimedia Commons*
 
 $$v = \frac{s}{t}$$
 
@@ -177,7 +166,6 @@ Xe đi 100km hết 8 lít xăng
 
 ## Hoạt Động
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -189,7 +177,6 @@ Tính thời gian đi từ nhà đến trường với vận tốc đi bộ!
 ---
 
 **Nhớ rằng:** Giao thông an toàn cần toán học! 🚗🚌✈️🎉
-
 
 ---
 

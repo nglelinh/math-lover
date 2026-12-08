@@ -96,7 +96,7 @@ function draw() {
   ctx.fillStyle = '#fff'; ctx.font = 'bold 11px system-ui'; ctx.textAlign = 'center';
   ctx.fillText('Start', rootX, rootY + 4);
 
-  statusEl.textContent = `${A} first choices × ${B} second choices = ${A * B} total paths!`;
+  statusEl.textContent = `${A} × ${B} = ${A * B}`;
   requestAnimationFrame(draw);
 }
 requestAnimationFrame(draw);

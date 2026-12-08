@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá sâu hơn về góc và đường thẳng!
 ![Goc Duong thang]({{ site.baseurl }}/img/chapter_img/chapter02/02_09_goc_duong_thang.svg)
 
-
-![Hình tam giác](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Triangle.svg/960px-Triangle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết góc nhọn, góc vuông, góc tù. Hôm nay, chúng ta sẽ học sâu hơn nhé!
 
-![Hình vuông — bốn cạnh bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Square_%28geometry%29.svg/960px-Square_%28geometry%29.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Hình vuông — bốn cạnh bằng nhau]({{ site.baseurl }}/img/generated/square-symmetry.svg)
 ---
 
 ## Toán học qua các thời đại
@@ -48,11 +40,7 @@ Họ chọn **360°** cho một vòng tròn vì:
 - 360 = 1 × 2 × 3 × 4 × 5 × 6 (rất nhiều ước!)
 - 360 gần bằng số ngày trong năm (365 ngày)
 
-
-![Hình tròn — tất cả điểm cách tâm bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Circle.svg/960px-Circle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tròn — tất cả điểm cách tâm bằng nhau]({{ site.baseurl }}/img/generated/circle-parts.svg)
 **Câu chuyện thú vị:** Người Babylon thích số 60 vì nó chia hết cho nhiều số. Vì thế:
 - 1 giờ = 60 phút
 - 1 phút = 60 giây
@@ -102,7 +90,6 @@ Hai góc có chung đỉnh, chung cạnh, tổng = 180°
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -144,7 +131,6 @@ Tìm góc bù với góc 60°
 2. Hai góc kề bù khác gì hai góc bù nhau?
 
 3. Đường trung trực dùng để làm gì?
-
 
 ---
 

@@ -16,10 +16,7 @@ Many children pick $$7.01$$ because “01 looks longer.” That is a trap.
 
 The point is a fence. We compare from the *left*, place by place — just as we do with whole numbers.
 
-![A number line for comparing decimals](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A number line for comparing decimals]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Objectives
@@ -90,10 +87,7 @@ $$5.0 = 5.00$$ because the extra zeros are empty places.
 
 $$7.01 < 7.1$$ because $$7.1 = 7.10$$, and 01 hundredths is less than 10 hundredths.
 
-![An abacus for lining up places](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![An abacus for lining up places]({{ site.baseurl }}/img/generated/abacus.svg)
 ---
 
 ## Guided Discovery Activities

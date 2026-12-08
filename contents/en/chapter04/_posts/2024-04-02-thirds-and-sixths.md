@@ -19,11 +19,7 @@ The Fair Share Kingdom has a new challenge! Three friends arrive at the castle a
 
 In this lesson, children will explore thirds (1/3) and sixths (1/6), learning how to divide objects into 3 and 6 equal parts. They'll discover the relationship between thirds and sixths, practice fair sharing with different numbers of people, and develop deeper understanding of fractions as equal parts of a whole.
 
-![Balance scale for equations](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
+![Balance scale for equations]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Prerequisites
@@ -34,11 +30,7 @@ Before starting this lesson, children should be comfortable with:
 - Dividing objects into equal groups
 - Counting to 12
 
-![Pie chart for percentages](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
+![Pie chart for percentages]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Story Opening
@@ -318,7 +310,6 @@ Now get creative!
     - Create a design or picture using thirds AND sixths
     - Label each part with its fraction
     - Can you use the fact that 1/3 = 2/6 in your design?
-
 
 ---
 

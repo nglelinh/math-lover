@@ -13,10 +13,6 @@ Sáng nay em chọn **1 áo** rồi chọn **1 quần** — hai bước liên ti
 
 Đây là **nguyên lý nhân**: khi làm nhiều việc **nối tiếp**, ta **nhân** số cách của từng bước.
 
-![Bảng lũy thừa — nhân lặp lại](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Powers_chart.png/960px-Powers_chart.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
 ---
 
 ## Mục tiêu
@@ -68,7 +64,6 @@ $$2 \times 3 \times 2 = 12 \text{ cách mặc}$$
 ## Hoạt động khám phá
 
 Em thử hai trạm: **bảng ô nhân** (hàng × cột) và **đồ thị hai bước** (chọn áo rồi chọn quần).
-
 
 ## Minh họa chuyển động
 

@@ -36,10 +36,7 @@ You already know how to add and subtract whole numbers, and you know decimal pla
 
 Today we combine the two: same columns, then the point drops straight down.
 
-![A number line for hops of tenths](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A number line for hops of tenths]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle
@@ -85,10 +82,7 @@ $$8.50 - 3.25 = 5.25$$
 
 Those zeros do not change the amount. They only fill empty places so the columns stay honest.
 
-![An abacus for careful column work](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![An abacus for careful column work]({{ site.baseurl }}/img/generated/abacus.svg)
 ---
 
 ## Guided Discovery Activities
@@ -99,10 +93,6 @@ Those zeros do not change the amount. They only fill empty places so the columns
 - $$12.5 + 7.8 = 20.3$$
 
 Watch the ones place: 5 tenths plus 8 tenths is 13 tenths, so you regroup 1 one.
-
-![A vegetable market for shopping stories](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Safe_vegetables_in_Vietnam_VOA.jpg/960px-Safe_vegetables_in_Vietnam_VOA.jpg)
-
-*Image: Wikimedia Commons*
 
 ### Activity 2: Subtract
 

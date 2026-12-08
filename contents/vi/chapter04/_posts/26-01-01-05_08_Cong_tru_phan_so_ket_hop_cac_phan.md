@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách cộng và trừ các phân số với nhau!
 ![Cong tru phan so]({{ site.baseurl }}/img/chapter_img/chapter05/08_add_subtract_fractions.svg)
 
-
-![Biểu đồ tròn — phần trăm](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết so sánh phân số. Hôm nay, chúng ta sẽ học cách cộng và trừ chúng nhé!
 
-![Cân đĩa — hai vế bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Khám phá toán học
@@ -80,6 +72,10 @@ Tương tự cộng, trừ tử số khi đã cùng mẫu!
 ## Hoạt động khám phá
 
 
+## Minh họa chuyển động
+
+{% include interactive-frame.html path="interactives/chapter04/fraction-add-sub.html" title="Minh họa chuyển động: Thanh ghép Cộng Phân số" badge="Hoạt hình" description="Chia nhỏ hai thanh phân số về cùng mẫu số chung rồi ghép lại thành tổng." height="340px" %}
+
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -87,11 +83,6 @@ Tương tự cộng, trừ tử số khi đã cùng mẫu!
 Tính:
 - 1/6 + 2/6 = 3/6 = 1/2
 - 2/9 + 4/9 = 6/9 = 2/3
-
-
-![Chùm cherry để chia đều](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Sweet_cherries_in_basket_2018_G1.jpg/960px-Sweet_cherries_in_basket_2018_G1.jpg)
-
-*Ảnh: Wikimedia Commons*
 
 ### Hoạt động 2: Cộng khác mẫu
 
@@ -143,7 +134,6 @@ c) 5/6 - 1/3
 
 1/4 + 1/4 = ?
    A. 2/8   B. 2/4   C. 4/4
-
 
 ---
 

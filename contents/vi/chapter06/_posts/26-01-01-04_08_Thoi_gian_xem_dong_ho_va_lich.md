@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách xem giờ và lịch như một người thông thái!
 ![Thoi gian xem dong ho va lich]({{ site.baseurl }}/img/chapter_img/chapter04/04_08_thoi_gian_xem_dong_ho_va_lich.svg)
 
-
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết các buổi trong ngày (sáng, trưa, chiều, tối). Hôm nay, chúng ta sẽ học xem giờ chính xác nhé!
 
-![Bàn tính — cộng trừ nhanh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ---
 
 ## Khám phá toán học
@@ -73,7 +65,6 @@ Em đã biết các buổi trong ngày (sáng, trưa, chiều, tối). Hôm nay,
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -83,11 +74,7 @@ Em hãy nhìn đồng hồ và cho biết:
 - Kim ngắn chỉ số nào?
 - Kim dài chỉ số nào?
 
-
-![Hình tam giác](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Triangle.svg/960px-Triangle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 ### Hoạt động 2: Tính khoảng thời gian
 
 Bạn Minh bắt đầu học bài lúc 7 giờ tối, học xong lúc 8 giờ 30 phút. Hỏi Minh học bao lâu?
@@ -136,7 +123,6 @@ b) Từ 8 giờ sáng đến 2 giờ chiều là bao nhiêu giờ?
 
 1 ngày = ? giờ
    A. 12   B. 24   C. 36
-
 
 ---
 

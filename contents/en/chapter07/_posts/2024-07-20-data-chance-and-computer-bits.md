@@ -37,10 +37,7 @@ You can count, make fractions, and skip-count. You have seen even/odd pairs and 
 
 Today we sort those skills into three everyday boxes: **data**, **chance**, and **bits**.
 
-![A bar chart for collected counts](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A bar chart for collected counts]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Discovery Puzzle
@@ -73,10 +70,7 @@ $$\frac{1}{6}$$
 
 Games use chance so the next roll is a surprise. We talk about **fair objects**, not betting. Khan Academy’s probability intro stays at this picture level.
 
-![A die — each face is one outcome](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Dice.svg/960px-Dice.svg.png)
-
-*Image: Wikimedia Commons*
-
+![A die — each face is one outcome]({{ site.baseurl }}/img/generated/dice-chance.svg)
 ### Computer bits
 
 [CS Unplugged](https://www.csunplugged.org/en/topics/binary-numbers/) cards and Khan Academy’s binary video show that computers count with 0 and 1. Vietnamese Chapter 7 already teaches this in more depth. Here is the English peek:
@@ -84,10 +78,6 @@ Games use chance so the next roll is a surprise. We talk about **fair objects**,
 $$1011 = 8 + 0 + 2 + 1 = 11$$
 
 A bit is a pair, like even/odd leftover.
-
-![Binary place values](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Binary_decomposition.png/960px-Binary_decomposition.png)
-
-*Image: Wikimedia Commons — math diagram*
 
 ---
 

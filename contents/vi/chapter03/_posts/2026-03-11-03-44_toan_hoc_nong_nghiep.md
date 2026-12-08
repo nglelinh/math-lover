@@ -21,21 +21,10 @@ Các em đã bao giờ thấy ruộng lúa, đồng lúa chín, hoặc gà vịt
 Nông nghiệp cần rất nhiều toán học!
 Hãy cùng khám phá!
 
-
-![Cánh đồng — toán trong nông nghiệp](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Agriculture_field.jpg/960px-Agriculture_field.jpg)
-
-*Ảnh: Wikimedia Commons*
-
-
 ---
 
 ## 1. Tính Diện Tích Ruộng
 ### Công thức
-
-
-![Chợ rau quả Việt Nam](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Safe_vegetables_in_Vietnam_VOA.jpg/960px-Safe_vegetables_in_Vietnam_VOA.jpg)
-
-*Ảnh: Wikimedia Commons*
 
 Diện tích = chiều dài × chiều rộng
 
@@ -154,7 +143,6 @@ Lượng phân = Diện tích × Liều lượng
 
 ## Hoạt Động
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -166,7 +154,6 @@ Tính xem cần bao nhiêu cây để trồng trong vườn nhà!
 ---
 
 **Nhớ rằng:** Nông nghiệp cần toán học để nuôi sống thế giới! 🌾🌽🥬🎉
-
 
 ---
 

@@ -39,10 +39,7 @@ You already know how to find a percent of a number and how to handle a one-step 
 
 Today we write the full “new amount” sentences and stretch interest across years.
 
-![A bar chart for old price versus new price](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A bar chart for old price versus new price]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Discovery Puzzle
@@ -103,10 +100,6 @@ This lesson uses *simple* interest: each year pays the same percent of the start
 Bicycle: discount 500,000; new price 2,000,000.
 
 Phone: increase 1,200,000; new price 9,200,000.
-
-![A market for changing prices](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Safe_vegetables_in_Vietnam_VOA.jpg/960px-Safe_vegetables_in_Vietnam_VOA.jpg)
-
-*Image: Wikimedia Commons*
 
 ### Activity 2: Two years of simple interest
 

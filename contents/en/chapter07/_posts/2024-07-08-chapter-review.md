@@ -37,10 +37,7 @@ You have flipped coins, drawn bars, shared a total to find a mean, and built 13 
 
 Today we do not add a new idea. We check that the old ones still stand when the stories change.
 
-![A bar chart to reread comparison](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A bar chart to reread comparison]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Discovery Puzzle
@@ -90,10 +87,6 @@ Only 0 and 1. Places are 1, 2, 4, 8, …
 $$13 = 8 + 4 + 1 \rightarrow 1101$$
 
 Computers like two sturdy states: off and on.
-
-![Binary place values as a computer-math diagram](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Binary_decomposition.png/960px-Binary_decomposition.png)
-
-*Image: Wikimedia Commons — math diagram*
 
 ---
 

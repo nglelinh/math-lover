@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Train Crossing a Bridge</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 6px; }
+  input[type=range] { width: 90px; accent-color: #7c3aed; cursor: pointer; }
+  button { background: #7c3aed; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #6d28d9; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Bridge (m): <input id="bLen" type="range" min="100" max="300" step="20" value="200"> <span id="bLbl">200</span></label>
+  <label>Train (m): <input id="tLen" type="range" min="40" max="140" step="20" value="80"> <span id="tLbl">80</span></label>
+  <button id="replayBtn">↺ Replay</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const bEl = document.getElementById('bLen'), tEl = document.getElementById('tLen');
+const statusEl = document.getElementById('status');
+
+let prog = 0;
+function reset() { prog = 0; }
+bEl.oninput = () => { document.getElementById('bLbl').textContent = bEl.value; reset(); };
+tEl.oninput = () => { document.getElementById('tLbl').textContent = tEl.value; reset(); };
+document.getElementById('replayBtn').onclick = reset;
+
+function draw() {
+  const bLen = parseInt(bEl.value, 10);
+  const tLen = parseInt(tEl.value, 10);
+  const total = bLen + tLen;
+  if (prog < 1) prog = Math.min(1, prog + 0.0045);
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const scale = 1.1;
+  const bx = 220;
+  const bw = bLen * scale;
+  const tw = tLen * scale;
+  const railY = 148;
+
+  // Bridge
+  ctx.fillStyle = '#cbd5e1';
+  ctx.fillRect(bx, railY, bw, 16);
+  ctx.fillStyle = '#94a3b8';
+  ctx.fillRect(bx + 12, railY + 16, 16, 48);
+  ctx.fillRect(bx + bw - 28, railY + 16, 16, 48);
+
+  // Track
+  ctx.strokeStyle = '#334155'; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(20, railY); ctx.lineTo(740, railY); ctx.stroke();
+
+  // Train moves from nose at bx (prog=0) to tail at bx+bw (prog=1)
+  const noseX = bx + prog * (bw + tw);
+  const tailX = noseX - tw;
+
+  ctx.fillStyle = '#7c3aed';
+  ctx.beginPath(); ctx.roundRect(tailX, railY - 30, tw, 28, 6); ctx.fill();
+  // Glowing nose & tail dots
+  ctx.fillStyle = '#fbbf24';
+  ctx.beginPath(); ctx.arc(noseX - 4, railY - 16, 5, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#38bdf8';
+  ctx.beginPath(); ctx.arc(tailX + 4, railY - 16, 5, 0, Math.PI * 2); ctx.fill();
+
+  // Distance traveled arrow
+  ctx.strokeStyle = '#ef4444'; ctx.lineWidth = 2.5;
+  ctx.beginPath(); ctx.moveTo(bx, 72); ctx.lineTo(noseX, 72); ctx.stroke();
+  ctx.fillStyle = '#dc2626'; ctx.font = 'bold 13px system-ui'; ctx.textAlign = 'center';
+  ctx.fillText(`Distance = ${Math.round(prog * total)} m`, (bx + noseX) / 2, 60);
+
+  ctx.fillStyle = '#334155'; ctx.font = 'bold 12px system-ui';
+  ctx.fillText(`Bridge: ${bLen} m`, bx + bw / 2, railY + 38);
+
+  statusEl.textContent = `Total Distance = ${bLen} + ${tLen} = ${total} m`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

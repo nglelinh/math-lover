@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách tính diện tích của hai hình quan trọng - hình tam giác và hình tròn!
 ![Dien tich hinh tron]({{ site.baseurl }}/img/chapter_img/chapter06/08_area_circle_triangle.svg)
 
-
-![Hình tam giác](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Triangle.svg/960px-Triangle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết tính diện tích hình chữ nhật và hình vuông. Hôm nay, chúng ta sẽ học thêm về các hình mới nhé!
 
-![Hình vuông — bốn cạnh bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Square_%28geometry%29.svg/960px-Square_%28geometry%29.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Hình vuông — bốn cạnh bằng nhau]({{ site.baseurl }}/img/generated/square-symmetry.svg)
 ---
 
 ## Khám phá toán học
@@ -75,8 +67,6 @@ Trong đó d = 2r là đường kính
 
 ## Hoạt động khám phá
 
-
-
 ## Minh họa chuyển động
 
 {% include interactive-frame.html path="interactives/chapter08/geometry-shapes.html" title="Minh họa chuyển động: Chứng minh diện tích Tam giác & Hình tròn" badge="Hoạt hình" description="Chuyển giữa Tam giác và Hình tròn để thấy các múi hình tròn xếp thành hình chữ nhật πr × r." height="340px" %}
@@ -88,11 +78,7 @@ Trong đó d = 2r là đường kính
 Tính diện tích tam giác có:
 - Đáy 10cm, chiều cao 6cm → S = (10×6)/2 = 30cm²
 
-
-![Hình tròn — tất cả điểm cách tâm bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Circle.svg/960px-Circle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tròn — tất cả điểm cách tâm bằng nhau]({{ site.baseurl }}/img/generated/circle-parts.svg)
 ### Hoạt động 2: Tính diện tích hình tròn
 
 Tính diện tích hình tròn có bán kính 7cm.
@@ -138,7 +124,6 @@ b) r = 6cm
 
 Diện tích hình tròn có r = 2cm là:
    A. 12,56cm²   B. 6,28cm²   C. 3,14cm²
-
 
 ---
 

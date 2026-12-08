@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Clock & Angle Explorer</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 6px; }
+  button { background: #0284c7; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #0369a1; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Time (minutes): <input id="mins" type="range" min="0" max="720" step="5" value="180"> <span id="tLbl">03:00</span></label>
+  <button id="playBtn">▶ Auto-Tick</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const minsEl = document.getElementById('mins');
+const playBtn = document.getElementById('playBtn');
+const statusEl = document.getElementById('status');
+
+let playing = false;
+let curMin = 180;
+
+function fmt(m) {
+  const h = Math.floor(m / 60) % 12 || 12;
+  const mm = Math.floor(m % 60);
+  return `${String(h).padStart(2, '0')}:${String(mm).padStart(2, '0')}`;
+}
+minsEl.oninput = () => { curMin = parseInt(minsEl.value, 10); document.getElementById('tLbl').textContent = fmt(curMin); };
+playBtn.onclick = () => { playing = !playing; playBtn.textContent = playing ? '⏸ Pause' : '▶ Auto-Tick'; };
+
+function draw() {
+  if (playing) {
+    curMin = (curMin + 0.5) % 720;
+    minsEl.value = Math.round(curMin);
+    document.getElementById('tLbl').textContent = fmt(curMin);
+  }
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const cx = 210, cy = 122, r = 96;
+  // Clock face
+  ctx.fillStyle = '#f8fafc';
+  ctx.strokeStyle = '#1e293b';
+  ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+
+  for (let h = 1; h <= 12; h++) {
+    const a = -Math.PI / 2 + (h / 12) * Math.PI * 2;
+    ctx.fillStyle = '#0f172a';
+    ctx.font = 'bold 14px system-ui';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(h, cx + (r - 18) * Math.cos(a), cy + (r - 18) * Math.sin(a));
+  }
+
+  const mAng = -Math.PI / 2 + ((curMin % 60) / 60) * Math.PI * 2;
+  const hAng = -Math.PI / 2 + (curMin / 720) * Math.PI * 2;
+
+  // Angle sector
+  let diff = Math.abs((curMin % 60) * 6 - curMin * 0.5);
+  if (diff > 180) diff = 360 - diff;
+
+  ctx.fillStyle = 'rgba(14, 165, 233, 0.18)';
+  ctx.beginPath();
+  ctx.moveTo(cx, cy);
+  const aStart = hAng, aEnd = mAng;
+  ctx.arc(cx, cy, 48, aStart, aEnd, false);
+  ctx.closePath();
+  ctx.fill();
+
+  // Hour hand
+  ctx.strokeStyle = '#0f172a'; ctx.lineWidth = 6; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + 52 * Math.cos(hAng), cy + 52 * Math.sin(hAng)); ctx.stroke();
+
+  // Minute hand
+  ctx.strokeStyle = '#0284c7'; ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + 76 * Math.cos(mAng), cy + 76 * Math.sin(mAng)); ctx.stroke();
+
+  ctx.fillStyle = '#ef4444';
+  ctx.beginPath(); ctx.arc(cx, cy, 5, 0, Math.PI * 2); ctx.fill();
+
+  // Info card
+  ctx.fillStyle = '#f0f9ff';
+  ctx.strokeStyle = '#bae6fd';
+  ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.roundRect(380, 42, 330, 160, 12); ctx.fill(); ctx.stroke();
+
+  ctx.fillStyle = '#0c4a6e'; ctx.font = 'bold 26px system-ui'; ctx.textAlign = 'left';
+  ctx.fillText(`Time: ${fmt(curMin)}`, 406, 86);
+  ctx.font = 'bold 18px system-ui'; ctx.fillStyle = '#0284c7';
+  ctx.fillText(`Angle between hands: ${diff.toFixed(1)}°`, 406, 124);
+  ctx.font = '14px system-ui'; ctx.fillStyle = '#475569';
+  const kind = Math.abs(diff - 90) < 0.5 ? 'Right Angle (90°)' : diff < 90 ? 'Acute Angle (< 90°)' : Math.abs(diff - 180) < 0.5 ? 'Straight Angle (180°)' : 'Obtuse Angle (> 90°)';
+  ctx.fillText(`Type: ${kind}`, 406, 158);
+
+  statusEl.textContent = `${fmt(curMin)} → Smaller angle between hour and minute hands = ${diff.toFixed(1)}°`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

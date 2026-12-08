@@ -37,10 +37,7 @@ You already count with lists, “or” addition, “and” multiplication, and t
 
 Today those tools dress up as game menus and short door-codes.
 
-![Dice — each face is one choice](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Dice.svg/960px-Dice.svg.png)
-
-*Image: Wikimedia Commons*
-
+![Dice — each face is one choice]({{ site.baseurl }}/img/generated/dice-chance.svg)
 ---
 
 ## Discovery Puzzle
@@ -72,10 +69,6 @@ Four digits:
 $$10 \times 10 \times 10 \times 10 = 10000$$
 
 Longer codes make a longer list. That is why grown-ups ask for longer passwords — not because of mysterious adult machines, but because **more slots mean more outfits**. We do not study breaking codes here. We only count.
-
-![A combination lock with numbered slots](https://upload.wikimedia.org/wikipedia/commons/b/be/Combination_Lock.svg)
-
-*Image: Wikimedia Commons*
 
 Scratch character costumes work the same way: pick a look, then a backdrop, then a sound. Each extra menu multiplies the show.
 
@@ -109,10 +102,6 @@ Cut 2 hats and 3 shirts. Glue every pair on a grid. Check 6.
 ### Activity 3: Short family code
 
 Invent a 2-shape code using ○ and △ only. List all 4 codes. Then add a third slot. How many now?
-
-![Lines of code as a list of choices](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Programming_code.jpg/960px-Programming_code.jpg)
-
-*Image: Wikimedia Commons*
 
 ---
 

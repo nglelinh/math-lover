@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách cộng và trừ các số thập phân với nhau!
 ![Cong tru so thap phan]({{ site.baseurl }}/img/chapter_img/chapter06/02_add_subtract_decimals.svg)
 
-
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết về số thập phân và cộng trừ số tự nhiên. Hôm nay, chúng ta sẽ kết hợp cả hai nhé!
 
-![Bàn tính — cộng trừ nhanh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ---
 
 ## Khám phá toán học
@@ -82,7 +74,6 @@ Em đã biết về số thập phân và cộng trừ số tự nhiên. Hôm na
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -90,11 +81,6 @@ Em đã biết về số thập phân và cộng trừ số tự nhiên. Hôm na
 Tính:
 - 3,2 + 5,6 = 8,8
 - 12,5 + 7,8 = 20,3
-
-
-![Chợ rau quả Việt Nam](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Safe_vegetables_in_Vietnam_VOA.jpg/960px-Safe_vegetables_in_Vietnam_VOA.jpg)
-
-*Ảnh: Wikimedia Commons*
 
 ### Hoạt động 2: Trừ số thập phân
 
@@ -144,7 +130,6 @@ c) 20 - 5,75
 
 5,3 + 2,75 = ?
    A. 7,05   B. 8,05   C. 8,15
-
 
 ---
 

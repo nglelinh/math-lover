@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Fraction Bar Addition</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 12px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 4px; }
+  input[type=range] { width: 64px; accent-color: #2563eb; cursor: pointer; }
+  button { background: #2563eb; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #1d4ed8; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>A: <input id="n1" type="range" min="1" max="5" value="1">/<input id="d1" type="range" min="2" max="6" value="2"> <span id="l1">1/2</span></label>
+  <label>B: <input id="n2" type="range" min="1" max="5" value="1">/<input id="d2" type="range" min="2" max="6" value="3"> <span id="l2">1/3</span></label>
+  <button id="splitBtn">✨ Split to Common Denominator</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const n1 = document.getElementById('n1'), d1 = document.getElementById('d1');
+const n2 = document.getElementById('n2'), d2 = document.getElementById('d2');
+const statusEl = document.getElementById('status');
+
+let splitAnim = 0;
+let showSplit = true;
+
+function gcd(a, b) { return b === 0 ? a : gcd(b, a % b); }
+function lcm(a, b) { return (a * b) / gcd(a, b); }
+
+function sync() {
+  if (+n1.value > +d1.value) n1.value = d1.value;
+  if (+n2.value > +d2.value) n2.value = d2.value;
+  document.getElementById('l1').textContent = `${n1.value}/${d1.value}`;
+  document.getElementById('l2').textContent = `${n2.value}/${d2.value}`;
+  splitAnim = 0;
+}
+[n1, d1, n2, d2].forEach(e => e.oninput = sync);
+document.getElementById('splitBtn').onclick = () => { showSplit = !showSplit; splitAnim = 0; };
+
+function drawBar(x, y, w, h, num, den, color, label, commonDen) {
+  ctx.fillStyle = '#f1f5f9';
+  ctx.fillRect(x, y, w, h);
+
+  const filledW = (num / den) * w;
+  ctx.fillStyle = color;
+  ctx.fillRect(x, y, filledW, h);
+
+  // Original divisions
+  ctx.strokeStyle = '#334155';
+  ctx.lineWidth = 2;
+  ctx.strokeRect(x, y, w, h);
+  for (let i = 1; i < den; i++) {
+    const px = x + (i / den) * w;
+    ctx.beginPath(); ctx.moveTo(px, y); ctx.lineTo(px, y + h); ctx.stroke();
+  }
+
+  // Common denominator subdivisions
+  if (showSplit && commonDen > den) {
+    ctx.strokeStyle = 'rgba(255,255,255,0.85)';
+    ctx.setLineDash([4, 3]);
+    for (let i = 1; i < commonDen; i++) {
+      const px = x + (i / commonDen) * w;
+      ctx.beginPath(); ctx.moveTo(px, y); ctx.lineTo(px, y + h * splitAnim); ctx.stroke();
+    }
+    ctx.setLineDash([]);
+  }
+
+  ctx.fillStyle = '#0f172a';
+  ctx.font = 'bold 14px system-ui';
+  ctx.textAlign = 'left';
+  ctx.fillText(label, x, y - 8);
+}
+
+function draw() {
+  if (splitAnim < 1) splitAnim = Math.min(1, splitAnim + 0.04);
+  const a = +n1.value, b = +d1.value;
+  const c = +n2.value, d = +d2.value;
+  const L = lcm(b, d);
+  const aNew = a * (L / b), cNew = c * (L / d);
+  const sumNum = aNew + cNew;
+  const g = gcd(sumNum, L);
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const bx = 50, bw = 460, bh = 36;
+  drawBar(bx, 38, bw, bh, a, b, '#38bdf8', `A = ${a}/${b} (= ${aNew}/${L})`, L);
+  drawBar(bx, 108, bw, bh, c, d, '#fb923c', `B = ${c}/${d} (= ${cNew}/${L})`, L);
+
+  // Sum bar
+  const totalRatio = sumNum / L;
+  ctx.fillStyle = '#f1f5f9';
+  ctx.fillRect(bx, 180, bw * Math.max(1, Math.ceil(totalRatio)), bh);
+  ctx.fillStyle = '#38bdf8';
+  ctx.fillRect(bx, 180, (aNew / L) * bw, bh);
+  ctx.fillStyle = '#fb923c';
+  ctx.fillRect(bx + (aNew / L) * bw, 180, (cNew / L) * bw, bh);
+
+  ctx.strokeStyle = '#0f172a';
+  ctx.lineWidth = 2;
+  ctx.strokeRect(bx, 180, bw, bh);
+  if (totalRatio > 1) {
+    ctx.strokeStyle = '#94a3b8';
+    ctx.strokeRect(bx + bw, 180, bw, bh);
+  }
+  ctx.fillStyle = '#0f172a';
+  ctx.font = 'bold 14px system-ui';
+  ctx.fillText(`A + B = ${sumNum}/${L} = ${sumNum / g}/${L / g}`, bx, 172);
+
+  statusEl.textContent = `${a}/${b} + ${c}/${d} = ${aNew}/${L} + ${cNew}/${L} = ${sumNum}/${L} (simplified: ${sumNum / g}/${L / g})`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Pascal Triangle</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 6px; }
+  button { background: #2563eb; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  button.secondary { background: #e2e8f0; color: #1e293b; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 13px; font-weight: 600; color: #334155; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Rows: <input id="rows" type="range" min="3" max="7" value="6"> <span id="rLbl">6</span></label>
+  <button id="oddBtn" class="secondary">🎨 Highlight Odd Numbers</button>
+  <button id="replayBtn">↺ Replay</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const rowsEl = document.getElementById('rows');
+const statusEl = document.getElementById('status');
+
+let showOdd = false;
+let animRow = 0;
+let timer = 0;
+
+function build(n) {
+  const tri = [];
+  for (let r = 0; r < n; r++) {
+    const row = [1];
+    for (let c = 1; c < r; c++) row.push(tri[r - 1][c - 1] + tri[r - 1][c]);
+    if (r > 0) row.push(1);
+    tri.push(row);
+  }
+  return tri;
+}
+
+rowsEl.oninput = () => { document.getElementById('rLbl').textContent = rowsEl.value; animRow = 0; };
+document.getElementById('oddBtn').onclick = () => { showOdd = !showOdd; };
+document.getElementById('replayBtn').onclick = () => { animRow = 0; timer = 0; };
+
+function draw() {
+  const n = parseInt(rowsEl.value, 10);
+  const tri = build(n);
+  timer++;
+  if (timer % 25 === 0 && animRow < n - 1) animRow++;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const cellW = 54, cellH = 32;
+  for (let r = 0; r <= Math.min(animRow, n - 1); r++) {
+    const row = tri[r];
+    const startX = canvas.width / 2 - ((row.length - 1) * cellW) / 2;
+    const y = 26 + r * cellH;
+
+    // Draw parent lines for the newest animated row
+    if (r > 0 && r === animRow) {
+      for (let c = 1; c < row.length - 1; c++) {
+        const cx = startX + c * cellW;
+        const px1 = canvas.width / 2 - ((tri[r - 1].length - 1) * cellW) / 2 + (c - 1) * cellW;
+        const px2 = px1 + cellW;
+        ctx.strokeStyle = '#fbbf24';
+        ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.moveTo(px1, y - cellH); ctx.lineTo(cx, y); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(px2, y - cellH); ctx.lineTo(cx, y); ctx.stroke();
+      }
+    }
+
+    row.forEach((val, c) => {
+      const x = startX + c * cellW;
+      const isOdd = val % 2 === 1;
+      ctx.fillStyle = showOdd ? (isOdd ? '#2563eb' : '#e2e8f0') : (r === animRow ? '#fef3c7' : '#dbeafe');
+      ctx.beginPath(); ctx.arc(x, y, 14, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = showOdd && isOdd ? '#fff' : '#1e293b';
+      ctx.font = 'bold 13px system-ui';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(val, x, y);
+    });
+  }
+
+  const rowSum = Math.pow(2, Math.min(animRow, n - 1));
+  statusEl.textContent = `Row ${Math.min(animRow, n - 1)} sum = ${rowSum} (= 2^${Math.min(animRow, n - 1)}) | Each number = sum of 2 numbers above it!`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

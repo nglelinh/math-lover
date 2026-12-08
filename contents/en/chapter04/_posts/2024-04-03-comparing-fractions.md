@@ -19,11 +19,7 @@ In the Fair Share Kingdom, two children are arguing! One has 1/3 of a pie and sa
 
 In this lesson, children will learn strategies for comparing fractions to determine which is larger or if they're equal. They'll discover visual methods, use benchmark fractions (like 1/2), understand that equal denominators make comparison easy, and develop intuition for fraction size. This builds critical thinking and proportional reasoning skills.
 
-![Pie chart for percentages](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
+![Pie chart for percentages]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Prerequisites
@@ -34,11 +30,7 @@ Before starting this lesson, children should be comfortable with:
 - Basic fraction notation (numerator and denominator)
 - Visual representation of fractions
 
-![Balance scale for equations](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
+![Balance scale for equations]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Story Opening
@@ -456,7 +448,6 @@ Now get creative!
     - Cake 1 is cut into thirds, you take 2 pieces
     - Cake 2 is cut into fourths, you take 3 pieces
     - Did you get the same amount? More from one? How do you know?
-
 
 ---
 

@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ ôn lại những gì đã học trong chương 5: số thập phân, tỉ số, phần trăm, đo lường, thời gian và tiền.
 ![On tap chuong 6]({{ site.baseurl }}/img/chapter_img/chapter06/10_chapter6_review.svg)
 
-
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu
@@ -103,18 +99,13 @@ $$6.000 \times 5 = 30.000$$
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 ### Hoạt động 1: Giải toán tổng hợp
 **Bài toán 1:** Tính
 
-
-![Bàn tính — cộng trừ nhanh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 $$12{,}6 + 8{,}35$$
 
 **Bài toán 2:** Một món đồ được giảm giá 20% từ 50.000 đồng. Hỏi giá mới là bao nhiêu?
@@ -135,11 +126,7 @@ $$12{,}6 + 8{,}35$$
 a) 12,5 + 7,8
 b) 9,5 - 4,25
 
-
-![Biểu đồ cột — so sánh dữ liệu](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ cột — so sánh dữ liệu]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ### Bài 2: Đo lường
 
 a) Đổi 3,2 m thành cm
@@ -154,7 +141,6 @@ b) 4 quyển sách giá 120.000 đồng. 1 quyển giá bao nhiêu?
 
 a) 5 kg táo giá 50.000 đồng. 8 kg táo giá bao nhiêu?
 b) Một áo giá 200.000 đồng, giảm 15%. Em phải trả bao nhiêu?
-
 
 ---
 

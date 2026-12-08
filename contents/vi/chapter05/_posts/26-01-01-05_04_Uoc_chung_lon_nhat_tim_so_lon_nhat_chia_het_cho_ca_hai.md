@@ -12,11 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách tìm số lớn nhất có thể chia hết cho cả hai số cùng lúc!
 ![UCLN]({{ site.baseurl }}/img/chapter_img/chapter05/04_gcf.svg)
 
-
-![Sàng Eratosthenes — lọc số nguyên tố](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sieve_of_Eratosthenes.gif)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
 ---
 
 ## Mục tiêu
@@ -33,11 +28,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết tìm ước số của một số. Hôm nay, chúng ta sẽ học cách tìm ước chung nhé!
 
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học
@@ -78,14 +69,11 @@ Em đã biết tìm ước số của một số. Hôm nay, chúng ta sẽ học
 
 Lan có 12 bút và 18 vở. Chia 4 gói thì dư 2 quyển vở, còn chia 6 gói thì vừa đủ: mỗi gói 2 bút và 3 vở. Số gói nhiều nhất chính là ước chung lớn nhất, bằng 6.
 
-
 ### Tự tay thử: Chia quà thành các túi
 
 <div class="mlx-explainer" data-mlx="jumper" data-mode="gcf" data-lang="vi"></div>
 
-
 ## Hoạt động khám phá
-
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
@@ -95,11 +83,6 @@ Tìm UCLN của:
 - 6 và 9 → UCLN = 3
 - 10 và 15 → UCLN = 5
 - 8 và 12 → UCLN = 4
-
-
-![Trái đất — số lớn trong vũ trụ](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/960px-The_Earth_seen_from_Apollo_17.jpg)
-
-*Ảnh: Wikimedia Commons*
 
 ### Hoạt động 2: Ứng dụng
 
@@ -149,7 +132,6 @@ Có 14 cái kẹo và 21 cái bánh. Chia đều thành các túi quà. Hỏi m�
 
 UCLN của 10 và 15 là:
    A. 5   B. 10   C. 15
-
 
 ---
 

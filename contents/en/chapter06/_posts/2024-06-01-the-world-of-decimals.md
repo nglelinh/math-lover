@@ -14,10 +14,7 @@ A juice bottle says 1.5 liters. A race time says 9.25 seconds. A test score says
 
 Those numbers are not “broken.” They are a new way to write parts of a whole — cousins of the fractions you already know.
 
-![A number line for placing decimals in order](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A number line for placing decimals in order]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Objectives
@@ -95,10 +92,7 @@ $$6.5 \div 2 = 3.25$$
 
 We will practice those moves in later lessons. Today the job is to *see* what the digits mean.
 
-![An abacus for place-value thinking](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![An abacus for place-value thinking]({{ site.baseurl }}/img/generated/abacus.svg)
 ---
 
 ## Guided Discovery Activities

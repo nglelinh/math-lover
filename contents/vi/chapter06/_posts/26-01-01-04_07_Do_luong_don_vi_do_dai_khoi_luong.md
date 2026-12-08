@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách đo lường chính xác như các nhà khoa học!
 ![Do luong don vi do dai khoi luong]({{ site.baseurl }}/img/chapter_img/chapter04/04_07_do_luong_don_vi_do_dai_khoi_luong.svg)
 
-
-![Cân đĩa — hai vế bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết dùng thước để đo chiều dài. Hôm nay, chúng ta sẽ học thêm về các đơn vị đo khác nhé!
 
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học
@@ -73,18 +65,13 @@ Em đã biết dùng thước để đo chiều dài. Hôm nay, chúng ta sẽ h
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 ### Hoạt động 1: Đo chiều dài bàn học
 Dùng thước đo chiều dài bàn học của em. Kết quả là bao nhiêu cm? Bao nhiêu m?
 
-
-![Hình tam giác](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Triangle.svg/960px-Triangle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 ### Hoạt động 2: Cân nặng
 
 Ước lượng cân nặng của:
@@ -137,7 +124,6 @@ c) 2t = ? kg
 
 1km = ? m
    A. 100m   B. 1000m   C. 10m
-
 
 ---
 

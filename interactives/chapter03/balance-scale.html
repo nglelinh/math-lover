@@ -122,8 +122,8 @@ function draw() {
   const eq = left === right;
   statusEl.style.color = eq ? '#059669' : '#dc2626';
   statusEl.textContent = eq
-    ? `⚖ BALANCED! ${x} + ${lAdd} = ${right} (x = ${x})`
-    : `Not balanced: ${left} ${left < right ? '<' : '>'} ${right} — adjust x or press Auto-Balance!`;
+    ? `⚖ ${x} + ${lAdd} = ${right}`
+    : `${left} ${left < right ? '<' : '>'} ${right}`;
 
   requestAnimationFrame(draw);
 }

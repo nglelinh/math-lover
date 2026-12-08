@@ -14,10 +14,6 @@ A scientist does not guess which color the class likes. A scientist *asks*, *wri
 
 You can do the same with a notebook and a row of bars.
 
-![Colorful crayons ready for a favorite-color survey](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bellen%27s_More_than_Peach_Multicultural_Crayons_-_DPLA_-_927cf31c64d28975ac993f8d433722c9_%28page_1%29.jpg/960px-Bellen%27s_More_than_Peach_Multicultural_Crayons_-_DPLA_-_927cf31c64d28975ac993f8d433722c9_%28page_1%29.jpg)
-
-*Image: Wikimedia Commons*
-
 ---
 
 ## Objectives
@@ -87,10 +83,7 @@ Each block stands for one child. The picture and the table must tell the same st
 
 Those three sentences are already an analysis.
 
-![A bar chart that compares groups](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A bar chart that compares groups]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Guided Discovery Activities
@@ -103,10 +96,6 @@ Ask 10 friends for a favorite color. Tally:
 - Blue: …
 - Yellow: …
 - Purple: …
-
-![Colorful buttons that can be sorted and counted](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Plastic_buttons_20190306.jpg/960px-Plastic_buttons_20190306.jpg)
-
-*Image: Wikimedia Commons*
 
 Buttons or crayons make a hands-on version of the same survey: sort, count, then draw.
 

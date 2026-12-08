@@ -24,22 +24,12 @@ Khi mua hàng, chúng ta cần:
 - Tính giảm giá
 **Tất cả đều cần toán học!**
 
-
-![Giỏ hàng — toán khi mua sắm](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Shopping_cart.jpg/960px-Shopping_cart.jpg)
-
-*Ảnh: Wikimedia Commons*
-
 Hãy cùng khám phá!
 
 ---
 
 ## 1. Tính Tiền
 ### Cộng giá tiền
-
-
-![Chợ rau quả Việt Nam](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Safe_vegetables_in_Vietnam_VOA.jpg/960px-Safe_vegetables_in_Vietnam_VOA.jpg)
-
-*Ảnh: Wikimedia Commons*
 
 Ví dụ:
 - Mua 2 quyển vở: 10.000 × 2 = 20.000
@@ -190,7 +180,6 @@ Mua 3 lần:
 - **Giảm giá** là cách thu hút khách hàng!
 - **So sánh giá** giúp tiết kiệm tiền!
 
-
 ---
 
 ## Video tham khảo
@@ -214,7 +203,6 @@ Xem thêm trên YouTube để củng cố bài học:
 ---
 
 ## Hoạt Động
-
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

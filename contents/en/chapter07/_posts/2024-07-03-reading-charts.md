@@ -14,10 +14,7 @@ A page full of numbers is hard to hear. A picture of those numbers can shout.
 
 Which sport is most popular? Which month sold more books? A chart answers before you finish adding.
 
-![A bar chart used to compare amounts](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A bar chart used to compare amounts]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Objectives
@@ -85,10 +82,7 @@ $$\frac{1}{4} = 25\%$$
 
 Use a pie when you care about *how the whole is split*.
 
-![A pie chart showing shares of a whole](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A pie chart showing shares of a whole]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ### Line chart — change over time
 
 A line chart connects points in order.
@@ -100,10 +94,6 @@ Temperatures in a week:
 - Wednesday: $$30^{\circ}\mathrm{C}$$
 
 The line climbs, so the days are getting warmer. Use a line when the story is “what happened next.”
-
-![A line chart showing values changing over time](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Line_graph.svg/960px-Line_graph.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
 
 ---
 

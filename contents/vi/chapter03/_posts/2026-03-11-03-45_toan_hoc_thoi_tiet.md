@@ -21,21 +21,10 @@ Các em xem dự báo thời tiết mỗi ngày không?
 Dự báo thời tiết dựa hoàn toàn vào toán học!
 Hãy cùng khám phá!
 
-
-![Mây trời — dự báo thời tiết](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Cloud.jpg/960px-Cloud.jpg)
-
-*Ảnh: Wikimedia Commons*
-
-
 ---
 
 ## 1. Nhiệt Độ
 ### Đo nhiệt độ
-
-
-![Nhiệt kế — đo nhiệt độ](https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Thermometer.jpg/960px-Thermometer.jpg)
-
-*Ảnh: Wikimedia Commons*
 
 - Celsius (°C): Nước đóng băng 0°C, sôi 100°C
 - Fahrenheit (°F): Nước đóng băng 32°F, sôi 212°F
@@ -165,7 +154,6 @@ Nếu nhiệt độ tăng 0.1°C mỗi năm:
 
 ## Hoạt Động
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -177,7 +165,6 @@ Theo dõi nhiệt độ mỗi ngày trong một tuần và tính trung bình!
 ---
 
 **Nhớ rằng:** Dự báo thời tiết cần toán học để bảo vệ chúng ta! 🌤️🌧️❄️🎉
-
 
 ---
 

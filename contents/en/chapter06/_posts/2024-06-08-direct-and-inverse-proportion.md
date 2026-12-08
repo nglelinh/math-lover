@@ -37,10 +37,7 @@ You already know ratios and proportions.
 
 Today we watch what happens when *one* quantity changes: does the other follow, or run the other way?
 
-![A bar chart for quantities that rise or fall](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A bar chart for quantities that rise or fall]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Discovery Puzzle
@@ -110,10 +107,6 @@ Five notebooks: $$5000 \times 5 = 25000$$ dong
 Total work: $$4 \times 6 = 24$$ person-hours
 
 3 people: $$24 \div 3 = 8$$ hours
-
-![A rectangle whose sides can trade length](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rectangle.svg/960px-Rectangle.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
 
 Think of a rectangle with area 24. If the width changes from 4 to 3, the length must change from 6 to 8.
 

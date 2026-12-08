@@ -12,11 +12,7 @@ lesson_type: required
 
 In this lesson, children will discover that letters can represent mystery numbers, understand the concept of a variable as an unknown value, and develop algebraic thinking by learning to think about "what number makes this true?"
 
-![Balance scale for equations](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
+![Balance scale for equations]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Prerequisites
@@ -26,11 +22,7 @@ Before starting this lesson, children should be comfortable with:
 - Understanding of equality (knowing that 5 + 3 = 8)
 - Simple patterns and sequences
 
-![Number line diagram](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
+![Number line diagram]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Introduction
@@ -159,7 +151,6 @@ Step 3: We counted 7 times!
 Step 4: So ? = 7
 
 **Check:** 2 × 7 = 14 ✓
-
 
 ---
 

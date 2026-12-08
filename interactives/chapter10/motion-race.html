@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Motion & Catch-Up Word Problem Simulator</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 12px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 4px; }
+  input[type=range] { width: 80px; accent-color: #2563eb; cursor: pointer; }
+  button { background: #2563eb; color: #fff; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  button.secondary { background: #e2e8f0; color: #1e293b; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #1d4ed8; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <button id="modeBtn">Mode: Opposite (Ngược chiều)</button>
+  <label>v₁ (km/h): <input id="v1" type="range" min="20" max="80" step="5" value="40"> <span id="v1L">40</span></label>
+  <label>v₂ (km/h): <input id="v2" type="range" min="20" max="80" step="5" value="60"> <span id="v2L">60</span></label>
+  <button id="replayBtn" class="secondary">↺ Replay</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const v1El = document.getElementById('v1'), v2El = document.getElementById('v2');
+const modeBtn = document.getElementById('modeBtn');
+const statusEl = document.getElementById('status');
+
+let opposite = true;
+let tHours = 0;
+
+function reset() { tHours = 0; }
+v1El.oninput = () => { document.getElementById('v1L').textContent = v1El.value; reset(); };
+v2El.oninput = () => { document.getElementById('v2L').textContent = v2El.value; reset(); };
+modeBtn.onclick = () => {
+  opposite = !opposite;
+  modeBtn.textContent = opposite ? 'Mode: Opposite (Ngược chiều)' : 'Mode: Catch-Up (Cùng chiều)';
+  reset();
+};
+document.getElementById('replayBtn').onclick = reset;
+
+function drawCar(x, y, color, label) {
+  ctx.fillStyle = color;
+  ctx.beginPath(); ctx.roundRect(x - 22, y - 16, 44, 22, 6); ctx.fill();
+  ctx.fillStyle = '#0f172a';
+  ctx.beginPath(); ctx.arc(x - 12, y + 8, 6, 0, Math.PI * 2); ctx.fill();
+  ctx.beginPath(); ctx.arc(x + 12, y + 8, 6, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#fff'; ctx.font = 'bold 11px system-ui'; ctx.textAlign = 'center';
+  ctx.fillText(label, x, y - 1);
+}
+
+function draw() {
+  const v1 = parseInt(v1El.value, 10);
+  const v2 = parseInt(v2El.value, 10);
+  const D = 200; // 200 km road
+
+  let meetT = 0;
+  if (opposite) {
+    meetT = D / (v1 + v2);
+  } else {
+    const gap0 = 60; // Car 2 starts 60 km ahead, Car 1 chases if v1 > v2
+    meetT = v1 > v2 ? gap0 / (v1 - v2) : 3;
+  }
+
+  if (tHours < meetT) {
+    tHours = Math.min(meetT, tHours + 0.015);
+  }
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Road
+  const rx = 60, rw = 640, ry = 145;
+  ctx.fillStyle = '#e2e8f0';
+  ctx.fillRect(rx, ry - 14, rw, 28);
+  ctx.strokeStyle = '#94a3b8';
+  ctx.setLineDash([12, 10]);
+  ctx.beginPath(); ctx.moveTo(rx, ry); ctx.lineTo(rx + rw, ry); ctx.stroke();
+  ctx.setLineDash([]);
+
+  const toX = km => rx + (Math.min(D, Math.max(0, km)) / D) * rw;
+
+  let pos1, pos2;
+  if (opposite) {
+    pos1 = v1 * tHours;
+    pos2 = D - v2 * tHours;
+    drawCar(toX(pos1), ry - 6, '#2563eb', 'Car 1 →');
+    drawCar(toX(pos2), ry - 6, '#ef4444', '← Car 2');
+    statusEl.textContent = `Road = 200 km | t = ${tHours.toFixed(2)} h | Meet at t = 200 / (${v1} + ${v2}) = ${meetT.toFixed(2)} h!`;
+  } else {
+    pos1 = v1 * tHours;
+    pos2 = 60 + v2 * tHours;
+    drawCar(toX(pos1), ry - 6, '#2563eb', 'Car 1 →');
+    drawCar(toX(pos2), ry - 6, '#ef4444', 'Car 2 →');
+    statusEl.textContent = v1 > v2
+      ? `Initial gap = 60 km | t = ${tHours.toFixed(2)} h | Catch-up at t = 60 / (${v1} − ${v2}) = ${meetT.toFixed(2)} h!`
+      : `v₁ ≤ v₂ (${v1} ≤ ${v2}) → Car 1 cannot catch up to Car 2!`;
+  }
+
+  // Distance markers
+  ctx.fillStyle = '#334155'; ctx.font = 'bold 12px system-ui'; ctx.textAlign = 'center';
+  ctx.fillText('0 km', rx, ry + 34);
+  ctx.fillText('100 km', rx + rw / 2, ry + 34);
+  ctx.fillText('200 km', rx + rw, ry + 34);
+
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

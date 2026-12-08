@@ -15,10 +15,7 @@ In the mystery-box lesson, a letter hid a number: $$n + 3 = 7$$.
 
 In a coding game, a box labeled **score** hides a number too. Catch a star, and the box changes. That is the same idea — a name that remembers a value.
 
-![Balance scale for hidden numbers](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![Balance scale for hidden numbers]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Objectives
@@ -69,10 +66,6 @@ Harvard’s [CS50 Scratch notes](https://cs50.harvard.edu/scratch/notes/7/) use 
 You do not need adult machine-learning words. You only need: **name, value, change**.
 
 A second common box is `x` or `y` for where a sprite stands on the screen. Move right, and `x` grows. That is still the mystery-box habit: the letter stays, the number updates. If two sprites each have their own `score`, the names look the same but the boxes are different — like two envelopes both labeled “stars.”
-
-![Lines of code as named instructions](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Programming_code.jpg/960px-Programming_code.jpg)
-
-*Image: Wikimedia Commons*
 
 ---
 

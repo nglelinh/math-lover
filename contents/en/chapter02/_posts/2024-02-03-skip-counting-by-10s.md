@@ -12,11 +12,7 @@ lesson_type: required
 
 In this lesson, children will discover the easiest and most magical skip counting pattern of all - counting by 10s! They'll learn that every number ending in 0 is part of this special pattern, and how this connects to place value. This is the foundation for understanding our decimal number system.
 
-![Number line showing even and odd numbers](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/EvenOddNumberLine.svg/960px-EvenOddNumberLine.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
+![Number line showing even and odd numbers]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Prerequisites
@@ -25,11 +21,6 @@ Before starting this lesson, children should be comfortable with:
 - Skip counting by 2s and 5s
 - Recognizing numbers from 1 to 100
 - Understanding that numbers can be broken into tens and ones
-
-![Pair of socks](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/BLW_Pair_of_socks.jpg/960px-BLW_Pair_of_socks.jpg)
-
-*Image: Wikimedia Commons*
-
 
 ---
 
@@ -145,7 +136,6 @@ Let's skip count by 10s nine times:
 We skip counted by 10s nine times to get 90. That's the same as saying "9 times 10" or "9 × 10"!
 
 See how easy counting by 10s is? It's just like counting 1, 2, 3, 4... but with a 0 at the end!
-
 
 ---
 

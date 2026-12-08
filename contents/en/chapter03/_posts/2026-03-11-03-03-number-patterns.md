@@ -12,11 +12,6 @@ lesson_type: required
 
 In this lesson, children will discover patterns in number sequences, learn to identify the "rule" that generates a pattern, understand the relationship between input and output in patterns, and use patterns to predict future numbers.
 
-![Arithmetic progression diagram](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Academ_Arithmetic_progressions_along_a_knotted_loop.svg/960px-Academ_Arithmetic_progressions_along_a_knotted_loop.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
 ---
 
 ## Prerequisites
@@ -27,11 +22,7 @@ Before starting this lesson, children should be comfortable with:
 - Understanding variables from previous lessons
 - Skip counting (by 2s, 5s, 10s)
 
-![Number line showing even and odd numbers](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/EvenOddNumberLine.svg/960px-EvenOddNumberLine.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
+![Number line showing even and odd numbers]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Introduction
@@ -211,7 +202,6 @@ So 36 = 6 × 6 ✓
 
 There are often multiple ways to see a pattern!
 
-
 ---
 
 ## Video tham khảo
@@ -294,3 +284,8 @@ This is called the Fibonacci sequence. Each number is found by adding the two nu
 **Remember:** Mathematicians are pattern hunters! The best mathematicians aren't the ones who memorize the most—they're the ones who can find patterns that others miss. Keep looking for patterns everywhere, and you'll see mathematics in a whole new way!
 
 Happy pattern hunting! 🎉
+
+## Interactive Animation
+
+{% include interactive-frame.html path="interactives/chapter03/pascal-triangle.html" title="Interactive Animation: Pascal's Triangle Explorer" badge="Animation" description="Watch each row build from the two numbers above it and highlight odd-number patterns." height="340px" %}
+

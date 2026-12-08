@@ -37,10 +37,7 @@ You already cut wholes into halves, thirds, and fourths, and compared them.
 
 Today the “pizza” is a rectangle on a phone: a loading bar, a health bar, or a battery.
 
-![A pie chart showing parts of a whole](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A pie chart showing parts of a whole]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Discovery Puzzle
@@ -68,10 +65,6 @@ The same amount as 75 out of 100, which batteries often write as 75%. You do not
 Close up, a screen is a grid of tiny color dots called **pixels**. Photographers and Wikimedia diagrams of pixel grids show why “half the picture” means half the dots, not a smear.
 
 Equal parts matter here too. If a progress bar cheats and makes the last block twice as wide, “3 of 4” is no longer fair — just as unequal pizza slices are not true fourths. Apps that show 1/4, 2/4, 3/4, 4/4 as a growing bar are teaching equivalent steps toward one whole.
-
-![Close-up of screen pixels in a grid](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Pixel_geometry_01_Pengo.jpg/960px-Pixel_geometry_01_Pengo.jpg)
-
-*Image: Wikimedia Commons*
 
 ---
 
@@ -101,10 +94,6 @@ If a family download bar is halfway, ask “halfway of what whole?” The whole 
 ### Activity 3: Heart pieces
 
 Many games show 5 hearts. Two empty hearts means $$3/5$$ health left. Write it; do not only say “almost dead.”
-
-![Cherries to share as equal groups](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Sweet_cherries_in_basket_2018_G1.jpg/960px-Sweet_cherries_in_basket_2018_G1.jpg)
-
-*Image: Wikimedia Commons*
 
 ---
 

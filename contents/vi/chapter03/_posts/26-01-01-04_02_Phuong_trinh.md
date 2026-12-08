@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách giải phương trình - tìm số bí mật!
 ![Phuong trinh]({{ site.baseurl }}/img/chapter_img/chapter04/04_02_phuong_trinh.svg)
 
-
-![Cân đĩa — hai vế bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết về biến số. Hôm nay, chúng ta sẽ học cách giải phương trình nhé!
 
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học
@@ -79,15 +71,11 @@ Em đã biết về biến số. Hôm nay, chúng ta sẽ học cách giải ph�
 
 Chiếc cân vẫn thăng bằng khi ta làm giống nhau ở cả hai bên. Lấy 3 khối ở cả hai bên là tìm ra ô bí ẩn.
 
-
 ### Tự tay thử: Cân thăng bằng
 
 <div class="mlx-explainer" data-mlx="balance" data-lang="vi"></div>
 
-
 ## Hoạt động khám phá
-
-
 
 ## Minh họa chuyển động
 
@@ -101,11 +89,7 @@ a) x + 8 = 20
 b) x - 6 = 14
 c) x × 3 = 21
 
-
-![Bàn tính — cộng trừ nhanh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ### Hoạt động 2: Kiểm tra
 
 Kiểm tra xem x = 5 có là nghiệm của:
@@ -149,7 +133,6 @@ a) x + 10 = 25, x = ?
 
 b) 3x = 21, x = ?
    A. 6   B. 7   C. 8
-
 
 ---
 

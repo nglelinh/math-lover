@@ -37,10 +37,7 @@ You already know how to list factors of a number.
 
 Today we compare two lists and keep only what they share — then pick the champion.
 
-![A number line for comparing sizes](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A number line for comparing sizes]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle
@@ -93,10 +90,6 @@ $$\mathrm{GCF} = 2 \times 3 = 6$$
 
 Same answer, faster when the numbers grow.
 
-![A factor tree for 36 — the same brick idea](https://upload.wikimedia.org/wikipedia/commons/6/6c/Factor_tree_of_36.png)
-
-*Image: Wikimedia Commons — math diagram*
-
 ---
 
 ### Short video: Fair gift packs
@@ -107,11 +100,9 @@ Same answer, faster when the numbers grow.
 
 Lan has 12 pens and 18 notebooks. Four packs leaves 2 notebooks over, but six packs works perfectly: 2 pens and 3 notebooks in each. The most packs she can make is the greatest common factor, 6.
 
-
 ### Try it yourself: Share the gifts into packs
 
 <div class="mlx-explainer" data-mlx="jumper" data-mode="gcf" data-lang="en"></div>
-
 
 ## Guided Discovery Activities
 
@@ -130,10 +121,6 @@ Lan has 12 pens and 18 notebooks. What is the largest number of identical packs?
 $$\mathrm{GCF}(12, 18) = 6$$
 
 Each pack: 2 pens and 3 notebooks.
-
-![Children planning a fair share](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Children_Learning_Together.jpg/960px-Children_Learning_Together.jpg)
-
-*Image: Wikimedia Commons*
 
 ### Activity 3: Fast bricks
 

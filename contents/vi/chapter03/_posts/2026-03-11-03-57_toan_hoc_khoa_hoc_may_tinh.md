@@ -17,28 +17,16 @@ Trong bài học này, các em sẽ khám phá toán học trong khoa học máy
 
 ## Giới thiệu
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 Máy tính dựa trên toán học!
 Hãy cùng khám phá!
 
-
-![Trái đất — số lớn trong vũ trụ](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/960px-The_Earth_seen_from_Apollo_17.jpg)
-
-*Ảnh: Wikimedia Commons*
-
-
 ---
 
 ## 1. Nhị Phân
 ### Hệ nhị phân
-
-
-![Mặt trăng — khoảng cách và số lớn](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/A_New_View_of_the_Moon.jpg/960px-A_New_View_of_the_Moon.jpg)
-
-*Ảnh: Wikimedia Commons*
 
 Máy tính chỉ hiểu 0 và 1!
 
@@ -71,7 +59,6 @@ Dùng toán học để mã hóa dữ liệu!
 ---
 
 **Nhớ rằng:** Máy tính hoạt động nhờ toán học! 💻🔢🎉
-
 
 ---
 

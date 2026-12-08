@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá mối quan hệ thú vị giữa các con số - ước số và bội số!
 ![Uoc so va Boi so]({{ site.baseurl }}/img/chapter_img/chapter05/02_factors_multiples.svg)
 
-
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu
@@ -32,11 +28,6 @@ Trong bài học này, em sẽ:
 ## Kiến thức đã biết
 
 Em đã biết nhân và chia các số. Hôm nay, chúng ta sẽ học về mối quan hệ giữa các phép tính này nhé!
-
-![Sàng Eratosthenes — lọc số nguyên tố](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sieve_of_Eratosthenes.gif)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
 
 ---
 
@@ -73,7 +64,6 @@ Em đã biết nhân và chia các số. Hôm nay, chúng ta sẽ học về m�
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -83,11 +73,7 @@ Tìm tất cả ước số của:
 - 8: 1, 2, 4, 8
 - 10: 1, 2, 5, 10
 
-
-![Bàn tính — cộng trừ nhanh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ### Hoạt động 2: Tìm bội số
 
 Viết 5 bội số đầu tiên của:
@@ -140,7 +126,6 @@ c) 9
 
 Số nào vừa là ước của 12 vừa là ước của 18?
    A. 4   B. 6   C. 8
-
 
 ---
 

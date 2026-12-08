@@ -19,11 +19,7 @@ Imagine you have one delicious chocolate bar and you want to share it fairly wit
 
 In this lesson, children will discover what fractions are by exploring halves (1/2) and quarters (1/4). They'll learn to recognize equal parts, understand fair sharing, and see that fractions represent parts of a whole. This builds spatial reasoning, equality concepts, and foundational number sense.
 
-![Pie chart for percentages](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
+![Pie chart for percentages]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Prerequisites
@@ -34,11 +30,7 @@ Before starting this lesson, children should be comfortable with:
 - Recognizing shapes and their parts
 - Counting to 10
 
-![Balance scale for equations](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
-
+![Balance scale for equations]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Story Opening
@@ -137,7 +129,6 @@ The more pieces you cut something into, the smaller each piece becomes!
 </div>
 
 Cut a pizza into 4 equal pieces. Each piece is one quarter, and 4 quarters make the whole pizza again.
-
 
 ## Guided Discovery Activity
 
@@ -313,7 +304,6 @@ Now get creative!
     - You have 2 whole pizzas for 4 friends
     - How much pizza does each friend get?
     - Draw your answer using fractions!
-
 
 ---
 

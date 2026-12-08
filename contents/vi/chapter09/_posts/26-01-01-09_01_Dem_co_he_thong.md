@@ -13,10 +13,7 @@ Mở tủ quần áo, em thấy **3 chiếc áo** và **2 chiếc quần**. Em m
 
 Hôm nay ta học cách **đếm có hệ thống**: ghi ra từng khả năng một cách gọn gàng.
 
-![Xúc xắc — mỗi mặt là một kết quả](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Dice.svg/960px-Dice.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Xúc xắc — mỗi mặt là một kết quả]({{ site.baseurl }}/img/generated/dice-chance.svg)
 ---
 
 ## Mục tiêu

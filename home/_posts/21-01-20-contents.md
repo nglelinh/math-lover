@@ -27,6 +27,7 @@ Math Lover là khóa toán cho trẻ từ 8 đến 12 tuổi, học cùng bố m
 - **Chương 7.** [Dữ liệu, xác suất và ứng dụng]({{ site.baseurl }}/contents/vi/chapter07/): thu thập dữ liệu, vẽ biểu đồ, khả năng xảy ra của một sự kiện, mã nhị phân.
 - **Chương 8.** [Hình học và tư duy không gian]({{ site.baseurl }}/contents/vi/chapter08/): hình phẳng, góc, chu vi, diện tích, hình khối và thể tích.
 - **Chương 9.** [Tổ hợp và phương pháp đếm]({{ site.baseurl }}/contents/vi/chapter09/): đếm có hệ thống, nguyên lý cộng, nguyên lý nhân, xếp hàng có thứ tự.
+- **Chương 11.** [Chuyển động, vận tốc, vị trí và thời gian]({{ site.baseurl }}/contents/vi/chapter11/): quãng đường, ngược chiều, cùng chiều, dòng nước, tàu hỏa qua cầu và vận tốc trung bình.
 - **Chương 10.** [Ôn thi vào lớp 6]({{ site.baseurl }}/contents/vi/chapter10/): các dạng bài thường gặp trong đề thi vào lớp 6, kèm bài luyện tập theo chuyên đề.
 
 *English: Math Lover is a discovery-based math course for children aged 8–12, to be explored together with a parent or teacher. Lessons come in Vietnamese and English; use the flags at the top of the page to switch language.*

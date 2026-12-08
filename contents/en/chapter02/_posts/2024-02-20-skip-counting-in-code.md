@@ -19,10 +19,7 @@ A computer writes the same idea as **repeat 4 times: add 5**.
 
 That is skip counting wearing a green “start” flag.
 
-![Number line showing even and odd steps](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/EvenOddNumberLine.svg/960px-EvenOddNumberLine.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![Number line showing even and odd steps]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Objectives
@@ -69,10 +66,6 @@ $$0 + 4 \times 5 = 20$$
 
 The list 0, 5, 10, 15, 20 is the story. The formula is the shortcut.
 
-![Arithmetic jumps along a path](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Academ_Arithmetic_progressions_along_a_knotted_loop.svg/960px-Academ_Arithmetic_progressions_along_a_knotted_loop.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
 Scratch (from the MIT Scratch Team) uses a purple **repeat** block for exactly this. [Code.org](https://code.org/) dance and game puzzles use the same “move, then do it again” idea. You do not need to finish a whole course — one puzzle is enough to feel the loop.
 
 Notice the two jobs in a loop: **what to repeat** (the jump size) and **how many times**. Mix them up and the path changes. A clock that skip-counts by 5s is a loop that always uses the same jump; a dance that hops 2, then 2, then 2 is the same structure with a smaller $$k$$.
@@ -105,10 +98,6 @@ Many cartoons draw a wing every 2 frames. Count 2, 4, 6, 8… The picture “fla
 ### Activity 3: Try a playground
 
 Open [Scratch Getting Started](https://scratch.mit.edu/) or an [Hour of Code](https://hourofcode.com/) maze. Find a block that means “do this again.” Predict the path before you press start.
-
-![Lines of programming as repeated instructions](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Programming_code.jpg/960px-Programming_code.jpg)
-
-*Image: Wikimedia Commons*
 
 ---
 

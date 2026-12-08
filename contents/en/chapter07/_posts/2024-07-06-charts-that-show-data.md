@@ -37,10 +37,7 @@ You already know how to read a bar chart and how to collect a table of counts.
 
 Today we become the *presenter*: we pick the picture, draw the axes, and label the units so another person can trust the story.
 
-![A pie chart for shares of a whole](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A pie chart for shares of a whole]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Discovery Puzzle
@@ -86,10 +83,7 @@ Soccer 25, basketball 15, badminton 20, swimming 10.
 
 The soccer bar should reach 25. The swimming bar should reach 10. If swimming looks taller than soccer, the picture is lying.
 
-![A bar chart with clear compared heights](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A bar chart with clear compared heights]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Guided Discovery Activities
@@ -103,10 +97,6 @@ Weekly temperatures:
 - Wednesday: $$24^{\circ}\mathrm{C}$$
 - Thursday: $$26^{\circ}\mathrm{C}$$
 - Friday: $$28^{\circ}\mathrm{C}$$
-
-![A thermometer for a temperature story](https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Thermometer.jpg/960px-Thermometer.jpg)
-
-*Image: Wikimedia Commons*
 
 Which day is hottest? A line chart would climb to Friday. A bar chart would make Friday’s bar tallest. Both are honest — they emphasize different sentences.
 
@@ -136,10 +126,6 @@ Swimming’s share is $$10/70 = 1/7$$. A pie can show that slice. A bar still co
 Cars sold: January 100, February 150, March 120, April 180.
 
 April is the peak. A line chart would dip after February, then climb to April. That dip is a fact the bars also know — the line just makes the journey obvious.
-
-![A line chart for a journey through time](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Line_graph.svg/960px-Line_graph.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
 
 ### Example 2
 

@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách giải các phương trình phức tạp hơn!
 ![Phuong trinh]({{ site.baseurl }}/img/chapter_img/chapter07/04_equations.svg)
 
-
-![Cân đĩa — hai vế bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết giải phương trình đơn giản. Hôm nay, chúng ta sẽ học các phương trình khó hơn nhé!
 
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học
@@ -76,7 +68,6 @@ x = 15 : 5 = 3
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -86,11 +77,7 @@ a) 2x + 8 = 20
 b) 4x - 5 = 15
 c) 3x + 9 = 18
 
-
-![Bàn tính — cộng trừ nhanh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ### Hoạt động 2: Giải toán có lời văn
 
 Một túi kẹo nặng hơn túi bánh 200g. Biết túi kẹo nặng 500g, hỏi túi bánh nặng bao nhiêu?
@@ -129,7 +116,6 @@ c) 4x + 12 = 28
 ### Bài 2: Giải toán
 
 Một số nhân 3 rồi cộng 7 được 25. Tìm số đó?
-
 
 ---
 

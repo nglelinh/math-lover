@@ -13,11 +13,7 @@ hidden: true
 Trong bài học này, chúng ta sẽ làm quen với đại số - cách dùng chữ cái để thay cho số!
 ![Dai so bien so]({{ site.baseurl }}/img/chapter_img/chapter04/04_01_dai_so_bien_so.svg)
 
-
-![Cân đĩa — hai vế bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Mục tiêu
@@ -34,11 +30,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết cộng, trừ, nhân, chia. Hôm nay, chúng ta sẽ dùng chữ cái để đại diện cho số nhé!
 
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học
@@ -62,7 +54,6 @@ Em đã biết cộng, trừ, nhân, chia. Hôm nay, chúng ta sẽ dùng chữ 
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -72,11 +63,7 @@ Tìm x:
 - x - 3 = 12
 - x × 6 = 30
 
-
-![Bàn tính — cộng trừ nhanh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ### Hoạt động 2: Viết biểu thức
 
 Viết biểu thức:
@@ -124,7 +111,6 @@ a) x + 8 = 15, x = ?
 
 b) x × 3 = 12, x = ?
    A. 3   B. 4   C. 5
-
 
 ---
 

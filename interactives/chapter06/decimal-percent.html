@@ -94,7 +94,7 @@ function draw() {
   ctx.fillText(`Decimal: ${dec}`, rx + 24, 152);
   ctx.fillText(`Fraction: ${target}/100 = ${target / g}/${100 / g}`, rx + 24, 186);
 
-  statusEl.textContent = `${target} out of 100 squares = ${target}% = ${dec} = ${target / g}/${100 / g}`;
+  statusEl.textContent = `${target}% = ${dec} = ${target / g}/${100 / g}`;
   requestAnimationFrame(draw);
 }
 requestAnimationFrame(draw);

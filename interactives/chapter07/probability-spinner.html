@@ -132,7 +132,7 @@ function draw() {
     ctx.fillText(it.name, x + 28, by + 18);
   });
 
-  statusEl.textContent = `Total spins: ${total} — Try Spin 20x to watch experimental % approach theoretical probability!`;
+  statusEl.textContent = `Spins: ${total}`;
   requestAnimationFrame(draw);
 }
 requestAnimationFrame(draw);

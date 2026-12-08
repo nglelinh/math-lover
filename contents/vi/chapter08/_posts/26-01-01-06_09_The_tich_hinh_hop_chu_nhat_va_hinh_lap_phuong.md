@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách đo không gian bên trong của các vật - thể tích!
 ![The tich]({{ site.baseurl }}/img/chapter_img/chapter06/09_volume.svg)
 
-
-![Hình lập phương — khối 3D](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Cube.svg/960px-Cube.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình lập phương — khối 3D]({{ site.baseurl }}/img/generated/cube-3d.svg)
 ---
 
 ## Mục tiêu
@@ -32,11 +28,6 @@ Trong bài học này, em sẽ:
 ## Kiến thức đã biết
 
 Em đã biết tính diện tích. Hôm nay, chúng ta sẽ học cách đo không gian 3 chiều nhé!
-
-![Hình cầu](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Sphere.svg/960px-Sphere.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
 
 ---
 
@@ -76,8 +67,6 @@ Em đã biết tính diện tích. Hôm nay, chúng ta sẽ học cách đo khô
 
 ## Hoạt động khám phá
 
-
-
 ## Minh họa chuyển động
 
 {% include interactive-frame.html path="interactives/chapter08/solids-3d.html" title="Minh họa chuyển động: Hình lập phương xoay 3D & Thể tích a³" badge="Hoạt hình" description="Kéo thanh kích thước để thấy thể tích lập phương tăng theo lập phương cạnh." height="340px" %}
@@ -89,11 +78,6 @@ Em đã biết tính diện tích. Hôm nay, chúng ta sẽ học cách đo khô
 Tính thể tích hình hộp chữ nhật:
 - Chiều dài 10cm, rộng 6cm, cao 5cm
 - V = 10 × 6 × 5 = 300cm³
-
-
-![Hình nón](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Cone_%28geometry%29.svg/960px-Cone_%28geometry%29.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
 
 ### Hoạt động 2: Tính thể tích hình lập phương
 
@@ -140,7 +124,6 @@ b) Cạnh 10cm
 
 Hình lập phương cạnh 3cm có thể tích:
    A. 9cm³   B. 27cm³   C. 6cm³
-
 
 ---
 

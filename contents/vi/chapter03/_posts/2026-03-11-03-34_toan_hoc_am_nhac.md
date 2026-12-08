@@ -21,11 +21,7 @@ Các em có thích nghe nhạc không?
 Âm nhạc là một loại nghệ thuật có **nhịp điệu**, **giai điệu**, và **hòa âm**.
 **Tất cả đều có toán học!**
 
-
-![Biểu đồ tròn — phần trăm](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 Hãy cùng khám phá thế giới âm thanh qua con mắt toán học!
 
 ---
@@ -33,11 +29,7 @@ Hãy cùng khám phá thế giới âm thanh qua con mắt toán học!
 ## 1. Nhịp Điệu
 ### Nhịp là gì?
 
-
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 **Nhịp** là cách chia thời gian thành các đơn vị bằng nhau!
 
 ### Các loại nhịp
@@ -224,7 +216,6 @@ Ví dụ: 120 BPM
 - **Pythagoras** phát hiện quãng âm bằng toán học!
 - **Máy synth** tạo âm thanh bằng toán học!
 
-
 ---
 
 ## Video tham khảo
@@ -248,7 +239,6 @@ Xem thêm trên YouTube để củng cố bài học:
 ---
 
 ## Hoạt Động
-
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

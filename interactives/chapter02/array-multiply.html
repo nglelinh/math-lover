@@ -101,7 +101,7 @@ function draw() {
   ctx.fillText(`Fair Share: ${total} ÷ ${r} = ${c}`, rx + 20, 132);
   ctx.fillText(`Row ${activeRow + 1} sum: ${(activeRow + 1) * c}`, rx + 20, 160);
 
-  statusEl.textContent = `${r} rows × ${c} columns = ${total} dots | ${total} ÷ ${r} = ${c} per group`;
+  statusEl.textContent = `${r} × ${c} = ${total}   |   ${total} ÷ ${r} = ${c}`;
   requestAnimationFrame(draw);
 }
 requestAnimationFrame(draw);

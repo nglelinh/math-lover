@@ -37,10 +37,7 @@ You already know how to find factors.
 
 Today we hunt for numbers that have *as few factors as possible* — but still more than one.
 
-![A number line for placing candidates](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A number line for placing candidates]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle
@@ -92,10 +89,6 @@ $$30 = 2 \times 3 \times 5$$
 
 That writing is called **prime factorization**. Two children who break 12 apart in different orders still end with the same bricks.
 
-![The Sieve of Eratosthenes crossing out composite numbers](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sieve_of_Eratosthenes.gif)
-
-*Image: Wikimedia Commons — math diagram*
-
 ---
 
 ### Short video: Finding primes by crossing out
@@ -105,7 +98,6 @@ That writing is called **prime factorization**. Two children who break 12 apart 
 </div>
 
 Cross out the multiples of 2, then 3, then 5, then 7. The numbers that never get crossed out (except 1) are the primes. There are exactly 25 primes below 100.
-
 
 ## Guided Discovery Activities
 
@@ -124,10 +116,6 @@ Write each number as a product of primes:
 - $$24 = 2 \times 2 \times 2 \times 3$$
 
 A factor tree helps: split, then split again, until every leaf is prime.
-
-![A factor tree breaking 36 into primes](https://upload.wikimedia.org/wikipedia/commons/6/6c/Factor_tree_of_36.png)
-
-*Image: Wikimedia Commons — math diagram*
 
 ### Activity 3: Hunt from 20 to 30
 

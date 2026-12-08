@@ -16,10 +16,6 @@ Is that a fair game? How do you *know*, before anyone flips?
 
 Chance is not a mystery. It is a number we can measure.
 
-![A U.S. quarter used for a fair coin-flip experiment](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/2006_Quarter_Proof.png/960px-2006_Quarter_Proof.png)
-
-*Image: Wikimedia Commons*
-
 ---
 
 ## Objectives
@@ -39,10 +35,7 @@ You already know how to share fairly and how to write a fraction such as $$1/2$$
 
 A fair coin has two sides. A fair die has six faces. Today we turn those familiar objects into numbers that say “how likely.”
 
-![Dice showing the six equally likely faces](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Dice.svg/960px-Dice.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![Dice showing the six equally likely faces]({{ site.baseurl }}/img/generated/dice-chance.svg)
 ---
 
 ## Discovery Puzzle
@@ -93,10 +86,7 @@ $$P(\text{red}) = \frac{3}{5}$$
 
 Red is more likely because more of the bag is red. The fraction *is* the reason.
 
-![A pie chart showing parts of a whole](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A pie chart showing parts of a whole]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Guided Discovery Activities
@@ -136,10 +126,6 @@ What would change the answer: adding more red marbles, or painting a blue marble
 A deck has 52 cards and 4 aces. You draw one card.
 
 $$P(\text{an ace}) = \frac{4}{52} = \frac{1}{13}$$
-
-![The ace of spades, one of four aces in a deck](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Ace_of_spades.svg/960px-Ace_of_spades.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
 
 ### Example 2
 

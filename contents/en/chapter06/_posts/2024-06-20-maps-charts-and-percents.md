@@ -37,10 +37,7 @@ You already line up decimal points, simplify ratios, and take a percent of an am
 
 Today those tools appear on maps, weather apps, and news charts.
 
-![A bar chart comparing amounts](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A bar chart comparing amounts]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Discovery Puzzle
@@ -70,8 +67,6 @@ The pair stays in proportion. That is the same skill as recipe ratios and photo 
 ### GPS pins, plainly
 
 A phone estimates “how far from several sky helpers.” Then it marks a pin on a scaled map. You can think of the pin as two numbers (how far north/south, how far east/west) the way a grid names a square in a treasure map. No scary extra words needed. NASA Earth photos remind us the map is a tiny picture of a huge place.
-
-![Earth seen from space — a giant map](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/960px-The_Earth_seen_from_Apollo_17.jpg)
 
 *Image: NASA / Wikimedia Commons*
 
@@ -107,10 +102,6 @@ If an app says 70% chance of rain, that is 70 out of 100 similar days — not �
 ### Activity 3: Fair bars
 
 Draw two bars: 4 books and 8 books. If you start the axis at 3, the “8” bar looks wildly taller. Talk about why news charts should start at 0 for counts.
-
-![A vegetable market for price and percent stories](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Safe_vegetables_in_Vietnam_VOA.jpg/960px-Safe_vegetables_in_Vietnam_VOA.jpg)
-
-*Image: Wikimedia Commons*
 
 ---
 

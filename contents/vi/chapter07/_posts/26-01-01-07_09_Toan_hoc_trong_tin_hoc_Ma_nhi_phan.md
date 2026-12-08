@@ -12,11 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá cách máy tính "nghĩ" và làm việc với các con số!
 ![Ma nhi phan]({{ site.baseurl }}/img/chapter_img/chapter07/09_binary.svg)
 
-
-![Phân rã nhị phân — toán trong máy tính](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Binary_decomposition.png/960px-Binary_decomposition.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
 ---
 
 ## Mục tiêu
@@ -32,11 +27,6 @@ Trong bài học này, em sẽ:
 ## Kiến thức đã biết
 
 Em đã biết về số thập phân và hệ thập phân. Hôm nay, chúng ta sẽ học về hệ nhị phân nhé!
-
-![Mã lập trình — toán trong tin học](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Programming_code.jpg/960px-Programming_code.jpg)
-
-*Ảnh: Wikimedia Commons*
-
 
 ---
 
@@ -95,14 +85,16 @@ Máy tính chỉ hiểu 2 trạng thái:
 
 Bốn bóng đèn có thể đếm từ 0 đến 15. Bóng sáng là 1, bóng tắt là 0. Máy tính chỉ dùng 0 và 1.
 
-
 ### Tự tay thử: Bật đèn để tạo số
 
 <div class="mlx-explainer" data-mlx="binary" data-lang="vi"></div>
 
-
 ## Hoạt động khám phá
 
+
+## Minh họa chuyển động
+
+{% include interactive-frame.html path="interactives/chapter07/binary-bits.html" title="Minh họa chuyển động: Thẻ Nhị phân 8-bit của Máy tính" badge="Hoạt hình" description="Kéo số thập phân 0–255 để thấy các thẻ bit 128, 64, 32, 16, 8, 4, 2, 1 bật/tắt." height="340px" %}
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
@@ -112,11 +104,7 @@ Bốn bóng đèn có thể đếm từ 0 đến 15. Bóng sáng là 1, bóng t�
 a) 7 → 111
 b) 10 → 1010
 
-
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ### Hoạt động 2: Đổi ngược
 
 Đổi các số nhị phân sau sang thập phân:
@@ -160,7 +148,6 @@ c) 20 = ?
 a) 101 = ?
 b) 1100 = ?
 c) 10000 = ?
-
 
 ---
 

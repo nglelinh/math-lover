@@ -13,11 +13,7 @@ hidden: true
 Trong bài học này, chúng ta sẽ học về mối quan hệ giữa các đại lượng!
 ![Ty le thuan nghich]({{ site.baseurl }}/img/chapter_img/chapter04/04_04_ty_le_thuan_nghich.svg)
 
-
-![Biểu đồ tròn — phần trăm](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Mục tiêu
@@ -34,11 +30,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết về tỷ lệ. Hôm nay, chúng ta sẽ học về hai loại tỷ lệ nhé!
 
-![Cân đĩa — hai vế bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Khám phá toán học
@@ -67,18 +59,13 @@ Em đã biết về tỷ lệ. Hôm nay, chúng ta sẽ học về hai loại t�
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 ### Hoạt động 1: Tỷ lệ thuận
 Mua 2 cái bút giá 10.000 đ. Hỏi mua 5 cái giá bao nhiêu?
 
-
-![Hình tam giác](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Triangle.svg/960px-Triangle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 Giải: 5 × 10.000 / 2 = 25.000 đ
 
 ### Hoạt động 2: Tỷ lệ nghịch
@@ -125,7 +112,6 @@ b) 4 máy bơm bơm đầy bể hết 6 giờ. Hỏi 8 máy bơm đầy hết m�
 
 a) Mua 3 cái kẹo giá 9.000 đ. Hỏi mua 6 cái giá bao nhiêu?
    A. 18.000   B. 12.000   C. 15.000
-
 
 ---
 

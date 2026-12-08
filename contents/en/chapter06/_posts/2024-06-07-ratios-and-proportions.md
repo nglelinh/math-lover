@@ -37,10 +37,7 @@ You already know how to compare two numbers by subtracting.
 
 Today we compare by dividing — and then ask whether two of those comparisons are equal.
 
-![A bar chart for side-by-side comparisons](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A bar chart for side-by-side comparisons]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Discovery Puzzle
@@ -86,10 +83,6 @@ Check $$2/4 = 1/2$$:
 $$2 \times 2 = 4$$ and $$4 \times 1 = 4$$. Equal, so the proportion is true.
 
 This is the “corners multiply equally” test. It is a way to be sure, not a magic spell.
-
-![Skip-count loops that meet at the same multiples](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Academ_Arithmetic_progressions_along_a_knotted_loop.svg/960px-Academ_Arithmetic_progressions_along_a_knotted_loop.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
 
 ---
 

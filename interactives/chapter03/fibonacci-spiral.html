@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Fibonacci Spiral</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #0f172a; color: #f8fafc; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #1e293b; padding: 10px 12px; border-radius: 10px; border: 1px solid #334155; }
+  label { font-size: 13px; font-weight: 600; color: #cbd5e1; display: flex; align-items: center; gap: 6px; }
+  input[type=range] { accent-color: #fbbf24; cursor: pointer; }
+  button { background: #fbbf24; color: #0f172a; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 700; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #020617; border-radius: 12px; border: 1px solid #1e293b; }
+  .status { margin-top: 8px; font-size: 13px; font-weight: 600; color: #fde68a; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Steps: <input id="steps" type="range" min="1" max="8" value="7"> <span id="stLbl">7</span></label>
+  <button id="replayBtn">↺ Replay Spiral</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const stepsEl = document.getElementById('steps');
+const statusEl = document.getElementById('status');
+
+const fibs = [1, 1, 2, 3, 5, 8, 13, 21];
+const cols = ['#ef4444', '#f97316', '#f59e0b', '#10b981', '#06b6d4', '#3b82f6', '#8b5cf6', '#ec4899'];
+let prog = 0;
+
+stepsEl.oninput = () => { document.getElementById('stLbl').textContent = stepsEl.value; prog = 0; };
+document.getElementById('replayBtn').onclick = () => { prog = 0; };
+
+function draw() {
+  const maxSteps = parseInt(stepsEl.value, 10);
+  if (prog < maxSteps) prog = Math.min(maxSteps, prog + 0.04);
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const unit = 7.5;
+  let x = 440, y = 135;
+  // Bounding box placement for Fibonacci squares
+  let minX = x, minY = y, maxX = x + unit, maxY = y + unit;
+
+  const rects = [];
+  for (let i = 0; i < maxSteps; i++) {
+    const s = fibs[i] * unit;
+    let rx, ry, cx, cy, a0, a1;
+    if (i === 0) {
+      rx = x; ry = y; cx = rx + s; cy = ry + s; a0 = Math.PI; a1 = Math.PI * 1.5;
+      minX = rx; minY = ry; maxX = rx + s; maxY = ry + s;
+    } else {
+      const dir = i % 4;
+      if (dir === 1) { // right
+        rx = maxX; ry = minY; maxX += s;
+        cx = rx; cy = ry + s; a0 = -Math.PI / 2; a1 = 0;
+      } else if (dir === 2) { // down
+        rx = minX; ry = maxY; maxY += s;
+        cx = rx; cy = ry; a0 = 0; a1 = Math.PI / 2;
+      } else if (dir === 3) { // left
+        rx = minX - s; ry = minY; minX -= s;
+        cx = rx + s; cy = ry; a0 = Math.PI / 2; a1 = Math.PI;
+      } else { // up
+        rx = minX; ry = minY - s; minY -= s;
+        cx = rx + s; cy = ry + s; a0 = Math.PI; a1 = Math.PI * 1.5;
+      }
+    }
+    rects.push({ rx, ry, s, cx, cy, a0, a1, f: fibs[i], col: cols[i] });
+  }
+
+  const whole = Math.floor(prog);
+  const frac = prog - whole;
+
+  rects.forEach((r, idx) => {
+    if (idx > whole) return;
+    const alpha = idx < whole ? 1 : frac;
+    ctx.globalAlpha = 0.25 * alpha;
+    ctx.fillStyle = r.col;
+    ctx.fillRect(r.rx, r.ry, r.s, r.s);
+    ctx.globalAlpha = alpha;
+    ctx.strokeStyle = r.col;
+    ctx.lineWidth = 2;
+    ctx.strokeRect(r.rx, r.ry, r.s, r.s);
+
+    if (r.s >= 14) {
+      ctx.fillStyle = '#f8fafc';
+      ctx.font = 'bold 11px system-ui';
+      ctx.textAlign = 'center';
+      ctx.fillText(r.f, r.rx + r.s / 2, r.ry + r.s / 2 + 4);
+    }
+
+    // Golden arc
+    ctx.strokeStyle = '#fde047';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    const endA = r.a0 + (r.a1 - r.a0) * (idx < whole ? 1 : frac);
+    ctx.arc(r.cx, r.cy, r.s, r.a0, endA);
+    ctx.stroke();
+  });
+  ctx.globalAlpha = 1;
+
+  // Sequence card on left
+  ctx.fillStyle = '#1e293b';
+  ctx.beginPath(); ctx.roundRect(22, 34, 240, 175, 12); ctx.fill();
+  ctx.fillStyle = '#fde047'; ctx.font = 'bold 16px system-ui'; ctx.textAlign = 'left';
+  ctx.fillText('Fibonacci Sequence', 38, 66);
+  ctx.fillStyle = '#e2e8f0'; ctx.font = '14px system-ui';
+  ctx.fillText(fibs.slice(0, maxSteps).join(', '), 38, 98);
+  ctx.fillStyle = '#94a3b8'; ctx.font = '13px system-ui';
+  ctx.fillText('Each square = sum of', 38, 134);
+  ctx.fillText('the two previous squares!', 38, 154);
+  if (maxSteps >= 2) {
+    const ratio = (fibs[maxSteps - 1] / fibs[maxSteps - 2]).toFixed(3);
+    ctx.fillStyle = '#38bdf8';
+    ctx.fillText(`Ratio ≈ ${ratio} → φ ≈ 1.618`, 38, 186);
+  }
+
+  statusEl.textContent = `Fibonacci: ${fibs.slice(0, maxSteps).join(' + ')} → Golden Spiral!`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

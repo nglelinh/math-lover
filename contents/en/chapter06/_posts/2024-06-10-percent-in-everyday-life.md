@@ -36,10 +36,7 @@ You already know that $$a\%$$ of $$b$$ is $$b \times a/100$$.
 
 Today we put that tool into shops and savings jars.
 
-![A bar chart for before-and-after amounts](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A bar chart for before-and-after amounts]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Discovery Puzzle
@@ -79,10 +76,6 @@ $$1000000 \times 5/100 = 50000$$ dong
 After one year you have the original plus the interest: 1,050,000 dong.
 
 For this lesson, “simple interest” means we compute one year’s percent of the starting amount. Later math studies interest that grows on interest.
-
-![A vegetable market for price stories](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Safe_vegetables_in_Vietnam_VOA.jpg/960px-Safe_vegetables_in_Vietnam_VOA.jpg)
-
-*Image: Wikimedia Commons*
 
 ---
 

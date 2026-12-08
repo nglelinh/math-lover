@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá khi nào hai phân số có giá trị bằng nhau!
 ![Phan so bang nhau]({{ site.baseurl }}/img/chapter_img/chapter05/06_equivalent_fractions.svg)
 
-
-![Biểu đồ tròn — phần trăm](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết đọc và viết phân số. Hôm nay, chúng ta sẽ học về tính chất đặc biệt của phân số nhé!
 
-![Cân đĩa — hai vế bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Khám phá toán học
@@ -79,7 +71,6 @@ Chúng đều bằng một nửa!
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -89,11 +80,7 @@ Tìm 3 phân số bằng với:
 - 2/5 → 4/10, 6/15, 8/20
 - 3/4 → 6/8, 9/12, 15/20
 
-
-![Biểu đồ tròn — 1/2 và 2/4 là cùng một phần](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ tròn — 1/2 và 2/4 là cùng một phần]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ### Hoạt động 2: Rút gọn phân số
 
 Rút gọn các phân số:
@@ -145,7 +132,6 @@ c) 12/15
 
 Phân số nào bằng 1/2?
    A. 2/3   B. 3/6   C. 4/5
-
 
 ---
 

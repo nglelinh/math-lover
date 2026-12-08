@@ -12,11 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá những con số đặc biệt nhất trong toán học - số nguyên tố!
 ![So nguyen to]({{ site.baseurl }}/img/chapter_img/chapter05/03_prime_numbers.svg)
 
-
-![Sàng Eratosthenes — lọc số nguyên tố](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sieve_of_Eratosthenes.gif)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
 ---
 
 ## Mục tiêu
@@ -33,11 +28,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết về ước số. Hôm nay, chúng ta sẽ học về một loại số đặc biệt nhé!
 
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học
@@ -78,10 +69,7 @@ Số nguyên tố giống như **viên gạch cơ bản** - mọi số đều c�
 
 Gạch các bội của 2, rồi của 3, của 5, của 7. Những số không bao giờ bị gạch (trừ số 1) chính là số nguyên tố. Có đúng 25 số nguyên tố nhỏ hơn 100.
 
-
 ## Hoạt động khám phá
-
-
 
 ## Minh họa chuyển động
 
@@ -96,11 +84,7 @@ Kiểm tra xem các số sau có phải là số nguyên tố không?
 - 9: Có ước là 1, 3, 9 → Không nguyên tố
 - 11: Có ước là 1 và 11 → Nguyên tố
 
-
-![Bàn tính — cộng trừ nhanh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ### Hoạt động 2: Phân tích thành thừa số
 
 Phân tích các số sau thành các thừa số nguyên tố:
@@ -150,7 +134,6 @@ c) 36 = ?
 
 Số nguyên tố chẵn duy nhất là:
    A. 0   B. 2   C. 4
-
 
 ---
 

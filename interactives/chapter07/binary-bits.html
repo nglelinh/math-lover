@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated 8-Bit Binary Computer Cards</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #0f172a; color: #f8fafc; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #1e293b; padding: 10px 12px; border-radius: 10px; border: 1px solid #334155; }
+  label { font-size: 13px; font-weight: 600; color: #cbd5e1; display: flex; align-items: center; gap: 8px; }
+  input[type=range] { width: 220px; accent-color: #10b981; cursor: pointer; }
+  button { background: #10b981; color: #022c22; border: none; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 700; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #020617; border-radius: 12px; border: 1px solid #1e293b; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #6ee7b7; text-align: center; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Decimal (0–255): <input id="dec" type="range" min="0" max="255" value="42"> <span id="dLbl">42</span></label>
+  <button id="countBtn">▶ Count Up</button>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const decEl = document.getElementById('dec');
+const countBtn = document.getElementById('countBtn');
+const statusEl = document.getElementById('status');
+
+let autoCount = false;
+let timer = 0;
+
+decEl.oninput = () => document.getElementById('dLbl').textContent = decEl.value;
+countBtn.onclick = () => { autoCount = !autoCount; countBtn.textContent = autoCount ? '⏸ Pause' : '▶ Count Up'; };
+
+function draw() {
+  if (autoCount) {
+    timer++;
+    if (timer % 20 === 0) {
+      decEl.value = (parseInt(decEl.value, 10) + 1) % 256;
+      document.getElementById('dLbl').textContent = decEl.value;
+    }
+  }
+
+  const val = parseInt(decEl.value, 10);
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const weights = [128, 64, 32, 16, 8, 4, 2, 1];
+  const cardW = 76, cardH = 128, gap = 12;
+  const startX = (canvas.width - (8 * cardW + 7 * gap)) / 2;
+  const bits = [];
+  const activeParts = [];
+
+  weights.forEach((w, idx) => {
+    const bit = (val & w) ? 1 : 0;
+    bits.push(bit);
+    if (bit) activeParts.push(w);
+
+    const x = startX + idx * (cardW + gap);
+    const y = 36;
+
+    ctx.fillStyle = bit ? '#065f46' : '#1e293b';
+    ctx.strokeStyle = bit ? '#34d399' : '#334155';
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.roundRect(x, y, cardW, cardH, 10);
+    ctx.fill(); ctx.stroke();
+
+    ctx.fillStyle = bit ? '#a7f3d0' : '#64748b';
+    ctx.font = 'bold 14px system-ui';
+    ctx.textAlign = 'center';
+    ctx.fillText(w, x + cardW / 2, y + 28);
+
+    ctx.fillStyle = bit ? '#ffffff' : '#475569';
+    ctx.font = 'bold 40px system-ui';
+    ctx.fillText(bit, x + cardW / 2, y + 84);
+
+    ctx.font = '11px system-ui';
+    ctx.fillStyle = bit ? '#6ee7b7' : '#475569';
+    ctx.fillText(bit ? 'ON' : 'OFF', x + cardW / 2, y + 114);
+  });
+
+  const binStr = bits.join('');
+  ctx.fillStyle = '#f8fafc';
+  ctx.font = 'bold 18px system-ui';
+  ctx.textAlign = 'center';
+  ctx.fillText(`Decimal ${val} = Binary ${binStr}`, canvas.width / 2, 206);
+
+  statusEl.textContent = activeParts.length ? `${val} = ${activeParts.join(' + ')}` : `0 = all switches OFF`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

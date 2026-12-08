@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách so sánh các phân số để biết phân số nào lớn hơn!
 ![So sanh phan so]({{ site.baseurl }}/img/chapter_img/chapter05/07_comparing_fractions.svg)
 
-
-![Biểu đồ tròn — phần trăm](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết đọc và viết phân số. Hôm nay, chúng ta sẽ học cách so sánh chúng nhé!
 
-![Cân đĩa — hai vế bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Khám phá toán học
@@ -71,8 +63,6 @@ Khi mẫu số giống nhau, phân số nào có **tử số lớn hơn** thì l
 
 ## Hoạt động khám phá
 
-
-
 ## Minh họa chuyển động
 
 {% include interactive-frame.html path="interactives/chapter04/fraction-pizza.html" title="Minh họa chuyển động: So sánh hai phân số trực quan" badge="Hoạt hình" description="Cắt bánh trực tiếp và quan sát tỉ lệ phần trăm để so sánh nhanh." height="340px" %}
@@ -84,11 +74,6 @@ Khi mẫu số giống nhau, phân số nào có **tử số lớn hơn** thì l
 So sánh:
 - 3/8 và 5/8 → 3/8 < 5/8
 - 7/10 và 4/10 → 7/10 > 4/10
-
-
-![Chùm cherry để chia đều](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Sweet_cherries_in_basket_2018_G1.jpg/960px-Sweet_cherries_in_basket_2018_G1.jpg)
-
-*Ảnh: Wikimedia Commons*
 
 ### Hoạt động 2: So sánh khác mẫu
 
@@ -146,7 +131,6 @@ b) 2/5, 1/3, 3/10
 
 Phân số nào lớn hơn 1/2?
    A. 3/8   B. 4/9   C. 2/5
-
 
 ---
 

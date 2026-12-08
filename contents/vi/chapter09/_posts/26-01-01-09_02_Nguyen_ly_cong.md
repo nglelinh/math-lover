@@ -13,10 +13,7 @@ Bữa trưa, em chỉ chọn **một** món: hoặc súp, hoặc salad, hoặc c
 
 Khi các lựa chọn **loại trừ nhau** (chỉ chọn một), ta dùng **nguyên lý cộng** để đếm.
 
-![Biểu đồ cột — so sánh các nhóm lựa chọn](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ cột — so sánh các nhóm lựa chọn]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Mục tiêu

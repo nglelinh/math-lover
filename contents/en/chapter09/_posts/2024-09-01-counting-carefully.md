@@ -12,10 +12,7 @@ You open a closet with **3 shirts** and **2 pairs of pants**. How many different
 
 Today we learn **systematic counting**: list every possibility in an organized way.
 
-![Dice — each face is one outcome](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Dice.svg/960px-Dice.svg.png)
-
-*Image: Wikimedia Commons*
-
+![Dice — each face is one outcome]({{ site.baseurl }}/img/generated/dice-chance.svg)
 ---
 
 ## Objectives

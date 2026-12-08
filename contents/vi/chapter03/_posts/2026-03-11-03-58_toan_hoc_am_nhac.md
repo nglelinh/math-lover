@@ -17,29 +17,19 @@ Trong bài học này, các em sẽ khám phá toán học trong âm nhạc.
 
 ## Giới thiệu
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 Âm nhạc có nhịp điệu và giai điệu!
 Hãy cùng khám phá!
 
-
-![Biểu đồ tròn — phần trăm](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## 1. Nhịp
 ### Các loại nhịp
 
-
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 - 4/4
 - 3/4
 - 6/8
@@ -73,7 +63,6 @@ Quãng 8 = Tần số gấp đôi!
 ---
 
 **Nhớ rằng:** Âm nhạc là toán học của cảm xúc! 🎵🎹🎸
-
 
 ---
 

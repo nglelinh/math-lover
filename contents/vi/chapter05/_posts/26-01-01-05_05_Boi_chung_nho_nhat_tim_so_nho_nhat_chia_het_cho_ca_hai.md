@@ -12,11 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách tìm số nhỏ nhất có thể chia hết cho cả hai số cùng lúc!
 ![BCNN]({{ site.baseurl }}/img/chapter_img/chapter05/05_lcm.svg)
 
-
-![Sàng Eratosthenes — lọc số nguyên tố](https://upload.wikimedia.org/wikipedia/commons/e/eb/Sieve_of_Eratosthenes.gif)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
 ---
 
 ## Mục tiêu
@@ -33,11 +28,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết tìm bội số và UCLN. Hôm nay, chúng ta sẽ học về BCNN nhé!
 
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học
@@ -78,14 +69,11 @@ Em đã biết tìm bội số và UCLN. Hôm nay, chúng ta sẽ học về BCN
 
 Một bạn đến thư viện cứ 4 ngày một lần, bạn kia cứ 6 ngày một lần. Hãy xem các bước nhảy để biết ngày đầu tiên hai bạn gặp nhau: đó là bội chung nhỏ nhất.
 
-
 ### Tự tay thử: Khi nào hai bạn gặp lại?
 
 <div class="mlx-explainer" data-mlx="jumper" data-mode="lcm" data-lang="vi"></div>
 
-
 ## Hoạt động khám phá
-
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
@@ -96,11 +84,7 @@ Tìm BCNN của:
 - 4 và 7 → BCNN = 28
 - 6 và 8 → BCNN = 24
 
-
-![Bàn tính — cộng trừ nhanh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ### Hoạt động 2: Ứng dụng
 
 Hai bạn đến thư viện cùng ngày. Bạn thứ nhất đến mỗi 4 ngày, bạn thứ hai đến mỗi 6 ngày. Hỏi sau bao nhiêu ngày thì họ gặp nhau ở thư viện?
@@ -149,7 +133,6 @@ Hai xe buýt khởi hành cùng lúc. Xe thứ nhất quay lại sau 8 phút, xe
 
 BCNN của 3 và 4 là:
    A. 7   B. 12   C. 24
-
 
 ---
 

@@ -13,11 +13,7 @@ hidden: true
 Trong bài học này, chúng ta sẽ ôn tập tất cả những gì đã học trong chương 8!
 ![On tap chuong 7]({{ site.baseurl }}/img/chapter_img/chapter07/10_chapter7_review.svg)
 
-
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu
@@ -34,11 +30,7 @@ Trong bài học này, em sẽ:
 
 Chúng ta đã học rất nhiều điều thú vị trong chương 8. Hôm nay, hãy cùng ôn tập nhé!
 
-![Bàn tính — cộng trừ nhanh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ---
 
 ## Khám phá toán học
@@ -86,7 +78,6 @@ Chúng ta đã học rất nhiều điều thú vị trong chương 8. Hôm nay,
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -94,11 +85,7 @@ Chúng ta đã học rất nhiều điều thú vị trong chương 8. Hôm nay,
 **Bài 1:** Tung đồng xu 3 lần. Xác suất ra mặt Sấp cả 3 lần?
 = (1/2)³ = 1/8
 
-
-![Biểu đồ cột — so sánh dữ liệu](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ cột — so sánh dữ liệu]({{ site.baseurl }}/img/generated/bar-chart.svg)
 **Bài 2:** Giải phương trình 4x + 12 = 36
 4x = 36 - 12 = 24
 x = 24 : 4 = 6
@@ -150,7 +137,6 @@ Tính thể tích hình cầu r = 6cm
 ### Bài 4: Dãy số
 
 Tìm số tiếp theo: 1, 4, 13, 40, ...
-
 
 ---
 

@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách thu thập và biểu diễn thông tin như các nhà khoa học!
 ![Du lieu thu thap va bieu dien thong tin]({{ site.baseurl }}/img/chapter_img/chapter04/04_09_du_lieu_thu_thap_va_bieu_dien_thong_tin.svg)
 
-
-![Biểu đồ cột — so sánh dữ liệu](https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bar_chart.svg/960px-Bar_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Biểu đồ cột — so sánh dữ liệu]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết đếm và gom nhóm các đồ vật. Hôm nay, chúng ta sẽ học cách tổ chức thông tin nhé!
 
-![Biểu đồ tròn — phần trăm](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Pie_chart.svg/960px-Pie_chart.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Khám phá toán học
@@ -74,7 +66,6 @@ Cầu lông:   █████ (5)
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -85,11 +76,7 @@ Em hãy hỏi 10 bạn xem bạn thích màu gì và ghi lại:
 - Vàng: ... bạn
 - Tím: ... bạn
 
-
-![Xúc xắc — thí nghiệm xác suất](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Dice.svg/960px-Dice.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Xúc xắc — thí nghiệm xác suất]({{ site.baseurl }}/img/generated/dice-chance.svg)
 ### Hoạt động 2: Vẽ biểu đồ
 
 Dựa vào kết quả khảo sát, em hãy vẽ biểu đồ cột nhé!
@@ -146,7 +133,6 @@ Biểu đồ cho thấy:
 A. So sánh các số liệu
 B. Chỉ có một số liệu
 C. Không thể so sánh
-
 
 ---
 

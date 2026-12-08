@@ -24,21 +24,10 @@ Máy tính dùng toán học để:
 - Tạo ra mọi thứ từ game đến internet!
 Hãy cùng khám phá!
 
-
-![Phân rã nhị phân — toán trong máy tính](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Binary_decomposition.png/960px-Binary_decomposition.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
 ---
 
 ## 1. Ngôn Ngữ Lập Trình
 ### Máy tính hiểu gì?
-
-
-![Mã lập trình — toán trong tin học](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Programming_code.jpg/960px-Programming_code.jpg)
-
-*Ảnh: Wikimedia Commons*
 
 Máy tính chỉ hiểu **0 và 1**!
 
@@ -251,7 +240,6 @@ Nhận dạng hình ảnh:
 - **Google** dùng toán học để tìm kiếm!
 - **Game Minecraft** được viết bằng code!
 
-
 ---
 
 ## Video tham khảo
@@ -275,7 +263,6 @@ Xem thêm trên YouTube để củng cố bài học:
 ---
 
 ## Hoạt Động
-
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

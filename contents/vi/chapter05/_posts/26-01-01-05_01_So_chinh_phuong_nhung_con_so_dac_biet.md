@@ -12,11 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá những con số rất đặc biệt - số chính phương!
 ![So chinh phuong]({{ site.baseurl }}/img/chapter_img/chapter05/01_square_numbers.svg)
 
-
-![Số chính phương 1, 4, 9, 16…](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Square_number_16_as_sum_of_two_triangular_numbers.svg/960px-Square_number_16_as_sum_of_two_triangular_numbers.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
 ---
 
 ## Mục tiêu
@@ -32,11 +27,6 @@ Trong bài học này, em sẽ:
 ## Kiến thức đã biết
 
 Em đã biết nhân các số từ 1 đến 10. Hôm nay, chúng ta sẽ khám phá một loại số rất thú vị nhé!
-
-![Bảng lũy thừa — nhân đôi từng bước](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Powers_chart.png/960px-Powers_chart.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
 
 ---
 
@@ -74,9 +64,7 @@ Vì khi ta vẽ các chấm tròn thành hình vuông, số chấm tạo thành 
 
 Mỗi hình vuông mới được tạo bằng cách thêm một hình chữ L gồm các chấm: 1, rồi thêm 3, thêm 5, thêm 7… Vì vậy 1 + 3 + 5 + 7 + 9 = 25 = 5 × 5. Số chính phương là tổng của các số lẻ liên tiếp!
 
-
 ## Hoạt động khám phá
-
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
@@ -88,11 +76,7 @@ Em hãy tính:
 - 8² = ?
 - 10² = ?
 
-
-![Hình tam giác](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Triangle.svg/960px-Triangle.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 ### Hoạt động 2: Vẽ hình vuông
 
 Vẽ các hình vuông với:
@@ -143,7 +127,6 @@ c) 81 là số chính phương
 
 Số nào là số chính phương?
    A. 18   B. 25   C. 32
-
 
 ---
 

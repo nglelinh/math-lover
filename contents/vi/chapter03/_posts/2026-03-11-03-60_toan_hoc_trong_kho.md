@@ -17,29 +17,18 @@ Trong bài học này, các em sẽ khám phá toán học trong kho hàng.
 
 ## Giới thiệu
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 Kho hàng cần đếm và sắp xếp hàng hóa!
 Hãy cùng khám phá!
 
-
-![Giỏ hàng — toán khi mua sắm](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Shopping_cart.jpg/960px-Shopping_cart.jpg)
-
-*Ảnh: Wikimedia Commons*
-
-
 ---
 
 ## 1. Đếm Hàng
 ### Số lượng
 
-
-![Hình lập phương — khối 3D](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Cube.svg/960px-Cube.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Hình lập phương — khối 3D]({{ site.baseurl }}/img/generated/cube-3d.svg)
 Đếm số sản phẩm trong kho!
 
 ---
@@ -71,7 +60,6 @@ Tính diện tích để xếp hàng!
 ---
 
 **Nhớ rằng:** Kho hàng cần toán học để hoạt động hiệu quả! 📦🏭🎉
-
 
 ---
 

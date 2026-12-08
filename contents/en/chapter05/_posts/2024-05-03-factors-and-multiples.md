@@ -38,10 +38,7 @@ You already know how to multiply and how to share equally (divide).
 
 Today we look at the *relationship* those two operations create between numbers.
 
-![A number line for placing multiples in order](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![A number line for placing multiples in order]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle
@@ -110,10 +107,6 @@ The list never ends. Factors of a number *do* end, because you cannot have a fac
 If 3 is a factor of 12, then 12 is a multiple of 3.
 
 Same friendship, two directions.
-
-![Buttons for making equal groups](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Plastic_buttons_20190306.jpg/960px-Plastic_buttons_20190306.jpg)
-
-*Image: Wikimedia Commons*
 
 ---
 

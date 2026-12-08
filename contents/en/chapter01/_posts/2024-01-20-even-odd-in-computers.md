@@ -15,10 +15,7 @@ A night-light is either **on** or **off**. There is no “a little bit on.”
 
 Computers are built from millions of tiny night-lights. Each one stores a yes-or-no. That simple pair is the same pairing idea you already used with socks.
 
-![Even and odd numbers on a number line](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/EvenOddNumberLine.svg/960px-EvenOddNumberLine.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
+![Even and odd numbers on a number line]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Objectives
@@ -69,10 +66,6 @@ That is not a new rule. It is the sock rule written in computer language.
 
 Sound on/off, dark mode on/off, and “two-player turn” are all pair stories. A list of 16 tiny switches can make many patterns, but each switch still has only two jobs. The wonder is not a new operation — it is noticing that pairing scales from socks to screens.
 
-![Binary place values as on/off cards](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Binary_decomposition.png/960px-Binary_decomposition.png)
-
-*Image: Wikimedia Commons — math diagram*
-
 ---
 
 ## Try the Explorer
@@ -101,10 +94,6 @@ Many coding games (see [Code.org Hour of Code](https://hourofcode.com/) and [Scr
 ### Activity 3: House numbers
 
 Street numbers still use even/odd sides. A computer listing those houses only needs the last bit to sort left and right.
-
-![House numbers along a street](https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Coltman_Street%2C_Hull_-_geograph.org.uk_-_1194325.jpg/960px-Coltman_Street%2C_Hull_-_geograph.org.uk_-_1194325.jpg)
-
-*Image: Wikimedia Commons*
 
 ---
 

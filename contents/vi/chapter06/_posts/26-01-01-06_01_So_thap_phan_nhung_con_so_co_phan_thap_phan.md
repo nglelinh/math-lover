@@ -12,11 +12,7 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá những con số thú vị hơn số nguyên - số thập phân!
 ![So thap phan]({{ site.baseurl }}/img/chapter_img/chapter06/01_decimal_numbers.svg)
 
-
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu
@@ -33,11 +29,7 @@ Trong bài học này, em sẽ:
 
 Em đã biết về phân số và số tự nhiên. Hôm nay, chúng ta sẽ học về cách viết gọn của phân số có mẫu 10, 100, 1000 nhé!
 
-![Bàn tính — cộng trừ nhanh](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Abacus.svg/960px-Abacus.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
-
+![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ---
 
 ## Khám phá toán học
@@ -77,7 +69,6 @@ So sánh phần nguyên trước. Nếu bằng nhau, so sánh phần thập phâ
 
 ## Hoạt động khám phá
 
-
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
@@ -87,11 +78,7 @@ Viết các phân số thành số thập phân:
 - 7/100 = 0,07
 - 25/100 = 0,25
 
-
-![Cân đĩa — hai vế bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ### Hoạt động 2: Đọc số thập phân
 
 Đọc các số thập phân:
@@ -144,7 +131,6 @@ c) 0,5 và 0,50
 
 0,75 = ?
    A. 75/10   B. 75/100   C. 75/1000
-
 
 ---
 

@@ -21,11 +21,7 @@ Các em có nhìn lên bầu trời đêm không?
 Những ngôi sao, Mặt Trăng, các hành tinh...
 **Toán học giúp chúng ta khám phá vũ trụ!**
 
-
-![Cân đĩa — hai vế bằng nhau](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Balance_scale.svg/960px-Balance_scale.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 Hãy cùng khám phá!
 
 ---
@@ -33,11 +29,7 @@ Hãy cùng khám phá!
 ## 1. Đo Khoảng Cách Đến Các Vì Sao
 ### Năm ánh sáng
 
-
-![Trục số — thứ tự các số](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Number_line.svg/960px-Number_line.svg.png)
-
-*Ảnh: Wikimedia Commons — sơ đồ toán học*
-
+![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 Khoảng cách trong vũ trụ đo bằng **năm ánh sáng**!
 
 1 năm ánh sáng = khoảng 9.460 tỷ km!
@@ -220,7 +212,6 @@ Dải Ngân Hà có khoảng **100-400 tỷ** ngôi sao!
 - **Mars rover** dùng toán học để điều hướng!
 - **SpaceX** dùng toán học để hạ cánh tên lửa!
 
-
 ---
 
 ## Video tham khảo
@@ -244,7 +235,6 @@ Xem thêm trên YouTube để củng cố bài học:
 ---
 
 ## Hoạt Động
-
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

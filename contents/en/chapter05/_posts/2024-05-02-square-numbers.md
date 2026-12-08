@@ -37,10 +37,6 @@ You already know how to multiply numbers from 1 to 10.
 
 Today we look at a special family: the answers you get when you multiply a whole number by itself.
 
-![A powers chart showing repeated multiplication](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Powers_chart.png/960px-Powers_chart.png)
-
-*Image: Wikimedia Commons — math diagram*
-
 ---
 
 ## Discovery Puzzle
@@ -85,10 +81,6 @@ Because the dots form a real square:
 
 If the rows and columns do not match, you get a rectangle that is not a square — or leftover dots.
 
-![16 as a square made from triangular-number pieces](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Square_number_16_as_sum_of_two_triangular_numbers.svg/960px-Square_number_16_as_sum_of_two_triangular_numbers.svg.png)
-
-*Image: Wikimedia Commons — math diagram*
-
 ### The first ten square numbers
 
 $$1,\ 4,\ 9,\ 16,\ 25,\ 36,\ 49,\ 64,\ 81,\ 100$$
@@ -108,7 +100,6 @@ Each next square grows by the next odd number. That is a pattern you can *see* w
 </div>
 
 Each new square is made by adding an L-shape of dots: 1, then 3 more, then 5 more, then 7 more… So 1 + 3 + 5 + 7 + 9 = 25 = 5 × 5. Square numbers are sums of odd numbers in a row!
-
 
 ## Guided Discovery Activities
 
