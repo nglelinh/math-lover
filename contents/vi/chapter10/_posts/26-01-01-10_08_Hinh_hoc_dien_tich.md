@@ -16,7 +16,7 @@ Hình học trong đề CLC: **HCN, HV, tam giác, thang, hộp**.
 ## Mục tiêu
 
 - thuộc công thức cốt lõi
-- suy diện tích từ tỉ lệ cạnh / trung điểm
+- suy diện tích từ tỷ lệ cạnh / trung điểm
 - tính thể tích hộp – lập phương
 
 ---
@@ -40,9 +40,9 @@ Chương 08 hình học.
 | Hộp CN | $$V = a b c$$ |
 | Lập phương | $$V = a^3$$; diện tích TP $$6a^2$$ |
 
-### Tỉ lệ diện tích
+### Tỷ lệ diện tích
 
-Cùng chiều cao: tỉ lệ diện tích = tỉ lệ đáy.
+Cùng chiều cao: tỷ lệ diện tích = tỷ lệ đáy.
 
 ### Bậc tam cấp (TDN)
 

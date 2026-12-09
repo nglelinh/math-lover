@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 10-05 Phần trăm & tỉ lệ trong đề
+title: 10-05 Phần trăm & tỷ lệ trong đề
 chapter: '10'
 order: 5
 owner: Math-Lover Team
@@ -9,7 +9,7 @@ categories:
 - chapter10
 lesson_type: required
 ---
-Phần trăm và tỉ lệ là “vua” lời văn đề CLC (Giảng Võ, NTT, Marie Curie…).
+Phần trăm và tỷ lệ là “vua” lời văn đề CLC (Giảng Võ, NTT, Marie Curie…).
 
 ---
 
@@ -17,13 +17,13 @@ Phần trăm và tỉ lệ là “vua” lời văn đề CLC (Giảng Võ, NTT,
 
 - đổi % ↔ phân số ↔ thập phân
 - giải tăng/giảm %, “còn 80%”
-- dùng tỉ lệ trong hình và lời văn
+- dùng tỷ lệ trong hình và lời văn
 
 ---
 
 ## Kiến thức đã biết
 
-Chương 06: tỉ lệ, phần trăm.
+Chương 06: tỷ lệ, phần trăm.
 
 ---
 
@@ -38,7 +38,7 @@ $$25\% = \dfrac{1}{4} = 0{,}25$$
 Giá sau giảm $$10\%$$: nhân $$0{,}9$$.  
 Giá gốc khi đã giảm $$15\%$$ còn $$212\,500$$: chia $$0{,}85$$.
 
-### 3. Tỉ lệ học sinh
+### 3. Tỷ lệ học sinh
 
 Nam gấp đôi nữ. Sau chuyển 2 nữ, nam bằng $$\dfrac{5}{2}$$ nữ → đặt ẩn.
 
@@ -75,9 +75,9 @@ Một cửa hàng tăng 12%, rồi tăng 10%, rồi giảm 10%. So với ban đ�
 
 Xem thêm trên YouTube để củng cố bài học:
 
-- [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. **xem trước**. Xem trước để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «10-05 Phần trăm & tỉ lệ trong đề».
-- [Math Antics - Ratios And Rates](https://www.youtube.com/watch?v=RQ2nYUBVvqI) — mathantics, English. Xem để nắm tỷ số và tỷ lệ là mối quan hệ giữa hai số; phần này gắn với bài «10-05 Phần trăm & tỉ lệ trong đề».
-- [Math Antics - Proportions](https://www.youtube.com/watch?v=USmit5zUGas) — mathantics, English. Xem để nắm tỷ lệ thuận: khi số này nhân lên thì số kia cũng nhân lên; phần này gắn với bài «10-05 Phần trăm & tỉ lệ trong đề».
+- [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. **xem trước**. Xem trước để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «10-05 Phần trăm & tỷ lệ trong đề».
+- [Math Antics - Ratios And Rates](https://www.youtube.com/watch?v=RQ2nYUBVvqI) — mathantics, English. Xem để nắm tỷ số và tỷ lệ là mối quan hệ giữa hai số; phần này gắn với bài «10-05 Phần trăm & tỷ lệ trong đề».
+- [Math Antics - Proportions](https://www.youtube.com/watch?v=USmit5zUGas) — mathantics, English. Xem để nắm tỷ lệ thuận: khi số này nhân lên thì số kia cũng nhân lên; phần này gắn với bài «10-05 Phần trăm & tỷ lệ trong đề».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
 

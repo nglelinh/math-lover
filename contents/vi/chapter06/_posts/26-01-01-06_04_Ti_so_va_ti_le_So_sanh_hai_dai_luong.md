@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 05-07 Tỉ số và tỉ lệ - So sánh hai đại lượng
+title: 05-07 Tỉ số và tỷ lệ - So sánh hai đại lượng
 chapter: '06'
 order: 7
 owner: Math Lover Team
@@ -9,7 +9,7 @@ categories:
 - chapter06
 lesson_type: required
 ---
-Trong bài học này, chúng ta sẽ học cách so sánh hai đại lượng một cách đặc biệt - qua tỉ số và tỉ lệ!
+Trong bài học này, chúng ta sẽ học cách so sánh hai đại lượng một cách đặc biệt - qua tỉ số và tỷ lệ!
 ![Ti so ti le]({{ site.baseurl }}/img/chapter_img/chapter06/04_ratios_proportions.svg)
 
 ![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
@@ -20,8 +20,8 @@ Trong bài học này, chúng ta sẽ học cách so sánh hai đại lượng m
 Trong bài học này, em sẽ:
 
 - Hiểu khái niệm tỉ số
-- Hiểu khái niệm tỉ lệ
-- Ứng dụng tỉ số và tỉ lệ
+- Hiểu khái niệm tỷ lệ
+- Ứng dụng tỉ số và tỷ lệ
 
 ---
 
@@ -44,15 +44,15 @@ Em đã biết so sánh hai số bằng phép trừ. Hôm nay, chúng ta sẽ h�
 - Có 5 quả táo và 3 quả cam. Tỉ số táo và cam = 5 : 3 = 5/3
 - Trong lớp có 20 bạn nam và 25 bạn nữ. Tỉ số nam và nữ = 20 : 25 = 4/5
 
-### Tỉ lệ là gì?
+### Tỷ lệ là gì?
 
-**Tỉ lệ** là đẳng thức của hai tỉ số.
+**Tỷ lệ** là đẳng thức của hai tỉ số.
 
 **Ví dụ:**
-- 2 : 4 = 1 : 2 → Đây là một tỉ lệ
-- 3 : 6 = 5 : 10 → Đây là một tỉ lệ
+- 2 : 4 = 1 : 2 → Đây là một tỷ lệ
+- 3 : 6 = 5 : 10 → Đây là một tỷ lệ
 
-### Tính chất tỉ lệ
+### Tính chất tỷ lệ
 
 Nếu a/b = c/d thì a × d = b × c
 
@@ -70,9 +70,9 @@ Viết tỉ số của:
 - 6 quả cam và 9 quả quýt: 6:9 = 2:3
 - 15 bạn trai và 10 bạn gái: 15:10 = 3:2
 
-### Hoạt động 2: Kiểm tra tỉ lệ
+### Hoạt động 2: Kiểm tra tỷ lệ
 
-Kiểm tra xem các cặp sau có tỉ lệ không:
+Kiểm tra xem các cặp sau có tỷ lệ không:
 - 3:6 và 1:2 → Có (vì 3×2 = 6×1)
 - 4:5 và 8:10 → Có (vì 4×10 = 5×8)
 
@@ -90,15 +90,15 @@ Nếu 3 quả táo nặng 600g, hỏi 5 quả táo nặng bao nhiêu gram?
 
 ### 🕰️ Tỉ số trong lịch sử
 
-**Pyhtagoras** (580-500 TCN) - nhà toán học Hy Lạp - đã phát hiện ra **tỉ lệ vàng** (1.618...) được dùng trong nghệ thuật và kiến trúc!
+**Pyhtagoras** (580-500 TCN) - nhà toán học Hy Lạp - đã phát hiện ra **tỷ lệ vàng** (1.618...) được dùng trong nghệ thuật và kiến trúc!
 
-**Fibonacci** (1170-1240) đã khám phá dãy số Fibonacci liên quan đến tỉ lệ!
+**Fibonacci** (1170-1240) đã khám phá dãy số Fibonacci liên quan đến tỷ lệ!
 
-### 📜 Tỉ lệ trong cuộc sống
+### 📜 Tỷ lệ trong cuộc sống
 
-**Bản đồ:** Tỉ lệ 1:100000 có nghĩa 1cm trên bản đồ = 1km ngoài thực tế!
+**Bản đồ:** Tỷ lệ 1:100000 có nghĩa 1cm trên bản đồ = 1km ngoài thực tế!
 
-**Ảnh:** Tỉ lệ 16:9 màn hình TV
+**Ảnh:** Tỷ lệ 16:9 màn hình TV
 
 **Nấu ăn:** Công thức 2:1 bột và nước
 
@@ -113,7 +113,7 @@ a) 8 và 12
 b) 15 và 20
 c) 25 và 35
 
-### Bài 2: Kiểm tra tỉ lệ
+### Bài 2: Kiểm tra tỷ lệ
 
 Kiểm tra:
 a) 2:4 = 1:2
@@ -130,8 +130,8 @@ Tỉ số 4:8 = ?
 
 Xem thêm trên YouTube để củng cố bài học:
 
-- [Math Antics - Ratios And Rates](https://www.youtube.com/watch?v=RQ2nYUBVvqI) — mathantics, English. **xem trước**. Xem trước để nắm tỷ số và tỷ lệ là mối quan hệ giữa hai số; phần này gắn với bài «05-07 Tỉ số và tỉ lệ - So sánh hai đại lượng».
-- [Math Antics - Proportions](https://www.youtube.com/watch?v=USmit5zUGas) — mathantics, English. Xem để nắm tỷ lệ thuận: khi số này nhân lên thì số kia cũng nhân lên; phần này gắn với bài «05-07 Tỉ số và tỉ lệ - So sánh hai đại lượng».
-- [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Xem để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «05-07 Tỉ số và tỉ lệ - So sánh hai đại lượng».
+- [Math Antics - Ratios And Rates](https://www.youtube.com/watch?v=RQ2nYUBVvqI) — mathantics, English. **xem trước**. Xem trước để nắm tỷ số và tỷ lệ là mối quan hệ giữa hai số; phần này gắn với bài «05-07 Tỉ số và tỷ lệ - So sánh hai đại lượng».
+- [Math Antics - Proportions](https://www.youtube.com/watch?v=USmit5zUGas) — mathantics, English. Xem để nắm tỷ lệ thuận: khi số này nhân lên thì số kia cũng nhân lên; phần này gắn với bài «05-07 Tỉ số và tỷ lệ - So sánh hai đại lượng».
+- [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Xem để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «05-07 Tỉ số và tỷ lệ - So sánh hai đại lượng».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*

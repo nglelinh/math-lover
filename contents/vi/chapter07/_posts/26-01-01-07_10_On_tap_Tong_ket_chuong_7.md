@@ -50,13 +50,13 @@ Chúng ta đã học rất nhiều điều thú vị trong chương 8. Hôm nay,
 **Bài 3: Biểu đồ**
 - Biểu đồ cột: So sánh
 - Biểu đồ đường: Xu hướng
-- Biểu đồ tròn: Tỉ lệ
+- Biểu đồ tròn: Tỷ lệ
 
 **Bài 4: Phương trình nâng cao**
 - ax + b = c
 - Giải bằng cách chuyển vế và chia
 
-**Bài 5: Tỉ lệ phần trăm nâng cao**
+**Bài 5: Tỷ lệ phần trăm nâng cao**
 - Giá mới = Giá cũ × (100 ± %) / 100
 - Tiền lãi = Tiền gốc × Lãi suất × Thời gian / 100
 

@@ -10,12 +10,12 @@ categories:
 lesson_type: optional
 ---
 
-Khi xem một bộ phim hoạt hình mượt mà trên màn hình, thực chất mắt em đang nhìn thấy hàng chục bức ảnh tĩnh lướt qua mỗi giây — đó chính là toán học của **tốc độ khung hình** và **tỉ lệ màn hình**!
+Khi xem một bộ phim hoạt hình mượt mà trên màn hình, thực chất mắt em đang nhìn thấy hàng chục bức ảnh tĩnh lướt qua mỗi giây — đó chính là toán học của **tốc độ khung hình** và **tỷ lệ màn hình**!
 
 ## Mục tiêu
 
 - Hiểu khái niệm **khung hình trên giây (FPS)** và tính tổng số khung hình của một đoạn phim.
-- Tính thời lượng phim và tỉ lệ khung hình chữ nhật.
+- Tính thời lượng phim và tỷ lệ khung hình chữ nhật.
 
 ## Khám phá toán học
 
@@ -24,8 +24,8 @@ Phim hoạt hình thường chiếu ở mức **$$24\text{ khung hình/giây}$$*
 Một đoạn hoạt hình dài $$10\text{ giây}$$ ở $$24\text{ FPS}$$ cần:
 $$24 \times 10 = 240\text{ bức ảnh}$$!
 
-### 2. Tỉ lệ màn hình 16 : 9
-Màn hình TV hiện đại có tỉ lệ chiều rộng : chiều cao là $$16 : 9$$. Nếu chiều rộng là $$160\text{ cm}$$ thì chiều cao là $$90\text{ cm}$$.
+### 2. Tỷ lệ màn hình 16 : 9
+Màn hình TV hiện đại có tỷ lệ chiều rộng : chiều cao là $$16 : 9$$. Nếu chiều rộng là $$160\text{ cm}$$ thì chiều cao là $$90\text{ cm}$$.
 
 ## Bài tập
 
@@ -35,7 +35,7 @@ Màn hình TV hiện đại có tỉ lệ chiều rộng : chiều cao là $$16 
 2. **Thông hiểu:** Một bộ phim dài $$1\text{ giờ } 45\text{ phút}$$ bắt đầu chiếu lúc $$19\text{ giờ } 20\text{ phút}$$. Phim kết thúc lúc mấy giờ?
 <details><summary>Đáp án</summary>19h20 + 1h45 = 20h65 = 21 giờ 05 phút.</details>
 
-3. **Vận dụng:** Một bức ảnh có tỉ lệ $$4 : 3$$ và chiều cao là $$600\text{ pixel}$$. Chiều rộng của bức ảnh là bao nhiêu pixel?
+3. **Vận dụng:** Một bức ảnh có tỷ lệ $$4 : 3$$ và chiều cao là $$600\text{ pixel}$$. Chiều rộng của bức ảnh là bao nhiêu pixel?
 <details><summary>Đáp án</summary>Chiều rộng = (600 : 3) × 4 = 800 pixel.</details>
 
 ## Video tham khảo

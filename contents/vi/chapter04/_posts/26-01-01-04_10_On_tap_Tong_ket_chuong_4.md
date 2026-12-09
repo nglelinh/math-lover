@@ -46,9 +46,9 @@ Chúng ta đã học rất nhiều điều thú vị trong chương 4. Hôm nay,
 - 0,5 = 1/2
 - 1,25 = 1 + 1/4
 
-**Bài 4: Tỉ lệ**
-- Tỉ lệ thuận: A tăng thì B tăng
-- Tỉ lệ nghịch: A tăng thì B giảm
+**Bài 4: Tỷ lệ**
+- Tỷ lệ thuận: A tăng thì B tăng
+- Tỷ lệ nghịch: A tăng thì B giảm
 
 **Bài 5: Phần trăm**
 - Tính giảm giá, lãi suất

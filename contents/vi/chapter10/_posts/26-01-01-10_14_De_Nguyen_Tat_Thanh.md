@@ -318,7 +318,7 @@ Tải xuống
 
 # Đề năm **2018** — Nguyễn Tất Thành
 
-Câu 1 .   Số liệu thống kê xếp loại học lực của học sinh Trường Nguyễn Tất Thành trong 4 năm được cho trong bảng dưới đây. Biết rằng học lực của học sinh được chia làm ba loại: Giỏi, Khá và Trung bình. Hỏi năm học nào tỉ lệ học sinh xếp loại Trung bình của trường là cao nhất?
+Câu 1 .   Số liệu thống kê xếp loại học lực của học sinh Trường Nguyễn Tất Thành trong 4 năm được cho trong bảng dưới đây. Biết rằng học lực của học sinh được chia làm ba loại: Giỏi, Khá và Trung bình. Hỏi năm học nào tỷ lệ học sinh xếp loại Trung bình của trường là cao nhất?
 
 A. Năm học 2014 – 2015
 
@@ -338,7 +338,7 @@ C. 1,66 ha
 
 D. 28,6 ha
 
-Câu 3 .   Hưởng ứng dự án “Áo ấm cho học sinh vùng khó khăn ở tỉnh Hà Giang” của trường Nguyễn Tất Thành, lớp 6A phân công các bạn tự làm bữa sáng để cả lớp cùng ăn, tiết kiệm tiền để thực hiện dự án. Đến lượt nhóm của bạn An làm bánh mì kẹp, An cùng nhóm trộn thịt xay với khoai tây nghiền với tỉ lệ 3:2 để làm 4 kilôgam nhân bánh. Hỏi nhóm của An đã dùng bao nhiêu kilôgam thịt xay?
+Câu 3 .   Hưởng ứng dự án “Áo ấm cho học sinh vùng khó khăn ở tỉnh Hà Giang” của trường Nguyễn Tất Thành, lớp 6A phân công các bạn tự làm bữa sáng để cả lớp cùng ăn, tiết kiệm tiền để thực hiện dự án. Đến lượt nhóm của bạn An làm bánh mì kẹp, An cùng nhóm trộn thịt xay với khoai tây nghiền với tỷ lệ 3:2 để làm 4 kilôgam nhân bánh. Hỏi nhóm của An đã dùng bao nhiêu kilôgam thịt xay?
 
 A. 2,4 kg
 
@@ -398,7 +398,7 @@ Câu 12 .   Mỗi sáng Nam cùng anh chạy bộ quanh bờ hồ Nghĩa Tân.  
 
 # Đề năm **2018-2019** — Nguyễn Tất Thành
 
-Câu 1 .   Số liệu thống kê xếp loại học lực của học sinh Trường Nguyễn Tất Thành trong 4 năm được cho trong bảng dưới đây. Biết rằng học lực của học sinh được chia làm ba loại: Giỏi, Khá và Trung bình. Hỏi năm học nào tỉ lệ học sinh xếp loại Trung bình của trường là cao nhất?
+Câu 1 .   Số liệu thống kê xếp loại học lực của học sinh Trường Nguyễn Tất Thành trong 4 năm được cho trong bảng dưới đây. Biết rằng học lực của học sinh được chia làm ba loại: Giỏi, Khá và Trung bình. Hỏi năm học nào tỷ lệ học sinh xếp loại Trung bình của trường là cao nhất?
 
 A. Năm học 2014 – 2015
 
@@ -418,7 +418,7 @@ C. 1,66 ha
 
 D. 28,6 ha
 
-Câu 3 .   Hưởng ứng dự án “Áo ấm cho học sinh vùng khó khăn ở tỉnh Hà Giang” của trường Nguyễn Tất Thành, lớp 6A phân công các bạn tự làm bữa sáng để cả lớp cùng ăn, tiết kiệm tiền để thực hiện dự án. Đến lượt nhóm của bạn An làm bánh mì kẹp, An cùng nhóm trộn thịt xay với khoai tây nghiền với tỉ lệ 3:2 để làm 4 kilôgam nhân bánh. Hỏi nhóm của An đã dùng bao nhiêu kilôgam thịt xay?
+Câu 3 .   Hưởng ứng dự án “Áo ấm cho học sinh vùng khó khăn ở tỉnh Hà Giang” của trường Nguyễn Tất Thành, lớp 6A phân công các bạn tự làm bữa sáng để cả lớp cùng ăn, tiết kiệm tiền để thực hiện dự án. Đến lượt nhóm của bạn An làm bánh mì kẹp, An cùng nhóm trộn thịt xay với khoai tây nghiền với tỷ lệ 3:2 để làm 4 kilôgam nhân bánh. Hỏi nhóm của An đã dùng bao nhiêu kilôgam thịt xay?
 
 A. 2,4 kg
 
@@ -1442,7 +1442,7 @@ Thêm được 3 gam muối
 Tổng dung dịch: 60 + 60 = 120 gam
 Tổng muối: 12 + 3 = 15 gam
 
-Tỉ lệ muối là $$\frac{{15}}{{120}} = 0,125 = 12,5\%$$ (không thoả mãn)
+Tỷ lệ muối là $$\frac{{15}}{{120}} = 0,125 = 12,5\%$$ (không thoả mãn)
 
 Nếu đổ thêm 120 gam:
 
@@ -1450,7 +1450,7 @@ Thêm được 6 gam muối
 Tổng dung dịch: 60 + 120 = 180 gam
 Tổng lượng muối: 12 + 6 = 18 gam
 
-Tỉ lệ muối là $$\frac{{18}}{{180}} = 0,1 = 10\%$$ (thoả mãn)
+Tỷ lệ muối là $$\frac{{18}}{{180}} = 0,1 = 10\%$$ (thoả mãn)
 
 Đáp số: 120 g
 

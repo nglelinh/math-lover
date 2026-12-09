@@ -40,7 +40,7 @@ Em đã biết về biểu đồ cột. Hôm nay, chúng ta sẽ học thêm nhi
 
 **2. Biểu đồ đường:** Dùng để thể hiện xu hướng theo thời gian
 
-**3. Biểu đồ tròn:** Dùng để thể hiện tỉ lệ các phần
+**3. Biểu đồ tròn:** Dùng để thể hiện tỷ lệ các phần
 
 ### Cách vẽ biểu đồ cột
 

@@ -14,7 +14,7 @@ Khoảng cách ngoài vũ trụ lớn đến mức dùng ki-lô-mét cũng thấ
 
 ## Mục tiêu
 
-- Làm quen với các số lớn (triệu, tỉ) và tỉ lệ kích thước trong Hệ Mặt Trời.
+- Làm quen với các số lớn (triệu, tỉ) và tỷ lệ kích thước trong Hệ Mặt Trời.
 - Tính thời gian ánh sáng đi từ Mặt Trời tới Trái Đất.
 
 ## Khám phá toán học

@@ -10,7 +10,7 @@ categories:
 lesson_type: optional
 ---
 
-Hội họa và thiết kế không chỉ có màu sắc — các họa sĩ nổi tiếng từ thời cổ đại đã dùng **đối xứng**, **tỉ lệ vàng** và **hình học lát gạch (tessellation)** để tạo nên những kiệt tác hài hòa!
+Hội họa và thiết kế không chỉ có màu sắc — các họa sĩ nổi tiếng từ thời cổ đại đã dùng **đối xứng**, **tỷ lệ vàng** và **hình học lát gạch (tessellation)** để tạo nên những kiệt tác hài hòa!
 
 ## Mục tiêu
 

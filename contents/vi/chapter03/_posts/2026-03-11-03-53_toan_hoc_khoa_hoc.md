@@ -15,7 +15,7 @@ Toán học là "ngôn ngữ" của Khoa học! Từ việc đo nhiệt độ s�
 ## Mục tiêu
 
 - Đọc các công thức khoa học quen thuộc (nhiệt độ, khối lượng riêng, tốc độ).
-- Vận dụng tỉ lệ và phép tính vào thí nghiệm khoa học nhỏ.
+- Vận dụng tỷ lệ và phép tính vào thí nghiệm khoa học nhỏ.
 
 ## Khám phá toán học
 
@@ -24,7 +24,7 @@ Nước đóng băng ở $$0^\circ\text{C}$$ ($$32^\circ\text{F}$$) và sôi ở
 $$F \approx C \times 1{,}8 + 32.$$
 
 ### 2. Độ mặn và nồng độ dung dịch
-Nếu hòa tan $$20\text{ g}$$ muối vào $$180\text{ g}$$ nước, tổng khối lượng nước muối là $$200\text{ g}$$, và tỉ lệ muối là $$\frac{20}{200} = 10\%$$.
+Nếu hòa tan $$20\text{ g}$$ muối vào $$180\text{ g}$$ nước, tổng khối lượng nước muối là $$200\text{ g}$$, và tỷ lệ muối là $$\frac{20}{200} = 10\%$$.
 
 ## Bài tập
 
@@ -32,7 +32,7 @@ Nếu hòa tan $$20\text{ g}$$ muối vào $$180\text{ g}$$ nước, tổng kh�
 <details><summary>Đáp án</summary>25 × 1,8 + 32 = 45 + 32 = 77°F.</details>
 
 2. **Thông hiểu:** Pha $$30\text{ g}$$ đường với $$120\text{ g}$$ nước. Đường chiếm bao nhiêu phần trăm khối lượng cốc nước đường?
-<details><summary>Đáp án</summary>Tổng khối lượng = 30 + 120 = 150 g. Tỉ lệ đường = 30 / 150 = 20%.</details>
+<details><summary>Đáp án</summary>Tổng khối lượng = 30 + 120 = 150 g. Tỷ lệ đường = 30 / 150 = 20%.</details>
 
 3. **Vận dụng:** Âm thanh truyền trong không khí với vận tốc khoảng $$340\text{ m/giây}$$. Sau khi thấy tia chớp, em đếm được $$4\text{ giây}$$ mới nghe tiếng sấm. Tia chớp cách chỗ em khoảng bao xa?
 <details><summary>Đáp án</summary>340 × 4 = 1 360 m (khoảng 1,36 km).</details>

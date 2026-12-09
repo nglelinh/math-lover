@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "10-11c Tỉ lệ diện tích Tam giác trong đề thi vào lớp 6"
+title: "10-11c Tỷ lệ diện tích Tam giác trong đề thi vào lớp 6"
 chapter: '10'
 order: 11.3
 owner: "Math-Lover Team"
@@ -13,7 +13,7 @@ lesson_type: required
 
 ## Minh họa chuyển động
 
-Thử kéo thanh trượt **Base Split (BM : MC)** và trượt đỉnh **A** sang trái/phải để thấy chiều cao không đổi và tỉ lệ diện tích luôn bằng đúng tỉ lệ hai đáy:
+Thử kéo thanh trượt **Base Split (BM : MC)** và trượt đỉnh **A** sang trái/phải để thấy chiều cao không đổi và tỷ lệ diện tích luôn bằng đúng tỷ lệ hai đáy:
 
 {% include interactive-frame.html path="interactives/chapter10/triangle-ratio.html" title="Minh họa: Tỉ lệ diện tích Tam giác chung chiều cao" badge="Hoạt hình" height="450px" %}
 
@@ -34,7 +34,7 @@ Thử kéo thanh trượt **Base Split (BM : MC)** và trượt đỉnh **A** sa
 <details><summary>Đáp án</summary>S(ABM) = 1/2 S(ABC) = 24 cm². Vì N là trung điểm AM nên S(ABN) = 1/2 S(ABM) = 12 cm².</details>
 
 3. **Vận dụng:** Cho hình thang $$ABCD$$ có hai đường chéo $$AC$$ và $$BD$$ cắt nhau tại $$O$$. Biết $$S_{AOB} = 9\text{ cm}^2$$ và $$S_{AOD} = 15\text{ cm}^2$$. Tính $$S_{BOC}$$.
-<details><summary>Đáp án</summary>S(ABD) = S(ACD) (chung đáy AD, chiều cao hình thang) → bớt S(AOD) ở cả hai vế được S(AOB) = S(DOC) = 9 cm². Lại có S(AOB)/S(AOD) = OB/OD = 9/15 = 3/5. Mặt khác S(BOC)/S(DOC) = OB/OD = 3/5 → S(BOC) = 9 × 3/5 = 5,4 cm² (nếu lấy BOC và AOD ngược tỉ lệ; kiểm tra lại: S(AOB)×S(DOC) = S(AOD)×S(BOC) → 9 × 9 = 15 × S(BOC) → S(BOC) = 81/15 = 5,4 cm²).</details>
+<details><summary>Đáp án</summary>S(ABD) = S(ACD) (chung đáy AD, chiều cao hình thang) → bớt S(AOD) ở cả hai vế được S(AOB) = S(DOC) = 9 cm². Lại có S(AOB)/S(AOD) = OB/OD = 9/15 = 3/5. Mặt khác S(BOC)/S(DOC) = OB/OD = 3/5 → S(BOC) = 9 × 3/5 = 5,4 cm² (nếu lấy BOC và AOD ngược tỷ lệ; kiểm tra lại: S(AOB)×S(DOC) = S(AOD)×S(BOC) → 9 × 9 = 15 × S(BOC) → S(BOC) = 81/15 = 5,4 cm²).</details>
 
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}

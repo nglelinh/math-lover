@@ -59,7 +59,7 @@ Sau bài học này, em có thể:
 
 - phân số
 - số thập phân
-- tỉ lệ phần trăm
+- tỷ lệ phần trăm
 
 ### Nhóm 4: Hình học cơ bản
 

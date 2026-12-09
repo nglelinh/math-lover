@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 05-11 Tỉ lệ phần trăm nâng cao - Ứng dụng trong cuộc sống
+title: 05-11 Tỷ lệ phần trăm nâng cao - Ứng dụng trong cuộc sống
 chapter: '06'
 order: 11
 owner: Math Lover Team
@@ -9,7 +9,7 @@ categories:
 - chapter06
 lesson_type: required
 ---
-Trong bài học này, chúng ta sẽ học các ứng dụng nâng cao của tỉ lệ phần trăm trong cuộc sống!
+Trong bài học này, chúng ta sẽ học các ứng dụng nâng cao của tỷ lệ phần trăm trong cuộc sống!
 ![Ti le phan tram]({{ site.baseurl }}/img/chapter_img/chapter07/05_percent.svg)
 
 ![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
@@ -112,8 +112,8 @@ Gửi 20.000.000 đ, lãi suất 6%/năm. Sau 3 năm được bao nhiêu tiền 
 
 Xem thêm trên YouTube để củng cố bài học:
 
-- [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. **xem trước**. Xem trước để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «05-11 Tỉ lệ phần trăm nâng cao - Ứng dụng trong cuộc sống».
-- [Math Antics - Dollars And Cents](https://www.youtube.com/watch?v=DbYbIB4m3RM) — mathantics, English. Xem để nắm cách tính tiền đô-la và xu; phần này gắn với bài «05-11 Tỉ lệ phần trăm nâng cao - Ứng dụng trong cuộc sống».
-- [Math Antics - Data And Graphs](https://www.youtube.com/watch?v=hcgThf5mv38) — mathantics, English. Xem để nắm cách đọc biểu đồ và bảng dữ liệu; phần này gắn với bài «05-11 Tỉ lệ phần trăm nâng cao - Ứng dụng trong cuộc sống».
+- [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. **xem trước**. Xem trước để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «05-11 Tỷ lệ phần trăm nâng cao - Ứng dụng trong cuộc sống».
+- [Math Antics - Dollars And Cents](https://www.youtube.com/watch?v=DbYbIB4m3RM) — mathantics, English. Xem để nắm cách tính tiền đô-la và xu; phần này gắn với bài «05-11 Tỷ lệ phần trăm nâng cao - Ứng dụng trong cuộc sống».
+- [Math Antics - Data And Graphs](https://www.youtube.com/watch?v=hcgThf5mv38) — mathantics, English. Xem để nắm cách đọc biểu đồ và bảng dữ liệu; phần này gắn với bài «05-11 Tỷ lệ phần trăm nâng cao - Ứng dụng trong cuộc sống».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*

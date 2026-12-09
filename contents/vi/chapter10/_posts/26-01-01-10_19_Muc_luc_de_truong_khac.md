@@ -658,7 +658,7 @@ C. 2 số
 
 D. 4 số
 
-Câu 9. Diện tích trên bản đồ tỉ lệ 1 : 2000 của một khu đất là $$3\,\mathrm{cm}^{2}$$ . Diện tích thực của khu đất đó là
+Câu 9. Diện tích trên bản đồ tỷ lệ 1 : 2000 của một khu đất là $$3\,\mathrm{cm}^{2}$$ . Diện tích thực của khu đất đó là
 
 A. $$60\,\mathrm{m}^{2}$$
 

@@ -33,7 +33,7 @@ Trong chương này, em đã đi qua 4 nhóm ý tưởng chính:
    - đọc, viết, so sánh
    - cộng, trừ, nhân, chia
 
-2. **Tỉ số, tỉ lệ và phần trăm**
+2. **Tỉ số, tỷ lệ và phần trăm**
    - so sánh hai đại lượng
    - hiểu khi nào tăng cùng nhau, khi nào tăng giảm ngược nhau
    - dùng phần trăm trong các tình huống quen thuộc
@@ -60,7 +60,7 @@ $$15{,}5 + 7{,}25 = 22{,}75$$
 
 Khi cộng trừ số thập phân, ta nhớ viết thẳng cột dấu phẩy.
 
-### Nhóm 2: Tỉ lệ và phần trăm
+### Nhóm 2: Tỷ lệ và phần trăm
 
 Nếu 4 quyển vở giá 20.000 đồng, thì:
 
@@ -72,7 +72,7 @@ $$20.000 \div 4 = 5.000$$
 
 $$5.000 \times 7 = 35.000$$
 
-Đây là một bài toán tỉ lệ thuận quen thuộc.
+Đây là một bài toán tỷ lệ thuận quen thuộc.
 
 ### Nhóm 3: Đo lường và thời gian
 
@@ -137,7 +137,7 @@ b) Đổi 1,5 kg thành g
 a) Một phim bắt đầu lúc 18 giờ 35 phút và dài 95 phút. Hỏi kết thúc lúc mấy giờ?
 b) 4 quyển sách giá 120.000 đồng. 1 quyển giá bao nhiêu?
 
-### Bài 4: Tỉ lệ và phần trăm
+### Bài 4: Tỷ lệ và phần trăm
 
 a) 5 kg táo giá 50.000 đồng. 8 kg táo giá bao nhiêu?
 b) Một áo giá 200.000 đồng, giảm 15%. Em phải trả bao nhiêu?

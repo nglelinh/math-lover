@@ -63,7 +63,7 @@ $$
 ## Bài 2 — 3 điểm
 Điền số thích hợp vào chỗ trống.
 
-Biểu đồ (tròn / phần trăm) cho biết tỉ lệ số tiền một cửa hàng bách hoá thu được khi bán các sản phẩm trong **một buổi sáng**.
+Biểu đồ (tròn / phần trăm) cho biết tỷ lệ số tiền một cửa hàng bách hoá thu được khi bán các sản phẩm trong **một buổi sáng**.
 
 - Tổng số tiền bán được buổi sáng: **700 000** đồng.
 - Số tiền bán **nước giải khát** gấp **đôi** số tiền bán **bánh quy**.

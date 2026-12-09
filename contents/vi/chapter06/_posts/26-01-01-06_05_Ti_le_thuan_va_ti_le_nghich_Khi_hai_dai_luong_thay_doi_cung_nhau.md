@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 05-08 Tỉ lệ thuận và tỉ lệ nghịch - Khi hai đại lượng thay đổi cùng nhau
+title: 05-08 Tỷ lệ thuận và tỷ lệ nghịch - Khi hai đại lượng thay đổi cùng nhau
 chapter: '06'
 order: 8
 owner: Math Lover Team
@@ -19,24 +19,24 @@ Trong bài học này, chúng ta sẽ khám phá mối quan hệ đặc biệt g
 
 Trong bài học này, em sẽ:
 
-- Hiểu tỉ lệ thuận
-- Hiểu tỉ lệ nghịch
-- Phân biệt hai loại tỉ lệ
+- Hiểu tỷ lệ thuận
+- Hiểu tỷ lệ nghịch
+- Phân biệt hai loại tỷ lệ
 
 ---
 
 ## Kiến thức đã biết
 
-Em đã biết về tỉ số và tỉ lệ. Hôm nay, chúng ta sẽ học về hai loại tỉ lệ đặc biệt nhé!
+Em đã biết về tỉ số và tỷ lệ. Hôm nay, chúng ta sẽ học về hai loại tỷ lệ đặc biệt nhé!
 
 ![Biểu đồ cột — so sánh dữ liệu]({{ site.baseurl }}/img/generated/bar-chart.svg)
 ---
 
 ## Khám phá toán học
 
-### Tỉ lệ thuận là gì?
+### Tỷ lệ thuận là gì?
 
-**Tỉ lệ thuận:** Khi đại lượng này tăng lên, đại lượng kia cũng tăng lên theo cùng tỉ lệ.
+**Tỷ lệ thuận:** Khi đại lượng này tăng lên, đại lượng kia cũng tăng lên theo cùng tỷ lệ.
 
 **Ví dụ:**
 - Mua nhiều hơn → Trả tiền nhiều hơn
@@ -45,9 +45,9 @@ Em đã biết về tỉ số và tỉ lệ. Hôm nay, chúng ta sẽ học về
 
 **Công thức:** y = k × x (k là hằng số)
 
-### Tỉ lệ nghịch là gì?
+### Tỷ lệ nghịch là gì?
 
-**Tỉ lệ nghịch:** Khi đại lượng này tăng lên, đại lượng kia giảm xuống.
+**Tỷ lệ nghịch:** Khi đại lượng này tăng lên, đại lượng kia giảm xuống.
 
 **Ví dụ:**
 - Nhiều người làm → Thời gian hoàn thành ít hơn
@@ -58,7 +58,7 @@ Em đã biết về tỉ số và tỉ lệ. Hôm nay, chúng ta sẽ học về
 
 ### Cách phân biệt
 
-| Tỉ lệ thuận | Tỉ lệ nghịch |
+| Tỷ lệ thuận | Tỷ lệ nghịch |
 |-------------|--------------|
 | Tăng - Tăng | Tăng - Giảm |
 | Giảm - Giảm | Giảm - Tăng |
@@ -70,12 +70,12 @@ Em đã biết về tỉ số và tỉ lệ. Hôm nay, chúng ta sẽ học về
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
-### Hoạt động 1: Nhận biết tỉ lệ
-Xác định loại tỉ lệ:
-- Số bạn và số kẹo chia → Tỉ lệ thuận
-- Số người làm và thời gian → Tỉ lệ nghịch
+### Hoạt động 1: Nhận biết tỷ lệ
+Xác định loại tỷ lệ:
+- Số bạn và số kẹo chia → Tỷ lệ thuận
+- Số người làm và thời gian → Tỷ lệ nghịch
 
-### Hoạt động 2: Giải toán tỉ lệ thuận
+### Hoạt động 2: Giải toán tỷ lệ thuận
 
 3 quyển vở giá 15.000 đồng. Hỏi 5 quyển vở giá bao nhiêu?
 
@@ -84,7 +84,7 @@ Xác định loại tỉ lệ:
 - 1 quyển = 15.000 : 3 = 5.000
 - 5 quyển = 5.000 × 5 = 25.000 đồng
 
-### Hoạt động 3: Giải toán tỉ lệ nghịch
+### Hoạt động 3: Giải toán tỷ lệ nghịch
 
 4 người làm xong công việc trong 6 giờ. Hỏi 3 người làm xong trong bao lâu?
 
@@ -97,11 +97,11 @@ Xác định loại tỉ lệ:
 
 ## Toán học qua các thời đại
 
-### 🕰️ Tỉ lệ trong lịch sử
+### 🕰️ Tỷ lệ trong lịch sử
 
-**Archimedes** (287-212 TCN) - nhà toán học Hy Lạp - đã dùng tỉ lệ để tính diện tích và thể tích!
+**Archimedes** (287-212 TCN) - nhà toán học Hy Lạp - đã dùng tỷ lệ để tính diện tích và thể tích!
 
-**Kepler** (1571-1630) - nhà thiên văn - dùng tỉ lệ để khám phá quỹ đạo các hành tinh!
+**Kepler** (1571-1630) - nhà thiên văn - dùng tỷ lệ để khám phá quỹ đạo các hành tinh!
 
 ### 📜 Ứng dụng thực tế
 
@@ -113,9 +113,9 @@ Xác định loại tỉ lệ:
 
 ## Bài tập luyện tập
 
-### Bài 1: Nhận biết tỉ lệ
+### Bài 1: Nhận biết tỷ lệ
 
-Xác định tỉ lệ thuận hay nghịch:
+Xác định tỷ lệ thuận hay nghịch:
 a) Số sách và số tiền mua
 b) Số người và thời gian làm xong việc
 
@@ -127,7 +127,7 @@ b) 6 người làm xong trong 10 ngày. 3 người làm xong trong bao nhiêu ng
 ### Bài 3: Trắc nghiệm
 
 Tốc độ và thời gian là:
-   A. Tỉ lệ thuận   B. Tỉ lệ nghịch   C. Không có tỉ lệ
+   A. Tỷ lệ thuận   B. Tỷ lệ nghịch   C. Không có tỷ lệ
 
 ---
 
@@ -135,8 +135,8 @@ Tốc độ và thời gian là:
 
 Xem thêm trên YouTube để củng cố bài học:
 
-- [Math Antics - Ratios And Rates](https://www.youtube.com/watch?v=RQ2nYUBVvqI) — mathantics, English. **xem trước**. Xem trước để nắm tỷ số và tỷ lệ là mối quan hệ giữa hai số; phần này gắn với bài «05-08 Tỉ lệ thuận và tỉ lệ nghịch - Khi hai đại lượng thay đổi cùng nhau».
-- [Math Antics - Proportions](https://www.youtube.com/watch?v=USmit5zUGas) — mathantics, English. Xem để nắm tỷ lệ thuận: khi số này nhân lên thì số kia cũng nhân lên; phần này gắn với bài «05-08 Tỉ lệ thuận và tỉ lệ nghịch - Khi hai đại lượng thay đổi cùng nhau».
-- [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Xem để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «05-08 Tỉ lệ thuận và tỉ lệ nghịch - Khi hai đại lượng thay đổi cùng nhau».
+- [Math Antics - Ratios And Rates](https://www.youtube.com/watch?v=RQ2nYUBVvqI) — mathantics, English. **xem trước**. Xem trước để nắm tỷ số và tỷ lệ là mối quan hệ giữa hai số; phần này gắn với bài «05-08 Tỷ lệ thuận và tỷ lệ nghịch - Khi hai đại lượng thay đổi cùng nhau».
+- [Math Antics - Proportions](https://www.youtube.com/watch?v=USmit5zUGas) — mathantics, English. Xem để nắm tỷ lệ thuận: khi số này nhân lên thì số kia cũng nhân lên; phần này gắn với bài «05-08 Tỷ lệ thuận và tỷ lệ nghịch - Khi hai đại lượng thay đổi cùng nhau».
+- [Math Antics - What Are Percentages?](https://www.youtube.com/watch?v=JeVSmq1Nrpw) — mathantics, English. Xem để nắm phần trăm nghĩa là bao nhiêu phần trên 100; phần này gắn với bài «05-08 Tỷ lệ thuận và tỷ lệ nghịch - Khi hai đại lượng thay đổi cùng nhau».
 
 *Video: YouTube — kênh giáo dục; đã kiểm tra bằng oEmbed.*
