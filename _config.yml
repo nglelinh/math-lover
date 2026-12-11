@@ -86,4 +86,6 @@ markdown: kramdown
 
 # Analytics
 google_analytics_id: ""
+# Cloudflare Web Analytics (site token, public)
+cloudflare_analytics_token: "8935780c6a284c819a3b24e73eb606d0"
 
