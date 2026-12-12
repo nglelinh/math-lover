@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="260" height="225">
+  <style>
+    .grid { stroke: #0082c8; stroke-width: 1.3; }
+    .outer { fill: none; stroke: #1a1a1a; stroke-width: 1.6; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #1a1a1a; }
+    .cap { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-style: italic; fill: #1a1a1a; text-anchor: middle; }
+  </style>
+  <line class="grid" x1="49.0" y1="102.0" x2="76.0" y2="102.0" />
+  <line class="grid" x1="49.0" y1="102.0" x2="62.5" y2="125.4" />
+  <line class="grid" x1="49.0" y1="102.0" x2="62.5" y2="78.6" />
+  <line class="grid" x1="62.5" y1="125.4" x2="89.5" y2="125.4" />
+  <line class="grid" x1="62.5" y1="125.4" x2="76.0" y2="148.8" />
+  <line class="grid" x1="62.5" y1="125.4" x2="76.0" y2="102.0" />
+  <line class="grid" x1="76.0" y1="148.8" x2="103.0" y2="148.8" />
+  <line class="grid" x1="76.0" y1="148.8" x2="89.5" y2="172.1" />
+  <line class="grid" x1="76.0" y1="148.8" x2="89.5" y2="125.4" />
+  <line class="grid" x1="89.5" y1="172.1" x2="116.5" y2="172.1" />
+  <line class="grid" x1="89.5" y1="172.1" x2="103.0" y2="148.8" />
+  <line class="grid" x1="62.5" y1="78.6" x2="89.5" y2="78.6" />
+  <line class="grid" x1="62.5" y1="78.6" x2="76.0" y2="102.0" />
+  <line class="grid" x1="62.5" y1="78.6" x2="76.0" y2="55.2" />
+  <line class="grid" x1="76.0" y1="102.0" x2="103.0" y2="102.0" />
+  <line class="grid" x1="76.0" y1="102.0" x2="89.5" y2="125.4" />
+  <line class="grid" x1="76.0" y1="102.0" x2="89.5" y2="78.6" />
+  <line class="grid" x1="89.5" y1="125.4" x2="116.5" y2="125.4" />
+  <line class="grid" x1="89.5" y1="125.4" x2="103.0" y2="148.8" />
+  <line class="grid" x1="89.5" y1="125.4" x2="103.0" y2="102.0" />
+  <line class="grid" x1="103.0" y1="148.8" x2="130.0" y2="148.8" />
+  <line class="grid" x1="103.0" y1="148.8" x2="116.5" y2="172.1" />
+  <line class="grid" x1="103.0" y1="148.8" x2="116.5" y2="125.4" />
+  <line class="grid" x1="116.5" y1="172.1" x2="143.5" y2="172.1" />
+  <line class="grid" x1="116.5" y1="172.1" x2="130.0" y2="148.8" />
+  <line class="grid" x1="76.0" y1="55.2" x2="103.0" y2="55.2" />
+  <line class="grid" x1="76.0" y1="55.2" x2="89.5" y2="78.6" />
+  <line class="grid" x1="76.0" y1="55.2" x2="89.5" y2="31.9" />
+  <line class="grid" x1="89.5" y1="78.6" x2="116.5" y2="78.6" />
+  <line class="grid" x1="89.5" y1="78.6" x2="103.0" y2="102.0" />
+  <line class="grid" x1="89.5" y1="78.6" x2="103.0" y2="55.2" />
+  <line class="grid" x1="103.0" y1="102.0" x2="130.0" y2="102.0" />
+  <line class="grid" x1="103.0" y1="102.0" x2="116.5" y2="125.4" />
+  <line class="grid" x1="103.0" y1="102.0" x2="116.5" y2="78.6" />
+  <line class="grid" x1="116.5" y1="125.4" x2="143.5" y2="125.4" />
+  <line class="grid" x1="116.5" y1="125.4" x2="130.0" y2="148.8" />
+  <line class="grid" x1="116.5" y1="125.4" x2="130.0" y2="102.0" />
+  <line class="grid" x1="130.0" y1="148.8" x2="157.0" y2="148.8" />
+  <line class="grid" x1="130.0" y1="148.8" x2="143.5" y2="172.1" />
+  <line class="grid" x1="130.0" y1="148.8" x2="143.5" y2="125.4" />
+  <line class="grid" x1="143.5" y1="172.1" x2="170.5" y2="172.1" />
+  <line class="grid" x1="143.5" y1="172.1" x2="157.0" y2="148.8" />
+  <line class="grid" x1="89.5" y1="31.9" x2="116.5" y2="31.9" />
+  <line class="grid" x1="89.5" y1="31.9" x2="103.0" y2="55.2" />
+  <line class="grid" x1="103.0" y1="55.2" x2="130.0" y2="55.2" />
+  <line class="grid" x1="103.0" y1="55.2" x2="116.5" y2="78.6" />
+  <line class="grid" x1="103.0" y1="55.2" x2="116.5" y2="31.9" />
+  <line class="grid" x1="116.5" y1="78.6" x2="143.5" y2="78.6" />
+  <line class="grid" x1="116.5" y1="78.6" x2="130.0" y2="102.0" />
+  <line class="grid" x1="116.5" y1="78.6" x2="130.0" y2="55.2" />
+  <line class="grid" x1="130.0" y1="102.0" x2="157.0" y2="102.0" />
+  <line class="grid" x1="130.0" y1="102.0" x2="143.5" y2="125.4" />
+  <line class="grid" x1="130.0" y1="102.0" x2="143.5" y2="78.6" />
+  <line class="grid" x1="143.5" y1="125.4" x2="170.5" y2="125.4" />
+  <line class="grid" x1="143.5" y1="125.4" x2="157.0" y2="148.8" />
+  <line class="grid" x1="143.5" y1="125.4" x2="157.0" y2="102.0" />
+  <line class="grid" x1="157.0" y1="148.8" x2="184.0" y2="148.8" />
+  <line class="grid" x1="157.0" y1="148.8" x2="170.5" y2="172.1" />
+  <line class="grid" x1="157.0" y1="148.8" x2="170.5" y2="125.4" />
+  <line class="grid" x1="170.5" y1="172.1" x2="184.0" y2="148.8" />
+  <line class="grid" x1="116.5" y1="31.9" x2="143.5" y2="31.9" />
+  <line class="grid" x1="116.5" y1="31.9" x2="130.0" y2="55.2" />
+  <line class="grid" x1="130.0" y1="55.2" x2="157.0" y2="55.2" />
+  <line class="grid" x1="130.0" y1="55.2" x2="143.5" y2="78.6" />
+  <line class="grid" x1="130.0" y1="55.2" x2="143.5" y2="31.9" />
+  <line class="grid" x1="143.5" y1="78.6" x2="170.5" y2="78.6" />
+  <line class="grid" x1="143.5" y1="78.6" x2="157.0" y2="102.0" />
+  <line class="grid" x1="143.5" y1="78.6" x2="157.0" y2="55.2" />
+  <line class="grid" x1="157.0" y1="102.0" x2="184.0" y2="102.0" />
+  <line class="grid" x1="157.0" y1="102.0" x2="170.5" y2="125.4" />
+  <line class="grid" x1="157.0" y1="102.0" x2="170.5" y2="78.6" />
+  <line class="grid" x1="170.5" y1="125.4" x2="197.5" y2="125.4" />
+  <line class="grid" x1="170.5" y1="125.4" x2="184.0" y2="148.8" />
+  <line class="grid" x1="170.5" y1="125.4" x2="184.0" y2="102.0" />
+  <line class="grid" x1="184.0" y1="148.8" x2="197.5" y2="125.4" />
+  <line class="grid" x1="143.5" y1="31.9" x2="170.5" y2="31.9" />
+  <line class="grid" x1="143.5" y1="31.9" x2="157.0" y2="55.2" />
+  <line class="grid" x1="157.0" y1="55.2" x2="184.0" y2="55.2" />
+  <line class="grid" x1="157.0" y1="55.2" x2="170.5" y2="78.6" />
+  <line class="grid" x1="157.0" y1="55.2" x2="170.5" y2="31.9" />
+  <line class="grid" x1="170.5" y1="78.6" x2="197.5" y2="78.6" />
+  <line class="grid" x1="170.5" y1="78.6" x2="184.0" y2="102.0" />
+  <line class="grid" x1="170.5" y1="78.6" x2="184.0" y2="55.2" />
+  <line class="grid" x1="184.0" y1="102.0" x2="211.0" y2="102.0" />
+  <line class="grid" x1="184.0" y1="102.0" x2="197.5" y2="125.4" />
+  <line class="grid" x1="184.0" y1="102.0" x2="197.5" y2="78.6" />
+  <line class="grid" x1="197.5" y1="125.4" x2="211.0" y2="102.0" />
+  <line class="grid" x1="170.5" y1="31.9" x2="184.0" y2="55.2" />
+  <line class="grid" x1="184.0" y1="55.2" x2="197.5" y2="78.6" />
+  <line class="grid" x1="197.5" y1="78.6" x2="211.0" y2="102.0" />
+  <polygon class="outer" points="89.5,31.9 170.5,31.9 211.0,102.0 170.5,172.1 89.5,172.1 49.0,102.0" />
+  <text class="lbl" x="77.5" y="24.9">A<tspan dy="3" font-size="10">3</tspan></text>
+  <text class="lbl" x="172.5" y="24.9">B<tspan dy="3" font-size="10">3</tspan></text>
+  <text class="lbl" x="218.0" y="106.0">C<tspan dy="3" font-size="10">3</tspan></text>
+  <text class="lbl" x="172.5" y="188.1">D<tspan dy="3" font-size="10">3</tspan></text>
+  <text class="lbl" x="75.5" y="188.1">E<tspan dy="3" font-size="10">3</tspan></text>
+  <text class="lbl" x="29.0" y="106.0">F<tspan dy="3" font-size="10">3</tspan></text>
+  <text class="cap" x="130" y="214">Hình 3</text>
+</svg>

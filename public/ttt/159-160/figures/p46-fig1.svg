@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 115" width="300" height="115">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: DejaVu Sans, Arial, sans-serif; text-anchor: middle; dominant-baseline: central; fill: #1a1a1a; font-size: 14px; }
+    .teal { stroke: #1f9bbf; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dark { stroke: #1a1a1a; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .thin { stroke: #9aa5b1; stroke-width: 0.9; fill: none; }
+    .lbl { font-size: 14px; font-style: italic; }
+    
+  </style>
+  <line x1="25" y1="95" x2="275" y2="95" class="teal"/>
+  <line x1="150" y1="95" x2="46.1" y2="35.0" class="teal"/>
+  <line x1="150" y1="95" x2="241.9" y2="17.9" class="teal"/>
+  <text x="102" y="82">30°</text>
+  <text x="150" y="71">x</text>
+  <text x="192" y="80">40°</text>
+</svg>

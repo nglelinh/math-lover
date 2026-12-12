@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 215" width="270" height="215">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-it { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 15px; fill: #1e293b; font-weight: 500; }
+    .lbl-q { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 16px; fill: #0284c7; font-weight: 700; }
+    .sub { font-size: 10px; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .num-lg { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 20px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.25; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circ { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .dot { fill: #0284c7; }
+  </style>
+  <rect width="270" height="215" fill="#ffffff" rx="4"/>
+  <polygon points="135.0,32.0 47.0,184.4 223.0,184.4" class="ln"/>
+  <line x1="153.0" y1="142.4" x2="135.0" y2="32.0" class="ln-thin"/>
+  <line x1="153.0" y1="142.4" x2="47.0" y2="184.4" class="ln-thin"/>
+  <line x1="153.0" y1="142.4" x2="223.0" y2="184.4" class="ln-thin"/>
+  <line x1="153.0" y1="142.4" x2="91.7" y2="107.0" class="ln-thin"/>
+  <line x1="153.0" y1="142.4" x2="153.0" y2="184.4" class="ln-thin"/>
+  <line x1="153.0" y1="142.4" x2="187.3" y2="122.6" class="ln-thin"/>
+  <text x="135.0" y="24.0" text-anchor="middle" class="lbl">A</text>
+  <text x="39.0" y="198.4" text-anchor="middle" class="lbl">B</text>
+  <text x="231.0" y="198.4" text-anchor="middle" class="lbl">C</text>
+  <text x="79.7" y="110.0" text-anchor="end" class="lbl">H</text>
+  <text x="153.0" y="200.4" text-anchor="middle" class="lbl">I</text>
+  <text x="197.3" y="124.6" text-anchor="start" class="lbl">K</text>
+  <text x="161.0" y="132.4" text-anchor="start" class="lbl">M</text>
+</svg>

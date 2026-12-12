@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 56" width="360" height="56">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #0284c7; }
+    .chess-w { font-family: 'DejaVu Sans', 'Segoe UI Symbol', 'Apple Symbols', serif; font-size: 26px; fill: #ffffff; stroke: #0f172a; stroke-width: 0.9; }
+    .chess-b { font-family: 'DejaVu Sans', 'Segoe UI Symbol', 'Apple Symbols', serif; font-size: 26px; fill: #0f172a; }
+    .coord { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 11px; fill: #334155; font-weight: 500; }
+  </style>
+  <rect width="360" height="56" fill="#ffffff" rx="4"/>
+  <line x1="26.0" y1="20.0" x2="334.0" y2="20.0" class="ln"/>
+  <line x1="26.0" y1="15.0" x2="26.0" y2="25.0" class="ln"/>
+  <text x="26.0" y="42.0" text-anchor="middle" class="lbl">A</text>
+  <line x1="82.0" y1="15.0" x2="82.0" y2="25.0" class="ln"/>
+  <text x="82.0" y="42.0" text-anchor="middle" class="lbl">M</text>
+  <line x1="138.0" y1="15.0" x2="138.0" y2="25.0" class="ln"/>
+  <text x="138.0" y="42.0" text-anchor="middle" class="lbl">O</text>
+  <line x1="166.0" y1="15.0" x2="166.0" y2="25.0" class="ln"/>
+  <text x="166.0" y="42.0" text-anchor="middle" class="lbl">N</text>
+  <line x1="334.0" y1="15.0" x2="334.0" y2="25.0" class="ln"/>
+  <text x="334.0" y="42.0" text-anchor="middle" class="lbl">B</text>
+</svg>
