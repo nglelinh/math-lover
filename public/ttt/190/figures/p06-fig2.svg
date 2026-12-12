@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 265" width="420" height="265">
+  <style>
+    .hdr { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; dominant-baseline: central; }
+    .ang { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .tri { fill: none; stroke: #0284c7; stroke-width: 1.8; stroke-linejoin: round; }
+  </style>
+  <rect x="2" y="2" width="416" height="261" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="2" y="2" width="416" height="28" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="210" y="16" class="hdr">With respect to angles</text>
+  <line x1="2" y1="120" x2="418" y2="120" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="2" y1="192" x2="418" y2="192" stroke="#0284c7" stroke-width="1.2"/>
+
+  <!-- Acute-angled triangle -->
+  <polygon points="22,108 82,42 184,108" class="tri"/>
+  <text x="86" y="60" class="ang">75°</text>
+  <text x="50" y="99" class="ang">60°</text>
+  <text x="150" y="99" class="ang">45°</text>
+  <text x="215" y="84" class="lbl">Acute-angled triangle</text>
+
+  <!-- Obtuse-angled triangle -->
+  <polygon points="18,132 58,182 184,182" class="tri"/>
+  <text x="72" y="172" class="ang">120°</text>
+  <text x="215" y="162" class="lbl">Obtuse-angled triangle</text>
+
+  <!-- Right triangle -->
+  <polygon points="56,204 56,254 176,254" class="tri"/>
+  <rect x="56" y="242" width="12" height="12" fill="none" stroke="#0284c7" stroke-width="1.3"/>
+  <text x="82" y="242" class="ang">90°</text>
+  <text x="245" y="238" class="lbl">Right triangle</text>
+</svg>

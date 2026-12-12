@@ -1119,3 +1119,223 @@ issues:
         title: "Thi giải toán qua thư — Kì 187"
         pages: "31–32"
         url: /ttt/187/31-thi-giai-toan-qua-thu/
+
+  - issue: 190
+    month: 12
+    year: 2018
+    pages: 35
+    cover: /public/ttt/190/photos/cover.webp
+    cover4: /public/ttt/190/photos/cover4.webp
+    highlights:
+      - "Đưa khó về dễ, đưa lạ về quen trong chứng minh hình học"
+      - "Kì thi Toán và Khoa học quốc tế (IMSO) 2018"
+      - "Khai thác bài toán hình học trong sách giáo khoa lớp 8"
+      - "Một số bài toán giải hệ phương trình thi vào lớp 10 chuyên"
+    articles:
+      - slug: "02-khai-thac-bai-toan-hinh-hoc-trong-sgk-lop-8"
+        section: "Giải toán thế nào?"
+        title: "Khai thác bài toán hình học trong sách giáo khoa lớp 8"
+        pages: "2–3"
+        url: /ttt/190/02-khai-thac-bai-toan-hinh-hoc-trong-sgk-lop-8/
+      - slug: "04-hang-gi"
+        section: "Rừng cười"
+        title: "Hàng gì?"
+        pages: "4"
+        url: /ttt/190/04-hang-gi/
+      - slug: "05-hinh-nao-lac-loai"
+        section: "Đo trí thông minh"
+        title: "Hình nào lạc loài? & Kết quả: Tìm số còn thiếu"
+        pages: "5"
+        url: /ttt/190/05-hinh-nao-lac-loai/
+      - slug: "06-triangles"
+        section: "Giải toán học Anh"
+        title: "Triangles & Kết quả Problem 1(187)"
+        pages: "6–7"
+        url: /ttt/190/06-triangles/
+      - slug: "08-imso-2018-phan-thi-tra-loi-ngan"
+        section: "Nhìn ra thế giới"
+        title: "Kì thi Toán và Khoa học quốc tế (IMSO) 2018 — Đề thi môn Toán (Phần thi trả lời ngắn)"
+        pages: "8–9, 15"
+        url: /ttt/190/08-imso-2018-phan-thi-tra-loi-ngan/
+      - slug: "10-vu-an-chiec-day-chuyen-vang"
+        section: "Phá án cùng thám tử Sê Lốc Cốc"
+        title: "Vụ án chiếc dây chuyền vàng"
+        pages: "10-11"
+        url: /ttt/190/10-vu-an-chiec-day-chuyen-vang/
+      - slug: "12-mot-so-bai-toan-giai-he-phuong-trinh-tuyen-sinh-lop-10-chuyen-2018-2019"
+        section: "Vượt vũ môn"
+        title: "Một số bài toán giải hệ phương trình trong kì thi tuyển sinh vào lớp 10 THPT chuyên năm học 2018-2019"
+        pages: "12-13"
+        url: /ttt/190/12-mot-so-bai-toan-giai-he-phuong-trinh-tuyen-sinh-lop-10-chuyen-2018-2019/
+      - slug: "14-chu-va-chu-so-ki-37-va-ket-qua-ki-35"
+        section: "Chữ & Chữ số"
+        title: "Chữ & Chữ số — Kì 37 & Kết quả Kì 35 (TTT2 số 187)"
+        pages: "14"
+        url: /ttt/190/14-chu-va-chu-so-ki-37-va-ket-qua-ki-35/
+      - slug: "15-compa-vui-tinh-co-dung-khong-va-ket-qua-co-cach-nao-khong"
+        section: "Compa vui... tính"
+        title: "Có đúng không? & Kết quả: Có cách nào không? (TTT2 số 187)"
+        pages: "15"
+        url: /ttt/190/15-compa-vui-tinh-co-dung-khong-va-ket-qua-co-cach-nao-khong/
+      - slug: "16-ket-qua-giai-toan-qua-thu"
+        section: "Kết quả giải toán qua thư"
+        title: "Kết quả: Giải toán qua thư (TTT2 số 187)"
+        pages: "16–20"
+        url: /ttt/190/16-ket-qua-giai-toan-qua-thu/
+      - slug: "21-thach-dau-tran-dau-158"
+        section: "Thách đấu! Thách đấu đây!"
+        title: "Trận đấu thứ 158 & Kết quả Trận đấu thứ 156 (TTT2 số 187)"
+        pages: "21"
+        url: /ttt/190/21-thach-dau-tran-dau-158/
+      - slug: "22-dua-kho-ve-de-dua-la-ve-quen-trong-chung-minh-hinh-hoc"
+        section: "Dành cho các nhà toán học nhỏ tuổi"
+        title: "Đưa khó về dễ, đưa lạ về quen trong chứng minh hình học"
+        pages: "22–23, 7"
+        url: /ttt/190/22-dua-kho-ve-de-dua-la-ve-quen-trong-chung-minh-hinh-hoc/
+      - slug: "24-sai-o-dau-sua-cho-dung"
+        section: "Sai ở đâu? Sửa cho đúng"
+        title: "Sai ở đâu? Sửa cho đúng: Lời giải có đúng không? & Kết quả: Lời giải chính xác chưa? (TTT2 số 187)"
+        pages: "24"
+        url: /ttt/190/24-sai-o-dau-sua-cho-dung/
+      - slug: "25-de-kiem-tra-hki-toan-6-thcs-trung-vuong"
+        section: "Đề kiểm tra học kì"
+        title: "Đề kiểm tra học kì I môn Toán lớp 6 — Trường THCS Trưng Vương, Hoàn Kiếm, Hà Nội (2017 – 2018)"
+        pages: "25"
+        url: /ttt/190/25-de-kiem-tra-hki-toan-6-thcs-trung-vuong/
+      - slug: "26-de-kiem-tra-hki-toan-7-thcs-trung-vuong"
+        section: "Đề kiểm tra học kì"
+        title: "Đề kiểm tra học kì I môn Toán lớp 7 — Trường THCS Trưng Vương, Hoàn Kiếm, Hà Nội (2017 – 2018)"
+        pages: "26"
+        url: /ttt/190/26-de-kiem-tra-hki-toan-7-thcs-trung-vuong/
+      - slug: "27-huong-dan-giai-de-thi-hsg-lop-8-quan-1-tp-hcm"
+        section: "Hướng dẫn giải đề kì trước"
+        title: "Hướng dẫn giải Đề thi chọn học sinh giỏi lớp 8, Quận 1, TP. Hồ Chí Minh (Năm học 2017 – 2018)"
+        pages: "27"
+        url: /ttt/190/27-huong-dan-giai-de-thi-hsg-lop-8-quan-1-tp-hcm/
+      - slug: "28-o-chu-le-giang-sinh"
+        section: "Vào thăm vườn Anh"
+        title: "Ô chữ Lễ Giáng sinh & Kết quả Ô chữ ANIMAL (TTT2 số 187)"
+        pages: "28"
+        url: /ttt/190/28-o-chu-le-giang-sinh/
+      - slug: "29-de-thi-clb-ttt-ki-21"
+        section: "Câu lạc bộ Toán Tuổi Thơ"
+        title: "Đề thi Câu lạc bộ TTT — Kì 21 & Kết quả Kì 19 (TTT2 số 187)"
+        pages: "29"
+        url: /ttt/190/29-de-thi-clb-ttt-ki-21/
+      - slug: "30-thi-tham-thi-tham-thoi"
+        section: "Thì thầm... Thì thầm thôi..."
+        title: "Thì thầm... Thì thầm thôi..."
+        pages: "30"
+        url: /ttt/190/30-thi-tham-thi-tham-thoi/
+      - slug: "31-thi-giai-toan-qua-thu"
+        section: "Thi giải toán qua thư"
+        title: "Thi giải toán qua thư — Số 190 (Solve via Mail Competition Questions)"
+        pages: "31–32"
+        url: /ttt/190/31-thi-giai-toan-qua-thu/
+  - issue: 191
+    month: 1
+    year: 2019
+    pages: 35
+    cover: /public/ttt/191/photos/cover.webp
+    cover4: /public/ttt/191/photos/cover4.webp
+    highlights:
+      - "Một số dạng toán về số chính phương"
+      - "Lời giải đề thi Toán IMSO 2018 (Phần trả lời ngắn)"
+      - "Đưa khó về dễ, đưa lạ về quen trong chứng minh hình học (Tiếp theo)"
+      - "Đề thi HSG lớp 9 Quận Hoàn Kiếm & Hướng dẫn giải Tam Dương"
+    articles:
+      - slug: "02-mot-so-dang-toan-ve-so-chinh-phuong"
+        section: "Giải toán thế nào?"
+        title: "Một số dạng toán về số chính phương"
+        pages: "2–3"
+        url: /ttt/191/02-mot-so-dang-toan-ve-so-chinh-phuong/
+      - slug: "04-aff-cup-2018"
+        section: "Rừng cười"
+        title: "AFF Cup 2018"
+        pages: "4"
+        url: /ttt/191/04-aff-cup-2018/
+      - slug: "05-ban-chon-hinh-nao"
+        section: "Đo trí thông minh"
+        title: "Bạn chọn hình nào? & Kết quả: Tìm số thích hợp"
+        pages: "5"
+        url: /ttt/191/05-ban-chon-hinh-nao/
+      - slug: "06-giai-toan-hoc-anh"
+        section: "Giải toán học Anh"
+        title: "Giải toán học Anh — Problem 3(191) & Kết quả Problem 2(188+189)"
+        pages: "6"
+        url: /ttt/191/06-giai-toan-hoc-anh/
+      - slug: "07-loi-giai-imso-2018-phan-tra-loi-ngan"
+        section: "Nhìn ra thế giới"
+        title: "Kì thi Toán và Khoa học Quốc tế (IMSO) 2018 — Lời giải đề thi môn Toán (Phần thi trả lời ngắn)"
+        pages: "7–9"
+        url: /ttt/191/07-loi-giai-imso-2018-phan-tra-loi-ngan/
+      - slug: "10-vu-an-ngay-cuoi-nam"
+        section: "Phá án cùng thám tử Sê Lốc Cốc"
+        title: "“Vụ án” ngày cuối năm & Kết quả: Vụ án chiếc đồng hồ quả lắc (TTT2 số 188+189)"
+        pages: "10–11"
+        url: /ttt/191/10-vu-an-ngay-cuoi-nam/
+      - slug: "12-mot-so-bai-toan-giai-he-phuong-trinh-chuyen-2018-2019"
+        section: "Vượt vũ môn"
+        title: "Một số bài toán giải hệ phương trình trong kì thi tuyển sinh vào lớp 10 THPT chuyên năm học 2018 - 2019 (Tiếp theo số 190)"
+        pages: "12–13"
+        url: /ttt/191/12-mot-so-bai-toan-giai-he-phuong-trinh-chuyen-2018-2019/
+      - slug: "14-chu-va-chu-so-ki-38"
+        section: "Chữ & Chữ số"
+        title: "Chữ & Chữ số — Kì 38 & Kết quả Kì 36 (TTT2 số 188+189)"
+        pages: "14"
+        url: /ttt/191/14-chu-va-chu-so-ki-38/
+      - slug: "15-compa-vui-tinh-co-hay-khong-gia-tri-nho-nhat"
+        section: "Compa vui tính"
+        title: "Có hay không giá trị nhỏ nhất? & Kết quả: Đa giác 2017 cạnh (TTT2 số 188+189)"
+        pages: "15"
+        url: /ttt/191/15-compa-vui-tinh-co-hay-khong-gia-tri-nho-nhat/
+      - slug: "16-ket-qua-giai-toan-qua-thu"
+        section: "Kết quả"
+        title: "Kết quả: Giải toán qua thư (TTT2 số 188+189)"
+        pages: "16–20"
+        url: /ttt/191/16-ket-qua-giai-toan-qua-thu/
+      - slug: "21-tran-dau-thu-159-va-ket-qua-tran-dau-thu-157"
+        section: "Thách đấu"
+        title: "Thách đấu: Trận đấu thứ 159 & Kết quả Trận đấu thứ 157 (TTT2 số 188+189)"
+        pages: "21"
+        url: /ttt/191/21-tran-dau-thu-159-va-ket-qua-tran-dau-thu-157/
+      - slug: "22-dua-kho-ve-de-dua-la-ve-quen-trong-chung-minh-hinh-hoc"
+        section: "Dành cho các nhà toán học nhỏ"
+        title: "Đưa khó về dễ, đưa lạ về quen trong chứng minh hình học (Tiếp theo số 190)"
+        pages: "22–23"
+        url: /ttt/191/22-dua-kho-ve-de-dua-la-ve-quen-trong-chung-minh-hinh-hoc/
+      - slug: "24-sai-o-dau-sua-cho-dung"
+        section: "Sai ở đâu? Sửa cho đúng"
+        title: "Sai ở đâu? Sửa cho đúng: Bạn sẽ nói gì? & Kết quả: Lời giải đã hoàn hảo chưa? (TTT2 số 188+189)"
+        pages: "24"
+        url: /ttt/191/24-sai-o-dau-sua-cho-dung/
+      - slug: "25-de-thi-hsg-lop-9-quan-hoan-kiem-ha-noi"
+        section: "Đề thi học sinh giỏi"
+        title: "Đề thi học sinh giỏi môn Toán lớp 9 Quận Hoàn Kiếm, Hà Nội (Năm học 2018–2019)"
+        pages: "25"
+        url: /ttt/191/25-de-thi-hsg-lop-9-quan-hoan-kiem-ha-noi/
+      - slug: "26-huong-dan-giai-de-thi-hsg-lop-9-tam-duong-vinh-phuc"
+        section: "Hướng dẫn giải đề kì trước"
+        title: "Hướng dẫn giải đề thi chọn HSG lớp 9 Huyện Tam Dương, Tỉnh Vĩnh Phúc (Năm học 2017–2018)"
+        pages: "26–27"
+        url: /ttt/191/26-huong-dan-giai-de-thi-hsg-lop-9-tam-duong-vinh-phuc/
+      - slug: "28-o-chu-nam-moi"
+        section: "Vào thăm vườn Anh"
+        title: "Ô chữ: Năm mới & Kết quả Ô chữ Địa điểm thăm quan (TTT2 số 188+189)"
+        pages: "28"
+        url: /ttt/191/28-o-chu-nam-moi/
+      - slug: "29-de-thi-clb-ttt-ki-22"
+        section: "Câu lạc bộ Toán Tuổi thơ"
+        title: "Đề thi Câu lạc bộ TTT Kì 22 & Kết quả Kì 20 (TTT2 số 188+189)"
+        pages: "29, 15"
+        url: /ttt/191/29-de-thi-clb-ttt-ki-22/
+      - slug: "30-thi-tham-thi-tham-thoi"
+        section: "Thì thầm... Thì thầm thôi..."
+        title: "Thì thầm... Thì thầm thôi..."
+        pages: "30"
+        url: /ttt/191/30-thi-tham-thi-tham-thoi/
+      - slug: "31-thi-giai-toan-qua-thu-191"
+        section: "Thi giải toán qua thư"
+        title: "Thi giải toán qua thư — Số 191 (Các lớp 6 & 7 và Các lớp THCS)"
+        pages: "31–32"
+        url: /ttt/191/31-thi-giai-toan-qua-thu-191/

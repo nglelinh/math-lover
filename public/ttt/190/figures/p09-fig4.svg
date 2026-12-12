@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 188" width="188" height="188">
+  <style>.t { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 18px; font-weight: 600; fill: #0f172a; text-anchor: middle; }</style>
+  <rect x="0" y="0" width="188" height="188" rx="8" fill="#ffffff"/>
+  <rect x="120" y="16" width="52" height="52" fill="#7dd3fc"/>
+  <rect x="16" y="120" width="52" height="52" fill="#7dd3fc"/>
+  <line x1="16" y1="16" x2="172" y2="16" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="16" y1="16" x2="16" y2="172" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="16" y1="68" x2="172" y2="68" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="68" y1="16" x2="68" y2="172" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="16" y1="120" x2="172" y2="120" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="120" y1="16" x2="120" y2="172" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="16" y1="172" x2="172" y2="172" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="172" y1="16" x2="172" y2="172" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="42.0" y="48.0" class="t">a</text>
+  <text x="94.0" y="48.0" class="t">b</text>
+  <text x="42.0" y="100.0" class="t">c</text>
+  <text x="94.0" y="100.0" class="t">d</text>
+  <text x="146.0" y="100.0" class="t">e</text>
+  <text x="94.0" y="152.0" class="t">f</text>
+  <text x="146.0" y="152.0" class="t">g</text>
+</svg>
