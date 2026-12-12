@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 118" width="285" height="118">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: DejaVu Sans, Arial, sans-serif; text-anchor: middle; dominant-baseline: central; fill: #1a1a1a; font-size: 14px; }
+    .teal { stroke: #1f9bbf; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dark { stroke: #1a1a1a; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .thin { stroke: #9aa5b1; stroke-width: 0.9; fill: none; }
+    .lbl { font-size: 14px; font-style: italic; }
+    
+  </style>
+  <polygon points="75,22 75,87 255,87" class="teal"/>
+  <polyline points="75,76 86,76 86,87" class="teal" style="stroke-width:1.3;"/>
+  <text x="43" y="54.5">2 cm</text>
+  <text x="165.0" y="105">12 cm</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 185" width="320" height="185" style="background:#ffffff;font-family:'Times New Roman',serif;">
+  <!-- Right triangle ABC at A: BC = 250 (scale 5px = 1cm), BH = 90 (18cm), HC = 160 (32cm), AH = 120 (24cm) -->
+  <!-- B=(35,150), H=(125,150), C=(285,150), A=(125,30) -->
+  <line x1="35" y1="150" x2="285" y2="150" stroke="#0072b2" stroke-width="1.9" stroke-linecap="round"/>
+  <line x1="35" y1="150" x2="125" y2="30" stroke="#0072b2" stroke-width="1.9" stroke-linecap="round"/>
+  <line x1="125" y1="30" x2="285" y2="150" stroke="#0072b2" stroke-width="1.9" stroke-linecap="round"/>
+  <line x1="125" y1="30" x2="125" y2="150" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Right-angle symbol at H -->
+  <polyline points="125,138 137,138 137,150" fill="none" stroke="#1a202c" stroke-width="1.2"/>
+  <!-- Vertices -->
+  <circle cx="125" cy="30" r="2.5" fill="#1a202c"/>
+  <circle cx="35" cy="150" r="2.5" fill="#1a202c"/>
+  <circle cx="125" cy="150" r="2.5" fill="#1a202c"/>
+  <circle cx="285" cy="150" r="2.5" fill="#1a202c"/>
+  <!-- Labels -->
+  <text x="125" y="20" font-size="16" text-anchor="middle" fill="#1a202c">A</text>
+  <text x="27" y="168" font-size="16" text-anchor="middle" fill="#1a202c">B</text>
+  <text x="125" y="168" font-size="16" text-anchor="middle" fill="#1a202c">H</text>
+  <text x="292" y="168" font-size="16" text-anchor="middle" fill="#1a202c">C</text>
+  <text x="80" y="168" font-size="15" text-anchor="middle" fill="#1a202c" style="font-style:italic;">x</text>
+  <text x="205" y="168" font-size="15" text-anchor="middle" fill="#1a202c">50 &#x2212; <tspan style="font-style:italic;">x</tspan></text>
+</svg>
