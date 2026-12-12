@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 220" width="290" height="220">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ra { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+    .shade { fill: #7dd3fc; fill-opacity: 0.7; stroke: #0284c7; stroke-width: 1.5; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .pt { fill: #0284c7; }
+  </style>
+
+  <rect x="0" y="0" width="290" height="220" fill="#ffffff"/>
+
+  <line x1="42.0" y1="192.0" x2="262.0" y2="192.0" class="line"/>
+  <line x1="42.0" y1="192.0" x2="115.2" y2="27.6" class="line"/>
+  <line x1="112.0" y1="192.0" x2="82.7" y2="100.6" class="thin"/>
+  <line x1="45.0" y1="163.1" x2="179.4" y2="120.0" class="thin"/>
+  <line x1="127.0" y1="192.0" x2="127.0" y2="118.8" class="thin"/>
+  <line x1="42.0" y1="192.0" x2="127.0" y2="136.8" class="thin"/>
+  <line x1="112.0" y1="192.0" x2="127.0" y2="136.8" class="thin"/>
+  <line x1="82.7" y1="100.6" x2="212.0" y2="192.0" class="thin"/>
+    <polyline points="94.9,138.7 102.5,136.3 105.0,143.9" class="ra"/>
+    <polyline points="127.0,184.0 135.0,184.0 135.0,192.0" class="ra"/>
+  <text x="34.0" y="205.0" class="lbl">O</text>
+  <text x="112.0" y="206.0" class="lbl">A</text>
+  <text x="212.0" y="206.0" class="lbl">C</text>
+  <text x="268.0" y="204.0" class="lbl">x</text>
+  <text x="103.2" y="31.6" class="lbl">y</text>
+  <text x="69.7" y="98.6" class="lbl">B</text>
+  <text x="135.0" y="124.8" class="lbl">I</text>
+  <text x="187.4" y="112.0" class="lbl">d</text>
+
+</svg>

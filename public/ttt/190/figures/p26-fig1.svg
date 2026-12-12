@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 155" width="230" height="155">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .lbl-bold { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 15px; fill: #0f172a; font-weight: 700; }
+    .ln { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #0284c7; }
+    .cell { fill: #ffffff; stroke: #0284c7; stroke-width: 1.3; }
+    .cell-key { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.5; }
+  </style>
+  <rect width="230" height="155" fill="#ffffff" rx="4"/>
+  <line x1="30.0" y1="128.0" x2="30.0" y2="32.0" class="ln"/>
+  <line x1="30.0" y1="32.0" x2="196.3" y2="128.0" class="ln"/>
+  <line x1="196.3" y1="128.0" x2="30.0" y2="128.0" class="ln"/>
+  <line x1="30.0" y1="32.0" x2="85.4" y2="128.0" class="ln"/>
+  <line x1="85.4" y1="128.0" x2="113.1" y2="80.0" class="ln"/>
+  <line x1="30.0" y1="128.0" x2="113.1" y2="80.0" class="ln-thin"/>
+  <polyline points="38.0,128.0 38.0,120.0 30.0,120.0" class="ln-thin"/>
+  <circle cx="30.0" cy="128.0" r="2.2" class="dot"/>
+  <circle cx="30.0" cy="32.0" r="2.2" class="dot"/>
+  <circle cx="196.3" cy="128.0" r="2.2" class="dot"/>
+  <circle cx="85.4" cy="128.0" r="2.2" class="dot"/>
+  <circle cx="113.1" cy="80.0" r="2.2" class="dot"/>
+  <text x="26.0" y="144.0" text-anchor="middle" class="lbl">A</text>
+  <text x="26.0" y="24.0" text-anchor="middle" class="lbl">B</text>
+  <text x="202.3" y="144.0" text-anchor="middle" class="lbl">C</text>
+  <text x="85.4" y="144.0" text-anchor="middle" class="lbl">D</text>
+  <text x="119.1" y="74.0" text-anchor="start" class="lbl">E</text>
+</svg>
