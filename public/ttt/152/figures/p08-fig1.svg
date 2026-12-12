@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <style>
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.3; stroke-dasharray: 4,3; fill: none; stroke-linecap: round; }
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .dot { fill: #0284c7; }
+  </style>
+  <rect width="280" height="260" fill="#ffffff" rx="6"/>
+  <!-- Dashed auxiliary lines -->
+  <line x1="140.0" y1="28.0" x2="140.0" y2="230.0" class="dash"/>
+  <line x1="112.6" y1="140.5" x2="140.0" y2="230.0" class="dash"/>
+  <line x1="52.0" y1="198.0" x2="140.0" y2="230.0" class="dash"/>
+  <line x1="228.0" y1="198.0" x2="140.0" y2="230.0" class="dash"/>
+  <!-- Solid triangle and interior lines -->
+  <polygon points="140.0,28.0 52.0,198.0 228.0,198.0" class="ln"/>
+  <line x1="140.0" y1="28.0" x2="112.6" y2="140.5" class="ln"/>
+  <line x1="52.0" y1="198.0" x2="112.6" y2="140.5" class="ln"/>
+  <line x1="228.0" y1="198.0" x2="112.6" y2="140.5" class="ln"/>
+  <!-- Labels -->
+  <text x="140.0" y="20.0" text-anchor="middle" class="lbl">A</text>
+  <text x="38.0" y="203.0" class="lbl">B</text>
+  <text x="236.0" y="203.0" class="lbl">C</text>
+  <text x="140.0" y="248.0" text-anchor="middle" class="lbl">D</text>
+  <text x="98.6" y="138.5" class="lbl">P</text>
+</svg>

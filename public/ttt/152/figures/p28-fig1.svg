@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 390" width="460" height="390">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <style>
+      .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .op { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 16px; font-weight: 600; fill: #334155; text-anchor: middle; }
+      .note { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 500; fill: #0f172a; text-anchor: middle; }
+      .res { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #0369a1; text-anchor: middle; }
+      .box { fill: #f0f9ff; stroke: #0284c7; stroke-width: 1.8; }
+      .conn { fill: none; stroke: #0284c7; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="460" height="390" rx="10" fill="#ffffff"/>
+
+  <!-- STEP 1 -->
+  <text x="115" y="34" class="num">5</text>
+  <text x="131" y="34" class="num">7</text>
+  <text x="165" y="34" class="op">×</text>
+  <text x="199" y="34" class="num">3</text>
+  <text x="215" y="34" class="num">4</text>
+  <text x="358" y="34" class="res">8</text>
+
+  <!-- Connectors from 7 and 4 to Step 1 box -->
+  <path d="M 131 40 L 131 54 L 215 54 L 215 40" class="conn"/>
+  <path d="M 173 54 L 173 66" class="conn"/>
+  <rect x="52" y="66" width="242" height="34" rx="17" class="box"/>
+  <text x="173" y="88" class="note">7 × 4 = 28, viết 8, nhớ 2</text>
+  <!-- Arrow to 8 -->
+  <path d="M 282 70 L 346 39" class="conn" marker-end="url(#arr)"/>
+
+  <!-- STEP 2 -->
+  <!-- Box: 5 x 4 = 20 -->
+  <rect x="64" y="116" width="132" height="32" rx="16" class="box"/>
+  <text x="130" y="137" class="note">5 × 4 = 20</text>
+  <!-- Connectors from 5x4=20 down to 5 and 4 -->
+  <path d="M 130 148 L 130 159" class="conn"/>
+  <path d="M 115 170 L 115 159 L 215 159 L 215 170" class="conn"/>
+
+  <text x="115" y="191" class="num">5</text>
+  <text x="131" y="191" class="num">7</text>
+  <text x="165" y="191" class="op">×</text>
+  <text x="199" y="191" class="num">3</text>
+  <text x="215" y="191" class="num">4</text>
+  <text x="396" y="191" class="res">38</text>
+
+  <!-- Connectors from 7 and 3 down to Step 2 big box -->
+  <path d="M 131 198 L 131 210 L 199 210 L 199 198" class="conn"/>
+  <path d="M 165 210 L 165 222" class="conn"/>
+  <rect x="26" y="222" width="386" height="54" rx="22" class="box"/>
+  <text x="219" y="244" class="note">7 × 3 = 21</text>
+  <text x="219" y="265" class="note">20 + 21 = 41, cộng 2 là 43. Viết 3, nhớ 4</text>
+  <!-- Arrow to 38 -->
+  <path d="M 358 222 L 386 199" class="conn" marker-end="url(#arr)"/>
+
+  <!-- STEP 3 -->
+  <text x="115" y="314" class="num">5</text>
+  <text x="131" y="314" class="num">7</text>
+  <text x="165" y="314" class="op">×</text>
+  <text x="199" y="314" class="num">3</text>
+  <text x="215" y="314" class="num">4</text>
+  <text x="248" y="314" class="op">=</text>
+  <text x="295" y="314" class="res">1938</text>
+
+  <!-- Connectors from 5 and 3 down to Step 3 box -->
+  <path d="M 115 321 L 115 333 L 199 333 L 199 321" class="conn"/>
+  <path d="M 157 333 L 157 344" class="conn"/>
+  <rect x="52" y="344" width="234" height="34" rx="17" class="box"/>
+  <text x="169" y="366" class="note">5 × 3 = 15, cộng 4 là 19</text>
+  <!-- Arrow to 19 in 1938 -->
+  <path d="M 274 348 L 286 322" class="conn" marker-end="url(#arr)"/>
+</svg>
