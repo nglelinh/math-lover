@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <style>
+    text { font-family: DejaVu Sans, Arial, sans-serif; fill: #1a1a1a; }
+    .line { stroke: #0088c2; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0088c2; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #0088c2; stroke-width: 1.3; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .shade { fill: #8fd3f4; stroke: none; }
+    .lbl { font-size: 15px; font-weight: 500; }
+  </style>
+  <path d="M 59.29,59.29 A 100.00,100.00 0 0,1 200.71,59.29 Z" class="shade"/>
+  <path d="M 230.00,30.00 L 230.00,130.00 A 100.00,100.00 0 0,0 200.71,59.29 Z" class="shade"/>
+  <path d="M 230.00,230.00 L 230.00,130.00 A 100.00,100.00 0 0,1 200.71,200.71 Z" class="shade"/>
+  <polygon points="59.29,59.29 98.00,98.00 98.00,162.00 59.29,200.71" class="shade"/>
+  <polygon points="98.00,98.00 162.00,98.00 130.00,130.00" class="shade"/>
+  <polygon points="98.00,162.00 162.00,162.00 130.00,130.00" class="shade"/>
+  <!-- Outer square -->
+  <rect x="30.00" y="30.00" width="200.00" height="200.00" class="line"/>
+  <!-- Circle -->
+  <circle cx="130.00" cy="130.00" r="100.00" class="line"/>
+  <!-- Middle square -->
+  <rect x="59.29" y="59.29" width="141.42" height="141.42" class="line"/>
+  <!-- Smallest square -->
+  <rect x="98.00" y="98.00" width="64.00" height="64.00" class="line"/>
+  <!-- Diagonals -->
+  <line x1="30.00" y1="30.00" x2="230.00" y2="230.00" class="line"/>
+  <line x1="230.00" y1="30.00" x2="30.00" y2="230.00" class="line"/>
+</svg>

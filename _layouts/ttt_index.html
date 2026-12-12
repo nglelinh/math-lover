@@ -1,0 +1,23 @@
+---
+layout: default
+---
+
+<section class="ttt-hero">
+  <h1>{{ page.title }}</h1>
+  <p>{{ page.subtitle | default: "Kho lưu trữ số hóa nội bộ Tạp chí Toán Tuổi Thơ — đầy đủ văn bản, công thức LaTeX sắc nét và hình vẽ vector." }}</p>
+</section>
+
+{{ content }}
+
+<div class="ttt-issue-grid">
+  {% for item in site.data.ttt_issues.issues %}
+  <a class="ttt-issue-card" href="{{ item.url | relative_url }}">
+    <img src="{{ item.cover | relative_url }}" alt="Bìa Tạp chí Toán Tuổi Thơ Số {{ item.issue }}" loading="lazy">
+    <div class="ttt-issue-card-body">
+      <span class="ttt-issue-badge">Số {{ item.issue }} &middot; {{ item.month }}/{{ item.year }}</span>
+      <h3 class="ttt-issue-card-title">{{ item.title }}</h3>
+      <p class="ttt-issue-card-meta">{{ item.pages }} trang &middot; {{ item.articles.size }} chuyên mục</p>
+    </div>
+  </a>
+  {% endfor %}
+</div>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340">
+  <rect width="400" height="340" fill="#ffffff" rx="8"/>
+  <polygon points="159.30,138.70 128.00,201.30 65.39,170.00 96.70,107.39" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="128.00,201.30 240.70,201.30 240.70,314.00 128.00,314.00" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="240.70,201.30 272.00,138.70 334.61,170.00 303.30,232.61" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="272.00,138.70 159.30,138.70 159.30,26.00 272.00,26.00" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="159.30,138.70 128.00,201.30 240.70,201.30 272.00,138.70" fill="#ffffff" stroke="#0284c7" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="112.35,154.35 184.35,257.65 287.65,185.65 215.65,82.35" fill="none" stroke="#0f172a" stroke-width="2.1" stroke-linejoin="round"/>
+  <path d="M 119.73,149.20 L 124.88,156.59 L 117.49,161.73" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+  <path d="M 144.25,208.86 L 152.45,203.14" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <circle cx="112.35" cy="154.35" r="2.8" fill="#0f172a"/>
+  <path d="M 179.20,250.27 L 186.59,245.12 L 191.73,252.51" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+  <path d="M 238.86,225.75 L 233.14,217.55" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <circle cx="184.35" cy="257.65" r="2.8" fill="#0f172a"/>
+  <path d="M 280.27,190.80 L 275.12,183.41 L 282.51,178.27" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+  <path d="M 255.75,131.14 L 247.55,136.86" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <circle cx="287.65" cy="185.65" r="2.8" fill="#0f172a"/>
+  <path d="M 220.80,89.73 L 213.41,94.88 L 208.27,87.49" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+  <path d="M 161.14,114.25 L 166.86,122.45" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <circle cx="215.65" cy="82.35" r="2.8" fill="#0f172a"/>
+</svg>

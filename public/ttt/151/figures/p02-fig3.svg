@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" width="280" height="230">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.25; stroke-dasharray: 4,3; fill: none; }
+    .arc { stroke: #0284c7; stroke-width: 1.25; fill: none; }
+    .dot { fill: #0284c7; }
+    .arr { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+  </style>
+  <rect width="280" height="230" fill="#ffffff" rx="4"/>
+  <line x1="135.0" y1="115.0" x2="240.0" y2="115.0" class="ln"/>
+  <line x1="44.1" y1="167.5" x2="225.9" y2="62.5" class="ln"/>
+  <line x1="116.8" y1="218.4" x2="153.2" y2="11.6" class="ln"/>
+  <circle cx="225.9" cy="62.5" r="2.3" class="dot"/>
+  <circle cx="240.0" cy="115.0" r="2.3" class="dot"/>
+  <circle cx="153.2" cy="11.6" r="2.3" class="dot"/>
+  <circle cx="116.8" cy="218.4" r="2.3" class="dot"/>
+  <circle cx="44.1" cy="167.5" r="2.3" class="dot"/>
+  <text x="121.0" y="109.0" text-anchor="middle" class="lbl">O</text>
+  <text x="219.9" y="54.5" text-anchor="middle" class="lbl">A</text>
+  <text x="236.0" y="133.0" text-anchor="middle" class="lbl">B</text>
+  <text x="141.2" y="17.6" text-anchor="end" class="lbl">C</text>
+  <text x="128.8" y="222.4" text-anchor="start" class="lbl">D</text>
+  <text x="40.1" y="159.5" text-anchor="middle" class="lbl">E</text>
+</svg>
