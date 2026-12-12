@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 240" width="290" height="240">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: DejaVu Sans, Arial, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .num { fill: #1f9bbf; font-size: 16px; font-weight: 600; }
+    .num-bold { fill: #1a1a1a; font-size: 16px; font-weight: 700; }
+    .num-sm { fill: #1f9bbf; font-size: 13px; font-weight: 600; }
+    .num-sm-bold { fill: #1a1a1a; font-size: 13px; font-weight: 700; }
+    .line { stroke: #1f9bbf; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .node { stroke: #1f9bbf; stroke-width: 1.6; fill: #ffffff; }
+  </style>
+  <polygon points="106.0,20.0 68.0,85.8 144.0,85.8" class="line"/>
+  <text x="106.0" y="62.8" class="num">499</text>
+  <polygon points="182.0,20.0 144.0,85.8 220.0,85.8" class="line"/>
+  <text x="182.0" y="62.8" class="num">501</text>
+  <polygon points="68.0,85.8 30.0,151.6 106.0,151.6" class="line"/>
+  <text x="68.0" y="128.6" class="num-bold">508</text>
+  <polygon points="68.0,85.8 144.0,85.8 106.0,151.6" class="line"/>
+  <text x="106.0" y="109.5" class="num">503</text>
+  <polygon points="144.0,85.8 106.0,151.6 182.0,151.6" class="line"/>
+  <text x="144.0" y="128.6" class="num">505</text>
+  <polygon points="144.0,85.8 220.0,85.8 182.0,151.6" class="line"/>
+  <text x="182.0" y="109.5" class="num-bold">507</text>
+  <polygon points="220.0,85.8 182.0,151.6 258.0,151.6" class="line"/>
+  <text x="220.0" y="128.6" class="num">502</text>
+  <polygon points="106.0,151.6 68.0,217.5 144.0,217.5" class="line"/>
+  <text x="106.0" y="194.4" class="num">506</text>
+  <polygon points="106.0,151.6 182.0,151.6 144.0,217.5" class="line"/>
+  <text x="144.0" y="175.3" class="num">500</text>
+  <polygon points="182.0,151.6 144.0,217.5 220.0,217.5" class="line"/>
+  <text x="182.0" y="194.4" class="num">504</text>
+</svg>

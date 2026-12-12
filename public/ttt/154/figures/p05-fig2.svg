@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 195" width="760" height="195">
+  <style>
+    .shp { fill: none; stroke: #0082c8; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 20px; fill: #1a1a1a; text-anchor: middle; }
+  </style>
+  <polygon class="shp" points="100.0,30.8 30.0,152.0 170.0,152.0" />
+  <polygon class="shp" points="65.0,91.4 135.0,91.4 100.0,152.0" />
+  <text class="lbl" x="100" y="182">A</text>
+  <rect class="shp" x="225" y="82" width="150" height="70" />
+  <line class="shp" x1="225" y1="82" x2="375" y2="152" />
+  <line class="shp" x1="225" y1="152" x2="375" y2="82" />
+  <text class="lbl" x="300.0" y="182">B</text>
+  <rect class="shp" x="435" y="44" width="108" height="108" />
+  <polygon class="shp" points="489.0,44 543,98.0 489.0,152 435,98.0" />
+  <text class="lbl" x="489.0" y="182">C</text>
+  <rect class="shp" x="585" y="82" width="145" height="70" />
+  <line class="shp" x1="585" y1="82" x2="730" y2="152" />
+  <line class="shp" x1="585" y1="152" x2="730" y2="82" />
+  <polyline class="shp" points="585,82 657.5,44 730,82" />
+  <text class="lbl" x="657.5" y="182">D</text>
+</svg>

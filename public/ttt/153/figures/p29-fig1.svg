@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 370" width="370" height="370">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: DejaVu Sans, Arial, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .num { fill: #1f9bbf; font-size: 16px; font-weight: 600; }
+    .num-bold { fill: #1a1a1a; font-size: 16px; font-weight: 700; }
+    .num-sm { fill: #1f9bbf; font-size: 13px; font-weight: 600; }
+    .num-sm-bold { fill: #1a1a1a; font-size: 13px; font-weight: 700; }
+    .line { stroke: #1f9bbf; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .node { stroke: #1f9bbf; stroke-width: 1.6; fill: #ffffff; }
+  </style>
+  <line x1="185" y1="185" x2="212.6" y2="118.5" class="line"/>
+  <line x1="212.6" y1="118.5" x2="185.0" y2="37.0" class="line"/>
+  <line x1="212.6" y1="118.5" x2="289.7" y2="80.3" class="line"/>
+  <line x1="185" y1="185" x2="251.5" y2="157.4" class="line"/>
+  <line x1="251.5" y1="157.4" x2="289.7" y2="80.3" class="line"/>
+  <line x1="251.5" y1="157.4" x2="333.0" y2="185.0" class="line"/>
+  <line x1="185" y1="185" x2="251.5" y2="212.6" class="line"/>
+  <line x1="251.5" y1="212.6" x2="333.0" y2="185.0" class="line"/>
+  <line x1="251.5" y1="212.6" x2="289.7" y2="289.7" class="line"/>
+  <line x1="185" y1="185" x2="212.6" y2="251.5" class="line"/>
+  <line x1="212.6" y1="251.5" x2="289.7" y2="289.7" class="line"/>
+  <line x1="212.6" y1="251.5" x2="185.0" y2="333.0" class="line"/>
+  <line x1="185" y1="185" x2="157.4" y2="251.5" class="line"/>
+  <line x1="157.4" y1="251.5" x2="185.0" y2="333.0" class="line"/>
+  <line x1="157.4" y1="251.5" x2="80.3" y2="289.7" class="line"/>
+  <line x1="185" y1="185" x2="118.5" y2="212.6" class="line"/>
+  <line x1="118.5" y1="212.6" x2="80.3" y2="289.7" class="line"/>
+  <line x1="118.5" y1="212.6" x2="37.0" y2="185.0" class="line"/>
+  <line x1="185" y1="185" x2="118.5" y2="157.4" class="line"/>
+  <line x1="118.5" y1="157.4" x2="37.0" y2="185.0" class="line"/>
+  <line x1="118.5" y1="157.4" x2="80.3" y2="80.3" class="line"/>
+  <line x1="185" y1="185" x2="157.4" y2="118.5" class="line"/>
+  <line x1="157.4" y1="118.5" x2="80.3" y2="80.3" class="line"/>
+  <line x1="157.4" y1="118.5" x2="185.0" y2="37.0" class="line"/>
+  <circle cx="185" cy="185" r="19" class="node"/>
+  <text x="185" y="185" class="num-sm-bold">511</text>
+  <circle cx="212.6" cy="118.5" r="19" class="node"/>
+  <text x="212.6" y="118.5" class="num-sm">503</text>
+  <circle cx="251.5" cy="157.4" r="19" class="node"/>
+  <text x="251.5" y="157.4" class="num-sm">502</text>
+  <circle cx="251.5" cy="212.6" r="19" class="node"/>
+  <text x="251.5" y="212.6" class="num-sm">495</text>
+  <circle cx="212.6" cy="251.5" r="19" class="node"/>
+  <text x="212.6" y="251.5" class="num-sm">500</text>
+  <circle cx="157.4" cy="251.5" r="19" class="node"/>
+  <text x="157.4" y="251.5" class="num-sm">496</text>
+  <circle cx="118.5" cy="212.6" r="19" class="node"/>
+  <text x="118.5" y="212.6" class="num-sm">498</text>
+  <circle cx="118.5" cy="157.4" r="19" class="node"/>
+  <text x="118.5" y="157.4" class="num-sm">501</text>
+  <circle cx="157.4" cy="118.5" r="19" class="node"/>
+  <text x="157.4" y="118.5" class="num-sm">497</text>
+  <circle cx="185.0" cy="37.0" r="19" class="node"/>
+  <text x="185.0" y="37.0" class="num-sm">504</text>
+  <circle cx="289.7" cy="80.3" r="19" class="node"/>
+  <text x="289.7" y="80.3" class="num-sm">499</text>
+  <circle cx="333.0" cy="185.0" r="19" class="node"/>
+  <text x="333.0" y="185.0" class="num-sm">507</text>
+  <circle cx="289.7" cy="289.7" r="19" class="node"/>
+  <text x="289.7" y="289.7" class="num-sm-bold">509</text>
+  <circle cx="185.0" cy="333.0" r="19" class="node"/>
+  <text x="185.0" y="333.0" class="num-sm-bold">508</text>
+  <circle cx="80.3" cy="289.7" r="19" class="node"/>
+  <text x="80.3" y="289.7" class="num-sm-bold">510</text>
+  <circle cx="37.0" cy="185.0" r="19" class="node"/>
+  <text x="37.0" y="185.0" class="num-sm">505</text>
+  <circle cx="80.3" cy="80.3" r="19" class="node"/>
+  <text x="80.3" y="80.3" class="num-sm">506</text>
+</svg>
