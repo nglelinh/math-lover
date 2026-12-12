@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 256" width="304" height="256">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #0284c7; }
+    .shade { fill: #7dd3fc; stroke: #0284c7; stroke-width: 1.6; stroke-linejoin: round; }
+  </style>
+  <rect width="304" height="256" fill="#ffffff" rx="4"/>
+  <circle cx="152.0" cy="128.0" r="102.0" class="ln"/>
+  <line x1="117.1" y1="32.2" x2="68.4" y2="186.5" class="ln"/>
+  <line x1="68.4" y1="186.5" x2="240.3" y2="179.0" class="ln"/>
+  <line x1="240.3" y1="179.0" x2="117.1" y2="32.2" class="ln"/>
+  <line x1="68.4" y1="186.5" x2="173.0" y2="98.8" class="ln-thin"/>
+  <line x1="240.3" y1="179.0" x2="86.1" y2="130.4" class="ln-thin"/>
+  <line x1="173.0" y1="98.8" x2="86.1" y2="130.4" class="ln-thin"/>
+  <line x1="117.1" y1="32.2" x2="147.0" y2="229.9" class="ln-thin"/>
+  <line x1="147.0" y1="229.9" x2="68.4" y2="186.5" class="ln-thin"/>
+  <line x1="147.0" y1="229.9" x2="240.3" y2="179.0" class="ln-thin"/>
+  <line x1="142.9" y1="136.4" x2="68.4" y2="186.5" class="ln-thin"/>
+  <line x1="142.9" y1="136.4" x2="240.3" y2="179.0" class="ln-thin"/>
+  <line x1="142.9" y1="136.4" x2="173.0" y2="98.8" class="ln-thin"/>
+  <line x1="142.9" y1="136.4" x2="86.1" y2="130.4" class="ln-thin"/>
+  <circle cx="152.0" cy="128.0" r="2.0" class="dot"/>
+  <text x="113.1" y="23.2" text-anchor="middle" class="lbl">A</text>
+  <text x="57.4" y="198.5" text-anchor="middle" class="lbl">B</text>
+  <text x="251.3" y="189.0" text-anchor="middle" class="lbl">C</text>
+  <text x="183.0" y="92.8" text-anchor="middle" class="lbl">D</text>
+  <text x="74.1" y="128.4" text-anchor="middle" class="lbl">E</text>
+  <text x="119.9" y="155.7" text-anchor="middle" class="lbl-sm">H</text>
+  <text x="121.6" y="106.6" text-anchor="middle" class="lbl-sm">I</text>
+  <text x="149.0" y="245.9" text-anchor="middle" class="lbl">M</text>
+  <text x="146.9" y="152.4" text-anchor="middle" class="lbl">N</text>
+  <text x="162.0" y="133.0" text-anchor="middle" class="lbl-sm">O</text>
+</svg>
