@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="440" height="260">
+  <style>
+    .c-ring { fill: #ffffff; stroke: #0284c7; stroke-width: 1.6; }
+    .c-link { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .c-num { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; text-anchor: middle; dominant-baseline: central; }
+    .ans { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 15px; fill: #0f172a; font-weight: 700; text-anchor: middle; }
+    .arr { stroke: #0284c7; stroke-width: 2.2; fill: none; stroke-linecap: round; }
+  </style>
+  <defs>
+    <marker id="up-arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M 1,1 L 7,4 L 1,7 Z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <rect width="440" height="260" fill="#ffffff" rx="6"/>
+  <line x1="86" y1="80" x2="86" y2="224" class="c-link"/>
+  <circle cx="86" cy="80" r="16" class="c-ring"/>
+  <text x="86" y="80" class="c-num">2</text>
+  <circle cx="86" cy="128" r="16" class="c-ring"/>
+  <text x="86" y="128" class="c-num">5</text>
+  <circle cx="86" cy="176" r="16" class="c-ring"/>
+  <text x="86" y="176" class="c-num">6</text>
+  <circle cx="86" cy="224" r="16" class="c-ring"/>
+  <text x="86" y="224" class="c-num">3</text>
+  <line x1="46" y1="188" x2="46" y2="114" class="arr" marker-end="url(#up-arrow)"/>
+  <text x="46" y="85" class="ans">5</text>
+  <line x1="186" y1="80" x2="186" y2="224" class="c-link"/>
+  <circle cx="186" cy="80" r="16" class="c-ring"/>
+  <text x="186" y="80" class="c-num">7</text>
+  <circle cx="186" cy="128" r="16" class="c-ring"/>
+  <text x="186" y="128" class="c-num">13</text>
+  <circle cx="186" cy="176" r="16" class="c-ring"/>
+  <text x="186" y="176" class="c-num">8</text>
+  <circle cx="186" cy="224" r="16" class="c-ring"/>
+  <text x="186" y="224" class="c-num">6</text>
+  <line x1="146" y1="188" x2="146" y2="114" class="arr" marker-end="url(#up-arrow)"/>
+  <text x="146" y="85" class="ans">13</text>
+  <line x1="294" y1="32" x2="294" y2="224" class="c-link"/>
+  <circle cx="294" cy="32" r="16" class="c-ring"/>
+  <text x="294" y="32" class="c-num">45</text>
+  <circle cx="294" cy="80" r="16" class="c-ring"/>
+  <text x="294" y="80" class="c-num">56</text>
+  <circle cx="294" cy="128" r="16" class="c-ring"/>
+  <text x="294" y="128" class="c-num">22</text>
+  <circle cx="294" cy="176" r="16" class="c-ring"/>
+  <text x="294" y="176" class="c-num">13</text>
+  <circle cx="294" cy="224" r="16" class="c-ring"/>
+  <text x="294" y="224" class="c-num">39</text>
+  <line x1="250" y1="236" x2="250" y2="162" class="arr" marker-end="url(#up-arrow)"/>
+  <text x="250" y="133" class="ans">123</text>
+  <line x1="400" y1="32" x2="400" y2="224" class="c-link"/>
+  <circle cx="400" cy="32" r="16" class="c-ring"/>
+  <text x="400" y="32" class="c-num">55</text>
+  <circle cx="400" cy="80" r="16" class="c-ring"/>
+  <text x="400" y="80" class="c-num">21</text>
+  <circle cx="400" cy="128" r="16" class="c-ring"/>
+  <text x="400" y="128" class="c-num">32</text>
+  <circle cx="400" cy="176" r="16" class="c-ring"/>
+  <text x="400" y="176" class="c-num">16</text>
+  <circle cx="400" cy="224" r="16" class="c-ring"/>
+  <text x="400" y="224" class="c-num">11</text>
+  <line x1="360" y1="188" x2="360" y2="114" class="arr" marker-end="url(#up-arrow)"/>
+  <text x="360" y="85" class="ans">?</text>
+</svg>
