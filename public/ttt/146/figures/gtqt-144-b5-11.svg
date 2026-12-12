@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 252" width="252" height="252">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 15px; fill: #1e293b; font-weight: 600; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dark { stroke: #1e293b; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #0284c7; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+  </style>
+  <rect width="252" height="252" fill="#ffffff" rx="4"/>
+  <rect x="16" y="16" width="40" height="40" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="36.0" y="41.0" text-anchor="middle" class="num">2</text>
+  <rect x="56" y="16" width="60" height="60" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="86.0" y="51.0" text-anchor="middle" class="num">3</text>
+  <rect x="116" y="16" width="40" height="40" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="156" y="16" width="40" height="40" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="196" y="16" width="40" height="40" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="16" y="56" width="40" height="40" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="16" y="96" width="40" height="40" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="16" y="136" width="60" height="60" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="16" y="196" width="40" height="40" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="56" y="76" width="60" height="60" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="116" y="56" width="60" height="60" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="176" y="56" width="60" height="60" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="116" y="116" width="20" height="20" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="126.0" y="131.0" text-anchor="middle" class="num">1</text>
+  <rect x="136" y="116" width="60" height="60" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="196" y="116" width="40" height="40" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="76" y="136" width="60" height="60" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="196" y="156" width="40" height="40" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="56" y="196" width="40" height="40" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="96" y="196" width="40" height="40" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="136" y="176" width="60" height="60" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="196" y="196" width="40" height="40" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+</svg>

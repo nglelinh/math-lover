@@ -77,3 +77,8 @@ __pycache__/
 
 # Toán Tuổi Thơ downloads (PDF không commit)
 tools/toan-tuoi-tho/downloads/
+
+# Toán Tuổi Thơ local working files & PDFs (không commit)
+tools/ttt/work/
+tools/ttt/pdfs/
+ttt/**/*.pdf

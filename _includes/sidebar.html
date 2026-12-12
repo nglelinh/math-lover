@@ -169,6 +169,39 @@
       {% endif %}
     {% endif %}
     
+    {% assign is_ttt_section = false %}
+    {% if page.url contains '/ttt/' %}
+      {% assign is_ttt_section = true %}
+    {% endif %}
+    <div class="sidebar-nav-group{% if is_ttt_section %} is-open{% endif %}">
+      <div class="sidebar-nav-group-heading">
+        <a class="sidebar-nav-item sidebar-nav-chapter{% if page.url == '/ttt/' %} active{% endif %}" href="{{ '/ttt/' | absolute_url }}">
+          <span class="sidebar-nav-title-row">
+            <span class="sidebar-nav-chapter-label">{% if current_lang == 'en' %}Toán Tuổi Thơ Magazine{% else %}Tạp chí Toán Tuổi Thơ{% endif %}</span>
+          </span>
+        </a>
+        <button
+          class="sidebar-submenu-toggle"
+          type="button"
+          aria-controls="sidebar-submenu-ttt"
+          aria-expanded="{% if is_ttt_section %}true{% else %}false{% endif %}"
+          aria-label="Ẩn hiện danh sách các số Tạp chí Toán Tuổi Thơ">
+          <span class="sr-only">Ẩn hiện danh sách các số Tạp chí Toán Tuổi Thơ</span>
+        </button>
+      </div>
+      <div class="sidebar-submenu" id="sidebar-submenu-ttt"{% unless is_ttt_section %} hidden{% endunless %}>
+        {% if site.data.ttt_issues and site.data.ttt_issues.issues %}
+          {% for item in site.data.ttt_issues.issues %}
+            <a class="sidebar-nav-item sidebar-nav-subitem{% if page.issue == item.issue %} active{% endif %}" href="{{ item.url | absolute_url }}" title="{{ item.title | escape }}">
+              <span class="sidebar-nav-subitem-inner">
+                <span class="sidebar-nav-subitem-title">Số {{ item.issue }} ({{ item.month }}/{{ item.year }})</span>
+              </span>
+            </a>
+          {% endfor %}
+        {% endif %}
+      </div>
+    </div>
+
     <span class="sidebar-nav-item">Currently v{{ site.version }}</span>
   </nav>
 

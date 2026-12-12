@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 216" width="220" height="216">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 15px; fill: #1e293b; font-weight: 600; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dark { stroke: #1e293b; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #0284c7; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+  </style>
+  <rect width="220" height="216" fill="#ffffff" rx="4"/>
+  <line x1="40" y1="38" x2="180" y2="38" class="ln"/>
+  <line x1="40" y1="38" x2="40" y2="178" class="ln"/>
+  <line x1="40" y1="66" x2="180" y2="66" class="ln"/>
+  <line x1="68" y1="38" x2="68" y2="178" class="ln"/>
+  <line x1="40" y1="94" x2="180" y2="94" class="ln"/>
+  <line x1="96" y1="38" x2="96" y2="178" class="ln"/>
+  <line x1="40" y1="122" x2="180" y2="122" class="ln"/>
+  <line x1="124" y1="38" x2="124" y2="178" class="ln"/>
+  <line x1="40" y1="150" x2="180" y2="150" class="ln"/>
+  <line x1="152" y1="38" x2="152" y2="178" class="ln"/>
+  <line x1="40" y1="178" x2="180" y2="178" class="ln"/>
+  <line x1="180" y1="38" x2="180" y2="178" class="ln"/>
+  <text x="54.0" y="28" text-anchor="middle" class="num">R</text>
+  <text x="110.0" y="28" text-anchor="middle" class="num">Y</text>
+  <text x="166.0" y="28" text-anchor="middle" class="num">R</text>
+  <text x="54.0" y="198" text-anchor="middle" class="num">B</text>
+  <text x="110.0" y="198" text-anchor="middle" class="num">B</text>
+  <text x="166.0" y="198" text-anchor="middle" class="num">G</text>
+  <text x="24" y="57.0" text-anchor="middle" class="num">R</text>
+  <text x="24" y="113.0" text-anchor="middle" class="num">G</text>
+  <text x="24" y="141.0" text-anchor="middle" class="num">R</text>
+  <text x="196" y="57.0" text-anchor="middle" class="num">B</text>
+  <text x="196" y="113.0" text-anchor="middle" class="num">B</text>
+  <text x="196" y="141.0" text-anchor="middle" class="num">Y</text>
+</svg>
