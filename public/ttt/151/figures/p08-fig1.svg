@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230" width="300" height="230">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.25; stroke-dasharray: 4,3; fill: none; }
+    .arc { stroke: #0284c7; stroke-width: 1.25; fill: none; }
+    .dot { fill: #0284c7; }
+    .arr { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+  </style>
+  <defs>
+    <marker id="ah" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
+      <path d="M 0,1 L 5,3 L 0,5" fill="none" stroke="#0284c7" stroke-width="1.1"/>
+    </marker>
+    <marker id="ah-rev" markerWidth="6" markerHeight="6" refX="2" refY="3" orient="auto">
+      <path d="M 5,1 L 0,3 L 5,5" fill="none" stroke="#0284c7" stroke-width="1.1"/>
+    </marker>
+  </defs>
+  <rect width="300" height="230" fill="#ffffff" rx="4"/>
+  <circle cx="132.0" cy="122.0" r="92.0" class="ln"/>
+  <line x1="56.1" y1="70.0" x2="207.9" y2="70.0" class="ln"/>
+  <line x1="41.8" y1="104.0" x2="222.2" y2="104.0" class="ln"/>
+  <line x1="42.7" y1="144.0" x2="221.3" y2="144.0" class="ln"/>
+  <line x1="132.0" y1="70.0" x2="132.0" y2="144.0" class="ln-thin"/>
+  <line x1="132.0" y1="122.0" x2="207.9" y2="70.0" class="ln-thin"/>
+  <line x1="132.0" y1="122.0" x2="222.2" y2="104.0" class="ln-thin"/>
+  <line x1="132.0" y1="122.0" x2="221.3" y2="144.0" class="ln-thin"/>
+  <circle cx="132.0" cy="122.0" r="2.2" class="dot"/>
+  <line x1="248.0" y1="72.0" x2="248.0" y2="120.0" class="arr" marker-start="url(#ah-rev)" marker-end="url(#ah)"/>
+  <line x1="248.0" y1="124.0" x2="248.0" y2="142.0" class="arr" marker-start="url(#ah-rev)" marker-end="url(#ah)"/>
+  <text x="132.0" y="63.0" text-anchor="middle" class="num">24</text>
+  <text x="132.0" y="160.0" text-anchor="middle" class="num">32</text>
+  <text x="122.0" y="99.0" text-anchor="middle" class="lbl">H</text>
+  <text x="121.0" y="127.0" text-anchor="middle" class="lbl">O</text>
+  <text x="30.8" y="109.0" text-anchor="middle" class="lbl">A</text>
+  <text x="233.2" y="109.0" text-anchor="middle" class="lbl">B</text>
+  <text x="260.0" y="100.0" text-anchor="middle" class="lbl">x</text>
+  <text x="260.0" y="138.0" text-anchor="middle" class="lbl">y</text>
+</svg>

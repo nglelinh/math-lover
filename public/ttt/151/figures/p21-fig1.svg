@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 365" width="480" height="365">
+  <defs>
+    <style>
+      .tri { fill: none; stroke: #0284c7; stroke-width: 1.8; stroke-linejoin: round; }
+      .aux { fill: none; stroke: #0284c7; stroke-width: 1.25; }
+      .circ-solid { fill: none; stroke: #1e293b; stroke-width: 1.5; }
+      .circ-dash { fill: none; stroke: #1e293b; stroke-width: 1.3; stroke-dasharray: 5,4; }
+      .pt { fill: #1e293b; }
+      .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #0f172a; }
+    </style>
+  </defs>
+  <rect width="480" height="365" fill="#ffffff"/>
+
+  <!-- Triangle ABC -->
+  <polygon class="tri" points="260.0,55.0 45.0,320.0 435.0,320.0"/>
+  <!-- Segment AM -->
+  <line class="aux" x1="260.0" y1="55.0" x2="223.8" y2="320.0"/>
+
+  <!-- Incircle (T) of ABC -->
+  <circle class="circ-solid" cx="251.8" cy="221.5" r="98.5"/>
+  <!-- Incircles (I) and (J) dashed -->
+  <circle class="circ-dash" cx="171.3" cy="259.8" r="60.2"/>
+  <circle class="circ-dash" cx="304.4" cy="249.7" r="70.3"/>
+  <!-- Circumcircle of MIJD (diameter IJ) -->
+  <circle class="circ-solid" cx="237.8" cy="254.8" r="66.7" stroke-opacity="0.7"/>
+
+  <!-- Lines BS, CS, PQ, TS, TD, IP, IH, JQ, JK -->
+  <line class="aux" x1="45.0" y1="320.0" x2="237.0" y2="124.1"/>
+  <line class="aux" x1="435.0" y1="320.0" x2="237.0" y2="124.1"/>
+  <line class="aux" x1="162.2" y1="200.3" x2="293.7" y2="180.2"/>
+  <line class="aux" x1="251.8" y1="221.5" x2="237.0" y2="124.1"/>
+  <line class="aux" x1="251.8" y1="221.5" x2="251.8" y2="320.0"/>
+  <line class="aux" x1="171.3" y1="259.8" x2="162.2" y2="200.3"/>
+  <line class="aux" x1="171.3" y1="259.8" x2="171.3" y2="320.0"/>
+  <line class="aux" x1="304.4" y1="249.7" x2="293.7" y2="180.2"/>
+  <line class="aux" x1="304.4" y1="249.7" x2="304.4" y2="320.0"/>
+
+  <!-- Segments BI, CI, IJ, IM, JM, ID, JD, IT, JT -->
+  <line class="aux" x1="45.0" y1="320.0" x2="171.3" y2="259.8"/>
+  <line class="aux" x1="435.0" y1="320.0" x2="304.4" y2="249.7"/>
+  <line class="aux" x1="171.3" y1="259.8" x2="304.4" y2="249.7"/>
+  <line class="aux" x1="171.3" y1="259.8" x2="223.8" y2="320.0"/>
+  <line class="aux" x1="304.4" y1="249.7" x2="223.8" y2="320.0"/>
+  <line class="aux" x1="171.3" y1="259.8" x2="251.8" y2="320.0"/>
+  <line class="aux" x1="304.4" y1="249.7" x2="251.8" y2="320.0"/>
+  <line class="aux" x1="171.3" y1="259.8" x2="251.8" y2="221.5"/>
+  <line class="aux" x1="304.4" y1="249.7" x2="251.8" y2="221.5"/>
+
+  <!-- Key points -->
+  <circle class="pt" cx="251.8" cy="221.5" r="2.2"/>
+  <circle class="pt" cx="171.3" cy="259.8" r="2.2"/>
+  <circle class="pt" cx="304.4" cy="249.7" r="2.2"/>
+  <circle class="pt" cx="162.2" cy="200.3" r="2.2"/>
+  <circle class="pt" cx="293.7" cy="180.2" r="2.2"/>
+  <circle class="pt" cx="237.0" cy="124.1" r="2.2"/>
+  <circle class="pt" cx="223.8" cy="320.0" r="2.2"/>
+  <circle class="pt" cx="251.8" cy="320.0" r="2.2"/>
+  <circle class="pt" cx="171.3" cy="320.0" r="2.2"/>
+  <circle class="pt" cx="304.4" cy="320.0" r="2.2"/>
+
+  <!-- Labels -->
+  <text class="lbl" x="255.0" y="45.0">A</text>
+  <text class="lbl" x="31.0" y="338.0">B</text>
+  <text class="lbl" x="439.0" y="338.0">C</text>
+  <text class="lbl" x="165.3" y="340.0">H</text>
+  <text class="lbl" x="215.8" y="340.0">M</text>
+  <text class="lbl" x="246.8" y="340.0">D</text>
+  <text class="lbl" x="299.4" y="340.0">K</text>
+  <text class="lbl" x="155.3" y="263.8">I</text>
+  <text class="lbl" x="312.4" y="253.7">J</text>
+  <text class="lbl" x="257.8" y="215.5">T</text>
+  <text class="lbl" x="146.2" y="194.3">P</text>
+  <text class="lbl" x="299.7" y="172.2">Q</text>
+  <text class="lbl" x="195.0" y="116.1">S &#x2261; S&#x2032;</text>
+</svg>

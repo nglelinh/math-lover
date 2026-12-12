@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 120" width="260" height="120">
+  <rect width="260" height="120" fill="#ffffff"/>
+  <!-- Two intersecting lines at (130, 62) -->
+  <line x1="25" y1="36" x2="235" y2="88" stroke="#0284c7" stroke-width="2"/>
+  <line x1="35" y1="102" x2="225" y2="22" stroke="#0284c7" stroke-width="2"/>
+  <text x="72" y="72" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="17" fill="#0f172a">40°</text>
+  <text x="132" y="45" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="17" fill="#0f172a"><tspan font-style="italic">x</tspan>°</text>
+  <text x="186" y="64" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="17" fill="#0f172a"><tspan font-style="italic">y</tspan>°</text>
+</svg>

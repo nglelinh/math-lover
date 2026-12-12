@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 185" width="280" height="185">
+  <rect width="280" height="185" fill="#ffffff"/>
+  <!-- Shaded regions ADP and BCP -->
+  <polygon points="40,35 175,35 40,145" fill="#93c5fd" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="175,35 240,35 240,145" fill="#93c5fd" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Unshaded triangle ABP -->
+  <polygon points="40,145 240,145 175,35" fill="#ffffff" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Labels -->
+  <text x="36" y="27" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="17" font-style="italic" fill="#0f172a">D</text>
+  <text x="175" y="27" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="17" font-style="italic" fill="#0f172a">P</text>
+  <text x="242" y="27" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="17" font-style="italic" fill="#0f172a">C</text>
+  <text x="36" y="166" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="17" font-style="italic" fill="#0f172a">A</text>
+  <text x="242" y="166" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="17" font-style="italic" fill="#0f172a">B</text>
+  <text x="140" y="168" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="17" fill="#0f172a">10</text>
+</svg>
