@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" width="360" height="230">
+  <style>
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1a202c; font-style: italic; }
+    .lbl-roman { font-family: "Arial", "Helvetica", sans-serif; font-size: 15px; fill: #1a202c; }
+    .lbl-bold { font-family: "Arial", "Helvetica", sans-serif; font-size: 15px; font-weight: bold; fill: #1a202c; }
+    .lbl-sm { font-family: "Arial", "Helvetica", sans-serif; font-size: 13px; fill: #1a202c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="95" y="85" width="52" height="120" rx="4" fill="#7fd4f7" opacity="0.85"/>
+  <path d="M 113,25 L 129,25 L 129,62 Q 147,72 147,86 L 147,201 Q 147,205 142,205 L 100,205 Q 95,205 95,201 L 95,86 Q 95,72 113,62 Z" fill="none" stroke="#1a202c" stroke-width="1.8"/>
+  <line x1="95" y1="85" x2="147" y2="85" stroke="#0088cc" stroke-width="1.5"/>
+  <path d="M 86,25 L 78,25 L 78,205 L 86,205" fill="none" stroke="#1a202c" stroke-width="1.2"/>
+  <text x="64" y="120" text-anchor="middle" class="lbl-sm">30</text>
+  <path d="M 155,85 L 163,85 L 163,205 L 155,205" fill="none" stroke="#1a202c" stroke-width="1.2"/>
+  <text x="176" y="150" text-anchor="middle" class="lbl-sm">20</text>
+  <path d="M 230,61 L 282,61 L 282,144 Q 282,158 264,168 L 264,205 L 248,205 L 248,168 Q 230,158 230,144 Z" fill="#7fd4f7" opacity="0.85"/>
+  <path d="M 235,25 L 277,25 Q 282,25 282,29 L 282,144 Q 282,158 264,168 L 264,205 L 248,205 L 248,168 Q 230,158 230,144 L 230,29 Q 230,25 235,25 Z" fill="none" stroke="#1a202c" stroke-width="1.8"/>
+  <line x1="230" y1="61" x2="282" y2="61" stroke="#0088cc" stroke-width="1.5"/>
+  <path d="M 290,61 L 298,61 L 298,205 L 290,205" fill="none" stroke="#1a202c" stroke-width="1.2"/>
+  <text x="313" y="138" text-anchor="middle" class="lbl-sm">24</text>
+
+</svg>

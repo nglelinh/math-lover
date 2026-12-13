@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 275" width="320" height="275">
+  <style>
+    .line { stroke: #1a1a1a; stroke-width: 1.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .shade { fill: #b3e5fc; stroke: #1a1a1a; stroke-width: 1.6; stroke-linejoin: round; }
+    .ra { stroke: #1a1a1a; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #111; }
+    .dim { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111; }
+  </style>
+  <polygon points="75,175 208.3,175 275,240 75,240" class="shade"/>
+  <polyline points="75,175 75,45 208.3,175" class="line"/>
+  <polyline points="75,229 86,229 86,240" class="ra"/>
+  <polyline points="75,186 86,186 86,175" class="ra"/>
+  <text x="68" y="36" class="lbl">M</text>
+  <text x="56" y="180" class="lbl">A</text>
+  <text x="215.3" y="177" class="lbl">B</text>
+  <text x="280" y="250" class="lbl">C</text>
+  <text x="57" y="252" class="lbl">D</text>
+  <text x="28" y="212" class="dim">6 cm</text>
+  <text x="158" y="260" class="dim">12 cm</text>
+</svg>

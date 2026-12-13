@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+    .fill-l { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 17px; fill: #0f172a; }
+    .lbl-i { font-family: 'Times New Roman', serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 17px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <circle cx="64" cy="28" r="4.5" class="dot"/>
+  <circle cx="100" cy="28" r="4.5" class="dot"/>
+  <circle cx="136" cy="28" r="4.5" class="dot"/>
+  <circle cx="28" cy="64" r="4.5" class="dot"/>
+  <circle cx="64" cy="64" r="4.5" class="dot"/>
+  <circle cx="100" cy="64" r="4.5" class="dot"/>
+  <circle cx="136" cy="64" r="4.5" class="dot"/>
+  <circle cx="172" cy="64" r="4.5" class="dot"/>
+  <circle cx="28" cy="100" r="4.5" class="dot"/>
+  <circle cx="64" cy="100" r="4.5" class="dot"/>
+  <circle cx="100" cy="100" r="4.5" class="dot"/>
+  <circle cx="136" cy="100" r="4.5" class="dot"/>
+  <circle cx="172" cy="100" r="4.5" class="dot"/>
+  <circle cx="28" cy="136" r="4.5" class="dot"/>
+  <circle cx="64" cy="136" r="4.5" class="dot"/>
+  <circle cx="100" cy="136" r="4.5" class="dot"/>
+  <circle cx="136" cy="136" r="4.5" class="dot"/>
+  <circle cx="172" cy="136" r="4.5" class="dot"/>
+  <circle cx="64" cy="172" r="4.5" class="dot"/>
+  <circle cx="100" cy="172" r="4.5" class="dot"/>
+  <circle cx="136" cy="172" r="4.5" class="dot"/>
+
+</svg>

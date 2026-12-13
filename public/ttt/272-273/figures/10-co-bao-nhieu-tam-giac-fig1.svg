@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="Bốn hình gồm các tam giác đều theo quy luật">
+  <style>
+    .tri { fill: #15803d; stroke: #052e16; stroke-width: 1.5; stroke-linejoin: round; }
+    .lbl { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 15px; font-style: italic; fill: #0f172a; text-anchor: middle; }
+  </style>
+  <defs>
+    <polygon id="t" class="tri" points="14,0 0,24 28,24"/>
+  </defs>
+
+  <!-- Hình 1: 1 tam giác -->
+  <g transform="translate(30, 130)">
+    <use href="#t" x="0" y="0"/>
+    <text class="lbl" x="14" y="46">Hình 1</text>
+  </g>
+
+  <!-- Hình 2: hàng dưới 2, hàng trên 1 (tổng 3) -->
+  <g transform="translate(115, 130)">
+    <use href="#t" x="0" y="0"/>
+    <use href="#t" x="34" y="0"/>
+    <use href="#t" x="0" y="-32"/>
+    <text class="lbl" x="31" y="46">Hình 2</text>
+  </g>
+
+  <!-- Hình 3: hàng dưới 3, hàng giữa 3, hàng trên 2 (tổng 8) -->
+  <g transform="translate(240, 130)">
+    <use href="#t" x="0" y="0"/>
+    <use href="#t" x="34" y="0"/>
+    <use href="#t" x="68" y="0"/>
+    <use href="#t" x="0" y="-32"/>
+    <use href="#t" x="34" y="-32"/>
+    <use href="#t" x="68" y="-32"/>
+    <use href="#t" x="0" y="-64"/>
+    <use href="#t" x="34" y="-64"/>
+    <text class="lbl" x="48" y="46">Hình 3</text>
+  </g>
+
+  <!-- Hình 4: 3 hàng dưới mỗi hàng 4, hàng trên cùng 3 (tổng 15) -->
+  <g transform="translate(415, 130)">
+    <use href="#t" x="0" y="0"/>
+    <use href="#t" x="34" y="0"/>
+    <use href="#t" x="68" y="0"/>
+    <use href="#t" x="102" y="0"/>
+    <use href="#t" x="0" y="-32"/>
+    <use href="#t" x="34" y="-32"/>
+    <use href="#t" x="68" y="-32"/>
+    <use href="#t" x="102" y="-32"/>
+    <use href="#t" x="0" y="-64"/>
+    <use href="#t" x="34" y="-64"/>
+    <use href="#t" x="68" y="-64"/>
+    <use href="#t" x="102" y="-64"/>
+    <use href="#t" x="0" y="-96"/>
+    <use href="#t" x="34" y="-96"/>
+    <use href="#t" x="68" y="-96"/>
+    <text class="lbl" x="65" y="46">Hình 4</text>
+  </g>
+</svg>

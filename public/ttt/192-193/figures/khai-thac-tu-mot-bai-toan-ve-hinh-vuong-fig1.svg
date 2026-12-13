@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 220" width="250" height="220">
+  <rect width="250" height="220" fill="#ffffff" rx="4"/>
+  <line x1="45.0" y1="30.0" x2="205.0" y2="30.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="205.0" y1="30.0" x2="205.0" y2="190.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="205.0" y1="190.0" x2="45.0" y2="190.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="45.0" y1="190.0" x2="45.0" y2="30.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="45.0" y1="30.0" x2="205.0" y2="190.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="205.0" y1="30.0" x2="45.0" y2="190.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="125.0" y1="110.0" x2="205.0" y2="135.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="125.0" y1="110.0" x2="166.9" y2="190.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="45.0" y1="30.0" x2="166.9" y2="190.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="125.0" y1="30.0" x2="205.0" y2="135.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="45.0" y="21.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="middle">A</text>
+  <text x="125.0" y="21.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="middle">M</text>
+  <text x="205.0" y="21.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="middle">B</text>
+  <text x="218.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="middle">G</text>
+  <text x="205.0" y="208.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="middle">C</text>
+  <text x="166.9" y="208.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="middle">H</text>
+  <text x="45.0" y="208.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="middle">D</text>
+  <text x="125.0" y="100.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1e293b" text-anchor="middle">O</text>
+</svg>

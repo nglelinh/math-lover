@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 225" width="270" height="225">
+  <style>
+    text { font-family: "DejaVu Sans", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-style: italic; }
+    .pt { font-size: 14px; font-weight: 500; }
+    .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <circle cx="135.0" cy="115.0" r="92.0" fill="none" stroke="#0284c7" stroke-width="1.7"/>
+  <line x1="43.0" y1="115.0" x2="227.0" y2="115.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="177.0" y1="33.1" x2="43.0" y2="115.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="177.0" y1="33.1" x2="227.0" y2="115.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="177.0" y1="33.1" x2="135.0" y2="115.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="177.0" y1="33.1" x2="177.0" y2="115.0" stroke="#0284c7" stroke-width="1.5"/>
+  <polyline points="177.0,106.0 186.0,106.0 186.0,115.0" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="173.0" y="26.1" class="pt">C</text>
+  <text x="28.0" y="120.0" class="pt">D</text>
+  <text x="233.0" y="120.0" class="pt">E</text>
+  <text x="130.0" y="132.0" class="pt">B</text>
+  <text x="172.0" y="132.0" class="pt">A</text>
+  <text x="85.0" y="131.0" class="lbl">a</text>
+  <text x="153.0" y="131.0" class="lbl">c</text>
+  <text x="188.0" y="131.0" class="lbl">a − c</text>
+  <text x="183.0" y="78.1" class="lbl">b</text>
+
+</svg>

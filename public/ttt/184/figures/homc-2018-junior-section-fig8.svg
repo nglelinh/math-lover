@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 205" width="320" height="205">
+  <style>
+    .wall { fill: #e8eef4; stroke: #2c4a6b; stroke-width: 1.6; stroke-linejoin: round; }
+    .side { fill: #cbd8e6; stroke: #2c4a6b; stroke-width: 1.6; stroke-linejoin: round; }
+    .roof { fill: #4a6b8a; stroke: #2c4a6b; stroke-width: 1.5; stroke-linejoin: round; }
+    .door { fill: #2c4a6b; }
+    .base { fill: #5f7d99; stroke: #2c4a6b; stroke-width: 1.5; }
+  </style>
+  <!-- Island base -->
+  <polygon points="20,188 125,198 300,180 265,168 45,172" class="base"/>
+  <!-- Level 1: front (3 doorways) & left side (2 doorways) -->
+  <polygon points="105,126 245,126 245,178 105,178" class="wall"/>
+  <polygon points="55,118 105,126 105,178 55,168" class="side"/>
+  <!-- Level 1 front doors -->
+  <path d="M123,178 L123,144 Q133,134 143,144 L143,178 Z" class="door"/>
+  <path d="M165,178 L165,144 Q175,134 185,144 L185,178 Z" class="door"/>
+  <path d="M207,178 L207,144 Q217,134 227,144 L227,178 Z" class="door"/>
+  <!-- Level 1 left side doors -->
+  <path d="M65,170 L65,138 Q71,131 77,139 L77,172 Z" class="door"/>
+  <path d="M84,174 L84,141 Q90,134 96,142 L96,176 Z" class="door"/>
+  <!-- Roof 1 -->
+  <polygon points="48,116 105,126 252,126 245,116 108,116 55,108" class="roof"/>
+  <!-- Level 2: front (3 doorways) & left side (2 doorways) -->
+  <polygon points="118,76 232,76 232,118 118,118" class="wall"/>
+  <polygon points="75,70 118,76 118,118 75,110" class="side"/>
+  <!-- Level 2 front doors -->
+  <path d="M133,118 L133,91 Q141,83 149,91 L149,118 Z" class="door"/>
+  <path d="M167,118 L167,91 Q175,83 183,91 L183,118 Z" class="door"/>
+  <path d="M201,118 L201,91 Q209,83 217,91 L217,118 Z" class="door"/>
+  <!-- Level 2 left side doors -->
+  <path d="M84,112 L84,86 Q89,80 94,87 L94,113 Z" class="door"/>
+  <path d="M100,115 L100,89 Q105,83 110,90 L110,116 Z" class="door"/>
+  <!-- Roof 2 -->
+  <polygon points="68,69 118,76 238,76 232,68 120,68 75,62" class="roof"/>
+  <!-- Top level (no doorways, disk symbol on front) -->
+  <polygon points="135,38 215,38 215,69 135,69" class="wall"/>
+  <polygon points="102,34 135,38 135,69 102,64" class="side"/>
+  <circle cx="175" cy="53" r="6" fill="#2c4a6b"/>
+  <!-- Top roof -->
+  <polygon points="94,35 135,39 224,39 180,14 132,14" class="roof"/>
+</svg>

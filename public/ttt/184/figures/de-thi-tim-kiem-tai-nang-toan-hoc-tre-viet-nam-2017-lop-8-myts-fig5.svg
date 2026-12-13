@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 176" width="344" height="176">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #334155; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; font-style: italic; }
+  .lbl-rm { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #111827; }
+  .lbl-num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; font-weight: 500; fill: #111827; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #111827; }
+</style>
+<rect width="344" height="176" fill="#ffffff"/>
+<polygon points="36.0,34.0 62.5,103.1 109.1,45.6" fill="#f1f5f9" class="line"/>
+<polygon points="109.1,45.6 129.5,116.7 200.6,96.3 180.2,25.2" fill="#f1f5f9" class="line"/>
+<polygon points="200.6,96.3 269.7,122.8 316.3,65.3 276.0,3.3 204.5,22.4" fill="#f1f5f9" class="line"/>
+<polyline points="36.0,34.0 36.0,150.8 316.3,150.8 316.3,65.3" class="line"/>
+<text x="69.2" y="64.9" text-anchor="middle" class="lbl-sm">tam giác</text>
+<text x="154.9" y="74.9" text-anchor="middle" class="lbl-sm">hình vuông</text>
+<text x="253.4" y="66.0" text-anchor="middle" class="lbl-sm">ngũ giác</text>
+<text x="40.0" y="80.0" class="lbl-sm">21°</text>
+<text x="97.1" y="71.6" class="lbl-sm">55°</text>
+<text x="294.3" y="99.3" class="lbl-sm">39°</text>
+<text x="196.6" y="115.3" class="lbl-sm">?</text>
+<text x="21.0" y="38.0" class="lbl">A</text>
+<text x="57.5" y="119.1" class="lbl">B</text>
+<text x="105.1" y="39.6" class="lbl">C</text>
+<text x="123.5" y="132.7" class="lbl">D</text>
+<text x="206.6" y="100.3" class="lbl">E</text>
+<text x="176.2" y="19.2" class="lbl">F</text>
+<text x="266.7" y="138.8" class="lbl">G</text>
+<text x="322.3" y="69.3" class="lbl">H</text>
+<text x="274.0" y="-2.7" class="lbl">I</text>
+<text x="194.5" y="17.4" class="lbl">J</text>
+<text x="31.0" y="166.8" class="lbl">K</text>
+<text x="313.3" y="166.8" class="lbl">L</text>
+</svg>

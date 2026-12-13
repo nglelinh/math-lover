@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 170" width="315" height="170">
+  <style>
+    .line { fill: none; stroke: #0099d8; stroke-width: 1.7; stroke-linejoin: round; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+    .sub { font-family: Arial, Helvetica, sans-serif; font-size: 11px; fill: #111; }
+  </style>
+  <!-- Polyline A-N-B-E-C-F-D-A -->
+  <polygon points="78.0,22.0 148.0,82.0 202.0,22.0 42.0,134.0 256.0,90.0 18.0,90.0 284.0,146.0" class="line"/>
+  <text x="68.0" y="26.0" text-anchor="end" class="lbl">A</text>
+  <text x="212.0" y="26.0" text-anchor="start" class="lbl">B</text>
+  <text x="266.0" y="94.0" text-anchor="start" class="lbl">C</text>
+  <text x="294.0" y="150.0" text-anchor="start" class="lbl">D</text>
+  <text x="38.0" y="152.0" text-anchor="middle" class="lbl">E</text>
+  <text x="8.0" y="104.0" text-anchor="middle" class="lbl">F</text>
+  <text x="170.0" y="76.0" text-anchor="start" class="lbl">N</text>
+  <text x="148.7" y="50.1" text-anchor="middle" class="lbl">P</text>
+  <text x="132.7" y="65.1" text-anchor="middle" class="sub">2</text>
+  <text x="145.7" y="76.1" text-anchor="middle" class="sub">1</text>
+  <text x="133.6" y="136.8" text-anchor="middle" class="lbl">M</text>
+  <text x="131.6" y="109.8" text-anchor="middle" class="sub">1</text>
+  <text x="153.6" y="120.8" text-anchor="middle" class="sub">2</text>
+</svg>

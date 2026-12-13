@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" width="520" height="140" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="520" height="140" fill="#ffffff"/>
+  <polygon points="68,32 22,106 114,106" fill="none" stroke="#0095d9" stroke-width="1.6"/>
+  <text x="68.0" y="23.0" font-size="15" fill="#1a2430" text-anchor="middle">4</text>
+  <text x="14.0" y="123.0" font-size="15" fill="#1a2430" text-anchor="middle">1</text>
+  <text x="122.0" y="123.0" font-size="15" fill="#1a2430" text-anchor="middle">1</text>
+  <text x="68.0" y="84.0" font-size="16" fill="#1a2430" text-anchor="middle">2</text>
+  <polygon points="194,32 148,106 240,106" fill="none" stroke="#0095d9" stroke-width="1.6"/>
+  <text x="194.0" y="23.0" font-size="15" fill="#1a2430" text-anchor="middle">6</text>
+  <text x="140.0" y="123.0" font-size="15" fill="#1a2430" text-anchor="middle">2</text>
+  <text x="248.0" y="123.0" font-size="15" fill="#1a2430" text-anchor="middle">3</text>
+  <text x="194.0" y="84.0" font-size="16" fill="#1a2430" text-anchor="middle">6</text>
+  <polygon points="320,32 274,106 366,106" fill="none" stroke="#0095d9" stroke-width="1.6"/>
+  <text x="320.0" y="23.0" font-size="15" fill="#1a2430" text-anchor="middle">9</text>
+  <text x="266.0" y="123.0" font-size="15" fill="#1a2430" text-anchor="middle">2</text>
+  <text x="374.0" y="123.0" font-size="15" fill="#1a2430" text-anchor="middle">8</text>
+  <text x="320.0" y="84.0" font-size="16" fill="#1a2430" text-anchor="middle">12</text>
+  <polygon points="446,32 400,106 492,106" fill="none" stroke="#0095d9" stroke-width="1.6"/>
+  <text x="446.0" y="23.0" font-size="15" fill="#1a2430" text-anchor="middle">9</text>
+  <text x="392.0" y="123.0" font-size="15" fill="#1a2430" text-anchor="middle">3</text>
+  <text x="500.0" y="123.0" font-size="15" fill="#1a2430" text-anchor="middle">75</text>
+  <text x="446.0" y="84.0" font-size="16" fill="#d95f02" text-anchor="middle">?</text>
+</svg>

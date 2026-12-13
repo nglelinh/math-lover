@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 155" width="380" height="155">
+  <defs>
+    <style>
+      .tile { fill: #f4faff; stroke: #0077b6; stroke-width: 1.8; }
+      .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 16px; fill: #1a2b3c; text-anchor: middle; dominant-baseline: central; }
+    </style>
+  </defs>
+  <rect x="35" y="18" width="110" height="110" class="tile"/>
+  <text x="20" y="73" class="lbl">a</text>
+  <rect x="190" y="18" width="52" height="110" class="tile"/>
+  <text x="175" y="73" class="lbl">a</text>
+  <text x="216" y="142" class="lbl">b</text>
+  <rect x="295" y="76" width="52" height="52" class="tile"/>
+  <text x="280" y="102" class="lbl">b</text>
+</svg>

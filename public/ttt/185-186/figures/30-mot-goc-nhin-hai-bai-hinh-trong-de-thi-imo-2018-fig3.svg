@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 355 315" width="355" height="315">
+<rect x="0" y="0" width="355" height="315" fill="#ffffff"/>
+<circle cx="155.00" cy="98.36" r="101.37" fill="none" stroke="#94a3b8" stroke-width="1.1"/><circle cx="155.00" cy="178.20" r="118.30" fill="none" stroke="#94a3b8" stroke-width="1.1"/><circle cx="195.00" cy="85.54" r="66.84" fill="none" stroke="#0284c7" stroke-width="1.4"/><circle cx="95.00" cy="288.04" r="177.60" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+<line x1="226.68" y1="26.68" x2="255.00" y2="115.00" stroke="#0284c7" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="255.00" y1="115.00" x2="262.21" y2="228.20" stroke="#0284c7" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="262.21" y1="228.20" x2="55.00" y2="115.00" stroke="#0284c7" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="55.00" y1="115.00" x2="226.68" y2="26.68" stroke="#0284c7" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="55.00" y1="115.00" x2="315.00" y2="115.00" stroke="#0f766e" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="315.00" y1="115.00" x2="226.68" y2="26.68" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="315.00" y1="115.00" x2="262.21" y2="228.20" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="226.68" y1="26.68" x2="135.00" y2="115.00" stroke="#0284c7" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="262.21" y1="228.20" x2="135.00" y2="115.00" stroke="#0284c7" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="226.68" y1="26.68" x2="208.08" y2="151.09" stroke="#64748b" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="255.00" y1="115.00" x2="208.08" y2="151.09" stroke="#64748b" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="262.21" y1="228.20" x2="208.08" y2="151.09" stroke="#64748b" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="55.00" y1="115.00" x2="208.08" y2="151.09" stroke="#64748b" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="226.68" cy="26.68" r="2.4" fill="#0f172a"/>
+<circle cx="255.00" cy="115.00" r="2.4" fill="#0f172a"/>
+<circle cx="262.21" cy="228.20" r="2.4" fill="#0f172a"/>
+<circle cx="55.00" cy="115.00" r="2.4" fill="#0f172a"/>
+<circle cx="315.00" cy="115.00" r="2.4" fill="#0f172a"/>
+<circle cx="135.00" cy="115.00" r="2.4" fill="#0f172a"/>
+<circle cx="208.08" cy="151.09" r="2.4" fill="#0f172a"/>
+<text x="222.68" y="16.68" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">A</text>
+<text x="259.00" y="107.00" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">B</text>
+<text x="268.21" y="244.20" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">C</text>
+<text x="37.00" y="119.00" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">D</text>
+<text x="323.00" y="120.00" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">O</text>
+<text x="121.00" y="107.00" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">M</text>
+<text x="206.08" y="169.09" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">X</text>
+</svg>

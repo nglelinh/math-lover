@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 235" width="240" height="235">
+  <style>
+    .ln { stroke: #1a1a1a; stroke-width: 1.5; fill: none; stroke-linejoin: round; }
+    .lbl { font-family: Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+  </style>
+  <polygon points="120,35 148.3,91.7 120,120 91.7,91.7" fill="#93c5fd" stroke="none"/>
+  <rect x="35" y="35" width="170" height="170" class="ln"/>
+  <line x1="35" y1="205" x2="205" y2="35" class="ln"/>
+  <line x1="205" y1="205" x2="35" y2="35" class="ln"/>
+  <line x1="35" y1="205" x2="120" y2="35" class="ln"/>
+  <line x1="205" y1="205" x2="120" y2="35" class="ln"/>
+  <text x="29" y="27" class="lbl">D</text>
+  <text x="115" y="27" class="lbl">E</text>
+  <text x="201" y="27" class="lbl">C</text>
+  <text x="29" y="223" class="lbl">A</text>
+  <text x="201" y="223" class="lbl">B</text>
+</svg>

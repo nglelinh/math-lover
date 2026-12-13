@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 130">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-dark { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .fill-blue { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-dark { fill: #0369a1; stroke: #0c4a6e; stroke-width: 1.2; }
+    .fill-gray { fill: #cbd5e1; stroke: #0284c7; stroke-width: 1.3; }
+    .label { font-family: 'Times New Roman', serif; font-size: 16px; fill: #0f172a; }
+    .label-sm { font-family: 'Times New Roman', serif; font-size: 13px; fill: #0f172a; }
+    .sans { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .sans-sm { font-family: Arial, sans-serif; font-size: 11px; fill: #0f172a; }
+  </style>
+
+
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0284c7" stroke-width="1.3"/>
+    </pattern>
+  </defs>
+  <!-- Background rect split: outer top/bottom dark, middle band hatched -->
+  <rect x="20" y="15" width="200" height="100" fill="#0369a1"/>
+  <rect x="20" y="40" width="200" height="50" fill="url(#hatch)"/>
+  <!-- 8 white circles -->
+  <circle cx="45" cy="40" r="25" fill="#ffffff" stroke="#0c4a6e" stroke-width="1.4"/>
+  <circle cx="95" cy="40" r="25" fill="#ffffff" stroke="#0c4a6e" stroke-width="1.4"/>
+  <circle cx="145" cy="40" r="25" fill="#ffffff" stroke="#0c4a6e" stroke-width="1.4"/>
+  <circle cx="195" cy="40" r="25" fill="#ffffff" stroke="#0c4a6e" stroke-width="1.4"/>
+  <circle cx="45" cy="90" r="25" fill="#ffffff" stroke="#0c4a6e" stroke-width="1.4"/>
+  <circle cx="95" cy="90" r="25" fill="#ffffff" stroke="#0c4a6e" stroke-width="1.4"/>
+  <circle cx="145" cy="90" r="25" fill="#ffffff" stroke="#0c4a6e" stroke-width="1.4"/>
+  <circle cx="195" cy="90" r="25" fill="#ffffff" stroke="#0c4a6e" stroke-width="1.4"/>
+  <rect x="20" y="15" width="200" height="100" fill="none" stroke="#0c4a6e" stroke-width="1.6"/>
+
+</svg>

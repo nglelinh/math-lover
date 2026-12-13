@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" width="280" height="250">
+  <rect width="280" height="250" fill="#fff"/>
+  <circle cx="140.0" cy="125.0" r="90.9" fill="none" stroke="#0088cc" stroke-width="1.8"/>
+  <polygon points="140.0,34.1 96.0,204.5 184.0,204.5" fill="none" stroke="#0088cc" stroke-width="1.8"/>
+  <line x1="140.0" y1="34.1" x2="140.0" y2="204.5" stroke="#0088cc" stroke-width="1.5"/>
+  <line x1="140.0" y1="125.0" x2="96.0" y2="204.5" stroke="#0088cc" stroke-width="1.4"/>
+  <line x1="140.0" y1="125.0" x2="184.0" y2="204.5" stroke="#0088cc" stroke-width="1.4"/>
+  <line x1="140.0" y1="125.0" x2="173.0" y2="161.9" stroke="#0088cc" stroke-width="1.4"/>
+  <line x1="96.0" y1="204.5" x2="230.8" y2="130.0" stroke="#0088cc" stroke-width="1.6"/>
+  <circle cx="140.0" cy="125.0" r="2.5" fill="#0088cc"/>
+  <text x="135.0" y="26.1" font-family="sans-serif" font-size="14" fill="#222">A</text>
+  <text x="82.0" y="218.5" font-family="sans-serif" font-size="14" fill="#222">B</text>
+  <text x="188.0" y="218.5" font-family="sans-serif" font-size="14" fill="#222">C</text>
+  <text x="144.0" y="200.5" font-family="sans-serif" font-size="14" fill="#222">H</text>
+  <text x="125.0" y="127.0" font-family="sans-serif" font-size="14" fill="#222">O</text>
+  <text x="180.0" y="171.9" font-family="sans-serif" font-size="14" fill="#222">D</text>
+  <text x="237.8" y="134.0" font-family="sans-serif" font-size="14" fill="#222">E</text>
+  <text x="161.4" y="183.2" font-family="sans-serif" font-size="14" fill="#222">K</text>
+</svg>

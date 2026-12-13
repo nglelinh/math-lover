@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30.0 54.7 227.9 217.3" width="270" height="257">
+<rect x="30.0" y="54.7" width="227.9" height="217.3" fill="#ffffff"/>
+<line x1="124.72" y1="94.72" x2="70.00" y2="230.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="70.00" y1="230.00" x2="179.45" y2="230.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="179.45" y1="230.00" x2="124.72" y2="94.72" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="124.72" y1="94.72" x2="124.72" y2="230.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="70.00" y1="230.00" x2="215.93" y2="131.61" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="124.72" y1="94.72" x2="215.93" y2="131.61" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="124.72" y1="94.72" x2="170.33" y2="162.36" stroke="#1e293b" stroke-width="1.5"/>
+<polyline points="124.72,222.00 132.72,222.00 132.72,230.00" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+<polyline points="165.86,155.73 172.49,151.25 176.96,157.89" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+<path d="M 79.00 207.75 A 24 24 0 0 1 89.90 216.58" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+<path d="M 93.22 214.35 A 28 28 0 0 1 98.00 230.00" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+<text x="124.72" y="84.72" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+<text x="60.00" y="242.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+<text x="189.45" y="242.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+<text x="134.72" y="201.10" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">I</text>
+<text x="227.93" y="135.61" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">K</text>
+<text x="178.33" y="176.36" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">H</text>
+<text x="92.00" y="208.00" font-family="Times New Roman, serif" font-size="11" fill="#0f172a" text-anchor="middle">1</text>
+<text x="104.00" y="223.00" font-family="Times New Roman, serif" font-size="11" fill="#0f172a" text-anchor="middle">2</text>
+</svg>

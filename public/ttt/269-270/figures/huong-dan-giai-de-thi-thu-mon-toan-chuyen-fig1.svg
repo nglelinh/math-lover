@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <style>
+    .line { stroke: #1a1a1a; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 16px; font-style: italic; fill: #1a1a1a; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <!-- Coordinates:
+       D=(65,185), C=(225,185), M=(145,185)
+       A=(95,105), B=(205,105)
+       Line BD vector: (140, -80) -> slope -4/7
+       Line through M(145,185) parallel to BD: P on BC:
+       B=(205,105), C=(225,185) => P=(215,145)
+       Wait: M->P is (70, -40) = 0.5*(140,-80)! Exact!
+       Continue M->P to Q on AB (y=105): Q=(285,105)! Exact!
+       Line through A(95,105) parallel to BD: direction (140,-80), y = 105 - (4/7)(x - 95).
+       Line CB: x = 205 + 0.25*(y - 105) => y - 105 = 4*(x - 205).
+       Intersection X of AX and CB:
+       4(x - 205) = -(4/7)(x - 95) => 7(x - 205) = -(x - 95) => 8x = 1530 => x = 191.25, y = 50.0.
+       Extend AX left to x=25: y = 105 - (4/7)(-70) = 145.
+       Extend AX right to x=260: y = 105 - (4/7)(165) = 10.7.
+       Extend CB up to y=15: x = 205 + 0.25*(-90) = 182.5.
+  -->
+  <!-- Trapezoid ABCD -->
+  <line class="line" x1="65" y1="185" x2="225" y2="185" />
+  <line class="line" x1="65" y1="185" x2="95" y2="105" />
+  <line class="line" x1="95" y1="105" x2="285" y2="105" />
+  <!-- Line CBX extended -->
+  <line class="line" x1="225" y1="185" x2="182.5" y2="15" />
+  <!-- Diagonal BD and segment MB -->
+  <line class="line" x1="65" y1="185" x2="205" y2="105" />
+  <line class="line" x1="145" y1="185" x2="205" y2="105" />
+  <!-- Line MPQ -->
+  <line class="line" x1="145" y1="185" x2="285" y2="105" />
+  <!-- Line AX extended -->
+  <line class="line" x1="25" y1="145" x2="260" y2="10.7" />
+
+  <!-- Points -->
+  <circle class="pt" cx="65" cy="185" r="2.2" />
+  <circle class="pt" cx="145" cy="185" r="2.2" />
+  <circle class="pt" cx="225" cy="185" r="2.2" />
+  <circle class="pt" cx="95" cy="105" r="2.2" />
+  <circle class="pt" cx="205" cy="105" r="2.2" />
+  <circle class="pt" cx="215" cy="145" r="2.2" />
+  <circle class="pt" cx="285" cy="105" r="2.2" />
+  <circle class="pt" cx="191.25" cy="50" r="2.2" />
+
+  <!-- Labels -->
+  <text class="lbl" x="52" y="203">D</text>
+  <text class="lbl" x="139" y="205">M</text>
+  <text class="lbl" x="223" y="204">C</text>
+  <text class="lbl" x="80" y="96">A</text>
+  <text class="lbl" x="209" y="96">B</text>
+  <text class="lbl" x="223" y="153">P</text>
+  <text class="lbl" x="292" y="110">Q</text>
+  <text class="lbl" x="172" y="45">X</text>
+</svg>

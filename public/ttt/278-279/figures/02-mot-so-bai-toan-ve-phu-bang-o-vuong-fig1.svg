@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 285" width="370" height="285" role="img" aria-label="Các hình polyomino: Domino, Tromino I, Tromino L, Tetromino I, L, Z, T">
+  <style>
+    .cell { stroke: #1e293b; stroke-width: 1.4; }
+    .thin { stroke: #64748b; stroke-width: 0.9; fill: none; }
+    .thick { stroke: #0f172a; stroke-width: 2.2; fill: none; }
+    .lbl { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+    .num { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect class="cell" x="30" y="35" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="56" y="35" width="26" height="26" fill="#0ea5e9"/>
+  <text class="lbl" x="56" y="80">Domino</text>
+  <rect class="cell" x="135" y="35" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="161" y="35" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="187" y="35" width="26" height="26" fill="#0ea5e9"/>
+  <text class="lbl" x="174" y="80">Tromino I</text>
+  <rect class="cell" x="275" y="9" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="275" y="35" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="301" y="35" width="26" height="26" fill="#0ea5e9"/>
+  <text class="lbl" x="301" y="80">Tromino L</text>
+  <rect class="cell" x="30" y="125" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="56" y="125" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="82" y="125" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="108" y="125" width="26" height="26" fill="#0ea5e9"/>
+  <text class="lbl" x="82" y="170">Tetromino I</text>
+  <rect class="cell" x="210" y="99" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="210" y="125" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="236" y="125" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="262" y="125" width="26" height="26" fill="#0ea5e9"/>
+  <text class="lbl" x="249" y="170">Tetromino L</text>
+  <rect class="cell" x="81" y="195" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="107" y="195" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="55" y="221" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="81" y="221" width="26" height="26" fill="#0ea5e9"/>
+  <text class="lbl" x="94" y="266">Tetromino Z</text>
+  <rect class="cell" x="236" y="195" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="210" y="221" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="236" y="221" width="26" height="26" fill="#0ea5e9"/>
+  <rect class="cell" x="262" y="221" width="26" height="26" fill="#0ea5e9"/>
+  <text class="lbl" x="249" y="266">Tetromino T</text>
+</svg>

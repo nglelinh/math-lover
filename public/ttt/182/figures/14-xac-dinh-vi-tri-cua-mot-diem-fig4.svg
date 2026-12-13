@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <style>
+    .globe { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.8; }
+    .grid { fill: none; stroke: #0369a1; stroke-width: 1.0; }
+    .eq { fill: none; stroke: #0f172a; stroke-width: 1.5; }
+    .ptr { fill: none; stroke: #334155; stroke-width: 1.0; }
+    .lbl { font-family: Arial, sans-serif; font-size: 12px; fill: #0f172a; }
+    .deg { font-family: Arial, sans-serif; font-size: 9.5px; fill: #1e293b; text-anchor: middle; }
+  </style>
+  <circle cx="160" cy="115" r="82" class="globe"/>
+  <!-- Meridians -->
+  <line x1="160" y1="33" x2="160" y2="197" class="eq"/>
+  <ellipse cx="160" cy="115" rx="28" ry="82" class="grid"/>
+  <ellipse cx="160" cy="115" rx="56" ry="82" class="grid"/>
+  <ellipse cx="160" cy="115" rx="74" ry="82" class="grid"/>
+  <!-- Parallels -->
+  <path d="M 78,115 Q 160,129 242,115" class="eq"/>
+  <path d="M 85,84 Q 160,96 235,84" class="grid"/>
+  <path d="M 104,58 Q 160,68 216,58" class="grid"/>
+  <path d="M 85,146 Q 160,158 235,146" class="grid"/>
+  <path d="M 104,172 Q 160,182 216,172" class="grid"/>
+  <!-- Degree markers -->
+  <text x="160" y="112" class="deg">0°</text>
+  <text x="132" y="112" class="deg">20°</text>
+  <text x="188" y="112" class="deg">20°</text>
+  <text x="104" y="112" class="deg">40°</text>
+  <text x="216" y="112" class="deg">40°</text>
+  <text x="160" y="83" class="deg">20°</text>
+  <text x="160" y="57" class="deg">40°</text>
+  <text x="160" y="145" class="deg">20°</text>
+  <text x="160" y="171" class="deg">40°</text>
+  <!-- Callouts -->
+  <line x1="160" y1="50" x2="105" y2="20" class="ptr"/>
+  <text x="22" y="20" class="lbl">kinh tuyến gốc</text>
+  <line x1="198" y1="62" x2="232" y2="20" class="ptr"/>
+  <text x="236" y="20" class="lbl">kinh tuyến</text>
+  <line x1="215" y1="120" x2="245" y2="188" class="ptr"/>
+  <text x="248" y="195" class="lbl">xích đạo</text>
+</svg>

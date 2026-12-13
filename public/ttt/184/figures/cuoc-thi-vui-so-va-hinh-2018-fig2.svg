@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 195" width="240" height="195">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #334155; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; font-style: italic; }
+  .lbl-rm { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #111827; }
+  .lbl-num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; font-weight: 500; fill: #111827; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #111827; }
+</style>
+<rect width="240" height="195" fill="#ffffff"/>
+<polygon points="125.0,21.0 189.1,132.0 60.9,132.0" class="line"/>
+<polygon points="125.0,169.0 60.9,58.0 189.1,58.0" class="line"/>
+<line x1="146.4" y1="58.0" x2="103.6" y2="132.0" class="line"/>
+<line x1="167.7" y1="95.0" x2="82.3" y2="95.0" class="line"/>
+<line x1="146.4" y1="132.0" x2="103.6" y2="58.0" class="line"/>
+<text x="32" y="82" class="lbl-num">→</text>
+<text x="32" y="114" class="lbl-num">→</text>
+<text x="68" y="176" class="lbl-num">↗</text>
+<text x="92" y="182" class="lbl-num">↗</text>
+<text x="148" y="182" class="lbl-num">↖</text>
+<text x="172" y="176" class="lbl-num">↖</text>
+</svg>

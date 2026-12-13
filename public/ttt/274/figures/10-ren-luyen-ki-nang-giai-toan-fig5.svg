@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="105.0,30.0 45.0,110.0 240.0,110.0" fill="#e0f2fe" fill-opacity="0.35" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="105.0" y1="30.0" x2="142.5" y2="218.7" stroke="#b91c1c" stroke-width="1.5"/>
+  <line x1="240.0" y1="110.0" x2="142.5" y2="218.7" stroke="#b91c1c" stroke-width="1.5"/>
+  <circle cx="105.0" cy="30.0" r="2.6" fill="#0f172a"/>
+  <circle cx="45.0" cy="110.0" r="2.6" fill="#0f172a"/>
+  <circle cx="240.0" cy="110.0" r="2.6" fill="#0f172a"/>
+  <circle cx="120.9" cy="110.0" r="2.6" fill="#0f172a"/>
+  <circle cx="142.5" cy="218.7" r="2.6" fill="#0f172a"/>
+  <text x="105.0" y="20.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">X</text>
+  <text x="33.0" y="115.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">Y</text>
+  <text x="252.0" y="115.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">Z</text>
+  <text x="110.9" y="124.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">D</text>
+  <text x="142.5" y="234.7" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">E</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 340" width="315" height="340">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; }
+    .circ { stroke: #2563eb; stroke-width: 1.6; fill: none; }
+    .aux { stroke: #0f766e; stroke-width: 1.3; fill: none; }
+    .lbl { font-family: Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- Big circle (D; DA) -->
+  <circle cx="155" cy="145" r="120" class="circ"/>
+  <!-- Small circle (I; AB/2) passing through A, O, E, B -->
+  <circle cx="215" cy="265" r="60" class="circ"/>
+  <!-- Square ABCD and extension FD -->
+  <line x1="35" y1="145" x2="275" y2="145" class="line"/>
+  <line x1="275" y1="145" x2="275" y2="265" class="line"/>
+  <line x1="275" y1="265" x2="155" y2="265" class="line"/>
+  <line x1="155" y1="265" x2="155" y2="145" class="line"/>
+  <!-- Diagonals AC and BD -->
+  <line x1="155" y1="265" x2="275" y2="145" class="line"/>
+  <line x1="155" y1="145" x2="275" y2="265" class="line"/>
+  <!-- Lines FA, FOE, DE, AE, BE, AK -->
+  <line x1="35" y1="145" x2="155" y2="265" class="line"/>
+  <line x1="35" y1="145" x2="251" y2="217" class="line"/>
+  <line x1="155" y1="145" x2="251" y2="217" class="aux"/>
+  <line x1="155" y1="265" x2="251" y2="217" class="aux"/>
+  <line x1="275" y1="265" x2="251" y2="217" class="aux"/>
+  <line x1="155" y1="265" x2="245" y2="235" class="aux"/>
+  <!-- Points -->
+  <circle cx="35" cy="145" r="2.6" class="pt"/>
+  <circle cx="155" cy="145" r="2.6" class="pt"/>
+  <circle cx="275" cy="145" r="2.6" class="pt"/>
+  <circle cx="275" cy="265" r="2.6" class="pt"/>
+  <circle cx="155" cy="265" r="2.6" class="pt"/>
+  <circle cx="215" cy="205" r="2.6" class="pt"/>
+  <circle cx="155" cy="185" r="2.6" class="pt"/>
+  <circle cx="251" cy="217" r="2.6" class="pt"/>
+  <circle cx="245" cy="235" r="2.6" class="pt"/>
+  <circle cx="215" cy="265" r="2.4" class="pt"/>
+  <!-- Labels -->
+  <text x="18" y="149" class="lbl">F</text>
+  <text x="150" y="136" class="lbl">D</text>
+  <text x="281" y="149" class="lbl">C</text>
+  <text x="282" y="271" class="lbl">B</text>
+  <text x="145" y="281" class="lbl">A</text>
+  <text x="138" y="191" class="lbl">M</text>
+  <text x="213" y="222" class="lbl">O</text>
+  <text x="257" y="221" class="lbl">E</text>
+  <text x="247" y="251" class="lbl">K</text>
+  <text x="212" y="282" class="lbl">I</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 295" width="420" height="295" role="img" aria-label="Năm hình bậc thang A, B, C, D, E chứa các hình tròn cần tìm giá trị x">
+  <style>
+    .cell { stroke: #1e293b; stroke-width: 1.4; }
+    .thin { stroke: #64748b; stroke-width: 0.9; fill: none; }
+    .thick { stroke: #0f172a; stroke-width: 2.2; fill: none; }
+    .lbl { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+    .num { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <text class="lbl" x="73" y="17">Hình A</text>
+  <rect class="cell" x="25" y="97" width="24" height="24" fill="#ffffff"/>
+  <circle cx="37.0" cy="109.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="49" y="97" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="49" y="73" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="73" y="97" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="73" y="73" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="73" y="49" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="97" y="97" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="97" y="73" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="97" y="49" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="97" y="25" width="24" height="24" fill="#ffffff"/>
+  <text class="num" x="73" y="139">2</text>
+  <text class="lbl" x="208" y="17">Hình B</text>
+  <rect class="cell" x="160" y="97" width="24" height="24" fill="#ffffff"/>
+  <circle cx="172.0" cy="109.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="184" y="97" width="24" height="24" fill="#ffffff"/>
+  <circle cx="196.0" cy="109.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="184" y="73" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="208" y="97" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="208" y="73" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="208" y="49" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="232" y="97" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="232" y="73" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="232" y="49" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="232" y="25" width="24" height="24" fill="#ffffff"/>
+  <text class="num" x="208" y="139">5</text>
+  <text class="lbl" x="343" y="17">Hình C</text>
+  <rect class="cell" x="295" y="97" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="319" y="97" width="24" height="24" fill="#ffffff"/>
+  <circle cx="331.0" cy="109.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="319" y="73" width="24" height="24" fill="#ffffff"/>
+  <circle cx="331.0" cy="85.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="343" y="97" width="24" height="24" fill="#ffffff"/>
+  <circle cx="355.0" cy="109.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="343" y="73" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="343" y="49" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="367" y="97" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="367" y="73" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="367" y="49" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="367" y="25" width="24" height="24" fill="#ffffff"/>
+  <text class="num" x="343" y="139">11</text>
+  <text class="lbl" x="133" y="160">Hình D</text>
+  <rect class="cell" x="85" y="240" width="24" height="24" fill="#ffffff"/>
+  <circle cx="97.0" cy="252.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="109" y="240" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="109" y="216" width="24" height="24" fill="#ffffff"/>
+  <circle cx="121.0" cy="228.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="133" y="240" width="24" height="24" fill="#ffffff"/>
+  <circle cx="145.0" cy="252.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="133" y="216" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="133" y="192" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="157" y="240" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="157" y="216" width="24" height="24" fill="#ffffff"/>
+  <circle cx="169.0" cy="228.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="157" y="192" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="157" y="168" width="24" height="24" fill="#ffffff"/>
+  <text class="num" x="133" y="282">17</text>
+  <text class="lbl" x="283" y="160">Hình E</text>
+  <rect class="cell" x="235" y="240" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="259" y="240" width="24" height="24" fill="#ffffff"/>
+  <circle cx="271.0" cy="252.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="259" y="216" width="24" height="24" fill="#ffffff"/>
+  <circle cx="271.0" cy="228.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="283" y="240" width="24" height="24" fill="#ffffff"/>
+  <circle cx="295.0" cy="252.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="283" y="216" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="283" y="192" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="307" y="240" width="24" height="24" fill="#ffffff"/>
+  <circle cx="319.0" cy="252.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="307" y="216" width="24" height="24" fill="#ffffff"/>
+  <circle cx="319.0" cy="228.0" r="10.08" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect class="cell" x="307" y="192" width="24" height="24" fill="#ffffff"/>
+  <rect class="cell" x="307" y="168" width="24" height="24" fill="#ffffff"/>
+  <text class="num" x="283" y="282">x</text>
+</svg>

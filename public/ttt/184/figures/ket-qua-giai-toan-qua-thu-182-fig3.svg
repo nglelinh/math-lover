@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 202" width="295" height="202">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #334155; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; font-style: italic; }
+  .lbl-rm { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #111827; }
+  .lbl-num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; font-weight: 500; fill: #111827; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #111827; }
+</style>
+<rect width="295" height="202" fill="#ffffff"/>
+<line x1="45.0" y1="175.0" x2="270.0" y2="175.0" class="line"/>
+<line x1="45.0" y1="175.0" x2="130.0" y2="35.0" class="line"/>
+<line x1="270.0" y1="175.0" x2="130.0" y2="35.0" class="line"/>
+<line x1="130.0" y1="175.0" x2="130.0" y2="35.0" class="line"/>
+<line x1="105.6" y1="75.2" x2="270.0" y2="175.0" class="line"/>
+<line x1="105.6" y1="75.2" x2="130.0" y2="175.0" class="line"/>
+<circle cx="99.4" cy="144.4" r="30.6" class="line"/>
+<circle cx="160.6" cy="144.4" r="30.6" class="line"/>
+<line x1="99.4" y1="144.4" x2="160.6" y2="144.4" class="thin"/>
+<line x1="99.4" y1="144.4" x2="99.4" y2="175.0" class="thin"/>
+<line x1="160.6" y1="144.4" x2="160.6" y2="175.0" class="thin"/>
+<text x="91.6" y="71.2" class="lbl">A</text>
+<text x="33.0" y="191.0" class="lbl">B</text>
+<text x="272.0" y="191.0" class="lbl">C</text>
+<text x="125.0" y="191.0" class="lbl">D</text>
+<text x="126.0" y="27.0" class="lbl">E</text>
+<text x="136.0" y="86.0" class="lbl">F</text>
+<text x="92.4" y="191.0" class="lbl">M</text>
+<text x="155.6" y="191.0" class="lbl">N</text>
+<text x="95.4" y="136.4" class="lbl">P</text>
+<text x="164.6" y="136.4" class="lbl">Q</text>
+<text x="134.0" y="158.4" class="lbl">T</text>
+</svg>

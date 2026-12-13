@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 215" width="310" height="215">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="65.0,75.0 265.0,75.0 265.0,175.0 65.0,175.0" fill="#e0f2fe" fill-opacity="0.2" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="65.0" y1="31.2" x2="65.0" y2="75.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="65.0" y1="31.2" x2="265.0" y2="175.0" stroke="#b91c1c" stroke-width="1.6"/>
+  <line x1="65.0" y1="118.8" x2="125.9" y2="75.0" stroke="#b91c1c" stroke-width="1.6"/>
+  <circle cx="65.0" cy="75.0" r="2.3" fill="#0f172a"/>
+  <circle cx="265.0" cy="75.0" r="2.3" fill="#0f172a"/>
+  <circle cx="65.0" cy="175.0" r="2.3" fill="#0f172a"/>
+  <circle cx="265.0" cy="175.0" r="2.3" fill="#0f172a"/>
+  <circle cx="65.0" cy="118.8" r="2.3" fill="#0f172a"/>
+  <circle cx="65.0" cy="31.2" r="2.3" fill="#0f172a"/>
+  <circle cx="125.9" cy="75.0" r="2.3" fill="#0f172a"/>
+  <text x="55.0" y="27.2" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">K</text>
+  <text x="55.0" y="71.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">S</text>
+  <text x="275.0" y="71.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">E</text>
+  <text x="55.0" y="187.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">F</text>
+  <text x="277.0" y="185.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">H</text>
+  <text x="53.0" y="123.8" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">C</text>
+  <text x="127.9" y="65.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">M</text>
+  <text x="35.0" y="100.9" font-family="serif" font-size="12" text-anchor="middle" fill="#0f172a">35 m</text>
+  <text x="35.0" y="150.9" font-family="serif" font-size="12" text-anchor="middle" fill="#0f172a">45 m</text>
+  <text x="165.0" y="195.0" font-family="serif" font-size="12" text-anchor="middle" fill="#0f172a">120 m</text>
+</svg>

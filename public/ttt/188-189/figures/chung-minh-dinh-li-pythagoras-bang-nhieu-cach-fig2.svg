@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 185" width="375" height="185">
+  <style>
+    text { font-family: "DejaVu Sans", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-style: italic; }
+    .pt { font-size: 14px; font-weight: 500; }
+    .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <!-- Hình 1 -->
+  <rect x="30" y="25" width="130" height="130" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+  <polygon points="30,25 75,25 30,110" fill="#1e6b82" stroke="#0f172a" stroke-width="1.2"/>
+  <polygon points="75,25 160,25 160,70" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.2"/>
+  <polygon points="160,70 160,155 115,155" fill="#b0c4d4" stroke="#0f172a" stroke-width="1.2"/>
+  <polygon points="30,110 115,155 30,155" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="48.5" y="19" class="lbl">c</text>
+  <text x="16" y="71.5" class="lbl">b</text>
+  <text x="56.5" y="77.5" class="lbl">a</text>
+  <text x="89.0" y="96.0" class="lbl">a<tspan dy="-5" font-size="10">2</tspan></text>
+  <text x="95.0" y="175" class="cap">Hình 1</text>
+
+  <!-- Hình 2 -->
+  <rect x="215" y="25" width="130" height="130" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+  <polygon points="215,25 260,25 215,110" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.2"/>
+  <polygon points="260,25 260,110 215,110" fill="#b0c4d4" stroke="#0f172a" stroke-width="1.2"/>
+  <polygon points="260,110 345,110 345,155" fill="#1e6b82" stroke="#0f172a" stroke-width="1.2"/>
+  <polygon points="260,110 345,155 260,155" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.2"/>
+  <line x1="215" y1="110" x2="345" y2="110" stroke="#0f172a" stroke-width="1.2"/>
+  <line x1="260" y1="25" x2="260" y2="155" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="233.5" y="19" class="lbl">c</text>
+  <text x="201" y="71.5" class="lbl">b</text>
+  <text x="241.5" y="77.5" class="lbl">a</text>
+  <text x="296.5" y="72.5" class="lbl">b<tspan dy="-5" font-size="10">2</tspan></text>
+  <text x="231.5" y="138.5" class="lbl">c<tspan dy="-5" font-size="10">2</tspan></text>
+  <text x="280.0" y="175" class="cap">Hình 2</text>
+
+</svg>

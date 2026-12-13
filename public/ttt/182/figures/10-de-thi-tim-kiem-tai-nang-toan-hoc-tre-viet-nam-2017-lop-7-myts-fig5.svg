@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 230" width="210" height="230">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+    .fill-l { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 17px; fill: #0f172a; }
+    .lbl-i { font-family: 'Times New Roman', serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 17px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+
+  <rect x="17.0" y="22.1" width="136.0" height="185.8" class="line"/>
+  <circle cx="51.0" cy="115.0" r="34" class="line"/>
+  <circle cx="119.0" cy="115.0" r="34" class="line"/>
+  <circle cx="85.0" cy="56.1" r="34" class="line"/>
+  <circle cx="85.0" cy="173.9" r="34" class="line"/>
+  <line x1="169.0" y1="22.1" x2="169.0" y2="207.9" class="thin"/>
+  <polygon points="169.0,22.1 165.0,31.1 173.0,31.1" class="dot"/>
+  <polygon points="169.0,207.9 165.0,198.9 173.0,198.9" class="dot"/>
+  <text x="179.0" y="120.0" class="lbl-i">ℓ</text>
+
+</svg>
