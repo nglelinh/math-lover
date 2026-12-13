@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 208" width="310" height="208">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #475569; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .mark { stroke: #1e293b; stroke-width: 1.2; fill: none; }
+    .pt { fill: #1e293b; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #0f172a; }
+  </style>
+
+  <line x1="155.0" y1="35.0" x2="40.0" y2="178.0" class="line"/>
+  <line x1="155.0" y1="35.0" x2="270.0" y2="178.0" class="line"/>
+  <line x1="40.0" y1="178.0" x2="270.0" y2="178.0" class="line"/>
+  <line x1="40.0" y1="178.0" x2="212.5" y2="106.5" class="line"/>
+  <line x1="155.0" y1="35.0" x2="155.0" y2="130.3" class="line"/>
+  <circle cx="155.0" cy="35.0" r="2.3" class="pt"/>
+  <circle cx="40.0" cy="178.0" r="2.3" class="pt"/>
+  <circle cx="212.5" cy="106.5" r="2.3" class="pt"/>
+  <circle cx="155.0" cy="130.3" r="2.3" class="pt"/>
+  <circle cx="270.0" cy="178.0" r="2.3" class="pt"/>
+  <text x="150.0" y="25.0" class="lbl">A</text>
+  <text x="28.0" y="194.0" class="lbl">B</text>
+  <text x="274.0" y="194.0" class="lbl">E</text>
+  <text x="220.5" y="104.5" class="lbl">C</text>
+  <text x="151.0" y="149.3" class="lbl">D</text>
+</svg>
