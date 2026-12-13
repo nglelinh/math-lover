@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 200" width="250" height="200">
+  <rect width="250" height="200" fill="#fff"/>
+  <polygon points="65.0,65.0 185.0,30.0 210.0,165.0 45.0,175.0" fill="none" stroke="#1a4e8a" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="65.0" y1="65.0" x2="210.0" y2="165.0" stroke="#1a4e8a" stroke-width="1.5"/>
+  <line x1="185.0" y1="30.0" x2="45.0" y2="175.0" stroke="#1a4e8a" stroke-width="1.5"/>
+  <line x1="65.0" y1="65.0" x2="109.6" y2="108.1" stroke="#c0392b" stroke-width="1.2"/>
+  <line x1="210.0" y1="165.0" x2="129.6" y2="87.4" stroke="#c0392b" stroke-width="1.2"/>
+  <text x="51.0" y="61.0" font-family="sans-serif" font-size="14" fill="#222">A</text>
+  <text x="189.0" y="24.0" font-family="sans-serif" font-size="14" fill="#222">B</text>
+  <text x="216.0" y="171.0" font-family="sans-serif" font-size="14" fill="#222">C</text>
+  <text x="31.0" y="187.0" font-family="sans-serif" font-size="14" fill="#222">D</text>
+  <text x="105.6" y="124.1" font-family="sans-serif" font-size="12" fill="#222">H</text>
+  <text x="133.6" y="81.4" font-family="sans-serif" font-size="12" fill="#222">K</text>
+  <text x="102.7" y="98.7" font-family="sans-serif" font-size="12" fill="#222">O</text>
+</svg>

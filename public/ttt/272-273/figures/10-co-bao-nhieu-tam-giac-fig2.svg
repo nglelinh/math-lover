@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210" role="img" aria-label="Ba phép tính cộng sau khi bỏ nửa đối xứng bên phải: 1+2=3, 4+5=9, 5+?=8">
+  <style>
+    .seg { stroke: #1e293b; stroke-width: 2.2; fill: none; stroke-linecap: square; stroke-linejoin: miter; }
+    .op { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 28px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: 'DejaVu Serif', Georgia, serif; font-size: 40px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- Hàng 1: 1 + 2 = 3 -->
+  <g transform="translate(30, 18)">
+    <!-- 1 -->
+    <polyline class="seg" points="14,14 30,0 30,44"/>
+    <text class="op" x="72" y="22">+</text>
+    <!-- 2 -->
+    <polyline class="seg" points="104,0 130,0 130,22 104,22 104,44 130,44"/>
+    <text class="op" x="166" y="22">=</text>
+    <!-- 3 -->
+    <polyline class="seg" points="196,0 222,0 222,44 196,44"/>
+    <line class="seg" x1="198" y1="22" x2="222" y2="22"/>
+  </g>
+
+  <!-- Hàng 2: 4 + 5 = 9 -->
+  <g transform="translate(30, 82)">
+    <!-- 4 -->
+    <polyline class="seg" points="30,44 30,0 6,26 30,26"/>
+    <text class="op" x="72" y="22">+</text>
+    <!-- 5 -->
+    <polyline class="seg" points="130,0 104,0 104,22 130,22 130,44 104,44"/>
+    <text class="op" x="166" y="22">=</text>
+    <!-- 9 -->
+    <polyline class="seg" points="222,22 196,22 196,0 222,0 222,44 196,44"/>
+  </g>
+
+  <!-- Hàng 3: 5 + ? = 8 -->
+  <g transform="translate(30, 146)">
+    <!-- 5 -->
+    <polyline class="seg" points="30,0 6,0 6,22 30,22 30,44 6,44"/>
+    <text class="op" x="72" y="22">+</text>
+    <text class="q" x="117" y="24">?</text>
+    <text class="op" x="166" y="22">=</text>
+    <!-- 8 -->
+    <rect class="seg" x="196" y="0" width="26" height="44"/>
+    <line class="seg" x1="196" y1="22" x2="222" y2="22"/>
+  </g>
+</svg>

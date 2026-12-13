@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 220" width="225" height="220">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <circle cx="110.0" cy="110.0" r="82.0" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="184.3" y1="144.7" x2="35.7" y2="75.3" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="124.2" y1="29.2" x2="95.8" y2="190.8" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="184.3" y1="144.7" x2="124.2" y2="29.2" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="184.3" y1="144.7" x2="95.8" y2="190.8" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="95.8" y1="190.8" x2="154.3" y2="87.0" stroke="#0f172a" stroke-width="1.4"/>
+  <circle cx="110.0" cy="110.0" r="2.4" fill="#0f172a"/>
+  <circle cx="184.3" cy="144.7" r="2.4" fill="#0f172a"/>
+  <circle cx="35.7" cy="75.3" r="2.4" fill="#0f172a"/>
+  <circle cx="124.2" cy="29.2" r="2.4" fill="#0f172a"/>
+  <circle cx="95.8" cy="190.8" r="2.4" fill="#0f172a"/>
+  <circle cx="154.3" cy="87.0" r="2.4" fill="#0f172a"/>
+  <circle cx="134.8" cy="121.6" r="2.4" fill="#0f172a"/>
+  <text x="120.2" y="20.2" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">B</text>
+  <text x="17.7" y="79.3" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">B'</text>
+  <text x="191.3" y="150.7" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">A</text>
+  <text x="90.8" y="207.8" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">C</text>
+  <text x="161.3" y="85.0" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">M</text>
+  <text x="95.0" y="124.0" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">O</text>
+  <text x="136.8" y="137.6" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">I</text>
+</svg>

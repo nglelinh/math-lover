@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 310" width="320" height="310">
+  <defs><style> .circ { stroke: #1a2b3c; stroke-width: 1.5; fill: none; } .seg { stroke: #1a2b3c; stroke-width: 1.35; fill: none; } .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 700; fill: #1a2b3c; } </style></defs>
+  <circle cx="160.00" cy="155.00" r="128.00" class="circ"/>
+  <line x1="69.49" y1="64.49" x2="148.84" y2="27.49" class="seg"/>
+  <line x1="148.84" y1="27.49" x2="283.64" y2="188.13" class="seg"/>
+  <line x1="283.64" y1="188.13" x2="41.32" y2="202.95" class="seg"/>
+  <line x1="41.32" y1="202.95" x2="69.49" y2="64.49" class="seg"/>
+  <line x1="69.49" y1="64.49" x2="283.64" y2="188.13" class="seg"/>
+  <line x1="148.84" y1="27.49" x2="41.32" y2="202.95" class="seg"/>
+  <line x1="56.37" y1="128.98" x2="166.34" y2="48.34" class="seg"/>
+  <line x1="160.00" y1="155.00" x2="111.36" y2="88.66" class="seg"/>
+  <line x1="160.00" y1="155.00" x2="55.41" y2="133.72" class="seg"/>
+  <line x1="160.00" y1="155.00" x2="216.24" y2="107.81" class="seg"/>
+  <line x1="160.00" y1="155.00" x2="56.37" y2="128.98" class="seg"/>
+  <line x1="160.00" y1="155.00" x2="166.34" y2="48.34" class="seg"/>
+  <line x1="111.36" y1="88.66" x2="55.41" y2="133.72" class="seg"/>
+  <line x1="111.36" y1="88.66" x2="216.24" y2="107.81" class="seg"/>
+  <circle cx="160.00" cy="155.00" r="2.2" fill="#1a2b3c"/>
+  <text x="55.5" y="60.5" class="lbl">A</text>
+  <text x="142.8" y="19.5" class="lbl">B</text>
+  <text x="289.6" y="194.1" class="lbl">C</text>
+  <text x="25.3" y="210.9" class="lbl">D</text>
+  <text x="99.4" y="82.7" class="lbl">P</text>
+  <text x="155.0" y="171.0" class="lbl">O</text>
+  <text x="40.4" y="131.0" class="lbl">K</text>
+  <text x="174.3" y="50.3" class="lbl">L</text>
+  <text x="39.4" y="141.7" class="lbl">X</text>
+  <text x="224.2" y="113.8" class="lbl">Y</text>
+</svg>
