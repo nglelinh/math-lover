@@ -7922,3 +7922,365 @@ issues:
     title: Thi giải toán qua thư — Số 209+210
     pages: 63–64
     url: /ttt/209-210/63-thi-giai-toan-qua-thu-209-210/
+- issue: '267'
+  volume: 26
+  month: 4
+  year: 2025
+  pages: 36
+  title: Toán Tuổi Thơ 2 — Số 267 (04/2025) — Chào mừng Ngày hội sách Việt Nam
+  url: /ttt/267/
+  cover: /public/ttt/267/photos/cover.webp
+  articles:
+  - slug: 01-le-ky-ket-hop-tac-chien-luoc-nxbgdvn-viettel-solutions
+    section: Tin tức - Sự kiện
+    title: 'Lễ ký kết hợp tác chiến lược giữa Nhà xuất bản Giáo dục Việt Nam và Viettel Solutions: Chuyển đổi số trong lĩnh vực giáo dục'
+    pages: '1'
+    url: /ttt/267/01-le-ky-ket-hop-tac-chien-luoc-nxbgdvn-viettel-solutions/
+  - slug: 02-ve-mot-mo-hinh-quen-thuoc
+    section: Giải toán thế nào?
+    title: Về một mô hình quen thuộc
+    pages: 2–4
+    url: /ttt/267/02-ve-mot-mo-hinh-quen-thuoc/
+  - slug: 05-bat-dang-thuc-tren-cac-he-so-cua-phuong-trinh-bac-hai
+    section: Giải toán thế nào?
+    title: Bất đẳng thức trên các hệ số của phương trình bậc hai
+    pages: 5–6
+    url: /ttt/267/05-bat-dang-thuc-tren-cac-he-so-cua-phuong-trinh-bac-hai/
+  - slug: 07-con-phan-van-gi-hay-khong
+    section: Sai ở đâu? Sửa cho đúng
+    title: Còn phân vân gì hay không?
+    pages: '7'
+    url: /ttt/267/07-con-phan-van-gi-hay-khong/
+  - slug: 08-truy-tim-co-vat
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: Truy tìm cổ vật
+    pages: '8'
+    url: /ttt/267/08-truy-tim-co-vat/
+  - slug: 10-ung-dung-bat-dang-thuc-de-giai-bai-toan-thuc-te
+    section: Dạy - Học
+    title: Ứng dụng bất đẳng thức để giải bài toán thực tế
+    pages: 10–15
+    url: /ttt/267/10-ung-dung-bat-dang-thuc-de-giai-bai-toan-thuc-te/
+  - slug: 16-ket-qua-giai-toan-qua-thu-264-265
+    section: Giải toán qua thư
+    title: Kết quả Giải toán qua thư (TTT2 số 264+265)
+    pages: '16'
+    url: /ttt/267/16-ket-qua-giai-toan-qua-thu-264-265/
+  - slug: 21-thach-dau-tran-dau-216
+    section: Thách đấu
+    title: Trận đấu thứ hai trăm mười sáu
+    pages: '21'
+    url: /ttt/267/21-thach-dau-tran-dau-216/
+  - slug: 21b-ket-qua-tran-dau-214
+    section: Kết quả Thách đấu
+    title: 'Kết quả: Trận đấu thứ hai trăm mười bốn (TTT2 số 264+265)'
+    pages: 21–22
+    url: /ttt/267/21b-ket-qua-tran-dau-214/
+  - slug: 22-do-tri-thong-minh-tim-nam-so-con-thieu
+    section: Đo trí thông minh
+    title: 'Kì này: Tìm năm số còn thiếu'
+    pages: '22'
+    url: /ttt/267/22-do-tri-thong-minh-tim-nam-so-con-thieu/
+  - slug: 22b-ket-qua-dau-hoi-thay-boi-so-nao-264-265
+    section: Kết quả Đo trí thông minh
+    title: 'Kết quả: Dấu ? thay bởi số nào? (TTT2 số 264+265)'
+    pages: '22'
+    url: /ttt/267/22b-ket-qua-dau-hoi-thay-boi-so-nao-264-265/
+  - slug: 23-rung-cuoi-con-gi
+    section: Rừng cười
+    title: 'Kì này: Con gì?'
+    pages: '23'
+    url: /ttt/267/23-rung-cuoi-con-gi/
+  - slug: 23b-ket-qua-dan-gi-264-265
+    section: Kết quả Rừng cười
+    title: 'Kết quả: Đàn gì? (TTT2 số 264+265)'
+    pages: '23'
+    url: /ttt/267/23b-ket-qua-dan-gi-264-265/
+  - slug: 24-vao-tham-vuon-anh-the-jungle-quest
+    section: Vào thăm vườn Anh
+    title: 'Kì này: The Jungle Quest'
+    pages: '24'
+    url: /ttt/267/24-vao-tham-vuon-anh-the-jungle-quest/
+  - slug: 24b-ket-qua-idioms-264-265
+    section: Kết quả Vào thăm vườn Anh
+    title: 'Kết quả: Idioms (TTT2 số 264+265)'
+    pages: '24'
+    url: /ttt/267/24b-ket-qua-idioms-264-265/
+  - slug: 25-de-thi-thu-mon-toan-chuyen
+    section: Ôn thi vào lớp 10
+    title: Đề thi thử môn Toán chuyên
+    pages: '25'
+    url: /ttt/267/25-de-thi-thu-mon-toan-chuyen/
+  - slug: 26-huong-dan-giai-de-thi-thu-mon-toan-chuyen
+    section: Hướng dẫn giải
+    title: Hướng dẫn giải Đề thi thử môn Toán chuyên
+    pages: 26-28
+    url: /ttt/267/26-huong-dan-giai-de-thi-thu-mon-toan-chuyen/
+  - slug: 28-compa-vui-tinh-co-gia-tri-lon-nhat-khong
+    section: Compa vui... tính
+    title: 'Compa vui... tính: Có giá trị lớn nhất không? & Kết quả Có tồn tại không?'
+    pages: '28'
+    url: /ttt/267/28-compa-vui-tinh-co-gia-tri-lon-nhat-khong/
+  - slug: 29-de-thi-cau-lac-bo-ttt-ki-79-va-ket-qua-ki-77
+    section: Câu lạc bộ Toán Tuổi thơ
+    title: Đề thi Câu lạc bộ TTT Kì 79 và Kết quả Kì 77
+    pages: '29'
+    url: /ttt/267/29-de-thi-cau-lac-bo-ttt-ki-79-va-ket-qua-ki-77/
+  - slug: 30-giai-toan-hoc-anh-so-267
+    section: Giải toán học Anh
+    title: Giải toán học Anh — Problem 58(267) & Kết quả Problem 56(264+265)
+    pages: '30'
+    url: /ttt/267/30-giai-toan-hoc-anh-so-267/
+  - slug: 30b-thong-bao-tam-dung-olympic-van-toan-tuoi-tho-2025
+    section: Thông báo
+    title: Thông báo tạm dừng tổ chức Olympic Văn - Toán Tuổi thơ toàn quốc năm 2025
+    pages: '30'
+    url: /ttt/267/30b-thong-bao-tam-dung-olympic-van-toan-tuoi-tho-2025/
+  - slug: 31-thi-tham-thi-tham-thoi
+    section: Thì thầm... Thì thầm thôi...
+    title: Thì thầm... Thì thầm thôi...
+    pages: '31'
+    url: /ttt/267/31-thi-tham-thi-tham-thoi/
+  - slug: 32-thi-giai-toan-qua-thu-so-267
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư — Số 267
+    pages: '32'
+    url: /ttt/267/32-thi-giai-toan-qua-thu-so-267/
+- issue: '268'
+  volume: 26
+  month: 5
+  year: 2025
+  pages: 36
+  title: Toán Tuổi Thơ 2 — Số 268 (05/2025)
+  url: /ttt/268/
+  cover: /public/ttt/268/photos/cover.webp
+  articles:
+  - slug: 00-nxb-giao-duc-tham-gia-hoi-sach-2025
+    section: Tin tức
+    title: Nhà xuất bản Giáo dục Việt Nam tham gia Hội sách chào mừng Ngày Sách và Văn hóa đọc Việt Nam lần thứ Tư năm 2025
+    pages: Bìa 2
+    url: /ttt/268/00-nxb-giao-duc-tham-gia-hoi-sach-2025/
+  - slug: 02-mot-so-bai-toan-dep-trong-ki-thi-olympic-hinh-hoc-iran-nam-2024
+    section: Nhìn ra thế giới
+    title: Một số bài toán đẹp trong kì thi Olympic Hình học Iran năm 2024
+    pages: 2-4
+    url: /ttt/268/02-mot-so-bai-toan-dep-trong-ki-thi-olympic-hinh-hoc-iran-nam-2024/
+  - slug: 05-dau-gi
+    section: Rừng cười
+    title: Dấu gì?
+    pages: '5'
+    url: /ttt/268/05-dau-gi/
+  - slug: 06-a-flashback-to-50-years-ago
+    section: Vào thăm Vườn Anh
+    title: A flashback to 50 years ago
+    pages: '6'
+    url: /ttt/268/06-a-flashback-to-50-years-ago/
+  - slug: 07-phai-chang-bieu-thuc-co-hai-gia-tri
+    section: Sai ở đâu? Sửa cho đúng
+    title: Phải chăng biểu thức có hai giá trị?
+    pages: '7'
+    url: /ttt/268/07-phai-chang-bieu-thuc-co-hai-gia-tri/
+  - slug: 08-ke-tinh-nghi
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: Kẻ tình nghi
+    pages: '8'
+    url: /ttt/268/08-ke-tinh-nghi/
+  - slug: 10-mot-so-bai-toan-toi-uu
+    section: Dạy - Học
+    title: Một số bài toán tối ưu
+    pages: 10–13
+    url: /ttt/268/10-mot-so-bai-toan-toi-uu/
+  - slug: 14-do-tri-thong-minh-hinh-nao-the-nhi
+    section: Đo trí thông minh
+    title: 'Đo trí thông minh — Kì này: Hình nào thế nhỉ? & Kết quả: Thay bởi hình nào?'
+    pages: '14'
+    url: /ttt/268/14-do-tri-thong-minh-hinh-nao-the-nhi/
+  - slug: 15-compa-vui-tinh-thay-cac-chu-cai-boi-cac-chu-so
+    section: Compa vui... tính
+    title: 'Compa vui... tính — Kì này: Thay các chữ cái bởi các chữ số & Kết quả: Năm số nào trên bảng?'
+    pages: '15'
+    url: /ttt/268/15-compa-vui-tinh-thay-cac-chu-cai-boi-cac-chu-so/
+  - slug: 16-ket-qua-giai-toan-qua-thu-so-266
+    section: Kết quả Giải toán qua thư
+    title: Kết quả Giải toán qua thư — Số 266 (Bài 1–2)
+    pages: '16'
+    url: /ttt/268/16-ket-qua-giai-toan-qua-thu-so-266/
+  - slug: 21-thach-dau-tran-dau-thu-217
+    section: Thách đấu
+    title: Trận đấu thứ 217 & Kết quả Trận đấu thứ 215
+    pages: '21'
+    url: /ttt/268/21-thach-dau-tran-dau-thu-217/
+  - slug: 22-hoc-ra-sao-tim-hieu-them-ve-tinh-chat-ba-duong-trung-tuyen
+    section: Học ra sao?
+    title: Tìm hiểu thêm về tính chất ba đường trung tuyến của một tam giác
+    pages: 22-23
+    url: /ttt/268/22-hoc-ra-sao-tim-hieu-them-ve-tinh-chat-ba-duong-trung-tuyen/
+  - slug: 24-on-thi-vao-lop-10-de-thi-thu-mon-toan-chuyen
+    section: Ôn thi vào lớp 10
+    title: Đề thi thử môn Toán chuyên
+    pages: '24'
+    url: /ttt/268/24-on-thi-vao-lop-10-de-thi-thu-mon-toan-chuyen/
+  - slug: 25-huong-dan-giai-de-thi-thu-mon-toan-chuyen-267
+    section: Ôn thi vào lớp 10
+    title: Hướng dẫn giải đề thi thử môn Toán chuyên (Đề đăng trên TTT2 số 267)
+    pages: '25'
+    url: /ttt/268/25-huong-dan-giai-de-thi-thu-mon-toan-chuyen-267/
+  - slug: 29-cau-lac-bo-ttt-ki-80
+    section: Câu lạc bộ Toán Tuổi Thơ
+    title: Câu lạc bộ Toán Tuổi Thơ — Kì 80
+    pages: 29-30
+    url: /ttt/268/29-cau-lac-bo-ttt-ki-80/
+  - slug: 30-giai-toan-hoc-anh
+    section: Giải toán học Anh
+    title: Giải toán học Anh — Problem 59(268)
+    pages: '30'
+    url: /ttt/268/30-giai-toan-hoc-anh/
+  - slug: 31-thi-tham-thi-tham-thoi
+    section: Thì thầm... Thì thầm thôi...
+    title: Thì thầm... Thì thầm thôi...
+    pages: '31'
+    url: /ttt/268/31-thi-tham-thi-tham-thoi/
+  - slug: 32-thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư — Số 268
+    pages: '32'
+    url: /ttt/268/32-thi-giai-toan-qua-thu/
+- issue: 269-270
+  volume: 26
+  month: 9
+  year: 2025
+  pages: 69
+  title: Toán Tuổi Thơ 2 — Số 269-270 (09/2025) — Chào mừng ngày Quốc khánh 2-9
+  url: /ttt/269-270/
+  cover: /public/ttt/269-270/photos/cover.webp
+  articles:
+  - slug: 02-dinh-li-bon-diem-va-ung-dung
+    section: Dành cho các nhà toán học nhỏ
+    title: Định lí bốn điểm và ứng dụng
+    pages: 2-7
+    url: /ttt/269-270/02-dinh-li-bon-diem-va-ung-dung/
+  - slug: 08-vu-mat-trom-tren-xe
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: Vụ mất trộm trên xe
+    pages: 8-9
+    url: /ttt/269-270/08-vu-mat-trom-tren-xe/
+  - slug: 10-thay-boi-hinh-nao
+    section: Đo trí thông minh
+    title: Thay bởi hình nào?
+    pages: '10'
+    url: /ttt/269-270/10-thay-boi-hinh-nao/
+  - slug: 11-da-la-gia-tri-lon-nhat-chua
+    section: Sai ở đâu? Sửa cho đúng
+    title: Đã là giá trị lớn nhất chưa? và Kết quả Còn phân vân gì hay không? (TTT2 số 267)
+    pages: 11–12
+    url: /ttt/269-270/11-da-la-gia-tri-lon-nhat-chua/
+  - slug: 12-co-la-so-nguyen-khong
+    section: Compa vui tính
+    title: Có là số nguyên không? và Kết quả Có giá trị lớn nhất không? (TTT2 số 267)
+    pages: '12'
+    url: /ttt/269-270/12-co-la-so-nguyen-khong/
+  - slug: 13-bat-dang-thuc-trong-ki-thi-vao-lop-10-thpt-nam-2025
+    section: Giải toán thế nào?
+    title: Bất đẳng thức trong kì thi vào lớp 10 THPT, năm 2025
+    pages: 13–16
+    url: /ttt/269-270/13-bat-dang-thuc-trong-ki-thi-vao-lop-10-thpt-nam-2025/
+  - slug: 17-phuong-trinh-nghiem-nguyen-trong-ki-thi-vao-lop-10-thpt-nam-2025
+    section: Chuyên đề
+    title: Phương trình nghiệm nguyên trong kì thi vào lớp 10 THPT, năm 2025
+    pages: 17–20
+    url: /ttt/269-270/17-phuong-trinh-nghiem-nguyen-trong-ki-thi-vao-lop-10-thpt-nam-2025/
+  - slug: 21-tran-dau-thu-hai-tram-muoi-tam
+    section: Thách đấu
+    title: Trận đấu thứ hai trăm mười tám và Kết quả Trận đấu thứ hai trăm mười sáu (TTT2 số 267)
+    pages: '21'
+    url: /ttt/269-270/21-tran-dau-thu-hai-tram-muoi-tam/
+  - slug: 22-ong-but-lam-sung
+    section: Danh nhân khoa học
+    title: Ông bụt làm súng
+    pages: 22-24
+    url: /ttt/269-270/22-ong-but-lam-sung/
+  - slug: 25-de-thi-thu-mon-toan-chuyen
+    section: Ôn thi vào lớp 10
+    title: Đề thi thử môn Toán chuyên
+    pages: '25'
+    url: /ttt/269-270/25-de-thi-thu-mon-toan-chuyen/
+  - slug: 26-huong-dan-giai-de-thi-thu-mon-toan-chuyen
+    section: Ôn thi vào lớp 10
+    title: Hướng dẫn giải đề thi thử môn Toán chuyên
+    pages: 26-27
+    url: /ttt/269-270/26-huong-dan-giai-de-thi-thu-mon-toan-chuyen/
+  - slug: 28-chao-nam-hoc-moi
+    section: Vào thăm Vườn Anh
+    title: Chào năm học mới! — Kết quả The Jungle Quest
+    pages: '28'
+    url: /ttt/269-270/28-chao-nam-hoc-moi/
+  - slug: 29-goc-olympic-ki-81
+    section: Góc Olympic
+    title: Góc Olympic — Kì 81 và Kết quả Kì 79
+    pages: 29-30
+    url: /ttt/269-270/29-goc-olympic-ki-81/
+  - slug: 30-giai-toan-hoc-anh-problem-60
+    section: Giải toán học Anh
+    title: Giải toán học Anh — Problem 60(269+270) và Kết quả Problem 56(267)
+    pages: '30'
+    url: /ttt/269-270/30-giai-toan-hoc-anh-problem-60/
+  - slug: 31-rung-cuoi-con-gi
+    section: Rừng cười
+    title: Con gì?
+    pages: '31'
+    url: /ttt/269-270/31-rung-cuoi-con-gi/
+  - slug: 32-ket-qua-giai-toan-qua-thu
+    section: Giải toán qua thư
+    title: Kết quả Giải toán qua thư (Kì 267)
+    pages: '32'
+    url: /ttt/269-270/32-ket-qua-giai-toan-qua-thu/
+  - slug: 36-duoc-thuong-ki-nay-thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: Được thưởng kì này — Thi giải toán qua thư
+    pages: '36'
+    url: /ttt/269-270/36-duoc-thuong-ki-nay-thi-giai-toan-qua-thu/
+  - slug: 37-su-dung-mot-tinh-chat-quen-thuoc-de-giai-toan
+    section: Giải toán thế nào?
+    title: Sử dụng một tính chất quen thuộc để giải toán
+    pages: 37-42
+    url: /ttt/269-270/37-su-dung-mot-tinh-chat-quen-thuoc-de-giai-toan/
+  - slug: 43-mot-so-bai-toan-tinh-gia-tri-cua-bieu-thuc-co-chua-can
+    section: Dạy - Học (Chương trình Giáo dục Phổ thông mới - Chương trình 2018)
+    title: Một số bài toán tính giá trị của biểu thức có chứa căn
+    pages: '43'
+    url: /ttt/269-270/43-mot-so-bai-toan-tinh-gia-tri-cua-bieu-thuc-co-chua-can/
+  - slug: 50-de-tu-luyen-olympic-ttt-thcs-tp-hue
+    section: Đề tự luyện Olympic Toán Tuổi Thơ
+    title: Đề tự luyện Olympic Toán Tuổi Thơ — Đề thi cá nhân THCS (Sở GD&ĐT TP. Huế)
+    pages: 50-51
+    url: /ttt/269-270/50-de-tu-luyen-olympic-ttt-thcs-tp-hue/
+  - slug: 52-de-tu-luyen-olympic-ttt-thcs-tp-hcm
+    section: Đề tự luyện Olympic Toán Tuổi Thơ
+    title: Đề tự luyện Olympic Toán Tuổi Thơ — Đề thi cá nhân THCS (Sở GD&ĐT TP. Hồ Chí Minh)
+    pages: 52-53
+    url: /ttt/269-270/52-de-tu-luyen-olympic-ttt-thcs-tp-hcm/
+  - slug: 54-de-tu-luyen-olympic-ttt-thcs-nguyen-ngoc-han
+    section: Đề tự luyện Olympic Toán Tuổi Thơ
+    title: Đề tự luyện Olympic Toán Tuổi Thơ — Đề thi cá nhân THCS (Nguyễn Ngọc Hân)
+    pages: '54'
+    url: /ttt/269-270/54-de-tu-luyen-olympic-ttt-thcs-nguyen-ngoc-han/
+  - slug: 56-tien-te-va-lai-suat
+    section: Toán quanh ta
+    title: Tiền tệ và lãi suất
+    pages: 56–60
+    url: /ttt/269-270/56-tien-te-va-lai-suat/
+  - slug: 61-bai-toan-hinh-hoc-imo-2025
+    section: Nhìn ra thế giới
+    title: Bài toán Hình học trong kì thi Olympic Toán quốc tế năm 2025
+    pages: 61–62
+    url: /ttt/269-270/61-bai-toan-hinh-hoc-imo-2025/
+  - slug: 63-thi-tham-thi-tham-thoi
+    section: Thì thầm... Thì thầm thôi...
+    title: Thì thầm... Thì thầm thôi...
+    pages: '63'
+    url: /ttt/269-270/63-thi-tham-thi-tham-thoi/
+  - slug: 64-thi-giai-toan-qua-thu-269-270
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư — Số 269+270
+    pages: '64'
+    url: /ttt/269-270/64-thi-giai-toan-qua-thu-269-270/

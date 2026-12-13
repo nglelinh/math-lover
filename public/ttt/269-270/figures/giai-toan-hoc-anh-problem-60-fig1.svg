@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 280" width="290" height="280">
+  <style>
+    .line { stroke: #1a1a1a; stroke-width: 1.4; fill: none; }
+    .shade { fill: #c8d6a3; stroke: #1a1a1a; stroke-width: 1.2; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 16px; fill: #1a1a1a; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <!-- Shaded congruent right triangles AFE and MHP -->
+  <polygon class="shade" points="40.0,40.0 93.6,40.0 93.6,240.0" />
+  <polygon class="shade" points="140.0,40.0 193.6,40.0 193.6,240.0" />
+
+  <!-- Square ABCD -->
+  <rect class="line" x="40.0" y="40.0" width="200.0" height="200.0" />
+  <!-- Internal segments -->
+  <line class="line" x1="140.0" y1="40.0" x2="140.0" y2="240.0" />
+  <line class="line" x1="140.0" y1="40.0" x2="240.0" y2="213.2" />
+  <line class="line" x1="140.0" y1="40.0" x2="93.6" y2="66.8" />
+  <line class="line" x1="93.6" y1="66.8" x2="193.6" y2="240.0" />
+  <line class="line" x1="193.6" y1="240.0" x2="240.0" y2="213.2" />
+
+  <!-- Labels -->
+  <text class="lbl" x="34.0" y="30.0">A</text>
+  <text class="lbl" x="88.6" y="30.0">F</text>
+  <text class="lbl" x="133.0" y="30.0">M</text>
+  <text class="lbl" x="187.6" y="30.0">H</text>
+  <text class="lbl" x="235.0" y="30.0">B</text>
+  <text class="lbl" x="34.0" y="260.0">D</text>
+  <text class="lbl" x="88.6" y="260.0">E</text>
+  <text class="lbl" x="188.6" y="260.0">P</text>
+  <text class="lbl" x="235.0" y="260.0">C</text>
+  <text class="lbl" x="248.0" y="218.2">N</text>
+  <text class="lbl" x="77.6" y="71.8">Q</text>
+</svg>
