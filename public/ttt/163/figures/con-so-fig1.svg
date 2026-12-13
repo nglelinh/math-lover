@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 665 146" width="665" height="146">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #94a3b8; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .title { font-family: Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; fill: #111827; text-anchor: middle; }
+    .team { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #111827; }
+    .small { font-family: Arial, Helvetica, sans-serif; font-size: 11px; fill: #111827; text-anchor: middle; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <!-- Bảng A -->
+  <text x="165" y="18" class="title">BẢNG A</text>
+  <text x="8" y="42" class="team">Hà Nội</text>
+  <text x="8" y="64" class="team">Hải Phòng</text>
+  <text x="8" y="86" class="team">Nam Định</text>
+  <text x="8" y="108" class="team">Quảng Ninh</text>
+  <text x="8" y="130" class="team">Thừa Thiên - Huế</text>
+
+  <!-- Hà Nội vs Hải Phòng -> Hà Nội thắng (3-1) -->
+  <polyline points="88,38 128,38 128,60 88,60" class="line" />
+  <line x1="128" y1="49" x2="225" y2="49" class="line" />
+  <text x="176" y="42" class="small">Hà Nội thắng</text>
+  <text x="176" y="63" class="small">3 - 1</text>
+
+  <!-- Nam Định vs Quảng Ninh -> Nam Định thắng (2-0) -->
+  <polyline points="88,82 128,82 128,104 88,104" class="line" />
+  <line x1="128" y1="93" x2="195" y2="93" class="line" />
+  <text x="168" y="86" class="small">Nam Định thắng</text>
+  <text x="162" y="107" class="small">2 - 0</text>
+
+  <!-- Nam Định vs Thừa Thiên - Huế -> Nam Định thắng (3-2) -->
+  <polyline points="195,93 195,126 116,126" class="line" />
+  <line x1="195" y1="110" x2="225" y2="110" class="line" />
+  <text x="212" y="103" class="small">3 - 2</text>
+  <text x="236" y="128" class="small">Nam Định thắng</text>
+
+  <!-- Final A: Hà Nội vs Nam Định -> Hà Nội thắng (1-0) -->
+  <polyline points="225,49 225,110" class="line" />
+  <line x1="225" y1="80" x2="310" y2="80" class="line" />
+  <text x="268" y="73" class="small">Hà Nội thắng</text>
+  <text x="268" y="94" class="small">1 - 0</text>
+
+  <!-- Divider -->
+  <line x1="322" y1="8" x2="322" y2="138" class="dashed" />
+
+  <!-- Bảng B -->
+  <text x="485" y="18" class="title">BẢNG B</text>
+  <text x="334" y="42" class="team">Đà Nẵng</text>
+  <text x="334" y="64" class="team">Long An</text>
+  <text x="334" y="86" class="team">TP. Hồ Chí Minh</text>
+  <text x="334" y="108" class="team">Bình Định</text>
+  <text x="334" y="130" class="team">Cần Thơ</text>
+
+  <!-- Long An vs TP. Hồ Chí Minh -> Long An thắng (2-1) -->
+  <polyline points="426,60 456,60 456,82 436,82" class="line" />
+  <line x1="456" y1="71" x2="492" y2="71" class="line" />
+  <text x="474" y="65" class="small">2 - 1</text>
+  <text x="498" y="86" class="small">Long An thắng</text>
+
+  <!-- Đà Nẵng vs Long An -> Đà Nẵng thắng (2-1) -->
+  <polyline points="402,38 492,38 492,71" class="line" />
+  <line x1="492" y1="54" x2="572" y2="54" class="line" />
+  <text x="534" y="47" class="small">Đà Nẵng thắng</text>
+  <text x="534" y="68" class="small">2 - 1</text>
+
+  <!-- Bình Định vs Cần Thơ -> Bình Định thắng (1-0) -->
+  <polyline points="404,104 456,104 456,126 404,126" class="line" />
+  <line x1="456" y1="115" x2="572" y2="115" class="line" />
+  <text x="514" y="108" class="small">Bình Định thắng</text>
+  <text x="514" y="129" class="small">1 - 0</text>
+
+  <!-- Final B: Đà Nẵng vs Bình Định -> Đà Nẵng thắng (3-2) -->
+  <polyline points="572,54 572,115" class="line" />
+  <line x1="572" y1="84" x2="655" y2="84" class="line" />
+  <text x="614" y="77" class="small">Đà Nẵng thắng</text>
+  <text x="614" y="98" class="small">3 - 2</text>
+</svg>

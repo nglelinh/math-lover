@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 285" width="280" height="285">
+  <rect width="280" height="285" fill="#ffffff"/>
+  <!-- Left arc (part of circle centered at A2) and Right arc (part of circle centered at A1) -->
+  <path d="M 122,26.4 A 130.0,130.0 0 0,0 122,263.6" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <path d="M 198,26.4 A 130.0,130.0 0 0,1 198,263.6" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <!-- Full lens boundary arcs passing through B, A1, C and B, A2, C -->
+  <path d="M 160.0,32.4 A 130.0,130.0 0 0,0 160.0,257.6" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <path d="M 160.0,32.4 A 130.0,130.0 0 0,1 160.0,257.6" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <!-- Segments -->
+  <line x1="160.0" y1="32.4" x2="160.0" y2="257.6" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="95.0" y1="145.0" x2="225.0" y2="145.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="55.0" y1="82.0" x2="190.0" y2="82.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="55.0" y1="82.0" x2="95.0" y2="145.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="190.0" y1="82.0" x2="225.0" y2="145.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="95.0" y1="145.0" x2="190.0" y2="82.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="225.0" y1="145.0" x2="55.0" y2="82.0" stroke="#0284c7" stroke-width="1.4"/>
+  <!-- Labels -->
+  <text x="156.0" y="24.4" font-family="Times New Roman, serif" font-size="16" fill="#0f172a">B</text>
+  <text x="164.0" y="273.6" font-family="Times New Roman, serif" font-size="16" fill="#0f172a">C</text>
+  <text x="73.0" y="150.0" font-family="Times New Roman, serif" font-size="15" fill="#0f172a">A<tspan dy="4" font-size="11">1</tspan></text>
+  <text x="231.0" y="150.0" font-family="Times New Roman, serif" font-size="15" fill="#0f172a">A<tspan dy="4" font-size="11">2</tspan></text>
+  <text x="37.0" y="78.0" font-family="Times New Roman, serif" font-size="15" fill="#0f172a">A<tspan dy="4" font-size="11">k</tspan></text>
+  <text x="195.0" y="78.0" font-family="Times New Roman, serif" font-size="15" fill="#0f172a">A<tspan dy="4" font-size="11">j</tspan></text>
+  <text x="135.6" y="106.1" font-family="Times New Roman, serif" font-size="15" fill="#0f172a">M</text>
+</svg>

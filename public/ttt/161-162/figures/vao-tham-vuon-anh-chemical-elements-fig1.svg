@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 340" width="340" height="340">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect x="12" y="132" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="12" y="180" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="36" y="132" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <text x="48.0" y="149.0" text-anchor="middle" font-weight="bold">I</text>
+  <rect x="36" y="156" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="36" y="180" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="36" y="204" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="60" y="132" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="60" y="180" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <text x="72.0" y="197.0" text-anchor="middle" font-weight="bold">S</text>
+  <rect x="84" y="60" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <text x="96.0" y="77.0" text-anchor="middle" font-weight="bold">S</text>
+  <rect x="84" y="132" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="84" y="180" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="108" y="60" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="108" y="180" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="108" y="276" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="132" y="60" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="132" y="180" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <text x="144.0" y="197.0" text-anchor="middle" font-weight="bold">O</text>
+  <rect x="132" y="204" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="132" y="228" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="132" y="252" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="132" y="276" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="132" y="300" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="156" y="12" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="156" y="60" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="156" y="180" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="156" y="276" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="180" y="12" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <text x="192.0" y="29.0" text-anchor="middle" font-weight="bold">A</text>
+  <rect x="180" y="36" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="180" y="60" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="180" y="84" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="180" y="108" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="180" y="132" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="180" y="156" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="180" y="180" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="180" y="204" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <text x="192.0" y="221.0" text-anchor="middle" font-weight="bold">M</text>
+  <rect x="180" y="276" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <text x="192.0" y="293.0" text-anchor="middle" font-weight="bold">D</text>
+  <rect x="204" y="12" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="204" y="60" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="204" y="108" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <text x="216.0" y="125.0" text-anchor="middle" font-weight="bold">O</text>
+  <rect x="204" y="180" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="228" y="12" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="228" y="108" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="252" y="12" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="252" y="108" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="276" y="12" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <text x="288.0" y="29.0" text-anchor="middle" font-weight="bold">N</text>
+  <rect x="276" y="108" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="276" y="132" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <text x="288.0" y="149.0" text-anchor="middle" font-weight="bold">E</text>
+  <rect x="276" y="156" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="276" y="180" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <rect x="300" y="108" width="24" height="24" fill="#fff140" stroke="#900" stroke-width="1.2"/>
+  <text x="312.0" y="125.0" text-anchor="middle" font-weight="bold">E</text>
+</svg>

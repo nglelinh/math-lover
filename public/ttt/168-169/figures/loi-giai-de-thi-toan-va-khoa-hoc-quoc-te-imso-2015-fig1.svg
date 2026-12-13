@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 218" width="310" height="218">
+  <rect x="0" y="0" width="310" height="218" fill="#ffffff"/>
+  <polygon points="35.0,188.0 155.0,28.0 275.0,118.0" fill="#38bdf8" fill-opacity="0.75" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="35.0" y="28.0" width="240.0" height="160.0" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="35.00" y="20.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">D</text>
+  <text x="155.00" y="20.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">E</text>
+  <text x="275.00" y="20.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">C</text>
+  <text x="35.00" y="204.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">A</text>
+  <text x="275.00" y="204.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">B</text>
+  <text x="287.00" y="122.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">F</text>
+  <text x="95.00" y="20.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">d</text>
+  <text x="215.00" y="20.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">e</text>
+  <text x="23.00" y="108.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">c</text>
+  <text x="287.00" y="73.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">f</text>
+  <text x="85.00" y="104.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">a</text>
+  <text x="225.00" y="67.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">b</text>
+  <text x="159.00" y="169.00" font-family="serif" font-size="13" text-anchor="middle" fill="#0f172a">25</text>
+</svg>

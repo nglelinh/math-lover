@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 250" width="275" height="250">
+  <rect width="275" height="250" fill="#ffffff"/>
+  <circle cx="140.64" cy="129.36" r="94.64" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="46.00" y1="224.00" x2="46.00" y2="26.72" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="46.00" y1="224.00" x2="255.28" y2="224.00" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="46.00" y1="184.00" x2="115.28" y2="224.00" stroke="#0284c7" stroke-width="1.5"/>
+  <path d="M 46.0,215.0 L 55.0,215.0 L 55.0,224.0" fill="none" stroke="#0284c7" stroke-width="1.1"/>
+  <path d="M 46.00,202.00 A 18.0,18.0 0 0,0 61.59,193.00" fill="none" stroke="#0284c7" stroke-width="1.1"/>
+  <line x1="32.0" y1="187.0" x2="32.0" y2="221.0" stroke="#0f172a" stroke-width="1.0"/>
+  <path d="M 29.0,192.0 L 32.0,186.0 L 35.0,192.0" fill="none" stroke="#0f172a" stroke-width="1.0"/>
+  <path d="M 29.0,216.0 L 32.0,222.0 L 35.0,216.0" fill="none" stroke="#0f172a" stroke-width="1.0"/>
+  <text x="34.00" y="133.36" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">Q</text>
+  <text x="34.00" y="188.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">R</text>
+  <text x="44.00" y="240.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">S</text>
+  <text x="115.28" y="240.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">T</text>
+  <text x="146.64" y="240.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">V</text>
+  <text x="61.00" y="206.00" font-family="sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">60°</text>
+  <text x="18.00" y="208.00" font-family="sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">1m</text>
+</svg>

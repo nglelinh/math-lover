@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 250" width="265" height="250">
+  <rect width="265" height="250" rx="4" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 13px; }
+    .lbl-it { font-size: 13px; font-style: italic; }
+  </style>
+  <line x1="88.1" y1="21.7" x2="35.0" y2="110.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="35.0" y1="110.0" x2="235.0" y2="110.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="235.0" y1="110.0" x2="88.1" y2="21.7" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="88.1" y1="21.7" x2="88.1" y2="221.7" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="88.1" y1="21.7" x2="135.0" y2="110.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="88.1" y1="21.7" x2="141.1" y2="110.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="35.0" y1="110.0" x2="88.1" y2="221.7" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="88.1" y1="221.7" x2="235.0" y2="110.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="88.1" y1="221.7" x2="141.1" y2="110.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="141.1" y1="110.0" x2="88.1" y2="198.3" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="88.1" y1="198.3" x2="235.0" y2="110.0" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="84.1" y="14.7" class="lbl">A</text>
+  <text x="21.0" y="114.0" class="lbl">B</text>
+  <text x="241.0" y="114.0" class="lbl">C</text>
+  <text x="92.1" y="124.0" class="lbl">H</text>
+  <text x="130.0" y="125.0" class="lbl">M</text>
+  <text x="145.1" y="124.0" class="lbl">E</text>
+  <text x="75.1" y="196.3" class="lbl">F</text>
+  <text x="107.6" y="200.9" class="lbl">I</text>
+  <text x="84.1" y="237.7" class="lbl">D</text>
+</svg>

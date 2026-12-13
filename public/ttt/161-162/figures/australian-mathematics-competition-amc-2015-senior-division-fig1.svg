@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 205" width="230" height="205">
+  <rect width="230" height="205" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blk { stroke: #1A1A1A; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0095DA; stroke-width: 1.3; fill: none; stroke-dasharray: 4,3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #1A1A1A; text-anchor: middle; }
+  </style>
+  <polygon class="seg" points="105.00,32.00 165.00,32.00 165.00,92.00 105.00,92.00"/>
+  <polygon class="seg" points="105.00,32.00 105.00,92.00 53.04,62.00"/>
+  <polygon class="seg" points="105.00,92.00 165.00,92.00 183.54,149.06 135.00,184.33 86.46,149.06"/>
+  <text class="lbl" x="87.00" y="106.00">x</text>
+</svg>

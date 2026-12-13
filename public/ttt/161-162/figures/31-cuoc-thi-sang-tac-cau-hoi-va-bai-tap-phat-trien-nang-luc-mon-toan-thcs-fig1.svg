@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 175" width="360" height="175">
+  <rect width="360" height="175" fill="#ffffff"/>
+  <polygon points="180.0,39.7 35.0,145.0 325.0,145.0" fill="none" stroke="#0b77b7" stroke-width="1.8"/>
+  <line x1="180.0" y1="39.7" x2="214.2" y2="145.0" stroke="#0b77b7" stroke-width="1.6"/>
+  <line x1="113.3" y1="94.3" x2="107.4" y2="86.2" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="107.6" y1="98.4" x2="101.7" y2="90.3" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="252.6" y1="86.2" x2="246.7" y2="94.3" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="258.3" y1="90.3" x2="252.4" y2="98.4" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="121.1" y1="140.0" x2="121.1" y2="150.0" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="128.1" y1="140.0" x2="128.1" y2="150.0" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="201.9" y1="90.8" x2="192.4" y2="93.9" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="269.6" y1="140.0" x2="269.6" y2="150.0" stroke="#0b77b7" stroke-width="1.5"/>
+  <text x="175.0" y="31.7" font-family="sans-serif" font-size="14" fill="#111">A</text>
+  <text x="29.0" y="163.0" font-family="sans-serif" font-size="14" fill="#111">B</text>
+  <text x="209.2" y="163.0" font-family="sans-serif" font-size="14" fill="#111">D</text>
+  <text x="321.0" y="163.0" font-family="sans-serif" font-size="14" fill="#111">C</text>
+</svg>
