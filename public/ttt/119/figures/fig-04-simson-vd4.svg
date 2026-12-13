@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 14px; font-weight: 600; }
+    .sm { font-size: 12px; }
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.4; stroke-dasharray: 5,4; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .circ { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+
+  <circle cx="140" cy="130" r="82" class="circ"/>
+  <polygon points="114.7,52.0 70.5,173.5 217.1,158.0" class="line"/>
+  <line x1="-12.9" y1="153.4" x2="273.1" y2="90.1" class="line"/>
+  <line x1="147.1" y1="211.7" x2="273.1" y2="90.1" class="aux"/>
+  <line x1="147.1" y1="211.7" x2="-12.9" y2="153.4" class="aux"/>
+  <line x1="147.1" y1="211.7" x2="137.5" y2="120.1" class="aux"/>
+  <line x1="67.1" y1="182.6" x2="210.1" y2="150.9" class="aux"/>
+  <text x="110.66060646125432" y="44.0133656637974" class="lbl">A</text>
+  <text x="55.46005611517306" y="178.4533796671228" class="lbl">B</text>
+  <text x="223.0547949044445" y="163.04565175270483" class="lbl">C</text>
+  <text x="143.14677090530796" y="227.68796524352314" class="lbl">M</text>
+  <text x="278.1041858002872" y="87.05230357572435" class="lbl">P</text>
+  <text x="-27.862093480869532" y="157.44950138821707" class="lbl">Q</text>
+  <text x="133.52156486039547" y="113.1102469852392" class="lbl">K</text>
+  <text x="145.33416788285172" y="178.89910611438117" class="sm">D</text>
+  <text x="215.1254783527976" y="154.87013440962374" class="sm">E</text>
+  <text x="54.142338712219214" y="190.5687333158701" class="sm">F</text>
+
+</svg>
