@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 175" width="100%" style="max-width:480px;display:block;margin:1rem auto;">
+  <rect width="100%" height="100%" fill="#ffffff" rx="6"/>
+  <rect x="40" y="20" width="45" height="45" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="62.5" y="48" font-family="serif" font-size="18" fill="#0f172a" text-anchor="middle">a</text>
+  <rect x="85" y="20" width="45" height="45" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="107.5" y="48" font-family="serif" font-size="18" fill="#0f172a" text-anchor="middle">b</text>
+  <rect x="130" y="20" width="45" height="45" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="152.5" y="48" font-family="serif" font-size="18" fill="#0f172a" text-anchor="middle">c</text>
+  <rect x="40" y="65" width="45" height="45" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="62.5" y="93" font-family="serif" font-size="18" fill="#0f172a" text-anchor="middle">d</text>
+  <rect x="85" y="65" width="45" height="45" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="107.5" y="93" font-family="serif" font-size="18" fill="#0f172a" text-anchor="middle">e</text>
+  <rect x="130" y="65" width="45" height="45" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="152.5" y="93" font-family="serif" font-size="18" fill="#0f172a" text-anchor="middle">f</text>
+  <rect x="40" y="110" width="45" height="45" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="62.5" y="138" font-family="serif" font-size="18" fill="#0f172a" text-anchor="middle">g</text>
+  <rect x="85" y="110" width="45" height="45" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="107.5" y="138" font-family="serif" font-size="18" fill="#0f172a" text-anchor="middle">h</text>
+  <rect x="130" y="110" width="45" height="45" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="152.5" y="138" font-family="serif" font-size="18" fill="#0f172a" text-anchor="middle">k</text>
+</svg>
