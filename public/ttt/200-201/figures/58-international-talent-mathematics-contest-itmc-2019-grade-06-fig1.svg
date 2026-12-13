@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" width="260" height="250" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="260" height="250" fill="#ffffff"/>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0095d9"/></marker></defs>
+  <line x1="78.0" y1="212.0" x2="78.0" y2="28.0" stroke="#0095d9" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="46.0" y1="180.0" x2="230.0" y2="180.0" stroke="#0095d9" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <text x="78.0" y="228.0" font-size="12" fill="#1a2430" text-anchor="middle">2</text>
+  <text x="32.0" y="184.0" font-size="12" fill="#1a2430" text-anchor="middle">2</text>
+  <line x1="110.0" y1="212.0" x2="110.0" y2="28.0" stroke="#0095d9" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="46.0" y1="148.0" x2="230.0" y2="148.0" stroke="#0095d9" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <text x="110.0" y="228.0" font-size="12" fill="#1a2430" text-anchor="middle">4</text>
+  <text x="32.0" y="152.0" font-size="12" fill="#1a2430" text-anchor="middle">4</text>
+  <line x1="142.0" y1="212.0" x2="142.0" y2="28.0" stroke="#0095d9" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="46.0" y1="116.0" x2="230.0" y2="116.0" stroke="#0095d9" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <text x="142.0" y="228.0" font-size="12" fill="#1a2430" text-anchor="middle">6</text>
+  <text x="32.0" y="120.0" font-size="12" fill="#1a2430" text-anchor="middle">6</text>
+  <line x1="174.0" y1="212.0" x2="174.0" y2="28.0" stroke="#0095d9" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="46.0" y1="84.0" x2="230.0" y2="84.0" stroke="#0095d9" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <text x="174.0" y="228.0" font-size="12" fill="#1a2430" text-anchor="middle">8</text>
+  <text x="32.0" y="88.0" font-size="12" fill="#1a2430" text-anchor="middle">8</text>
+  <line x1="206.0" y1="212.0" x2="206.0" y2="28.0" stroke="#0095d9" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="46.0" y1="52.0" x2="230.0" y2="52.0" stroke="#0095d9" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <text x="206.0" y="228.0" font-size="12" fill="#1a2430" text-anchor="middle">10</text>
+  <text x="32.0" y="56.0" font-size="12" fill="#1a2430" text-anchor="middle">10</text>
+  <line x1="40.0" y1="212.0" x2="241.2" y2="212.0" stroke="#0095d9" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="46.0" y1="218.0" x2="46.0" y2="16.8" stroke="#0095d9" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="78.0" y="52.0" width="128.0" height="128.0" fill="none" stroke="#1a2430" stroke-width="1.5"/>
+  <polygon points="78.0,148.0 110.0,52.0 206.0,180.0" fill="#b3e0f7" stroke="#1a2430" stroke-width="1.6"/>
+</svg>

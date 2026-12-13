@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 376" width="448" height="376">
+  <style>
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1a202c; font-style: italic; }
+    .lbl-roman { font-family: "Arial", "Helvetica", sans-serif; font-size: 15px; fill: #1a202c; }
+    .lbl-bold { font-family: "Arial", "Helvetica", sans-serif; font-size: 15px; font-weight: bold; fill: #1a202c; }
+    .lbl-sm { font-family: "Arial", "Helvetica", sans-serif; font-size: 13px; fill: #1a202c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="88" y="18" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="122" y="18" width="34" height="34" fill="#cceeff" stroke="#0088cc" stroke-width="1.5"/>
+  <text x="139.0" y="41.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" fill="#1a202c">I</text>
+  <rect x="156" y="18" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="190" y="18" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="224" y="18" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="258" y="18" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="20" y="52" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="54" y="52" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="88" y="52" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="122" y="52" width="34" height="34" fill="#cceeff" stroke="#0088cc" stroke-width="1.5"/>
+  <text x="139.0" y="75.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" fill="#1a202c">N</text>
+  <rect x="156" y="52" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="122" y="86" width="34" height="34" fill="#cceeff" stroke="#0088cc" stroke-width="1.5"/>
+  <text x="139.0" y="109.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" fill="#1a202c">S</text>
+  <rect x="156" y="86" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="190" y="86" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="224" y="86" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="258" y="86" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="292" y="86" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="326" y="86" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="360" y="86" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="394" y="86" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="20" y="120" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="54" y="120" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="88" y="120" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="122" y="120" width="34" height="34" fill="#cceeff" stroke="#0088cc" stroke-width="1.5"/>
+  <text x="139.0" y="143.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" fill="#1a202c">T</text>
+  <rect x="156" y="120" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="190" y="120" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="88" y="154" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="122" y="154" width="34" height="34" fill="#cceeff" stroke="#0088cc" stroke-width="1.5"/>
+  <text x="139.0" y="177.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" fill="#1a202c">R</text>
+  <rect x="156" y="154" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="190" y="154" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="224" y="154" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="54" y="188" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="88" y="188" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="122" y="188" width="34" height="34" fill="#cceeff" stroke="#0088cc" stroke-width="1.5"/>
+  <text x="139.0" y="211.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" fill="#1a202c">U</text>
+  <rect x="156" y="188" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="190" y="188" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="224" y="188" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="258" y="188" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="20" y="222" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="54" y="222" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="88" y="222" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="122" y="222" width="34" height="34" fill="#cceeff" stroke="#0088cc" stroke-width="1.5"/>
+  <text x="139.0" y="245.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" fill="#1a202c">M</text>
+  <rect x="88" y="256" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="122" y="256" width="34" height="34" fill="#cceeff" stroke="#0088cc" stroke-width="1.5"/>
+  <text x="139.0" y="279.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" fill="#1a202c">E</text>
+  <rect x="156" y="256" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="190" y="256" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="224" y="256" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="54" y="290" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="88" y="290" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="122" y="290" width="34" height="34" fill="#cceeff" stroke="#0088cc" stroke-width="1.5"/>
+  <text x="139.0" y="313.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" fill="#1a202c">N</text>
+  <rect x="156" y="290" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="20" y="324" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="54" y="324" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="88" y="324" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+  <rect x="122" y="324" width="34" height="34" fill="#cceeff" stroke="#0088cc" stroke-width="1.5"/>
+  <text x="139.0" y="347.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" fill="#1a202c">T</text>
+  <rect x="156" y="324" width="34" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.5"/>
+
+</svg>
