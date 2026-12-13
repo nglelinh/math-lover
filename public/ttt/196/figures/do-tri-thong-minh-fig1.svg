@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <style>
+    .ln { stroke: #0082c8; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+    .dot { fill: #1a1a1a; }
+  </style>
+  <polygon class="ln" points="80.0,14.0 137.2,47.0 137.2,113.0 80.0,146.0 22.8,113.0 22.8,47.0" />
+  <polygon class="ln" points="48,62 104,70 68,116" />
+  <circle class="ln" cx="94" cy="64" r="24" />
+  <circle class="ln" cx="90" cy="64" r="16" />
+  <circle class="ln" cx="84" cy="70" r="11" />
+  <circle class="ln" cx="68" cy="108" r="16" />
+  <circle class="dot" cx="86" cy="68" r="2.6" />
+  <circle class="dot" cx="68" cy="108" r="2.6" />
+  <circle class="dot" cx="62" cy="76" r="2.6" />
+</svg>
