@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 170" width="200" height="170">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 14px; font-weight: 600; }
+    .sm { font-size: 12px; }
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.4; stroke-dasharray: 5,4; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .circ { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+
+  <defs><marker id="arr2" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#db2777"/></marker></defs>
+  <circle cx="85" cy="30" r="3" fill="#1d4ed8"/><text x="72" y="25" class="lbl">A</text>
+  <circle cx="45" cy="140" r="3" fill="#1d4ed8"/><text x="30" y="145" class="lbl">B</text>
+  <circle cx="155" cy="140" r="3" fill="#1d4ed8"/><text x="162" y="145" class="lbl">C</text>
+  <path d="M 88,33 Q 130,80 153,136" fill="none" stroke="#db2777" stroke-width="1.5" marker-end="url(#arr2)"/>
+  <text x="128" y="82" class="sm">4</text>
+
+</svg>

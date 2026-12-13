@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 150" width="460" height="150">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 14px; font-weight: 600; }
+    .sm { font-size: 12px; }
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.4; stroke-dasharray: 5,4; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .circ { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+
+  <polygon points="80,20 20,130 140,130" stroke="#db2777" stroke-width="1.8" fill="#fdf2f8"/>
+  <line x1="58" y1="60" x2="102" y2="60" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="20" y1="130" x2="60" y2="90" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="60" y1="90" x2="60" y2="130" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="140" y1="130" x2="100" y2="90" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="100" y1="90" x2="100" y2="130" stroke="#db2777" stroke-width="1.5"/>
+  <text x="80" y="48" text-anchor="middle" class="lbl">9</text>
+  <text x="43" y="122" text-anchor="middle" class="lbl">5</text>
+  <text x="117" y="122" text-anchor="middle" class="lbl">3</text>
+  <text x="80" y="95" text-anchor="middle" class="lbl">11</text>
+
+  <polygon points="230,20 170,130 290,130" stroke="#db2777" stroke-width="1.8" fill="#fdf2f8"/>
+  <line x1="208" y1="60" x2="252" y2="60" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="170" y1="130" x2="210" y2="90" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="210" y1="90" x2="210" y2="130" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="290" y1="130" x2="250" y2="90" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="250" y1="90" x2="250" y2="130" stroke="#db2777" stroke-width="1.5"/>
+  <text x="230" y="48" text-anchor="middle" class="lbl">7</text>
+  <text x="193" y="122" text-anchor="middle" class="lbl">8</text>
+  <text x="267" y="122" text-anchor="middle" class="lbl">2</text>
+  <text x="230" y="95" text-anchor="middle" class="lbl">13</text>
+
+  <polygon points="380,20 320,130 440,130" stroke="#db2777" stroke-width="1.8" fill="#fdf2f8"/>
+  <line x1="358" y1="60" x2="402" y2="60" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="320" y1="130" x2="360" y2="90" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="360" y1="90" x2="360" y2="130" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="440" y1="130" x2="400" y2="90" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="400" y1="90" x2="400" y2="130" stroke="#db2777" stroke-width="1.5"/>
+  <text x="380" y="48" text-anchor="middle" class="lbl">6</text>
+  <text x="343" y="122" text-anchor="middle" class="lbl">8</text>
+  <text x="417" y="122" text-anchor="middle" class="lbl">9</text>
+  <text x="380" y="95" text-anchor="middle" class="lbl">?</text>
+
+</svg>

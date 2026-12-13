@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 170" width="280" height="170">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 14px; font-weight: 600; }
+    .sm { font-size: 12px; }
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.4; stroke-dasharray: 5,4; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .circ { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+
+  <polygon points="140,25 35,140 245,140" class="line"/>
+  <line x1="140" y1="25" x2="140" y2="140" class="aux"/>
+  <line x1="35" y1="140" x2="192.5" y2="82.5" class="line"/>
+  <text x="135" y="18" class="lbl">A</text>
+  <text x="20" y="148" class="lbl">B</text>
+  <text x="250" y="148" class="lbl">C</text>
+  <text x="135" y="158" class="lbl">H</text>
+  <text x="198" y="80" class="lbl">E</text>
+  <text x="130" y="108" class="lbl">I</text>
+
+</svg>
