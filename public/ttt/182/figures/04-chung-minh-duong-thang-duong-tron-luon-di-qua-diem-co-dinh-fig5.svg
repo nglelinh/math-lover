@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 235" width="340" height="235">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+    .fill-l { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 17px; fill: #0f172a; }
+    .lbl-i { font-family: 'Times New Roman', serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 17px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+
+  <circle cx="215" cy="135" r="82" class="line"/>
+  <!-- A=(215,53), B=(148,88), C=(282,88), O=(215,135) -->
+  <!-- T on ray CA beyond A: T=(172,30) -->
+  <!-- M on ray CB beyond B: M=(45,88) -->
+  <!-- N on AB extension: N=(92,118) -->
+  <polygon points="215,53 148,88 282,88" class="line"/>
+  <line x1="45" y1="88" x2="282" y2="88" class="line"/>
+  <line x1="172" y1="30" x2="282" y2="88" class="thin"/>
+  <line x1="172" y1="30" x2="45" y2="88" class="thin"/>
+  <line x1="45" y1="88" x2="92" y2="118" class="thin"/>
+  <line x1="92" y1="118" x2="215" y2="53" class="thin"/>
+  <line x1="172" y1="30" x2="92" y2="118" class="thin"/>
+  <line x1="215" y1="53" x2="215" y2="135" class="thin"/>
+  <line x1="148" y1="88" x2="215" y2="135" class="thin"/>
+  <line x1="282" y1="88" x2="215" y2="135" class="thin"/>
+  <line x1="172" y1="30" x2="215" y2="135" class="thin"/>
+  <line x1="92" y1="118" x2="215" y2="135" class="thin"/>
+  <text x="166" y="24" class="lbl">T</text>
+  <text x="218" y="47" class="lbl">A</text>
+  <text x="26" y="92" class="lbl">M</text>
+  <text x="136" y="82" class="lbl">B</text>
+  <text x="288" y="92" class="lbl">C</text>
+  <text x="80" y="134" class="lbl">N</text>
+  <text x="210" y="154" class="lbl">O</text>
+
+</svg>

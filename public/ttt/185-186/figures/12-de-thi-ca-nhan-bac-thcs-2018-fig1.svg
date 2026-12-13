@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 208" width="164" height="208" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="164" height="208" fill="#ffffff"/>
+  <rect x="16" y="16" width="44" height="44" fill="none" stroke="#0095d9" stroke-width="1.8"/>
+  <text x="38.0" y="43.0" font-size="17" fill="#1a2430" text-anchor="middle">H</text>
+  <rect x="16" y="60" width="44" height="44" fill="none" stroke="#0095d9" stroke-width="1.8"/>
+  <text x="38.0" y="87.0" font-size="17" fill="#1a2430" text-anchor="middle">G</text>
+  <rect x="60" y="60" width="44" height="44" fill="none" stroke="#0095d9" stroke-width="1.8"/>
+  <text x="82.0" y="87.0" font-size="17" fill="#1a2430" text-anchor="middle">M</text>
+  <rect x="60" y="104" width="44" height="44" fill="none" stroke="#0095d9" stroke-width="1.8"/>
+  <text x="82.0" y="131.0" font-size="17" fill="#1a2430" text-anchor="middle">P</text>
+  <rect x="104" y="104" width="44" height="44" fill="none" stroke="#0095d9" stroke-width="1.8"/>
+  <text x="126.0" y="131.0" font-size="17" fill="#1a2430" text-anchor="middle">K</text>
+  <rect x="60" y="148" width="44" height="44" fill="none" stroke="#0095d9" stroke-width="1.8"/>
+  <text x="82.0" y="175.0" font-size="17" fill="#1a2430" text-anchor="middle">T</text>
+</svg>

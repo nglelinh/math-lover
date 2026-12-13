@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 322 50" width="322" height="50">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #334155; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; font-style: italic; }
+  .lbl-rm { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #111827; }
+  .lbl-num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; font-weight: 500; fill: #111827; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #111827; }
+</style>
+<rect width="322" height="50" fill="#ffffff"/>
+<rect x="10" y="10" width="26" height="30" rx="2" fill="#f8fafc" class="line"/>
+<text x="23" y="30" text-anchor="middle" class="lbl-num">1</text>
+<rect x="44" y="10" width="26" height="30" rx="2" fill="#f8fafc" class="line"/>
+<text x="57" y="30" text-anchor="middle" class="lbl-num">2</text>
+<rect x="78" y="10" width="26" height="30" rx="2" fill="#f8fafc" class="line"/>
+<text x="91" y="30" text-anchor="middle" class="lbl-num">3</text>
+<rect x="112" y="10" width="26" height="30" rx="2" fill="#f8fafc" class="line"/>
+<text x="125" y="30" text-anchor="middle" class="lbl-num">4</text>
+<rect x="146" y="10" width="26" height="30" rx="2" fill="#f8fafc" class="line"/>
+<text x="159" y="30" text-anchor="middle" class="lbl-num">5</text>
+<rect x="180" y="10" width="26" height="30" rx="2" fill="#f8fafc" class="line"/>
+<text x="193" y="30" text-anchor="middle" class="lbl-num">6</text>
+<rect x="214" y="10" width="26" height="30" rx="2" fill="#f8fafc" class="line"/>
+<text x="227" y="30" text-anchor="middle" class="lbl-num">7</text>
+<rect x="248" y="10" width="26" height="30" rx="2" fill="#f8fafc" class="line"/>
+<text x="261" y="30" text-anchor="middle" class="lbl-num">8</text>
+<rect x="282" y="10" width="26" height="30" rx="2" fill="#f8fafc" class="line"/>
+<text x="295" y="30" text-anchor="middle" class="lbl-num">9</text>
+</svg>

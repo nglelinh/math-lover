@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 180" width="340" height="180" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="340" height="180" fill="#ffffff"/>
+  <line x1="170.0" y1="45.5" x2="36.0" y2="146.0" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="36.0" y1="146.0" x2="304.0" y2="146.0" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="304.0" y1="146.0" x2="170.0" y2="45.5" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="36.0" y1="146.0" x2="237.0" y2="95.8" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="206.5" y1="66.6" x2="200.5" y2="74.6" stroke="#0095d9" stroke-width="1.5"/>
+  <line x1="273.5" y1="116.9" x2="267.5" y2="124.9" stroke="#0095d9" stroke-width="1.5"/>
+  <text x="170.0" y="35.5" font-size="14" fill="#1a2430" text-anchor="middle">A</text>
+  <text x="30.0" y="163.0" font-size="14" fill="#1a2430" text-anchor="middle">B</text>
+  <text x="310.0" y="163.0" font-size="14" fill="#1a2430" text-anchor="middle">C</text>
+  <text x="249.0" y="91.8" font-size="14" fill="#1a2430" text-anchor="middle">D</text>
+  <text x="79.0" y="91.8" font-size="13" fill="#1a2430" text-anchor="middle">5 cm</text>
+  <text x="188.0" y="164.0" font-size="13" fill="#1a2430" text-anchor="middle">8 cm</text>
+  <line x1="170.0" y1="45.5" x2="170.0" y2="146.0" stroke="#0095d9" stroke-width="1.6"/>
+  <text x="170.0" y="164.0" font-size="14" fill="#1a2430" text-anchor="middle">M</text>
+  <text x="181.0" y="124.5" font-size="14" fill="#1a2430" text-anchor="middle">G</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140" width="300" height="140">
+  <style>
+    .hdr { font-family: Arial, sans-serif; font-size: 9px; fill: #0f172a; text-anchor: middle; }
+    .ttl { font-family: 'Times New Roman', serif; font-size: 14px; font-weight: bold; fill: #0f172a; text-anchor: middle; }
+    .txt { font-family: 'Times New Roman', serif; font-size: 11px; fill: #0f172a; }
+    .sm { font-family: 'Times New Roman', serif; font-size: 9.5px; font-style: italic; fill: #334155; }
+  </style>
+  <path d="M 10,8 H 290 V 132 H 10 L 18,120 L 10,108 L 18,96 L 10,84 L 18,72 L 10,60 L 18,48 L 10,36 L 18,24 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="16" y1="30" x2="290" y2="30" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="155" y="23" class="hdr">CÔNG TY ĐIỆN ẢNH BĂNG HÌNH HÀ NỘI</text>
+  <text x="155" y="50" class="ttl">VÉ XEM CHIẾU BÓNG</text>
+  <text x="38" y="72" class="txt">RẠP: THÁNG 8</text>
+  <text x="175" y="72" class="txt">GIÁ: 15000đ</text>
+  <text x="38" y="90" class="txt">Ngày: 03/04/2001</text>
+  <text x="175" y="90" class="txt">Số ghế: H1</text>
+  <text x="38" y="106" class="txt">Giờ: 20h</text>
+  <text x="38" y="123" class="sm">Xin giữ vé để tiện kiểm soát</text>
+  <text x="195" y="123" class="sm">No. : 572979</text>
+</svg>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 555 135" width="555" height="135">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+    .fill-l { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 17px; fill: #0f172a; }
+    .lbl-i { font-family: 'Times New Roman', serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 17px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <rect x="48" y="10" width="38" height="38" class="fill-l"/>
+  <text x="67.0" y="29.0" class="num">5</text>
+  <rect x="10" y="48" width="38" height="38" class="fill-l"/>
+  <text x="29.0" y="67.0" class="num">2</text>
+  <rect x="48" y="48" width="38" height="38" class="fill-l"/>
+  <text x="67.0" y="67.0" class="num">37</text>
+  <rect x="86" y="48" width="38" height="38" class="fill-l"/>
+  <text x="105.0" y="67.0" class="num">1</text>
+  <rect x="48" y="86" width="38" height="38" class="fill-l"/>
+  <text x="67.0" y="105.0" class="num">8</text>
+  <rect x="188" y="10" width="38" height="38" class="fill-l"/>
+  <text x="207.0" y="29.0" class="num">1</text>
+  <rect x="150" y="48" width="38" height="38" class="fill-l"/>
+  <text x="169.0" y="67.0" class="num">4</text>
+  <rect x="188" y="48" width="38" height="38" class="fill-l"/>
+  <text x="207.0" y="67.0" class="num">−34</text>
+  <rect x="226" y="48" width="38" height="38" class="fill-l"/>
+  <text x="245.0" y="67.0" class="num">7</text>
+  <rect x="188" y="86" width="38" height="38" class="fill-l"/>
+  <text x="207.0" y="105.0" class="num">3</text>
+  <rect x="328" y="10" width="38" height="38" class="fill-l"/>
+  <text x="347.0" y="29.0" class="num">6</text>
+  <rect x="290" y="48" width="38" height="38" class="fill-l"/>
+  <text x="309.0" y="67.0" class="num">9</text>
+  <rect x="328" y="48" width="38" height="38" class="fill-l"/>
+  <text x="347.0" y="67.0" class="num">−32</text>
+  <rect x="366" y="48" width="38" height="38" class="fill-l"/>
+  <text x="385.0" y="67.0" class="num">7</text>
+  <rect x="328" y="86" width="38" height="38" class="fill-l"/>
+  <text x="347.0" y="105.0" class="num">5</text>
+  <rect x="468" y="10" width="38" height="38" class="fill-l"/>
+  <text x="487.0" y="29.0" class="num">4</text>
+  <rect x="430" y="48" width="38" height="38" class="fill-l"/>
+  <text x="449.0" y="67.0" class="num">1</text>
+  <rect x="468" y="48" width="38" height="38" class="fill-l"/>
+  <text x="487.0" y="67.0" class="q">?</text>
+  <rect x="506" y="48" width="38" height="38" class="fill-l"/>
+  <text x="525.0" y="67.0" class="num">1</text>
+  <rect x="468" y="86" width="38" height="38" class="fill-l"/>
+  <text x="487.0" y="105.0" class="num">2</text>
+
+</svg>

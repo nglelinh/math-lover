@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 230" width="200" height="230">
+  <style>text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #1a202c; }</style>
+  <rect width="200" height="230" fill="#ffffff"/>
+  <line x1="40" y1="36" x2="160" y2="36" stroke="#0088b8" stroke-width="1.6"/>
+  <line x1="40" y1="88" x2="160" y2="88" stroke="#0088b8" stroke-width="1.6"/>
+  <line x1="40" y1="140" x2="160" y2="140" stroke="#0088b8" stroke-width="1.6"/>
+  <line x1="40" y1="192" x2="160" y2="192" stroke="#0088b8" stroke-width="1.6"/>
+  <line x1="40" y1="36" x2="40" y2="192" stroke="#0088b8" stroke-width="1.6"/>
+  <line x1="100" y1="36" x2="100" y2="192" stroke="#0088b8" stroke-width="1.6"/>
+  <line x1="160" y1="36" x2="160" y2="192" stroke="#0088b8" stroke-width="1.6"/>
+  <circle cx="40" cy="36" r="14" fill="#ffffff" stroke="#0088b8" stroke-width="1.6"/>
+  <circle cx="100" cy="36" r="14" fill="#ffffff" stroke="#0088b8" stroke-width="1.6"/>
+  <circle cx="160" cy="36" r="14" fill="#ffffff" stroke="#0088b8" stroke-width="1.6"/>
+  <text x="160" y="41" text-anchor="middle" font-size="14">2</text>
+  <circle cx="40" cy="88" r="14" fill="#ffffff" stroke="#0088b8" stroke-width="1.6"/>
+  <text x="40" y="93" text-anchor="middle" font-size="14">3</text>
+  <circle cx="100" cy="88" r="14" fill="#ffffff" stroke="#0088b8" stroke-width="1.6"/>
+  <circle cx="160" cy="88" r="14" fill="#ffffff" stroke="#0088b8" stroke-width="1.6"/>
+  <circle cx="40" cy="140" r="14" fill="#ffffff" stroke="#0088b8" stroke-width="1.6"/>
+  <circle cx="100" cy="140" r="14" fill="#ffffff" stroke="#0088b8" stroke-width="1.6"/>
+  <circle cx="160" cy="140" r="14" fill="#ffffff" stroke="#0088b8" stroke-width="1.6"/>
+  <circle cx="40" cy="192" r="14" fill="#ffffff" stroke="#0088b8" stroke-width="1.6"/>
+  <text x="40" y="197" text-anchor="middle" font-size="14">1</text>
+  <circle cx="100" cy="192" r="14" fill="#ffffff" stroke="#0088b8" stroke-width="1.6"/>
+  <circle cx="160" cy="192" r="14" fill="#ffffff" stroke="#0088b8" stroke-width="1.6"/>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="300" height="260" fill="#ffffff"/>
+  <line x1="150.0" y1="33.5" x2="40.0" y2="224.0" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="40.0" y1="224.0" x2="260.0" y2="224.0" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="260.0" y1="224.0" x2="150.0" y2="33.5" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="161.0" y1="224.0" x2="100.5" y2="119.2" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="183.0" y1="90.6" x2="106.0" y2="224.0" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="67.5" y1="176.4" x2="232.5" y2="176.4" stroke="#0095d9" stroke-width="1.6"/>
+  <text x="150.0" y="23.5" font-size="14" fill="#1a2430" text-anchor="middle">A</text>
+  <text x="34.0" y="241.0" font-size="14" fill="#1a2430" text-anchor="middle">B</text>
+  <text x="266.0" y="241.0" font-size="14" fill="#1a2430" text-anchor="middle">C</text>
+  <text x="87.5" y="117.2" font-size="14" fill="#1a2430" text-anchor="middle">E</text>
+  <text x="53.5" y="179.4" font-size="14" fill="#1a2430" text-anchor="middle">H</text>
+  <text x="196.0" y="88.6" font-size="14" fill="#1a2430" text-anchor="middle">F</text>
+  <text x="244.5" y="176.4" font-size="14" fill="#1a2430" text-anchor="middle">I</text>
+  <text x="104.0" y="241.0" font-size="14" fill="#1a2430" text-anchor="middle">G</text>
+  <text x="163.0" y="241.0" font-size="14" fill="#1a2430" text-anchor="middle">D</text>
+  <text x="149.5" y="170.4" font-size="14" fill="#1a2430" text-anchor="middle">M</text>
+  <text x="126.0" y="149.8" font-size="13" fill="#1a2430" text-anchor="middle">x</text>
+  <text x="96.5" y="190.4" font-size="13" fill="#1a2430" text-anchor="middle">x</text>
+  <text x="167.2" y="137.5" font-size="13" fill="#1a2430" text-anchor="middle">y</text>
+  <text x="183.0" y="190.4" font-size="13" fill="#1a2430" text-anchor="middle">y</text>
+  <text x="125.8" y="211.2" font-size="13" fill="#1a2430" text-anchor="middle">z</text>
+  <text x="157.2" y="200.2" font-size="13" fill="#1a2430" text-anchor="middle">z</text>
+</svg>

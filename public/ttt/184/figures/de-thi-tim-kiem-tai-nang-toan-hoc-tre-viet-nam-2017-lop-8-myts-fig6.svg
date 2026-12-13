@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166 146" width="166" height="146">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #334155; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; font-style: italic; }
+  .lbl-rm { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #111827; }
+  .lbl-num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; font-weight: 500; fill: #111827; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #111827; }
+</style>
+<rect width="166" height="146" fill="#ffffff"/>
+<rect x="26" y="42" width="84" height="84" class="line"/>
+<polyline points="26,42 56,18 140,18 140,102 110,126" class="line"/>
+<line x1="110" y1="42" x2="140" y2="18" class="line"/>
+<line x1="56" y1="18" x2="56" y2="102" class="dash"/>
+<line x1="56" y1="102" x2="26" y2="126" class="dash"/>
+<line x1="56" y1="102" x2="140" y2="102" class="dash"/>
+</svg>
