@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 205" width="210" height="205">
+  <rect width="210" height="205" fill="#ffffff"/>
+  <style>.s{stroke:#1a7b94;stroke-width:1.5;fill:none;} .l{font-family:Georgia,serif;font-size:13px;font-style:italic;fill:#111827;}</style>
+  <rect x="30" y="25" width="145" height="145" class="s"/>
+  <line x1="30" y1="25" x2="155" y2="108" class="s"/>
+  <line x1="175" y1="25" x2="155" y2="108" class="s"/>
+  <line x1="30" y1="170" x2="155" y2="108" class="s"/>
+  <line x1="175" y1="170" x2="155" y2="108" class="s"/>
+  <text x="19" y="21" class="l">P</text><text x="178" y="21" class="l">Q</text>
+  <text x="178" y="182" class="l">R</text><text x="19" y="182" class="l">S</text>
+  <text x="145" y="96" class="l">X</text>
+  <text x="95" y="64" class="l">53</text>
+  <text x="86" y="156" class="l">51</text>
+  <text x="144" y="146" class="l">25</text>
+</svg>

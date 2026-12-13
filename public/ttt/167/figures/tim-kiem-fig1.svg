@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230">
+  <defs>
+    <radialGradient id="bgrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="60%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .str { stroke: #475569; stroke-width: 1.4; fill: none; }
+    .txt { font-family: "Times New Roman", serif; font-size: 18px; fill: #0f172a; text-anchor: middle; }
+    .lbl { font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; fill: #1a1a1a; }
+  </style>
+  <!-- Strings converging to (160, 220) -->
+  <line x1="78" y1="158" x2="160" y2="220" class="str"/>
+  <line x1="132" y1="102" x2="160" y2="220" class="str"/>
+  <line x1="188" y1="102" x2="160" y2="220" class="str"/>
+  <line x1="242" y1="158" x2="160" y2="220" class="str"/>
+  <!-- Balloon B -->
+  <ellipse cx="122" cy="54" rx="40" ry="48" fill="url(#bgrad)" stroke="#0f172a" stroke-width="1.4" transform="rotate(-10 122 54)"/>
+  <text x="122" y="59" class="txt">x<tspan dy="-6" font-size="13">6</tspan><tspan dy="6">y</tspan><tspan dy="-6" font-size="13">6</tspan></text>
+  <text x="137" y="114" class="lbl">B</text>
+  <!-- Balloon C -->
+  <ellipse cx="198" cy="54" rx="40" ry="48" fill="url(#bgrad)" stroke="#0f172a" stroke-width="1.4" transform="rotate(10 198 54)"/>
+  <text x="198" y="59" class="txt">x<tspan dy="-6" font-size="13">2</tspan><tspan dy="6">y</tspan><tspan dy="-6" font-size="13">19</tspan></text>
+  <text x="172" y="114" class="lbl">C</text>
+  <!-- Balloon A -->
+  <ellipse cx="62" cy="118" rx="40" ry="48" fill="url(#bgrad)" stroke="#0f172a" stroke-width="1.4" transform="rotate(-24 62 118)"/>
+  <text x="62" y="123" class="txt">x<tspan dy="-6" font-size="13">4</tspan><tspan dy="6">y</tspan><tspan dy="-6" font-size="13">9</tspan></text>
+  <text x="72" y="182" class="lbl">A</text>
+  <!-- Balloon D -->
+  <ellipse cx="258" cy="118" rx="40" ry="48" fill="url(#bgrad)" stroke="#0f172a" stroke-width="1.4" transform="rotate(24 258 118)"/>
+  <text x="258" y="123" class="txt">x<tspan dy="-6" font-size="13">12</tspan><tspan dy="6">y</tspan><tspan dy="-6" font-size="13">3</tspan></text>
+  <text x="235" y="182" class="lbl">D</text>
+</svg>

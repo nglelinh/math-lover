@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 240" width="290" height="240">
+  <style>
+    .l { stroke: #1a8db0; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #111; }
+  </style>
+  <polygon points="120.0,34.1 75.0,112.0 255.0,112.0" class="l"/>
+  <line x1="120.0" y1="34.1" x2="120.0" y2="214.1" class="l"/>
+  <line x1="120.0" y1="34.1" x2="42.1" y2="169.1" class="l"/>
+  <line x1="42.1" y1="169.1" x2="120.0" y2="214.1" class="l"/>
+  <line x1="255.0" y1="112.0" x2="120.0" y2="214.1" class="l"/>
+  <line x1="42.1" y1="169.1" x2="255.0" y2="112.0" class="l"/>
+  <line x1="42.1" y1="169.1" x2="177.1" y2="67.0" class="l"/>
+  <text x="115.0" y="27.1" class="lbl">A</text>
+  <text x="60.0" y="115.0" class="lbl">B</text>
+  <text x="261.0" y="117.0" class="lbl">C</text>
+  <text x="115.0" y="230.1" class="lbl">D</text>
+  <text x="181.1" y="62.0" class="lbl">E</text>
+  <text x="27.1" y="174.1" class="lbl">F</text>
+  <text x="124.0" y="126.0" class="lbl">H</text>
+</svg>
