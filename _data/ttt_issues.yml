@@ -1278,6 +1278,612 @@ issues:
     title: Rubic hỏi... đáp
     pages: '31'
     url: /ttt/154/31-rubic-hoi-dap/
+- issue: 155
+  volume: 17
+  month: 1
+  year: 2016
+  pages: 35
+  title: Toán Tuổi Thơ 2 — Số 155 (01/2016)
+  url: /ttt/155/
+  cover: /public/ttt/155/photos/cover.webp
+  articles:
+  - slug: 02-ki-nang-van-dung-dau-hieu-chia-het-voi-hoc-sinh-lop-6
+    section: Dành cho học sinh lớp 6 & 7
+    title: Kĩ năng vận dụng dấu hiệu chia hết với học sinh lớp 6
+    pages: ''
+    url: /ttt/155/02-ki-nang-van-dung-dau-hieu-chia-het-voi-hoc-sinh-lop-6/
+  - slug: 03-ve-cuoc-thi-toan-phat-hien-tai-nang-cua-australia-amc
+    section: Thông tin toán học
+    title: Về cuộc thi Toán phát hiện tài năng của Australia (AMC) — Australian Mathematics Competition
+    pages: ''
+    url: /ttt/155/03-ve-cuoc-thi-toan-phat-hien-tai-nang-cua-australia-amc/
+  - slug: 05-do-tri-thong-minh-so-nao-moi-dung-day
+    section: Đo trí thông minh
+    title: 'Đo trí thông minh: Số nào mới đúng đây? & Kết quả: Số nào đúng nhỉ? (TTT2 số 153)'
+    pages: ''
+    url: /ttt/155/05-do-tri-thong-minh-so-nao-moi-dung-day/
+  - slug: 05b-the-co-ki-78
+    section: Thế cờ
+    title: Thế cờ (Kì 78) & Kết quả Thế cờ (Kì 76)
+    pages: ''
+    url: /ttt/155/05b-the-co-ki-78/
+  - slug: 06-ban-co-biet-10-hoat-dong-va-su-kien-cua-toan-tuoi-tho-nam-2015
+    section: Bạn có biết
+    title: 10 hoạt động và sự kiện của Toán Tuổi thơ năm 2015
+    pages: ''
+    url: /ttt/155/06-ban-co-biet-10-hoat-dong-va-su-kien-cua-toan-tuoi-tho-nam-2015/
+  - slug: 06b-ket-qua-expression-variable-and-polynomial
+    section: Học Toán bằng tiếng Anh
+    title: 'Kết quả: Expression, Variable and Polynomial (TTT2 số 153)'
+    pages: ''
+    url: /ttt/155/06b-ket-qua-expression-variable-and-polynomial/
+  - slug: 07-ket-qua-phieu-tham-do-do-doc-gia-gui-toi
+    section: Thông tin tòa soạn
+    title: Kết quả phiếu thăm dò do độc giả gửi tới
+    pages: ''
+    url: /ttt/155/07-ket-qua-phieu-tham-do-do-doc-gia-gui-toi/
+  - slug: 08-loi-giai-de-thi-olympic-toan-hoc-tre-quoc-te-cimc-2015
+    section: Nhìn ra thế giới
+    title: Lời giải đề thi Olympic Toán học trẻ quốc tế CIMC tại Trung Quốc 2015 (Tiếp theo kì trước)
+    pages: ''
+    url: /ttt/155/08-loi-giai-de-thi-olympic-toan-hoc-tre-quoc-te-cimc-2015/
+  - slug: 09-khai-thac-bai-toan-hinh-hoc-trong-sach-giao-khoa
+    section: Học ra sao? Giải toán thế nào?
+    title: Khai thác bài toán hình học trong sách giáo khoa
+    pages: ''
+    url: /ttt/155/09-khai-thac-bai-toan-hinh-hoc-trong-sach-giao-khoa/
+  - slug: 10-huong-dan-giai-de-thi-chon-doi-tuyen-hsg-lop-9-buon-ma-thuot
+    section: Hướng dẫn giải đề kì trước
+    title: Hướng dẫn giải Đề thi chọn đội tuyển học sinh giỏi lớp 9 TP. Buôn Ma Thuột, Đắk Lắk (2014–2015)
+    pages: ''
+    url: /ttt/155/10-huong-dan-giai-de-thi-chon-doi-tuyen-hsg-lop-9-buon-ma-thuot/
+  - slug: 11-de-thi-chon-hsg-toan-lop-7-quan-9-tphcm-2014-2015
+    section: Đề thi học sinh giỏi
+    title: Đề thi chọn học sinh giỏi môn Toán lớp 7 Quận 9, TP. Hồ Chí Minh (2014–2015)
+    pages: ''
+    url: /ttt/155/11-de-thi-chon-hsg-toan-lop-7-quan-9-tphcm-2014-2015/
+  - slug: 12-ket-qua-giai-toan-qua-thu
+    section: Kết quả Giải toán qua thư
+    title: Kết quả Giải toán qua thư (TTT2 số 153)
+    pages: ''
+    url: /ttt/155/12-ket-qua-giai-toan-qua-thu/
+  - slug: 15a-co-chia-het-khong
+    section: Compa vui tính
+    title: 'Kì này: Có chia hết không?'
+    pages: ''
+    url: /ttt/155/15a-co-chia-het-khong/
+  - slug: 15b-ket-qua-tran-dau
+    section: Compa vui tính
+    title: 'Kết quả: Kết quả trận đấu (TTT2 số 153)'
+    pages: ''
+    url: /ttt/155/15b-ket-qua-tran-dau/
+  - slug: 16-doi-hoa-tai-bien-mat
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: Đôi hoa tai biến mất
+    pages: ''
+    url: /ttt/155/16-doi-hoa-tai-bien-mat/
+  - slug: 17-ket-qua-loi-khai
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: 'Kết quả: Lời khai (TTT2 số 153)'
+    pages: ''
+    url: /ttt/155/17-ket-qua-loi-khai/
+  - slug: 18-den-voi-tieng-han-bai-65
+    section: Đến với tiếng Hán
+    title: 'Bài 65: 岘港比河内热 — Đà Nẵng nóng hơn Hà Nội'
+    pages: '18'
+    url: /ttt/155/18-den-voi-tieng-han-bai-65/
+  - slug: 19-hoc-toan-bang-tieng-anh-lines
+    section: Học Toán bằng tiếng Anh
+    title: Lines — Đường thẳng
+    pages: '19'
+    url: /ttt/155/19-hoc-toan-bang-tieng-anh-lines/
+  - slug: 20-sai-o-dau-sua-cho-dung-gia-tri-lon-nhat
+    section: Sai ở đâu? Sửa cho đúng
+    title: Giá trị lớn nhất
+    pages: '20'
+    url: /ttt/155/20-sai-o-dau-sua-cho-dung-gia-tri-lon-nhat/
+  - slug: 20b-solve-via-mail-155
+    section: Solve via mail
+    title: Solve via mail — Bài 4(155)–6(155) (Tiếp theo trang 32)
+    pages: '20'
+    url: /ttt/155/20b-solve-via-mail-155/
+  - slug: 21-thach-dau-tran-dau-133
+    section: Thách đấu! Thách đấu đây!
+    title: Trận đấu thứ một trăm ba mươi ba (và Kết quả Trận đấu thứ một trăm ba mươi mốt)
+    pages: '21'
+    url: /ttt/155/21-thach-dau-tran-dau-133/
+  - slug: 22-phan-chia-nhieu-hinh-chu-nhat-de-ghep-lai-thanh-hinh-vuong
+    section: Dành cho các nhà toán học nhỏ tuổi
+    title: Phân chia nhiều hình chữ nhật để ghép lại thành hình vuông (Tiếp theo kì trước)
+    pages: 22–23
+    url: /ttt/155/22-phan-chia-nhieu-hinh-chu-nhat-de-ghep-lai-thanh-hinh-vuong/
+  - slug: 26-cuoc-thi-giai-toan-danh-cho-nu-sinh
+    section: Cuộc thi Giải toán dành cho nữ sinh
+    title: Cuộc thi Giải toán dành cho nữ sinh (Bài 25NS–27NS & Kết quả TTT2 số 153)
+    pages: ''
+    url: /ttt/155/26-cuoc-thi-giai-toan-danh-cho-nu-sinh/
+  - slug: 27-danh-sach-doat-giai-cuoc-thi-tim-hieu-cong-dong-asean
+    section: Cuộc thi tìm hiểu cộng đồng ASEAN
+    title: Danh sách đoạt giải Cuộc thi tìm hiểu cộng đồng ASEAN cấp THCS & Kết quả kì 9 (TTT2 số 153)
+    pages: ''
+    url: /ttt/155/27-danh-sach-doat-giai-cuoc-thi-tim-hieu-cong-dong-asean/
+  - slug: 28-trang-tho-doi-ban-tay-bo-da
+    section: Trang thơ
+    title: Đôi bàn tay & Bổ Đà
+    pages: ''
+    url: /ttt/155/28-trang-tho-doi-ban-tay-bo-da/
+  - slug: 29-tin-hoat-dong-cau-lac-bo-toan-tuoi-tho
+    section: Câu lạc bộ Toán Tuổi thơ
+    title: Tin hoạt động Câu lạc bộ Toán Tuổi thơ
+    pages: ''
+    url: /ttt/155/29-tin-hoat-dong-cau-lac-bo-toan-tuoi-tho/
+  - slug: 30-noel-va-tet
+    section: Trường Olympic
+    title: Noël và Tết
+    pages: ''
+    url: /ttt/155/30-noel-va-tet/
+  - slug: 31-rubic-hoi-dap
+    section: Rubic hỏi... đáp
+    title: Rubic hỏi... đáp
+    pages: ''
+    url: /ttt/155/31-rubic-hoi-dap/
+  - slug: 32-thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư (Bài 1(155)–6(155) & Solve Via Mail)
+    pages: ''
+    url: /ttt/155/32-thi-giai-toan-qua-thu/
+  - slug: 33-nam-2016-toan-tuoi-tho-co-gi-moi
+    section: Thông báo
+    title: Năm 2016 Toán Tuổi thơ có gì mới? & Cuộc thi sáng tác câu hỏi và bài tập phát triển năng lực môn Toán của học sinh bậc THCS
+    pages: ''
+    url: /ttt/155/33-nam-2016-toan-tuoi-tho-co-gi-moi/
+- issue: 156
+  volume: 17
+  month: 2
+  year: 2016
+  pages: 34
+  title: Toán Tuổi Thơ 2 — Số 156 (02/2016)
+  url: /ttt/156/
+  cover: /public/ttt/156/photos/cover.webp
+  articles:
+  - slug: cac-dang-toan-ve-goc-trong-hinh-hoc-lop-6-va-7
+    section: Dành cho học sinh lớp 6 & 7
+    title: Các dạng toán về góc trong hình học lớp 6 và 7
+    pages: 2, 6
+    url: /ttt/156/cac-dang-toan-ve-goc-trong-hinh-hoc-lop-6-va-7/
+  - slug: he-hai-phuong-trinh-ba-an
+    section: Học ra sao? Giải toán thế nào?
+    title: Hệ hai phương trình ba ẩn
+    pages: 3–4
+    url: /ttt/156/he-hai-phuong-trinh-ba-an/
+  - slug: tin-tuc-hoat-dong-gap-go
+    section: Tin tức - Hoạt động - Gặp gỡ
+    title: Tin tức - Hoạt động - Gặp gỡ
+    pages: '5'
+    url: /ttt/156/tin-tuc-hoat-dong-gap-go/
+  - slug: do-tri-thong-minh-tim-so-con-thieu
+    section: Đo trí thông minh
+    title: 'Đo trí thông minh: Tìm số còn thiếu'
+    pages: '5'
+    url: /ttt/156/do-tri-thong-minh-tim-so-con-thieu/
+  - slug: ket-qua-unit-17-particulate-models
+    section: Học Vật lí bằng tiếng Anh
+    title: 'Kết quả Unit 17: Particulate models for solids, liquids and gases'
+    pages: '6'
+    url: /ttt/156/ket-qua-unit-17-particulate-models/
+  - slug: trang-tho-thai-nguyen-doi-canh
+    section: Trang thơ
+    title: 'Trang thơ: Thái Nguyên & Đôi cánh'
+    pages: '7'
+    url: /ttt/156/trang-tho-thai-nguyen-doi-canh/
+  - slug: ngay-toan-tuoi-tho
+    section: Tin tức - Hoạt động - Gặp gỡ
+    title: Ngày Toán Tuổi Thơ & Thư cảm ơn
+    pages: '8'
+    url: /ttt/156/ngay-toan-tuoi-tho/
+  - slug: de-thi-2-vong-clb-toan-tuoi-tho-lien-tinh-19-1-2016
+    section: Câu lạc bộ Toán Tuổi Thơ
+    title: Đề thi 2 vòng CLB Toán Tuổi Thơ liên tỉnh 19.1.2016 — Children's Fun Maths Journal Competition 2016
+    pages: '9'
+    url: /ttt/156/de-thi-2-vong-clb-toan-tuoi-tho-lien-tinh-19-1-2016/
+  - slug: de-thi-chon-hsg-toan-lop-7-tinh-bac-giang-2012-2013
+    section: Đề thi học sinh giỏi
+    title: Đề thi chọn học sinh giỏi môn Toán lớp 7 tỉnh Bắc Giang (Năm học 2012–2013)
+    pages: '10'
+    url: /ttt/156/de-thi-chon-hsg-toan-lop-7-tinh-bac-giang-2012-2013/
+  - slug: ket-qua-mua-noel-154
+    section: Kết quả
+    title: Kết quả Mùa Noël (TTT2 số 154)
+    pages: '10'
+    url: /ttt/156/ket-qua-mua-noel-154/
+  - slug: huong-dan-giai-de-thi-hsg-toan-lop-6-quan-9-tphcm-2014-2015
+    section: Hướng dẫn giải đề kì trước
+    title: Hướng dẫn giải đề thi chọn học sinh giỏi môn Toán lớp 6 Quận 9, TP. Hồ Chí Minh (Năm học 2014–2015)
+    pages: '11'
+    url: /ttt/156/huong-dan-giai-de-thi-hsg-toan-lop-6-quan-9-tphcm-2014-2015/
+  - slug: ket-qua-giai-toan-qua-thu-154
+    section: Kết quả Giải toán qua thư
+    title: Kết quả Giải toán qua thư (TTT2 số 154)
+    pages: 12–14
+    url: /ttt/156/ket-qua-giai-toan-qua-thu-154/
+  - slug: compa-vui-tinh-chia-ti-le-doan-trung-tuyen
+    section: Compa vui... tính
+    title: 'Kì này: Chia tỉ lệ đoạn trung tuyến'
+    pages: '15'
+    url: /ttt/156/compa-vui-tinh-chia-ti-le-doan-trung-tuyen/
+  - slug: ket-qua-co-hay-khong-154
+    section: Compa vui... tính
+    title: 'Kết quả: Có hay không? (TTT2 số 154)'
+    pages: '15'
+    url: /ttt/156/ket-qua-co-hay-khong-154/
+  - slug: duoc-thuong-ki-nay-thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: Được thưởng kì này — Thi giải toán qua thư
+    pages: '15'
+    url: /ttt/156/duoc-thuong-ki-nay-thi-giai-toan-qua-thu/
+  - slug: con-rua-vang
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: Con rùa vàng
+    pages: '16'
+    url: /ttt/156/con-rua-vang/
+  - slug: den-voi-tieng-han-bai-65
+    section: Đến với tiếng Hán
+    title: 'Bài 65: Đà Nẵng nóng hơn Hà Nội (Tiếp theo kì trước)'
+    pages: ''
+    url: /ttt/156/den-voi-tieng-han-bai-65/
+  - slug: unit-18-gas-laws-and-particles-of-matter
+    section: Học Vật lí bằng tiếng Anh
+    title: Unit 18. Gas Laws and Particles of Matter (Tiếp theo kì trước)
+    pages: ''
+    url: /ttt/156/unit-18-gas-laws-and-particles-of-matter/
+  - slug: chu-va-chu-so-ki-21
+    section: Chữ và chữ số
+    title: Kì 21 & Kết quả Kì 20
+    pages: ''
+    url: /ttt/156/chu-va-chu-so-ki-21/
+  - slug: solve-via-mail
+    section: Solve via mail
+    title: Solve via mail (Tiếp theo trang 32)
+    pages: ''
+    url: /ttt/156/solve-via-mail/
+  - slug: tran-dau-thu-134
+    section: Thách đấu! Thách đấu đây!
+    title: Trận đấu thứ một trăm ba mươi tư & Kết quả Trận đấu thứ 130
+    pages: ''
+    url: /ttt/156/tran-dau-thu-134/
+  - slug: tinh-chat-duong-tron-euler
+    section: Dành cho các nhà toán học nhỏ tuổi
+    title: Tính chất đường tròn Euler và một số bài toán áp dụng
+    pages: ''
+    url: /ttt/156/tinh-chat-duong-tron-euler/
+  - slug: imso-2015-mathematics-essay-problems-solution
+    section: Đề thi các nước
+    title: IMSO 2015 Mathematics Essay Problems Solution
+    pages: ''
+    url: /ttt/156/imso-2015-mathematics-essay-problems-solution/
+  - slug: 25-the-co-ki-79
+    section: Thế cờ
+    title: Thế cờ (Kì 79) & Kết quả Kì 77
+    pages: ''
+    url: /ttt/156/25-the-co-ki-79/
+  - slug: 26-cuoc-thi-giai-toan-danh-cho-nu-sinh
+    section: Cuộc thi Giải toán dành cho nữ sinh
+    title: Cuộc thi Giải toán dành cho nữ sinh (Bài 28NS–30NS & Kết quả TTT2 số 154)
+    pages: ''
+    url: /ttt/156/26-cuoc-thi-giai-toan-danh-cho-nu-sinh/
+  - slug: 27-dai-so
+    section: Lịch sử Toán học
+    title: Đại số
+    pages: ''
+    url: /ttt/156/27-dai-so/
+  - slug: 28-noel-va-tet
+    section: Trường Olympic
+    title: Noël và Tết (Tiếp theo kì trước)
+    pages: ''
+    url: /ttt/156/28-noel-va-tet/
+  - slug: 30-goc-olympic-ki-10
+    section: Góc Olympic
+    title: Góc Olympic — Kì 10 & Kết quả Kì 9
+    pages: ''
+    url: /ttt/156/30-goc-olympic-ki-10/
+  - slug: 31-rubic-hoi-dap
+    section: Rubic hỏi... đáp
+    title: Rubic hỏi... đáp
+    pages: ''
+    url: /ttt/156/31-rubic-hoi-dap/
+  - slug: 32-thi-giai-toan-qua-thu-156
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư (Số 156)
+    pages: ''
+    url: /ttt/156/32-thi-giai-toan-qua-thu-156/
+- issue: 157
+  volume: 17
+  month: 3
+  year: 2016
+  pages: 35
+  title: Toán Tuổi Thơ 2 — Số 157 (03/2016)
+  url: /ttt/157/
+  cover: /public/ttt/157/photos/cover.webp
+  articles:
+  - slug: 02-phuong-phap-tinh-tong-dua-vao-do-lech
+    section: Dành cho học sinh lớp 6 & 7
+    title: Phương pháp tính tổng dựa vào độ lệch so với các tổng quen thuộc
+    pages: ''
+    url: /ttt/157/02-phuong-phap-tinh-tong-dua-vao-do-lech/
+  - slug: 03-tim-gtln-gtnn-cua-phan-thuc-dai-so
+    section: Học ra sao? Giải toán thế nào?
+    title: Tìm giá trị lớn nhất, giá trị nhỏ nhất của phân thức đại số
+    pages: ''
+    url: /ttt/157/03-tim-gtln-gtnn-cua-phan-thuc-dai-so/
+  - slug: 05-do-tri-thong-minh-so-con-thieu-trong-hinh-vuong
+    section: Đo trí thông minh
+    title: 'Đo trí thông minh: Số còn thiếu trong hình vuông & Kết quả Số nào mới đúng đây?'
+    pages: ''
+    url: /ttt/157/05-do-tri-thong-minh-so-con-thieu-trong-hinh-vuong/
+  - slug: 06-sai-o-dau-sua-cho-dung
+    section: Sai ở đâu? Sửa cho đúng
+    title: 'Sai ở đâu? Sửa cho đúng: Sai lầm ở đâu? & Kết quả Giá trị lớn nhất'
+    pages: ''
+    url: /ttt/157/06-sai-o-dau-sua-cho-dung/
+  - slug: 07-cac-nuoc-dong-nam-a
+    section: Cửa sổ AC
+    title: Các nước Đông Nam Á
+    pages: ''
+    url: /ttt/157/07-cac-nuoc-dong-nam-a/
+  - slug: 08-qua-hai-bai-toan-nho-amc-2015
+    section: Nhìn ra thế giới
+    title: Qua hai bài toán nhỏ trong cuộc thi Toán Australia AMC năm 2015
+    pages: ''
+    url: /ttt/157/08-qua-hai-bai-toan-nho-amc-2015/
+  - slug: 10-huong-dan-giai-de-thi-hsg-lop-7-quan-9-tphcm
+    section: Hướng dẫn giải đề kì trước
+    title: Hướng dẫn giải đề thi chọn Học sinh giỏi môn Toán lớp 7, Quận 9, TP. Hồ Chí Minh (Năm học 2014 - 2015)
+    pages: ''
+    url: /ttt/157/10-huong-dan-giai-de-thi-hsg-lop-7-quan-9-tphcm/
+  - slug: 11-de-thi-hsg-lop-9-huyen-vinh-tuong-vinh-phuc
+    section: Đề thi Học sinh giỏi
+    title: Đề thi chọn Học sinh giỏi môn Toán lớp 9, huyện Vĩnh Tường, tỉnh Vĩnh Phúc (Năm học 2015 - 2016)
+    pages: ''
+    url: /ttt/157/11-de-thi-hsg-lop-9-huyen-vinh-tuong-vinh-phuc/
+  - slug: 12-ket-qua-giai-toan-qua-thu-155
+    section: Kết quả Giải toán qua thư
+    title: Kết quả Giải toán qua thư (TTT2 số 155)
+    pages: ''
+    url: /ttt/157/12-ket-qua-giai-toan-qua-thu-155/
+  - slug: 15-khong-ve-duong-tron
+    section: Compa vui... tính
+    title: 'Không vẽ đường tròn & Kết quả: Có chia hết không? (TTT2 số 155)'
+    pages: ''
+    url: /ttt/157/15-khong-ve-duong-tron/
+  - slug: 15b-the-co-ki-80
+    section: Thế cờ
+    title: Thế cờ (Kì 80) & Kết quả Thế cờ (Kì 78)
+    pages: ''
+    url: /ttt/157/15b-the-co-ki-80/
+  - slug: 16-mat-trom-vi-ngu-quen
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: 'Mất trộm vì ngủ quên & Kết quả: Đôi hoa tai biến mất (TTT2 số 155)'
+    pages: ''
+    url: /ttt/157/16-mat-trom-vi-ngu-quen/
+  - slug: 18-bai-66-on-tap
+    section: Đến với tiếng Hán
+    title: 'Bài 66: Ôn tập'
+    pages: ''
+    url: /ttt/157/18-bai-66-on-tap/
+  - slug: 19-geometry-hinh-hoc
+    section: Học Toán bằng tiếng Anh
+    title: Geometry — Hình học (Tiếp theo kì trước)
+    pages: ''
+    url: /ttt/157/19-geometry-hinh-hoc/
+  - slug: 20-cau-lac-bo-toan-tuoi-tho
+    section: Câu lạc bộ Toán Tuổi thơ
+    title: Câu lạc bộ Toán Tuổi thơ
+    pages: ''
+    url: /ttt/157/20-cau-lac-bo-toan-tuoi-tho/
+  - slug: 21-tran-dau-thu-135
+    section: Thách đấu! Thách đấu đây!
+    title: Trận đấu thứ một trăm ba mươi lăm
+    pages: ''
+    url: /ttt/157/21-tran-dau-thu-135/
+  - slug: 22-dinh-li-thales-cho-duong-tron
+    section: Dành cho các nhà toán học nhỏ tuổi
+    title: Định lí Thalès cho đường tròn
+    pages: ''
+    url: /ttt/157/22-dinh-li-thales-cho-duong-tron/
+  - slug: 24-imso-2015-mathematics-essay-problems-solution
+    section: Đề thi các nước
+    title: IMSO 2015 — Mathematics Essay Problems Solution (Tiếp theo kì trước)
+    pages: ''
+    url: /ttt/157/24-imso-2015-mathematics-essay-problems-solution/
+  - slug: 25-ket-qua-duong-thang
+    section: Học Toán bằng tiếng Anh
+    title: Kết quả Đường thẳng (TTT2 số 155)
+    pages: ''
+    url: /ttt/157/25-ket-qua-duong-thang/
+  - slug: 26-cuoc-thi-giai-toan-danh-cho-nu-sinh
+    section: Cuộc thi Giải toán dành cho nữ sinh
+    title: Cuộc thi Giải toán dành cho nữ sinh — Đề kì này & Kết quả số 155
+    pages: ''
+    url: /ttt/157/26-cuoc-thi-giai-toan-danh-cho-nu-sinh/
+  - slug: 27-sach-hay-can-doc
+    section: Giới thiệu sách
+    title: 'Sách hay cần đọc: Bài giảng số học & Tòa nhà hình học phẳng và căn nhà hướng'
+    pages: ''
+    url: /ttt/157/27-sach-hay-can-doc/
+  - slug: 28-nhung-cong-trinh-moi
+    section: Trường Olympic
+    title: Những công trình mới
+    pages: ''
+    url: /ttt/157/28-nhung-cong-trinh-moi/
+  - slug: 29-ket-qua-nha-hat-lon-ha-noi
+    section: Kết quả
+    title: Kết quả Nhà hát Lớn Hà Nội (TTT2 số 155)
+    pages: ''
+    url: /ttt/157/29-ket-qua-nha-hat-lon-ha-noi/
+  - slug: 30-dai-so
+    section: Lịch sử Toán học
+    title: Đại số (Tiếp theo kì trước)
+    pages: ''
+    url: /ttt/157/30-dai-so/
+  - slug: 31-rubic-hoi-dap
+    section: Rubic hỏi... đáp
+    title: Rubic hỏi... đáp
+    pages: ''
+    url: /ttt/157/31-rubic-hoi-dap/
+  - slug: 32-thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư — Kì 157
+    pages: ''
+    url: /ttt/157/32-thi-giai-toan-qua-thu/
+  - slug: 33-tin-tuc-hoat-dong-gap-go
+    section: Tin tức — Hoạt động — Gặp gỡ
+    title: Tin tức — Hoạt động — Gặp gỡ
+    pages: ''
+    url: /ttt/157/33-tin-tuc-hoat-dong-gap-go/
+- issue: 158
+  volume: 17
+  month: 4
+  year: 2016
+  pages: 35
+  title: Toán Tuổi Thơ 2 — Số 158 (04/2016)
+  url: /ttt/158/
+  cover: /public/ttt/158/photos/cover.webp
+  articles:
+  - slug: 01-mot-so-dang-toan-ve-da-thuc-mot-bien
+    section: Dành cho học sinh lớp 6 & 7
+    title: Một số dạng toán về đa thức một biến
+    pages: ''
+    url: /ttt/158/01-mot-so-dang-toan-ve-da-thuc-mot-bien/
+  - slug: 02-mot-bai-toan-cuc-tri-co-nhieu-cach-giai
+    section: Bạn đọc phát hiện
+    title: Một bài toán cực trị có nhiều cách giải
+    pages: ''
+    url: /ttt/158/02-mot-bai-toan-cuc-tri-co-nhieu-cach-giai/
+  - slug: 03-so-tiep-theo
+    section: Đo trí thông minh
+    title: Số tiếp theo
+    pages: ''
+    url: /ttt/158/03-so-tiep-theo/
+  - slug: 04-du-thi-hoc-bong-singapore
+    section: Bạn muốn du học?
+    title: Dự thi học bổng Singapore
+    pages: ''
+    url: /ttt/158/04-du-thi-hoc-bong-singapore/
+  - slug: 05-cuoc-thi-giai-toan-danh-cho-nu-sinh
+    section: Cuộc thi giải toán dành cho nữ sinh
+    title: Cuộc thi giải toán dành cho nữ sinh mùa thứ ba & Danh sách đoạt giải mùa thứ hai
+    pages: ''
+    url: /ttt/158/05-cuoc-thi-giai-toan-danh-cho-nu-sinh/
+  - slug: 06-de-chon-doi-tuyen-olympic-toan-quoc-te-hong-kong-2010-vong-1
+    section: Nhìn ra thế giới
+    title: Đề chọn đội tuyển dự thi Olympic Toán Quốc tế của Hồng Kông năm 2010 (Vòng 1)
+    pages: ''
+    url: /ttt/158/06-de-chon-doi-tuyen-olympic-toan-quoc-te-hong-kong-2010-vong-1/
+  - slug: 07-chu-va-chu-so-ki-22
+    section: Chữ & Chữ số
+    title: Chữ & Chữ số — Kì 22 & Kết quả Kì 21 (TTT2 số 156)
+    pages: ''
+    url: /ttt/158/07-chu-va-chu-so-ki-22/
+  - slug: 10-huong-dan-giai-de-hsg-lop-7-bac-giang-2012-2013
+    section: Hướng dẫn giải đề kì trước
+    title: Hướng dẫn giải Đề thi chọn học sinh giỏi môn Toán lớp 7 tỉnh Bắc Giang (Năm học 2012 – 2013)
+    pages: ''
+    url: /ttt/158/10-huong-dan-giai-de-hsg-lop-7-bac-giang-2012-2013/
+  - slug: 11-de-thi-tuyen-sinh-lop-10-thpt-tp-ho-chi-minh-2015-2016
+    section: Đề thi tuyển sinh lớp 10
+    title: Đề thi tuyển sinh lớp 10 Trung học phổ thông TP. Hồ Chí Minh (Năm học 2015 – 2016)
+    pages: ''
+    url: /ttt/158/11-de-thi-tuyen-sinh-lop-10-thpt-tp-ho-chi-minh-2015-2016/
+  - slug: 12-ket-qua-giai-toan-qua-thu-156
+    section: Kết quả giải toán qua thư
+    title: Kết quả giải toán qua thư (TTT2 số 156)
+    pages: ''
+    url: /ttt/158/12-ket-qua-giai-toan-qua-thu-156/
+  - slug: 15-compa-vui-tinh-khong-giai-phuong-trinh
+    section: Compa vui... tính
+    title: 'Không giải phương trình & Kết quả: Chia tỉ lệ đoạn trung tuyến (TTT2 số 156)'
+    pages: ''
+    url: /ttt/158/15-compa-vui-tinh-khong-giai-phuong-trinh/
+  - slug: 16-mon-qua-bien-mat
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: Món quà biến mất
+    pages: ''
+    url: /ttt/158/16-mon-qua-bien-mat/
+  - slug: 18-den-voi-tieng-han-bai-67
+    section: Đến với tiếng Hán
+    title: 'Bài 67: 我从胡志明市来 — Tôi từ thành phố Hồ Chí Minh tới'
+    pages: ''
+    url: /ttt/158/18-den-voi-tieng-han-bai-67/
+  - slug: 19-hoc-vat-li-bang-tieng-anh-unit-19
+    section: Học Vật lí bằng tiếng Anh
+    title: Unit 19. Gas Laws and Particles of Matter (Tiếp theo kì trước)
+    pages: ''
+    url: /ttt/158/19-hoc-vat-li-bang-tieng-anh-unit-19/
+  - slug: 20-ket-qua-nghe-va-nhin
+    section: Nghe và nhìn
+    title: 'Kết quả: Nghe và nhìn (TTT2 số 156)'
+    pages: ''
+    url: /ttt/158/20-ket-qua-nghe-va-nhin/
+  - slug: 21-thach-dau-tran-136
+    section: Thách đấu! Thách đấu đây!
+    title: Trận đấu thứ một trăm ba mươi sáu & Kết quả Trận đấu thứ 134
+    pages: ''
+    url: /ttt/158/21-thach-dau-tran-136/
+  - slug: 22-bai-toan-dung-duong-tron
+    section: Dành cho các nhà toán học nhỏ tuổi
+    title: Bài toán dựng đường tròn
+    pages: ''
+    url: /ttt/158/22-bai-toan-dung-duong-tron/
+  - slug: 24-amc-2015-upper-primary
+    section: Đề thi các nước
+    title: Australian Mathematics Competition AMC 2015 — Upper Primary Division
+    pages: ''
+    url: /ttt/158/24-amc-2015-upper-primary/
+  - slug: 26-cuoc-thi-giai-toan-danh-cho-nu-sinh
+    section: Cuộc thi giải toán dành cho nữ sinh
+    title: Cuộc thi giải toán dành cho nữ sinh & Kết quả (TTT2 số 156)
+    pages: '26'
+    url: /ttt/158/26-cuoc-thi-giai-toan-danh-cho-nu-sinh/
+  - slug: 27-tap-chi-toan-tuoi-tho-tu-hao-va-tin-yeu
+    section: Âm nhạc
+    title: Tạp chí Toán Tuổi thơ — Tự hào và tin yêu
+    pages: '27'
+    url: /ttt/158/27-tap-chi-toan-tuoi-tho-tu-hao-va-tin-yeu/
+  - slug: 28-tro-choi-voi-ban-do
+    section: Toán quanh ta
+    title: Trò chơi với bản đồ
+    pages: '28'
+    url: /ttt/158/28-tro-choi-voi-ban-do/
+  - slug: 29-cau-lac-bo-toan-tuoi-tho
+    section: Câu lạc bộ Toán Tuổi thơ
+    title: Câu lạc bộ Toán Tuổi thơ (CLB6 – CLB10)
+    pages: '29'
+    url: /ttt/158/29-cau-lac-bo-toan-tuoi-tho/
+  - slug: 29b-ket-qua-goc-olympic-ki-10
+    section: Kết quả
+    title: 'Kết quả: Góc Olympic — Kì 10 (TTT2 số 156)'
+    pages: '29'
+    url: /ttt/158/29b-ket-qua-goc-olympic-ki-10/
+  - slug: 30-nhung-nam-le-6-trong-lich-su
+    section: Trường Olympic
+    title: Những năm lẻ 6 trong lịch sử
+    pages: '30'
+    url: /ttt/158/30-nhung-nam-le-6-trong-lich-su/
+  - slug: 31-rubic-hoi-dap
+    section: Rubic hỏi... đáp
+    title: Rubic hỏi... đáp
+    pages: '31'
+    url: /ttt/158/31-rubic-hoi-dap/
+  - slug: 32-thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư — Kì 158
+    pages: '32'
+    url: /ttt/158/32-thi-giai-toan-qua-thu/
+  - slug: 33-toan-tuoi-tho-va-cac-tinh-trung-trung-bo
+    section: Tin tức
+    title: Toán Tuổi thơ và các tỉnh Trung Trung Bộ
+    pages: '33'
+    url: /ttt/158/33-toan-tuoi-tho-va-cac-tinh-trung-trung-bo/
 - issue: 159-160
   month: 05+06
   year: 2016
@@ -1515,6 +2121,1180 @@ issues:
     title: Thi giải toán qua thư — Kì 159+160
     pages: '64'
     url: /ttt/159-160/64-thi-giai-toan-qua-thu/
+- issue: 161-162
+  volume: 17
+  month: 9
+  year: 2016
+  pages: 66
+  title: Toán Tuổi Thơ 2 — Số 161+162 (09/2016)
+  url: /ttt/161-162/
+  cover: /public/ttt/161-162/photos/cover.webp
+  articles:
+  - slug: 01-thu-ha-noi-mua-xuan-toan-tuoi-tho
+    section: Thư tòa soạn
+    title: Thu Hà Nội - Mùa xuân Toán Tuổi thơ
+    pages: '1'
+    url: /ttt/161-162/01-thu-ha-noi-mua-xuan-toan-tuoi-tho/
+  - slug: 03-phong-su-anh-cau-lac-bo-toan-tuoi-tho-toan-quoc-2016
+    section: Phóng sự ảnh
+    title: 'Phóng sự ảnh: Câu lạc bộ Toán Tuổi thơ toàn quốc 2016'
+    pages: 3–7
+    url: /ttt/161-162/03-phong-su-anh-cau-lac-bo-toan-tuoi-tho-toan-quoc-2016/
+  - slug: 08-bai-phat-bieu-cua-tong-bien-tap-tai-le-khai-mac-clb-ttt-2016
+    section: Câu lạc bộ Toán Tuổi thơ toàn quốc 2016
+    title: Bài phát biểu của Tổng biên tập tại Lễ khai mạc Cuộc thi CLB TTT toàn quốc 2016
+    pages: 8–9
+    url: /ttt/161-162/08-bai-phat-bieu-cua-tong-bien-tap-tai-le-khai-mac-clb-ttt-2016/
+  - slug: 10-toan-canh-cuoc-thi-cau-lac-bo-toan-tuoi-tho-toan-quoc-2016
+    section: Câu lạc bộ Toán Tuổi thơ toàn quốc 2016
+    title: Toàn cảnh Cuộc thi Câu lạc bộ Toán Tuổi thơ toàn quốc 2016
+    pages: 10–11
+    url: /ttt/161-162/10-toan-canh-cuoc-thi-cau-lac-bo-toan-tuoi-tho-toan-quoc-2016/
+  - slug: 11-thu-cam-on
+    section: Câu lạc bộ Toán Tuổi thơ toàn quốc 2016
+    title: Thư cảm ơn
+    pages: '11'
+    url: /ttt/161-162/11-thu-cam-on/
+  - slug: 12-bai-phat-bieu-cua-tong-bien-tap-tai-le-be-mac-clb-ttt-2016
+    section: Câu lạc bộ Toán Tuổi thơ toàn quốc 2016
+    title: Bài phát biểu của Tổng biên tập tại Lễ bế mạc Cuộc thi CLB TTT toàn quốc 2016
+    pages: '12'
+    url: /ttt/161-162/12-bai-phat-bieu-cua-tong-bien-tap-tai-le-be-mac-clb-ttt-2016/
+  - slug: 13-de-thi-ca-nhan-thcs-clb-ttt-2016
+    section: Câu lạc bộ Toán Tuổi thơ toàn quốc 2016
+    title: Cuộc thi CLB Toán Tuổi thơ toàn quốc 2016 — Đề thi cá nhân THCS
+    pages: 13-14
+    url: /ttt/161-162/13-de-thi-ca-nhan-thcs-clb-ttt-2016/
+  - slug: 15-de-thi-thcs-vong-1-tiep-suc-toan-clb-ttt-2016
+    section: Câu lạc bộ Toán Tuổi thơ toàn quốc 2016
+    title: 'Cuộc thi CLB Toán Tuổi thơ toàn quốc 2016 — Đề thi THCS Vòng 1: Tiếp sức Toán'
+    pages: '15'
+    url: /ttt/161-162/15-de-thi-thcs-vong-1-tiep-suc-toan-clb-ttt-2016/
+  - slug: 16-de-thi-thcs-vong-2-du-lich-toan-hoc-clb-ttt-2016
+    section: Câu lạc bộ Toán Tuổi thơ toàn quốc 2016
+    title: 'Cuộc thi CLB Toán Tuổi thơ toàn quốc 2016 — Đề thi THCS Vòng 2: Du lịch Toán học'
+    pages: '16'
+    url: /ttt/161-162/16-de-thi-thcs-vong-2-du-lich-toan-hoc-clb-ttt-2016/
+  - slug: 17-glossary-clb-ttt-2016
+    section: Câu lạc bộ Toán Tuổi thơ toàn quốc 2016
+    title: Glossary — Từ vựng tiếng Anh Cuộc thi CLB Toán Tuổi thơ toàn quốc 2016
+    pages: '17'
+    url: /ttt/161-162/17-glossary-clb-ttt-2016/
+  - slug: 18-dap-an-de-thi-thcs-clb-ttt-2016
+    section: Câu lạc bộ Toán Tuổi thơ toàn quốc 2016
+    title: Đáp án Đề thi THCS — Cuộc thi CLB Toán Tuổi thơ toàn quốc 2016
+    pages: '18'
+    url: /ttt/161-162/18-dap-an-de-thi-thcs-clb-ttt-2016/
+  - slug: 19-ket-qua-clb-ttt-toan-quoc-2016-thcs
+    section: Câu lạc bộ Toán Tuổi thơ toàn quốc 2016
+    title: Kết quả Câu lạc bộ Toán Tuổi thơ toàn quốc 2016 — THCS
+    pages: 19-21
+    url: /ttt/161-162/19-ket-qua-clb-ttt-toan-quoc-2016-thcs/
+  - slug: 21-nhan-xet-bai-lam-cua-thi-sinh-clb-ttt-2016
+    section: Câu lạc bộ Toán Tuổi thơ toàn quốc 2016
+    title: Nhận xét bài làm của thí sinh trong Cuộc thi CLB TTT toàn quốc 2016
+    pages: '21'
+    url: /ttt/161-162/21-nhan-xet-bai-lam-cua-thi-sinh-clb-ttt-2016/
+  - slug: 22-hoc-ma-vui-voi-bai-tap-mo
+    section: Chuyện dạy và học toán
+    title: Học mà vui với bài tập mở
+    pages: '22'
+    url: /ttt/161-162/22-hoc-ma-vui-voi-bai-tap-mo/
+  - slug: 25-vuong-quoc-thai-lan
+    section: Cửa sổ AC
+    title: Vương quốc Thái Lan
+    pages: '25'
+    url: /ttt/161-162/25-vuong-quoc-thai-lan/
+  - slug: 26-phat-huy-tinh-sang-tao-tu-mot-bai-toan-don-gian
+    section: Dành cho học sinh lớp 6
+    title: Phát huy tính sáng tạo từ một bài toán đơn giản
+    pages: '26'
+    url: /ttt/161-162/26-phat-huy-tinh-sang-tao-tu-mot-bai-toan-don-gian/
+  - slug: 28-sai-o-dau-sua-cho-dung-loi-giai-da-dung-chua
+    section: Sai ở đâu? Sửa cho đúng
+    title: Lời giải đã đúng chưa?
+    pages: '28'
+    url: /ttt/161-162/28-sai-o-dau-sua-cho-dung-loi-giai-da-dung-chua/
+  - slug: 28b-chu-va-chu-so-ki-24
+    section: Chữ & Chữ số
+    title: Chữ & Chữ số — Kì 24 (và Kết quả Kì 22)
+    pages: '28'
+    url: /ttt/161-162/28b-chu-va-chu-so-ki-24/
+  - slug: 29-ket-qua-thi-olympic-quoc-te-nam-2016-cua-viet-nam
+    section: Tin tức
+    title: Kết quả thi Olympic Quốc tế năm 2016 các môn Toán, Vật lí, Hóa học, Sinh học và Tin học của Việt Nam
+    pages: '29'
+    url: /ttt/161-162/29-ket-qua-thi-olympic-quoc-te-nam-2016-cua-viet-nam/
+  - slug: 30-dinh-li-pytago
+    section: Toán quanh ta
+    title: Định lí Pytago
+    pages: '30'
+    url: /ttt/161-162/30-dinh-li-pytago/
+  - slug: 31-cuoc-thi-sang-tac-cau-hoi-va-bai-tap-phat-trien-nang-luc-mon-toan-thcs
+    section: Cuộc thi sáng tác câu hỏi và bài tập
+    title: 'Cuộc thi sáng tác câu hỏi và bài tập phát triển năng lực môn Toán của học sinh bậc THCS (Lớp 6 & Lớp 7 — Mã: PTNL001)'
+    pages: '31'
+    url: /ttt/161-162/31-cuoc-thi-sang-tac-cau-hoi-va-bai-tap-phat-trien-nang-luc-mon-toan-thcs/
+  - slug: 32-loi-giai-de-thi-chon-doi-tuyen-du-thi-olympic-toan-quoc-te-hong-kong-2010
+    section: Nhìn ra thế giới
+    title: Lời giải Đề thi chọn đội tuyển dự thi Olympic Toán quốc tế của Hồng Kông năm 2010 (Vòng 1 — Tiếp theo kì trước)
+    pages: 32–33
+    url: /ttt/161-162/32-loi-giai-de-thi-chon-doi-tuyen-du-thi-olympic-toan-quoc-te-hong-kong-2010/
+  - slug: 34-ban-muon-du-hoc-phong-van
+    section: Bạn muốn du học?
+    title: Phỏng vấn (Tiếp theo kì trước)
+    pages: ''
+    url: /ttt/161-162/34-ban-muon-du-hoc-phong-van/
+  - slug: 35-cau-lac-bo-toan-tuoi-tho
+    section: Câu lạc bộ Toán Tuổi thơ
+    title: Câu lạc bộ Toán Tuổi thơ (CLB16–CLB20 & Kết quả TTT2 số 158)
+    pages: ''
+    url: /ttt/161-162/35-cau-lac-bo-toan-tuoi-tho/
+  - slug: 36-ai-la-nguoi-chung-minh-hinh-hoc-dau-tien
+    section: Lịch sử Toán học
+    title: Ai là người chứng minh hình học đầu tiên?
+    pages: ''
+    url: /ttt/161-162/36-ai-la-nguoi-chung-minh-hinh-hoc-dau-tien/
+  - slug: 37-de-thi-tuyen-sinh-lop-10-thpt-chuyen-tp-ha-noi-2016-2017
+    section: Đề thi tuyển sinh lớp 10
+    title: Đề thi tuyển sinh lớp 10 THPT chuyên TP. Hà Nội (Năm học 2016 - 2017)
+    pages: ''
+    url: /ttt/161-162/37-de-thi-tuyen-sinh-lop-10-thpt-chuyen-tp-ha-noi-2016-2017/
+  - slug: 38-loi-giai-de-thi-tuyen-sinh-lop-10-thpt-chuyen-tp-hcm-2015-2016
+    section: Hướng dẫn giải đề kì trước
+    title: Lời giải đề thi tuyển sinh lớp 10 THPT chuyên TP. Hồ Chí Minh (Năm học 2015 - 2016)
+    pages: ''
+    url: /ttt/161-162/38-loi-giai-de-thi-tuyen-sinh-lop-10-thpt-chuyen-tp-hcm-2015-2016/
+  - slug: 39-ket-qua-cuoc-thi-giai-toan-danh-cho-nu-sinh-tiep
+    section: Cuộc thi Giải toán dành cho nữ sinh
+    title: Kết quả Cuộc thi Giải toán dành cho nữ sinh (Tiếp theo trang 56) & Các bạn được thưởng
+    pages: ''
+    url: /ttt/161-162/39-ket-qua-cuoc-thi-giai-toan-danh-cho-nu-sinh-tiep/
+  - slug: 40-ket-qua-giai-toan-qua-thu
+    section: Kết quả Giải toán qua thư
+    title: Kết quả Giải toán qua thư (TTT2 số 158)
+    pages: ''
+    url: /ttt/161-162/40-ket-qua-giai-toan-qua-thu/
+  - slug: 43-compa-vui-tinh-so-diem-duoc-to-mau
+    section: Compa vui tính
+    title: 'Số điểm được tô màu? & Kết quả: Không giải phương trình (TTT2 số 158)'
+    pages: ''
+    url: /ttt/161-162/43-compa-vui-tinh-so-diem-duoc-to-mau/
+  - slug: 44-pha-an-cung-tham-tu-se-loc-coc-chiec-nhan-trong-tui
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: Chiếc nhẫn trong túi
+    pages: ''
+    url: /ttt/161-162/44-pha-an-cung-tham-tu-se-loc-coc-chiec-nhan-trong-tui/
+  - slug: den-voi-tieng-han-bai-68-ha-noi-co-rat-nhieu-vien-bao-tang
+    section: Đến với tiếng Hán
+    title: 'Bài 68: 河内有很多博物馆 — Hà Nội có rất nhiều viện bảo tàng'
+    pages: '46'
+    url: /ttt/161-162/den-voi-tieng-han-bai-68-ha-noi-co-rat-nhieu-vien-bao-tang/
+  - slug: hoc-vat-li-bang-tieng-anh-unit-20-gas-law
+    section: Học Vật lí bằng tiếng Anh
+    title: Unit 20. Gas Law and Particles of Matter Theory Section
+    pages: '47'
+    url: /ttt/161-162/hoc-vat-li-bang-tieng-anh-unit-20-gas-law/
+  - slug: suy-nghi-de-mo-rong-moi-bai-toan
+    section: Bạn đọc phát hiện
+    title: Suy nghĩ để mở rộng mỗi bài toán
+    pages: '48'
+    url: /ttt/161-162/suy-nghi-de-mo-rong-moi-bai-toan/
+  - slug: dinh-li-stewart-va-ung-dung
+    section: Dành cho các nhà toán học nhỏ tuổi
+    title: Định lí Stewart và ứng dụng
+    pages: 49–50
+    url: /ttt/161-162/dinh-li-stewart-va-ung-dung/
+  - slug: hai-bai-hinh-hoc-phang-trong-ki-thi-imo-2015
+    section: Dành cho các nhà toán học nhỏ tuổi
+    title: Hai bài hình học phẳng trong kì thi IMO 2015
+    pages: 50–51
+    url: /ttt/161-162/hai-bai-hinh-hoc-phang-trong-ki-thi-imo-2015/
+  - slug: quan-he-giua-hai-bat-dang-thuc-am-gm-va-nesbit
+    section: Học ra sao? Giải toán thế nào?
+    title: Quan hệ giữa hai bất đẳng thức AM-GM và Nesbit
+    pages: 52–53
+    url: /ttt/161-162/quan-he-giua-hai-bat-dang-thuc-am-gm-va-nesbit/
+  - slug: australian-mathematics-competition-amc-2015-senior-division
+    section: Đề thi các nước
+    title: Australian Mathematics Competition AMC 2015 — Senior Division
+    pages: '54'
+    url: /ttt/161-162/australian-mathematics-competition-amc-2015-senior-division/
+  - slug: cuoc-thi-giai-toan-danh-cho-nu-sinh
+    section: Cuộc thi giải toán dành cho nữ sinh
+    title: Cuộc thi giải toán dành cho nữ sinh (Bài 10NS–12NS & Kết quả TTT2 số 157+158)
+    pages: '56'
+    url: /ttt/161-162/cuoc-thi-giai-toan-danh-cho-nu-sinh/
+  - slug: cuoc-thi-vui-chao-he-2016
+    section: Cuộc thi Vui Chào Hè 2016
+    title: Cuộc thi Vui Chào Hè 2016 (Tiếp theo số 159+160)
+    pages: '57'
+    url: /ttt/161-162/cuoc-thi-vui-chao-he-2016/
+  - slug: thach-dau-tran-dau-thu-138
+    section: Thách đấu! Thách đấu đây!
+    title: Thách đấu — Trận đấu thứ 138 & Kết quả Trận đấu thứ 136
+    pages: '58'
+    url: /ttt/161-162/thach-dau-tran-dau-thu-138/
+  - slug: vui-cuoi
+    section: Giờ ra chơi
+    title: Vui cười
+    pages: '59'
+    url: /ttt/161-162/vui-cuoi/
+  - slug: iq-do-tri-thong-minh-hinh-nao-khong-thich-hop
+    section: IQ — Đo trí thông minh
+    title: 'IQ — Đo trí thông minh: Hình nào không thích hợp? (Kì này & Kết quả TTT2 số 158)'
+    pages: '60'
+    url: /ttt/161-162/iq-do-tri-thong-minh-hinh-nao-khong-thich-hop/
+  - slug: vao-tham-vuon-anh-chemical-elements
+    section: Vào thăm vườn Anh
+    title: 'Kì này: Ô chữ Chemical Elements'
+    pages: '61'
+    url: /ttt/161-162/vao-tham-vuon-anh-chemical-elements/
+  - slug: the-co-ki-83
+    section: Thế cờ
+    title: Thế cờ (Kì 83) & Kết quả Thế cờ (Kì 81)
+    pages: '61'
+    url: /ttt/161-162/the-co-ki-83/
+  - slug: nam-ha-ha-nam-nghia-la-gi
+    section: Trường Olympic
+    title: Nam Hà, Hà Nam nghĩa là gì?
+    pages: '62'
+    url: /ttt/161-162/nam-ha-ha-nam-nghia-la-gi/
+  - slug: rubic-hoi-dap
+    section: Rubic hỏi... đáp
+    title: Rubic hỏi... đáp
+    pages: '63'
+    url: /ttt/161-162/rubic-hoi-dap/
+  - slug: thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư — Số 161+162
+    pages: '64'
+    url: /ttt/161-162/thi-giai-toan-qua-thu/
+- issue: 163
+  volume: 17
+  month: 10
+  year: 2016
+  pages: 35
+  title: Toán Tuổi Thơ 2 — Số 163 (10/2016)
+  url: /ttt/163/
+  cover: /public/ttt/163/photos/cover.webp
+  articles:
+  - slug: tong-cac-chu-so-cua-mot-so-tu-nhien
+    section: Dành cho học sinh lớp 6 & 7
+    title: Tổng các chữ số của một số tự nhiên
+    pages: 2-3
+    url: /ttt/163/tong-cac-chu-so-cua-mot-so-tu-nhien/
+  - slug: bai-toan-tim-gia-tri-cua-bien
+    section: Học ra sao? Giải toán thế nào?
+    title: Bài toán tìm giá trị của biến để giá trị của biểu thức là số nguyên
+    pages: 4-5
+    url: /ttt/163/bai-toan-tim-gia-tri-cua-bien/
+  - slug: so-nao-nhi
+    section: Đo trí thông minh
+    title: Số nào nhỉ? & Kết quả Đố bạn biết hình nào, số nào?
+    pages: '5'
+    url: /ttt/163/so-nao-nhi/
+  - slug: loi-giai-co-dep-khong
+    section: Sai ở đâu? Sửa cho đúng
+    title: Lời giải có đẹp không? & Kết quả Phương trình có nghiệm không?
+    pages: '6'
+    url: /ttt/163/loi-giai-co-dep-khong/
+  - slug: myanmar-gan-va-xa
+    section: Cửa sổ AC
+    title: Myanmar gần và xa
+    pages: '7'
+    url: /ttt/163/myanmar-gan-va-xa/
+  - slug: loi-giai-de-thi-chon-doi-tuyen-hong-kong-2010
+    section: Nhìn ra thế giới
+    title: Lời giải đề thi chọn đội tuyển Hồng Kông năm 2010 dự thi Olympic Toán Quốc tế (Vòng 1)
+    pages: 8-9
+    url: /ttt/163/loi-giai-de-thi-chon-doi-tuyen-hong-kong-2010/
+  - slug: de-thi-toan-va-khoa-hoc-quoc-te-imso-2015
+    section: Nhìn ra thế giới
+    title: Đề thi Toán và Khoa học Quốc tế IMSO năm 2015 — Phần câu hỏi có câu trả lời ngắn
+    pages: '9'
+    url: /ttt/163/de-thi-toan-va-khoa-hoc-quoc-te-imso-2015/
+  - slug: de-thi-chon-hsg-toan-lop-7-quan-9-tphcm
+    section: Đề thi học sinh giỏi
+    title: Đề thi chọn học sinh giỏi môn Toán lớp 7, Quận 9, TP. Hồ Chí Minh
+    pages: '10'
+    url: /ttt/163/de-thi-chon-hsg-toan-lop-7-quan-9-tphcm/
+  - slug: loi-giai-de-thi-lop-7-clb-toan-quan-hoan-kiem
+    section: Hướng dẫn giải đề kì trước
+    title: Lời giải Đề thi lớp 7 Câu lạc bộ Toán — Quận Hoàn Kiếm, Hà Nội
+    pages: '11'
+    url: /ttt/163/loi-giai-de-thi-lop-7-clb-toan-quan-hoan-kiem/
+  - slug: ket-qua-giai-toan-qua-thu-159-160
+    section: Kết quả Giải toán qua thư
+    title: Kết quả Giải toán qua thư (TTT2 số 159+160)
+    pages: 12–14
+    url: /ttt/163/ket-qua-giai-toan-qua-thu-159-160/
+  - slug: chi-dung-thuoc
+    section: Compa vui... tính
+    title: 'Chỉ dùng thước & Kết quả: Ai nói đúng?'
+    pages: '15'
+    url: /ttt/163/chi-dung-thuoc/
+  - slug: the-co-ki-84
+    section: Thế cờ
+    title: Thế cờ (Kì 84) & Kết quả Kì 82
+    pages: '15'
+    url: /ttt/163/the-co-ki-84/
+  - slug: to-giay-bi-an
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: 'Tờ giấy bí ẩn & Kết quả: Kẻ khả nghi'
+    pages: 16–17
+    url: /ttt/163/to-giay-bi-an/
+  - slug: them-mot-bat-dang-thuc-hinh-hoc
+    section: Bạn đọc phát hiện
+    title: Thêm một bất đẳng thức hình học
+    pages: '18'
+    url: /ttt/163/them-mot-bat-dang-thuc-hinh-hoc/
+  - slug: solving-linear-equations-with-one-unknown
+    section: Học toán bằng tiếng Anh
+    title: Solving Linear Equations with One Unknown (Giải phương trình bậc nhất một ẩn)
+    pages: '19'
+    url: /ttt/163/solving-linear-equations-with-one-unknown/
+  - slug: trang-tho-quang-ngai-hoa-phuong
+    section: Trang thơ
+    title: 'Trang thơ: Quảng Ngãi & Hoa Phượng'
+    pages: '20'
+    url: /ttt/163/trang-tho-quang-ngai-hoa-phuong/
+  - slug: thach-dau-tran-dau-thu-139
+    section: Thách đấu
+    title: 'Thách đấu: Trận đấu thứ 139 & Kết quả Trận đấu thứ 137'
+    pages: '21'
+    url: /ttt/163/thach-dau-tran-dau-thu-139/
+  - slug: so-dieu-hoa
+    section: Dành cho các nhà toán học nhỏ tuổi
+    title: Số điều hòa
+    pages: 22–23
+    url: /ttt/163/so-dieu-hoa/
+  - slug: australian-mathematics-competition-amc-2015-senior-division
+    section: Đề thi các nước
+    title: Australian Mathematics Competition AMC 2015 — Senior Division (Tiếp theo kì trước)
+    pages: 24–25
+    url: /ttt/163/australian-mathematics-competition-amc-2015-senior-division/
+  - slug: cuoc-thi-giai-toan-danh-cho-nu-sinh
+    section: Cuộc thi Giải toán dành cho nữ sinh
+    title: Cuộc thi Giải toán dành cho nữ sinh (Bài 10NS–12NS) & Kết quả (TTT2 số 159+160)
+    pages: '26'
+    url: /ttt/163/cuoc-thi-giai-toan-danh-cho-nu-sinh/
+  - slug: con-so
+    section: Toán quanh ta
+    title: Con số
+    pages: '27'
+    url: /ttt/163/con-so/
+  - slug: quy-che-cuoc-thi-cau-lac-bo-ttt-ki-1
+    section: Câu lạc bộ Toán Tuổi Thơ
+    title: Quy chế Cuộc thi Câu lạc bộ Toán Tuổi thơ trên tạp chí & Đề thi Kì 1
+    pages: '28'
+    url: /ttt/163/quy-che-cuoc-thi-cau-lac-bo-ttt-ki-1/
+  - slug: tin-tuc-hoat-dong-gap-go
+    section: Tin tức - Hoạt động - Gặp gỡ
+    title: Tin tức - Hoạt động - Gặp gỡ
+    pages: '29'
+    url: /ttt/163/tin-tuc-hoat-dong-gap-go/
+  - slug: ket-qua-cau-lac-bo-ttt-159-160
+    section: Kết quả Câu lạc bộ TTT
+    title: Kết quả Câu lạc bộ TTT (TTT2 số 159+160)
+    pages: '29'
+    url: /ttt/163/ket-qua-cau-lac-bo-ttt-159-160/
+  - slug: thien-truong-vi-hoang-nam-dinh
+    section: Trường Olympic
+    title: Thiên Trường - Vị Hoàng - Nam Định (Nhân 790 năm Vương triều Trần 1226 - 2016)
+    pages: '30'
+    url: /ttt/163/thien-truong-vi-hoang-nam-dinh/
+  - slug: rubic-hoi-dap
+    section: Rubic hỏi... đáp
+    title: Rubic hỏi... đáp
+    pages: '31'
+    url: /ttt/163/rubic-hoi-dap/
+  - slug: thi-giai-toan-qua-thu
+    section: Thi Giải toán qua thư
+    title: Thi Giải toán qua thư – Số 163
+    pages: '32'
+    url: /ttt/163/thi-giai-toan-qua-thu/
+  - slug: truong-thcs-vinh-tuong-40-nam
+    section: Giới thiệu nhà trường
+    title: Trường THCS Vĩnh Tường — 40 năm xây dựng và trưởng thành
+    pages: Bìa 3
+    url: /ttt/163/truong-thcs-vinh-tuong-40-nam/
+- issue: 164-165
+  volume: 17
+  month: 11
+  year: 2016
+  pages: 67
+  title: Toán Tuổi Thơ 2 — Số 164+165 (11/2016)
+  url: /ttt/164-165/
+  cover: /public/ttt/164-165/photos/cover.webp
+  articles:
+  - slug: bai-toan-chung-minh-chia-het-co-dieu-kien
+    section: Dành cho học sinh lớp 6 & 7
+    title: Bài toán chứng minh chia hết có điều kiện
+    pages: 3-4
+    url: /ttt/164-165/bai-toan-chung-minh-chia-het-co-dieu-kien/
+  - slug: van-dung-bat-dang-thuc-tam-giac-de-co-loi-giai-cua-bai-toan
+    section: Dành cho học sinh lớp 6 & 7
+    title: Vận dụng bất đẳng thức tam giác để có lời giải của bài toán
+    pages: 5-6
+    url: /ttt/164-165/van-dung-bat-dang-thuc-tam-giac-de-co-loi-giai-cua-bai-toan/
+  - slug: myanmar-gan-va-xa
+    section: Cửa sổ AC
+    title: Myanmar gần và xa (Tiếp theo kì trước)
+    pages: '7'
+    url: /ttt/164-165/myanmar-gan-va-xa/
+  - slug: de-thi-toan-va-khoa-hoc-quoc-te-imso-2015
+    section: Nhìn ra thế giới
+    title: Đề thi Toán và Khoa học Quốc tế IMSO năm 2015 — Phần câu hỏi có câu trả lời ngắn (Tiếp theo kì trước)
+    pages: 8-9
+    url: /ttt/164-165/de-thi-toan-va-khoa-hoc-quoc-te-imso-2015/
+  - slug: tran-dau-thu-140
+    section: Thách đấu! Thách đấu đây!
+    title: Trận đấu thứ một trăm bốn mươi
+    pages: '10'
+    url: /ttt/164-165/tran-dau-thu-140/
+  - slug: cuoc-thi-tu-duy-thuat-toan-va-tinh-toan-australia-mo-rong
+    section: Cuộc thi Tư duy thuật toán và tính toán Australia mở rộng
+    title: Cuộc thi Tư duy thuật toán và tính toán Australia mở rộng — Computational and Algorithmic Thinking (CAT)
+    pages: '11'
+    url: /ttt/164-165/cuoc-thi-tu-duy-thuat-toan-va-tinh-toan-australia-mo-rong/
+  - slug: 12-de-thi-hsg-toan-6-hoang-hoa-thanh-hoa
+    section: Đề thi
+    title: Đề thi chọn học sinh giỏi môn Toán lớp 6 huyện Hoằng Hóa, tỉnh Thanh Hóa (Năm học 2015 - 2016)
+    pages: ''
+    url: /ttt/164-165/12-de-thi-hsg-toan-6-hoang-hoa-thanh-hoa/
+  - slug: 13-de-thi-hsg-toan-7-thuc-hanh-sai-gon
+    section: Đề thi
+    title: Đề thi chọn học sinh giỏi môn Toán lớp 7 Trường Trung học Thực hành Sài Gòn, TP. Hồ Chí Minh (Năm học 2015 - 2016)
+    pages: ''
+    url: /ttt/164-165/13-de-thi-hsg-toan-7-thuc-hanh-sai-gon/
+  - slug: 14-de-thi-hsg-toan-7-ha-nam-ninh-1976-1977
+    section: Đề thi
+    title: Đề thi chọn học sinh giỏi môn Toán lớp 7 tỉnh Hà Nam Ninh (Năm học 1976 - 1977)
+    pages: ''
+    url: /ttt/164-165/14-de-thi-hsg-toan-7-ha-nam-ninh-1976-1977/
+  - slug: 15-hdg-de-thi-tuyen-sinh-lop-10-chuyen-ha-noi-2016-2017
+    section: Hướng dẫn giải đề kì trước
+    title: 'Hướng dẫn giải đề kì trước: Đề thi tuyển sinh lớp 10 chuyên TP. Hà Nội, năm học 2016 - 2017'
+    pages: ''
+    url: /ttt/164-165/15-hdg-de-thi-tuyen-sinh-lop-10-chuyen-ha-noi-2016-2017/
+  - slug: 17-vao-tham-vuon-anh
+    section: Vào thăm vườn Anh
+    title: 'Vào thăm vườn Anh: IQ trong vườn Anh & Kết quả Ô chữ Chemical Elements'
+    pages: ''
+    url: /ttt/164-165/17-vao-tham-vuon-anh/
+  - slug: 18-den-voi-tieng-han-bai-68
+    section: Đến với tiếng Hán
+    title: 'Đến với tiếng Hán — Bài 68: Hà Nội có rất nhiều viện bảo tàng'
+    pages: ''
+    url: /ttt/164-165/18-den-voi-tieng-han-bai-68/
+  - slug: 19-hoc-vat-li-bang-tieng-anh-unit-21
+    section: Học Vật lí bằng tiếng Anh
+    title: 'Học Vật lí bằng tiếng Anh — Unit 21: The Earth''s Magnetism'
+    pages: ''
+    url: /ttt/164-165/19-hoc-vat-li-bang-tieng-anh-unit-21/
+  - slug: 20-suy-nghi-ve-mot-day-bat-dang-thuc
+    section: Dành cho các nhà toán học nhỏ tuổi
+    title: Suy nghĩ về một dãy bất đẳng thức
+    pages: ''
+    url: /ttt/164-165/20-suy-nghi-ve-mot-day-bat-dang-thuc/
+  - slug: 22-the-co-ki-85-ket-qua-ki-83
+    section: Thế cờ
+    title: Thế cờ (Kì 85) & Kết quả Thế cờ (Kì 83)
+    pages: ''
+    url: /ttt/164-165/22-the-co-ki-85-ket-qua-ki-83/
+  - slug: 23-mot-so-bat-dang-thuc-trong-tam-giac-va-tu-giac
+    section: Chuyên đề
+    title: Một số bất đẳng thức trong tam giác và tứ giác
+    pages: 23–25
+    url: /ttt/164-165/23-mot-so-bat-dang-thuc-trong-tam-giac-va-tu-giac/
+  - slug: 26-cuoc-thi-giai-toan-danh-cho-nu-sinh
+    section: Cuộc thi giải toán dành cho nữ sinh
+    title: Cuộc thi giải toán dành cho nữ sinh (Bài 13NS–15NS & Kết quả TTT2 số 161+162)
+    pages: '26'
+    url: /ttt/164-165/26-cuoc-thi-giai-toan-danh-cho-nu-sinh/
+  - slug: 27-de-de-xuat-cuoc-thi-cau-lac-bo-toan-tuoi-tho-toan-quoc
+    section: Câu lạc bộ Toán Tuổi Thơ
+    title: Đề đề xuất cuộc thi Câu lạc bộ Toán Tuổi Thơ toàn quốc
+    pages: '27'
+    url: /ttt/164-165/27-de-de-xuat-cuoc-thi-cau-lac-bo-toan-tuoi-tho-toan-quoc/
+  - slug: 28-cau-lac-bo-toan-tuoi-tho
+    section: Câu lạc bộ Toán Tuổi Thơ
+    title: Câu lạc bộ Toán Tuổi Thơ (CLB26–CLB30 & Kết quả TTT2 số 161+162)
+    pages: '28'
+    url: /ttt/164-165/28-cau-lac-bo-toan-tuoi-tho/
+  - slug: 29-mot-so-ki-thuat-tinh-gia-tri-bieu-thuc
+    section: Học ra sao? - Giải toán thế nào?
+    title: Một số kĩ thuật tính giá trị biểu thức
+    pages: 29–30
+    url: /ttt/164-165/29-mot-so-ki-thuat-tinh-gia-tri-bieu-thuc/
+  - slug: 31-cac-tinh-chat-va-doi-dieu-thu-vi-ve-tam-giac-vuong
+    section: Học ra sao? - Giải toán thế nào?
+    title: Các tính chất và đôi điều thú vị về tam giác vuông
+    pages: 31–33
+    url: /ttt/164-165/31-cac-tinh-chat-va-doi-dieu-thu-vi-ve-tam-giac-vuong/
+  - slug: 34-australian-mathematics-competition-amc-2014
+    section: Đề thi các nước
+    title: Australian Mathematics Competition AMC 2014 (Senior Division — Questions 1–17)
+    pages: 34–35
+    url: /ttt/164-165/34-australian-mathematics-competition-amc-2014/
+  - slug: 36-ket-qua-giai-toan-qua-thu-161-162
+    section: Kết quả giải toán qua thư
+    title: Kết quả giải toán qua thư (TTT2 số 161+162)
+    pages: 36–38
+    url: /ttt/164-165/36-ket-qua-giai-toan-qua-thu-161-162/
+  - slug: 39-du-thi-hoc-bong-singapore
+    section: Bạn muốn du học?
+    title: Dự thi học bổng Singapore
+    pages: '39'
+    url: /ttt/164-165/39-du-thi-hoc-bong-singapore/
+  - slug: 40-trang-tho-bui-phan-myanmar
+    section: Trang thơ
+    title: 'Trang thơ: Bụi phấn & Myanmar'
+    pages: '40'
+    url: /ttt/164-165/40-trang-tho-bui-phan-myanmar/
+  - slug: 41-compa-vui-tinh-co-khang-dinh-duoc-khong
+    section: Compa vui... tính
+    title: 'Có khẳng định được không? & Kết quả: Số điểm được tô màu (TTT2 số 161+162)'
+    pages: '41'
+    url: /ttt/164-165/41-compa-vui-tinh-co-khang-dinh-duoc-khong/
+  - slug: 42-cuoc-goi-quoc-te
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: Cuộc gọi quốc tế
+    pages: 42–43
+    url: /ttt/164-165/42-cuoc-goi-quoc-te/
+  - slug: 44-nam-ngoi-sao-trong-chom-sao-dai-so-va-li-thuyet-so
+    section: Lịch sử Toán học
+    title: Năm ngôi sao trong chòm sao đại số và lí thuyết số
+    pages: '44'
+    url: /ttt/164-165/44-nam-ngoi-sao-trong-chom-sao-dai-so-va-li-thuyet-so/
+  - slug: 46-suy-luan-va-phat-trien-tu-mot-bai-toan
+    section: Bạn đọc phát hiện
+    title: Suy luận và phát triển từ một bài toán
+    pages: 46–47
+    url: /ttt/164-165/46-suy-luan-va-phat-trien-tu-mot-bai-toan/
+  - slug: 48-chu-va-chu-so-ki-25
+    section: Chữ và chữ số
+    title: Chữ và chữ số — Kì 25 & Kết quả Kì 24
+    pages: '48'
+    url: /ttt/164-165/48-chu-va-chu-so-ki-25/
+  - slug: 49-thue-o-to
+    section: Toán tiêu dùng
+    title: Thuê ô tô
+    pages: '49'
+    url: /ttt/164-165/49-thue-o-to/
+  - slug: 50-cuoc-thi-sang-tac-cau-hoi-va-bai-tap-ptnl
+    section: Cuộc thi sáng tác câu hỏi và bài tập
+    title: 'Cuộc thi Sáng tác câu hỏi và bài tập phát triển năng lực môn Toán của học sinh bậc THCS (Mã: PTNL001)'
+    pages: '50'
+    url: /ttt/164-165/50-cuoc-thi-sang-tac-cau-hoi-va-bai-tap-ptnl/
+  - slug: 51-ket-qua-cuoc-thi-vui-chao-he-2016
+    section: Cuộc thi Vui chào hè 2016
+    title: Danh sách các cá nhân đoạt giải & Kết quả Cuộc thi Vui chào hè 2016
+    pages: 51–53
+    url: /ttt/164-165/51-ket-qua-cuoc-thi-vui-chao-he-2016/
+  - slug: 54-ket-qua-so-diem-tiep-theo
+    section: Compa vui tính
+    title: 'Kết quả: Số điểm ... (Tiếp theo trang 41)'
+    pages: '54'
+    url: /ttt/164-165/54-ket-qua-so-diem-tiep-theo/
+  - slug: 54b-ket-qua-unit-20-gas-law
+    section: Học Vật lí bằng tiếng Anh
+    title: 'Kết quả: Unit 20. Gas Law and Particles of Matter Theory Section (TTT2 số 161+162)'
+    pages: '54'
+    url: /ttt/164-165/54b-ket-qua-unit-20-gas-law/
+  - slug: 55-do-tri-thong-minh-dien-so
+    section: Đo trí thông minh
+    title: 'Đo trí thông minh: Điền số & Kết quả Số nào? (TTT2 số 161+162)'
+    pages: '55'
+    url: /ttt/164-165/55-do-tri-thong-minh-dien-so/
+  - slug: 56-sai-o-dau-sua-cho-dung
+    section: Sai ở đâu? Sửa cho đúng
+    title: 'Sai ở đâu? Sửa cho đúng: Bạn có ý kiến gì khác? & Kết quả (TTT2 số 161+162)'
+    pages: '56'
+    url: /ttt/164-165/56-sai-o-dau-sua-cho-dung/
+  - slug: 57-kinh-nghiem-giang-day-cac-bai-toan-quy-tich
+    section: Chuyện dạy và học toán
+    title: Kinh nghiệm giảng dạy các bài toán quỹ tích
+    pages: 57–59
+    url: /ttt/164-165/57-kinh-nghiem-giang-day-cac-bai-toan-quy-tich/
+  - slug: 60-tu-sach-toan-tuoi-tho
+    section: Tủ sách Toán Tuổi thơ
+    title: Tủ sách Toán Tuổi thơ
+    pages: '60'
+    url: /ttt/164-165/60-tu-sach-toan-tuoi-tho/
+  - slug: 61-vui-cuoi
+    section: Giờ ra chơi
+    title: Vui cười
+    pages: '61'
+    url: /ttt/164-165/61-vui-cuoi/
+  - slug: 62-tuoi-cua-mot-so-thiet-bi-vat-dung-va-cong-nghe
+    section: Trường Olympic
+    title: Tuổi của một số thiết bị, vật dụng và công nghệ
+    pages: '62'
+    url: /ttt/164-165/62-tuoi-cua-mot-so-thiet-bi-vat-dung-va-cong-nghe/
+  - slug: 63-rubic-hoi-dap
+    section: Rubic hỏi... đáp
+    title: Rubic hỏi... đáp
+    pages: '63'
+    url: /ttt/164-165/63-rubic-hoi-dap/
+  - slug: 64-thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư — Kì 164+165
+    pages: '64'
+    url: /ttt/164-165/64-thi-giai-toan-qua-thu/
+  - slug: 65-tin-tuc-hoat-dong-gap-go
+    section: Tin tức
+    title: Tin tức - Hoạt động - Gặp gỡ
+    pages: '65'
+    url: /ttt/164-165/65-tin-tuc-hoat-dong-gap-go/
+- issue: '166'
+  volume: 17
+  month: 12
+  year: 2016
+  pages: 35
+  title: Toán Tuổi Thơ 2 — Số 166 (12/2016)
+  url: /ttt/166/
+  cover: /public/ttt/166/photos/cover.webp
+  articles:
+  - slug: 01-tin-tuc-hoat-dong-gap-go
+    section: Tin tức - Hoạt động - Gặp gỡ
+    title: Tin tức - Hoạt động - Gặp gỡ
+    pages: ''
+    url: /ttt/166/01-tin-tuc-hoat-dong-gap-go/
+  - slug: 02-mot-so-bai-toan-ve-phan-tich-cau-tao-so
+    section: Dành cho học sinh lớp 6 & 7
+    title: Một số bài toán về phân tích cấu tạo số
+    pages: ''
+    url: /ttt/166/02-mot-so-bai-toan-ve-phan-tich-cau-tao-so/
+  - slug: 03-mot-so-phuong-phap-giai-toan-ve-day-ti-so-bang-nhau
+    section: Dành cho học sinh lớp 6 & 7
+    title: Một số phương pháp giải toán về dãy tỉ số bằng nhau
+    pages: ''
+    url: /ttt/166/03-mot-so-phuong-phap-giai-toan-ve-day-ti-so-bang-nhau/
+  - slug: 04-on-tap-chuong-ii-da-giac-va-dien-tich-da-giac
+    section: Học ra sao? Giải toán thế nào?
+    title: 'Ôn tập chương II: Đa giác và diện tích đa giác'
+    pages: ''
+    url: /ttt/166/04-on-tap-chuong-ii-da-giac-va-dien-tich-da-giac/
+  - slug: 06-do-tri-thong-minh-dien-so-nao-day
+    section: Đo trí thông minh
+    title: 'Đo trí thông minh: Điền số nào đây? & Kết quả: Số nào nhỉ? (TTT2 số 163)'
+    pages: ''
+    url: /ttt/166/06-do-tri-thong-minh-dien-so-nao-day/
+  - slug: 07-cua-so-ac-myanmar-gan-va-xa
+    section: Cửa sổ AC
+    title: Myanmar gần và xa (Tiếp theo kì trước)
+    pages: ''
+    url: /ttt/166/07-cua-so-ac-myanmar-gan-va-xa/
+  - slug: 08-loi-giai-de-thi-toan-va-khoa-hoc-quoc-te-imso-nam-2015
+    section: Nhìn ra thế giới
+    title: Lời giải đề thi Toán và Khoa học quốc tế IMSO năm 2015 — Phần câu hỏi có câu trả lời ngắn
+    pages: ''
+    url: /ttt/166/08-loi-giai-de-thi-toan-va-khoa-hoc-quoc-te-imso-nam-2015/
+  - slug: 10-de-thi-chon-hsg-toan-lop-8-chuyen-tran-dai-nghia-2015-2016
+    section: Đề thi học sinh giỏi
+    title: Đề thi chọn học sinh giỏi môn Toán lớp 8 — Trường THPT chuyên Trần Đại Nghĩa, TP. Hồ Chí Minh (2015–2016)
+    pages: ''
+    url: /ttt/166/10-de-thi-chon-hsg-toan-lop-8-chuyen-tran-dai-nghia-2015-2016/
+  - slug: 11-loi-giai-de-thi-hsg-toan-lop-7-quan-9-tphcm-2015-2016
+    section: Hướng dẫn giải đề kì trước
+    title: Lời giải Đề thi học sinh giỏi môn Toán lớp 7 Quận 9, TP. Hồ Chí Minh (2015–2016)
+    pages: ''
+    url: /ttt/166/11-loi-giai-de-thi-hsg-toan-lop-7-quan-9-tphcm-2015-2016/
+  - slug: 12-ket-qua-giai-toan-qua-thu
+    section: Kết quả Giải toán qua thư
+    title: Kết quả Giải toán qua thư (TTT2 số 163)
+    pages: ''
+    url: /ttt/166/12-ket-qua-giai-toan-qua-thu/
+  - slug: 15a-so-du-bang-bao-nhieu
+    section: Compa vui tính
+    title: 'Kì này: Số dư bằng bao nhiêu?'
+    pages: ''
+    url: /ttt/166/15a-so-du-bang-bao-nhieu/
+  - slug: 15b-ket-qua-chi-dung-thuoc
+    section: Compa vui tính
+    title: 'Kết quả: Chỉ dùng thước (TTT2 số 163)'
+    pages: ''
+    url: /ttt/166/15b-ket-qua-chi-dung-thuoc/
+  - slug: 16-mot-mat-muoi-ngo
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: Một mất mười ngờ
+    pages: ''
+    url: /ttt/166/16-mot-mat-muoi-ngo/
+  - slug: 17-ket-qua-giai-phuong-trinh-bac-nhat-mot-an
+    section: Học Toán bằng tiếng Anh
+    title: 'Kết quả: Giải phương trình bậc nhất một ẩn (TTT số 163)'
+    pages: '17'
+    url: /ttt/166/17-ket-qua-giai-phuong-trinh-bac-nhat-mot-an/
+  - slug: 18-dinh-li-pytago
+    section: Toán quanh ta
+    title: Định lí Pytago (Tiếp theo TTT2 số 161+162)
+    pages: 18–19
+    url: /ttt/166/18-dinh-li-pytago/
+  - slug: 19-the-co-ki-86
+    section: Thế cờ
+    title: Thế cờ (Kì 86) và Kết quả Thế cờ (Kì 84)
+    pages: '19'
+    url: /ttt/166/19-the-co-ki-86/
+  - slug: 20-sai-o-dau-sua-cho-dung-chung-minh-da-chuan-xac-chua
+    section: Sai ở đâu? Sửa cho đúng
+    title: Chứng minh đã chuẩn xác chưa? (và Kết quả "Lời giải có đẹp không?")
+    pages: '20'
+    url: /ttt/166/20-sai-o-dau-sua-cho-dung-chung-minh-da-chuan-xac-chua/
+  - slug: 21-thach-dau-tran-dau-141
+    section: Thách đấu! Thách đấu đây!
+    title: Trận đấu thứ một trăm bốn mươi mốt (và Kết quả Trận đấu thứ một trăm ba mươi chín)
+    pages: '21'
+    url: /ttt/166/21-thach-dau-tran-dau-141/
+  - slug: 22-su-dung-phuong-phap-truc-can-thuc-de-giai-phuong-trinh-bat-phuong-trinh-he-phuong-trinh
+    section: Dành cho các nhà toán học nhỏ tuổi
+    title: Sử dụng phương pháp trục căn thức để giải phương trình, bất phương trình, hệ phương trình
+    pages: 22–23
+    url: /ttt/166/22-su-dung-phuong-phap-truc-can-thuc-de-giai-phuong-trinh-bat-phuong-trinh-he-phuong-trinh/
+  - slug: 25-chung-minh-dinh-li-ve-tinh-chat-duong-phan-giac-trong-tam-giac
+    section: Bạn đọc phát hiện
+    title: Chứng minh định lí về tính chất đường phân giác trong tam giác bằng nhiều cách
+    pages: '25'
+    url: /ttt/166/25-chung-minh-dinh-li-ve-tinh-chat-duong-phan-giac-trong-tam-giac/
+  - slug: 26-cuoc-thi-giai-toan-danh-cho-nu-sinh
+    section: Cuộc thi Giải toán dành cho nữ sinh
+    title: Cuộc thi Giải toán dành cho nữ sinh (Bài 16NS–18NS & Kết quả TTT2 số 163)
+    pages: '26'
+    url: /ttt/166/26-cuoc-thi-giai-toan-danh-cho-nu-sinh/
+  - slug: 27-mathematical-induction
+    section: Học Toán bằng tiếng Anh
+    title: Mathematical Induction (Quy nạp toán học)
+    pages: '27'
+    url: /ttt/166/27-mathematical-induction/
+  - slug: 28-hoat-dong-clb-toan-tuoi-tho
+    section: Câu lạc bộ Toán Tuổi thơ
+    title: Hoạt động CLB Toán Tuổi thơ, Đề thi CLB TTT kì 3 & Kết quả (TTT2 số 163)
+    pages: '28'
+    url: /ttt/166/28-hoat-dong-clb-toan-tuoi-tho/
+  - slug: 29-viet-nam-nhung-con-so-va-dia-danh
+    section: Trường Olympic
+    title: Việt Nam — Những con số và địa danh
+    pages: '29'
+    url: /ttt/166/29-viet-nam-nhung-con-so-va-dia-danh/
+  - slug: 30-rubic-hoi-dap
+    section: Rubic hỏi... đáp
+    title: Rubic hỏi... đáp
+    pages: '30'
+    url: /ttt/166/30-rubic-hoi-dap/
+  - slug: 31-thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư (Bài 1(166)–10(166) & Solve Via Mail)
+    pages: 31-32
+    url: /ttt/166/31-thi-giai-toan-qua-thu/
+  - slug: 32-chu-va-chu-so-ki-26
+    section: Chữ & Chữ số
+    title: Chữ & Chữ số — Kì 26
+    pages: '32'
+    url: /ttt/166/32-chu-va-chu-so-ki-26/
+- issue: '167'
+  volume: 18
+  month: 1
+  year: 2017
+  pages: 35
+  title: Toán Tuổi Thơ 2 — Số 167 (01/2017)
+  url: /ttt/167/
+  cover: /public/ttt/167/photos/cover.webp
+  articles:
+  - slug: 00-tin-tuc-hoat-dong-gap-go
+    section: Tin tức - Hoạt động - Gặp gỡ
+    title: Tin tức - Hoạt động - Gặp gỡ
+    pages: Bìa 2
+    url: /ttt/167/00-tin-tuc-hoat-dong-gap-go/
+  - slug: 02-so-sanh-hai-luy-thua
+    section: Dành cho học sinh lớp 6 & 7
+    title: So sánh hai lũy thừa
+    pages: '2'
+    url: /ttt/167/02-so-sanh-hai-luy-thua/
+  - slug: 03-tu-mot-bai-toan-lop-7
+    section: Dành cho học sinh lớp 6 & 7
+    title: Từ một bài toán lớp 7
+    pages: '3'
+    url: /ttt/167/03-tu-mot-bai-toan-lop-7/
+  - slug: 04-khai-thac-bai-toan-lop-8-ve-dien-tich-cua-tu-giac
+    section: Học ra sao? Giải toán thế nào?
+    title: Khai thác bài toán lớp 8 về diện tích của tứ giác
+    pages: '4'
+    url: /ttt/167/04-khai-thac-bai-toan-lop-8-ve-dien-tich-cua-tu-giac/
+  - slug: 05-hai-tiep-tuyen-cat-nhau-cua-duong-tron
+    section: Học ra sao? Giải toán thế nào?
+    title: Hai tiếp tuyến cắt nhau của đường tròn
+    pages: '5'
+    url: /ttt/167/05-hai-tiep-tuyen-cat-nhau-cua-duong-tron/
+  - slug: 06-tim-kiem
+    section: Đo trí thông minh
+    title: Tìm kiếm
+    pages: '6'
+    url: /ttt/167/06-tim-kiem/
+  - slug: 07-vuong-quoc-brunay
+    section: Cửa sổ AC
+    title: Vương quốc Brunay
+    pages: '7'
+    url: /ttt/167/07-vuong-quoc-brunay/
+  - slug: 08-loi-giai-de-thi-toan-va-khoa-hoc-quoc-te-imso-nam-2015
+    section: Nhìn ra thế giới
+    title: Lời giải Đề thi Toán và Khoa học quốc tế IMSO năm 2015 (Phần câu hỏi có câu trả lời ngắn - Tiếp theo kì trước)
+    pages: '8'
+    url: /ttt/167/08-loi-giai-de-thi-toan-va-khoa-hoc-quoc-te-imso-nam-2015/
+  - slug: 09-ket-qua-chu-va-chu-so-ki-25
+    section: Chữ & Chữ số
+    title: Kết quả Chữ & Chữ số — Kì 25 (TTT2 số 164+165)
+    pages: '9'
+    url: /ttt/167/09-ket-qua-chu-va-chu-so-ki-25/
+  - slug: 09b-ket-qua-sai-o-dau-sua-cho-dung-164-165
+    section: Sai ở đâu? Sửa cho đúng
+    title: 'Kết quả Sai ở đâu? Sửa cho đúng: Bạn có ý kiến gì khác không? (TTT2 số 164+165)'
+    pages: '9'
+    url: /ttt/167/09b-ket-qua-sai-o-dau-sua-cho-dung-164-165/
+  - slug: 10-de-thi-chon-hsg-toan-lop-6-quan-9-tphcm-2015-2016
+    section: Đề thi học sinh giỏi
+    title: Đề thi chọn học sinh giỏi môn Toán lớp 6 Quận 9, TP. Hồ Chí Minh (Năm học 2015–2016)
+    pages: '10'
+    url: /ttt/167/10-de-thi-chon-hsg-toan-lop-6-quan-9-tphcm-2015-2016/
+  - slug: 11-loi-giai-de-thi-hsg-toan-lop-7-thuc-hanh-sai-gon-2015-2016
+    section: Hướng dẫn giải đề kì trước
+    title: Lời giải đề thi chọn học sinh giỏi môn Toán lớp 7 Trường Trung học Thực hành Sài Gòn, TP. Hồ Chí Minh (Năm học 2015–2016)
+    pages: '11'
+    url: /ttt/167/11-loi-giai-de-thi-hsg-toan-lop-7-thuc-hanh-sai-gon-2015-2016/
+  - slug: 12-chuyen-di-choi-bi-bo-lo
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: Chuyến đi chơi bị bỏ lỡ
+    pages: 12–13
+    url: /ttt/167/12-chuyen-di-choi-bi-bo-lo/
+  - slug: 13-ket-qua-cuoc-goi-quoc-te-164-165
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: 'Kết quả: Cuộc gọi quốc tế (TTT2 số 164+165)'
+    pages: '13'
+    url: /ttt/167/13-ket-qua-cuoc-goi-quoc-te-164-165/
+  - slug: 13b-ket-qua-iq-trong-vuon-anh-164-165
+    section: Vào thăm vườn Anh
+    title: Kết quả IQ trong vườn Anh (TTT2 số 164+165)
+    pages: '13'
+    url: /ttt/167/13b-ket-qua-iq-trong-vuon-anh-164-165/
+  - slug: 14-thong-ke-toan-va-tim-ten-tac-gia-van-hoc
+    section: Toán học & đời sống
+    title: Thống kê toán và tìm tên tác giả văn học
+    pages: '14'
+    url: /ttt/167/14-thong-ke-toan-va-tim-ten-tac-gia-van-hoc/
+  - slug: 15-compa-vui-tinh-canh-hinh-vuong-thu-2017
+    section: Compa vui... tính
+    title: 'Kì này: Cạnh hình vuông thứ 2017 & Kết quả: Có khẳng định được không? (TTT2 số 164+165)'
+    pages: '15'
+    url: /ttt/167/15-compa-vui-tinh-canh-hinh-vuong-thu-2017/
+  - slug: 15b-the-co-ki-87
+    section: Thế cờ
+    title: Thế cờ (Kì 87) & Kết quả Thế cờ (Kì 85)
+    pages: '15'
+    url: /ttt/167/15b-the-co-ki-87/
+  - slug: 16-ket-qua-giai-toan-qua-thu-164-165
+    section: Kết quả Giải toán qua thư
+    title: Kết quả Giải toán qua thư (TTT2 số 164+165)
+    pages: 16–19
+    url: /ttt/167/16-ket-qua-giai-toan-qua-thu-164-165/
+  - slug: 19-electromagnetism
+    section: Học Vật lí bằng tiếng Anh
+    title: Electromagnetism
+    pages: ''
+    url: /ttt/167/19-electromagnetism/
+  - slug: 20-trang-tho
+    section: Trang thơ
+    title: Từ 0 đến 10 & Xanh
+    pages: ''
+    url: /ttt/167/20-trang-tho/
+  - slug: 21-tran-dau-thu-142
+    section: Thách đấu! Thách đấu đây!
+    title: Trận đấu thứ một trăm bốn mươi hai & Kết quả Trận đấu thứ 140
+    pages: ''
+    url: /ttt/167/21-tran-dau-thu-142/
+  - slug: 22-su-dung-biet-thuc-delta-giai-toan-cuc-tri
+    section: Dành cho các nhà toán học nhỏ tuổi
+    title: Sử dụng biệt thức Delta của phương trình bậc hai để giải toán cực trị
+    pages: ''
+    url: /ttt/167/22-su-dung-biet-thuc-delta-giai-toan-cuc-tri/
+  - slug: 24-australian-mathematics-competition-amc-2014
+    section: Đề thi các nước
+    title: Australian Mathematics Competition AMC 2014 — Senior Division (Tiếp theo kì trước)
+    pages: ''
+    url: /ttt/167/24-australian-mathematics-competition-amc-2014/
+  - slug: 25-du-thi-hoc-bong-singapore
+    section: Bạn muốn du học?
+    title: Dự thi học bổng Singapore
+    pages: ''
+    url: /ttt/167/25-du-thi-hoc-bong-singapore/
+  - slug: 26-cuoc-thi-giai-toan-danh-cho-nu-sinh
+    section: Cuộc thi Giải toán dành cho nữ sinh
+    title: Cuộc thi Giải toán dành cho nữ sinh (Bài 19NS–21NS & Kết quả TTT2 số 164+165)
+    pages: ''
+    url: /ttt/167/26-cuoc-thi-giai-toan-danh-cho-nu-sinh/
+  - slug: 27-ocolit-va-bo-sach-co-ban
+    section: Lịch sử Toán học
+    title: Ơcơlit và bộ sách Cơ bản
+    pages: ''
+    url: /ttt/167/27-ocolit-va-bo-sach-co-ban/
+  - slug: 29-de-thi-cau-lac-bo-ttt-ki-4
+    section: Câu lạc bộ Toán Tuổi thơ
+    title: Đề thi Câu lạc bộ TTT — Kì 4 & Kết quả TTT2 số 164+165
+    pages: ''
+    url: /ttt/167/29-de-thi-cau-lac-bo-ttt-ki-4/
+  - slug: 29b-giai-luc-giao-thua
+    section: Giải lúc giao thừa
+    title: Giải lúc giao thừa
+    pages: ''
+    url: /ttt/167/29b-giai-luc-giao-thua/
+  - slug: 30-mua-can-ho
+    section: Toán tiêu dùng
+    title: Mua căn hộ
+    pages: ''
+    url: /ttt/167/30-mua-can-ho/
+  - slug: 31-rubic-hoi-dap
+    section: Rubic hỏi... đáp
+    title: Rubic hỏi... đáp
+    pages: ''
+    url: /ttt/167/31-rubic-hoi-dap/
+  - slug: 32-thi-giai-toan-qua-thu-167
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư (Số 167)
+    pages: ''
+    url: /ttt/167/32-thi-giai-toan-qua-thu-167/
+- issue: 168-169
+  volume: 18
+  month: 2
+  year: 2017
+  pages: 67
+  title: Toán Tuổi Thơ 2 — Số 168+169 (02/2017)
+  url: /ttt/168-169/
+  cover: /public/ttt/168-169/photos/cover.webp
+  articles:
+  - slug: 01-cach-thi-du-lich-toan-hoc
+    section: Hoạt động Câu lạc bộ Toán Tuổi Thơ
+    title: Cách thi Du lịch Toán học (Maths Tour Round)
+    pages: ''
+    url: /ttt/168-169/01-cach-thi-du-lich-toan-hoc/
+  - slug: 03-so-sanh-luy-thua
+    section: Dành cho học sinh lớp 6 & 7
+    title: So sánh lũy thừa
+    pages: ''
+    url: /ttt/168-169/03-so-sanh-luy-thua/
+  - slug: 04-phuong-phap-giai-toan-so-sanh-phan-so
+    section: Dành cho học sinh lớp 6 & 7
+    title: Phương pháp giải toán so sánh phân số
+    pages: ''
+    url: /ttt/168-169/04-phuong-phap-giai-toan-so-sanh-phan-so/
+  - slug: 05-mot-so-bai-toan-lien-quan-den-goc-ngoai-cua-tam-giac
+    section: Dành cho học sinh lớp 6 & 7
+    title: Một số bài toán liên quan đến góc ngoài của tam giác
+    pages: ''
+    url: /ttt/168-169/05-mot-so-bai-toan-lien-quan-den-goc-ngoai-cua-tam-giac/
+  - slug: 07-pun-pi-may-tet-co-truyen-o-lao
+    section: Cửa sổ AC
+    title: Pun Pi May — Tết cổ truyền ở Lào
+    pages: ''
+    url: /ttt/168-169/07-pun-pi-may-tet-co-truyen-o-lao/
+  - slug: 08-de-thi-olympic-toan-ha-noi-mo-rong-homc-2016
+    section: Đề thi
+    title: Đề thi Olympic Toán Hà Nội mở rộng (HOMC) dành cho THCS năm 2016
+    pages: ''
+    url: /ttt/168-169/08-de-thi-olympic-toan-ha-noi-mo-rong-homc-2016/
+  - slug: 09-loi-giai-de-thi-toan-va-khoa-hoc-quoc-te-imso-2015
+    section: Nhìn ra thế giới
+    title: Lời giải Đề thi Toán và Khoa học Quốc tế IMSO năm 2015 — Phần câu hỏi có câu trả lời ngắn
+    pages: ''
+    url: /ttt/168-169/09-loi-giai-de-thi-toan-va-khoa-hoc-quoc-te-imso-2015/
+  - slug: 10-trang-tho-lang-hoa-vy-khe-bat-chot-ngay-ha
+    section: Trang thơ
+    title: 'Trang thơ: Làng hoa Vỵ Khê & Bất chợt ngày hạ'
+    pages: ''
+    url: /ttt/168-169/10-trang-tho-lang-hoa-vy-khe-bat-chot-ngay-ha/
+  - slug: 11-de-thi-hsg-lop-6-huyen-yen-lac-vinh-phuc
+    section: Đề thi Học sinh giỏi
+    title: Đề thi Học sinh giỏi môn Toán lớp 6, huyện Yên Lạc, tỉnh Vĩnh Phúc (Năm học 2015 - 2016)
+    pages: ''
+    url: /ttt/168-169/11-de-thi-hsg-lop-6-huyen-yen-lac-vinh-phuc/
+  - slug: 12-de-thi-hsg-lop-7-thcs-nguyen-du-quan-1-tphcm
+    section: Đề thi Học sinh giỏi
+    title: Đề thi Học sinh giỏi môn Toán lớp 7, Trường THCS Nguyễn Du, Quận 1, TP. Hồ Chí Minh (Năm học 2015 - 2016)
+    pages: ''
+    url: /ttt/168-169/12-de-thi-hsg-lop-7-thcs-nguyen-du-quan-1-tphcm/
+  - slug: 13-de-thi-hsg-lop-8-quan-1-tphcm
+    section: Đề thi Học sinh giỏi
+    title: Đề thi Học sinh giỏi môn Toán lớp 8, Quận 1, TP. Hồ Chí Minh (Năm học 2015 - 2016)
+    pages: ''
+    url: /ttt/168-169/13-de-thi-hsg-lop-8-quan-1-tphcm/
+  - slug: 14-loi-giai-de-thi-hsg-lop-6-huyen-hoang-hoa-thanh-hoa
+    section: Hướng dẫn giải đề kì trước
+    title: Lời giải đề thi chọn Học sinh giỏi môn Toán lớp 6, huyện Hoằng Hóa, tỉnh Thanh Hóa (Năm học 2015 - 2016)
+    pages: ''
+    url: /ttt/168-169/14-loi-giai-de-thi-hsg-lop-6-huyen-hoang-hoa-thanh-hoa/
+  - slug: 15-ket-qua-hoc-toan-bang-tieng-anh-quy-nap-toan-hoc
+    section: Kết quả Học toán bằng tiếng Anh
+    title: 'Kết quả Học toán bằng tiếng Anh (TTT2 số 166): Quy nạp toán học'
+    pages: ''
+    url: /ttt/168-169/15-ket-qua-hoc-toan-bang-tieng-anh-quy-nap-toan-hoc/
+  - slug: 15b-ket-qua-hoc-vat-li-bang-tieng-anh-tu-truong-trai-dat
+    section: Kết quả Học vật lí bằng tiếng Anh
+    title: 'Kết quả Học vật lí bằng tiếng Anh (TTT2 số 164+165): Từ trường trái đất'
+    pages: ''
+    url: /ttt/168-169/15b-ket-qua-hoc-vat-li-bang-tieng-anh-tu-truong-trai-dat/
+  - slug: 16-ket-qua-toan-tieu-dung-thue-o-to
+    section: Kết quả Toán tiêu dùng
+    title: 'Kết quả Toán tiêu dùng (TTT2 số 164+165): Thuê ô tô'
+    pages: ''
+    url: /ttt/168-169/16-ket-qua-toan-tieu-dung-thue-o-to/
+  - slug: 16b-ket-qua-mi-thuat-voi-tuoi-tho-chieu-ho-tay
+    section: Kết quả Mĩ thuật với tuổi thơ
+    title: 'Kết quả Mĩ thuật với tuổi thơ (TTT2 số 166): Chiều Hồ Tây'
+    pages: ''
+    url: /ttt/168-169/16b-ket-qua-mi-thuat-voi-tuoi-tho-chieu-ho-tay/
+  - slug: 17-vui-cuoi
+    section: Giờ ra chơi
+    title: Vui cười
+    pages: ''
+    url: /ttt/168-169/17-vui-cuoi/
+  - slug: 18-diem-bat-dong
+    section: Toán quanh ta
+    title: Điểm bất động
+    pages: ''
+    url: /ttt/168-169/18-diem-bat-dong/
+  - slug: 20-tim-so-con-thieu
+    section: Đố trí thông minh
+    title: 'Tìm số còn thiếu & Kết quả: Điền số nào đây? (TTT2 số 166)'
+    pages: ''
+    url: /ttt/168-169/20-tim-so-con-thieu/
+  - slug: 21-cau-lac-bo-ttt-ki-5
+    section: Câu lạc bộ Toán Tuổi Thơ
+    title: Câu lạc bộ Toán Tuổi thơ – Kì 5 & Kết quả (TTT2 số 166)
+    pages: ''
+    url: /ttt/168-169/21-cau-lac-bo-ttt-ki-5/
+  - slug: 22-de-du-tuyen-cuoc-thi-cau-lac-bo-toan-tuoi-tho-toan-quoc-2016
+    section: Câu lạc bộ Toán Tuổi thơ
+    title: Đề dự tuyển Cuộc thi Câu lạc bộ Toán Tuổi thơ Toàn quốc 2016
+    pages: ''
+    url: /ttt/168-169/22-de-du-tuyen-cuoc-thi-cau-lac-bo-toan-tuoi-tho-toan-quoc-2016/
+  - slug: 23-tu-sach-toan-tuoi-tho
+    section: Giới thiệu sách
+    title: Tủ sách Toán Tuổi thơ
+    pages: ''
+    url: /ttt/168-169/23-tu-sach-toan-tuoi-tho/
+  - slug: 24-tran-dau-thu-143
+    section: Thách đấu! Thách đấu đây!
+    title: Trận đấu thứ một trăm bốn mươi ba
+    pages: ''
+    url: /ttt/168-169/24-tran-dau-thu-143/
+  - slug: 25-cuoc-thi-giai-toan-danh-cho-nu-sinh
+    section: Cuộc thi Giải toán dành cho nữ sinh
+    title: Cuộc thi giải toán dành cho nữ sinh
+    pages: ''
+    url: /ttt/168-169/25-cuoc-thi-giai-toan-danh-cho-nu-sinh/
+  - slug: 27-mot-so-phuong-phap-giai-toan-tinh-tong-cac-so-hang-cua-day-so
+    section: Học ra sao? Giải toán thế nào?
+    title: Một số phương pháp giải toán tính tổng các số hạng của dãy số
+    pages: ''
+    url: /ttt/168-169/27-mot-so-phuong-phap-giai-toan-tinh-tong-cac-so-hang-cua-day-so/
+  - slug: 30-su-dung-bai-toan-goc-trong-chung-minh-bai-toan-hinh-hoc
+    section: Học ra sao? Giải toán thế nào?
+    title: Sử dụng bài toán gốc trong chứng minh bài toán hình học
+    pages: ''
+    url: /ttt/168-169/30-su-dung-bai-toan-goc-trong-chung-minh-bai-toan-hinh-hoc/
+  - slug: 32-ket-qua-giai-toan-qua-thu
+    section: Kết quả Giải toán qua thư
+    title: Kết quả Giải toán qua thư (TTT2 số 166)
+    pages: ''
+    url: /ttt/168-169/32-ket-qua-giai-toan-qua-thu/
+  - slug: 37-australian-mathematics-competition-amc-2013
+    section: Đề thi các nước
+    title: Australian Mathematics Competition AMC 2013 — Senior Division
+    pages: 37-39
+    url: /ttt/168-169/37-australian-mathematics-competition-amc-2013/
+  - slug: 40-ket-qua-hoat-dong-clb-toan-tuoi-tho-166
+    section: Câu lạc bộ Toán Tuổi Thơ
+    title: Kết quả Hoạt động câu lạc bộ Toán Tuổi Thơ (TTT2 số 166)
+    pages: '40'
+    url: /ttt/168-169/40-ket-qua-hoat-dong-clb-toan-tuoi-tho-166/
+  - slug: 41-compa-vui-tinh
+    section: Compa vui tính
+    title: 'Compa vui tính: Có cân được không? & Kết quả Số dư bằng bao nhiêu? (TTT2 số 166)'
+    pages: '41'
+    url: /ttt/168-169/41-compa-vui-tinh/
+  - slug: 41b-the-co-ki-88-ket-qua-ki-86
+    section: Thế cờ
+    title: Thế cờ (Kì 88) & Kết quả Thế cờ (Kì 86)
+    pages: '41'
+    url: /ttt/168-169/41b-the-co-ki-88-ket-qua-ki-86/
+  - slug: 42-pha-an-cung-tham-tu-seloccoc
+    section: Phá án cùng thám tử Sêlôccôc
+    title: 'Phá án cùng thám tử Sêlôccôc: Chuyện ở nhà bà hàng xóm cũ & Kết quả Một mất mười ngờ'
+    pages: 42-43
+    url: /ttt/168-169/42-pha-an-cung-tham-tu-seloccoc/
+  - slug: 43-duoc-thuong-ki-nay-thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: Được thưởng kì này — Thi giải toán qua thư
+    pages: '43'
+    url: /ttt/168-169/43-duoc-thuong-ki-nay-thi-giai-toan-qua-thu/
+  - slug: 44-tro-lai-thoi-tho-au-cua-nen-toan-hoc-nhan-loai
+    section: Lịch sử Toán học
+    title: Trở lại thời thơ ấu của nền toán học nhân loại
+    pages: ''
+    url: /ttt/168-169/44-tro-lai-thoi-tho-au-cua-nen-toan-hoc-nhan-loai/
+  - slug: 45-tap-nghiem-am
+    section: Sai ở đâu? Sửa cho đúng
+    title: 'Tập nghiệm âm & Kết quả: Chứng minh đã chuẩn xác chưa? (TTT2 số 166)'
+    pages: ''
+    url: /ttt/168-169/45-tap-nghiem-am/
+  - slug: 46-khong-can-ve-them-yeu-to-phu
+    section: Bạn đọc phát hiện
+    title: Không cần vẽ thêm yếu tố phụ
+    pages: ''
+    url: /ttt/168-169/46-khong-can-ve-them-yeu-to-phu/
+  - slug: 48-ban-co-biet
+    section: Trường Olympic
+    title: 'Bạn có biết: Các lễ hội nổi tiếng ở nước ta trong tháng Giêng âm lịch'
+    pages: ''
+    url: /ttt/168-169/48-ban-co-biet/
+  - slug: 49-do-thi-viet-nam-nhung-con-so
+    section: Bạn có biết
+    title: Đô thị Việt Nam — Những con số
+    pages: ''
+    url: /ttt/168-169/49-do-thi-viet-nam-nhung-con-so/
+  - slug: 50-su-dung-cac-cong-thuc-ve-dien-tich-tam-giac-de-giai-toan-hinh-hoc
+    section: Dành cho các nhà toán học nhỏ tuổi
+    title: Sử dụng các công thức về diện tích tam giác để giải toán hình học
+    pages: ''
+    url: /ttt/168-169/50-su-dung-cac-cong-thuc-ve-dien-tich-tam-giac-de-giai-toan-hinh-hoc/
+  - slug: 53-mot-so-ki-thuat-su-dung-bat-dang-thuc-am-gm
+    section: Dành cho các nhà toán học nhỏ tuổi
+    title: Một số kĩ thuật sử dụng bất đẳng thức AM-GM
+    pages: ''
+    url: /ttt/168-169/53-mot-so-ki-thuat-su-dung-bat-dang-thuc-am-gm/
+  - slug: 56-lam-quen-voi-thi-trac-nghiem
+    section: Chuyện dạy và học toán
+    title: Làm quen với thi trắc nghiệm
+    pages: ''
+    url: /ttt/168-169/56-lam-quen-voi-thi-trac-nghiem/
+  - slug: 59-buoi-sinh-hoat-clb-dau-nam-voi-bai-toan-dem
+    section: Toán học & đời sống
+    title: Buổi sinh hoạt CLB đầu năm với bài toán đếm
+    pages: ''
+    url: /ttt/168-169/59-buoi-sinh-hoat-clb-dau-nam-voi-bai-toan-dem/
+  - slug: 62-chu-va-chu-so-ki-27
+    section: Chữ & Chữ số
+    title: Chữ & Chữ số — Kì 27 & Kết quả Kì 26 (TTT2 số 166)
+    pages: ''
+    url: /ttt/168-169/62-chu-va-chu-so-ki-27/
+  - slug: 63-rubic-hoi-dap
+    section: Rubic hỏi... đáp
+    title: Rubic hỏi... đáp
+    pages: ''
+    url: /ttt/168-169/63-rubic-hoi-dap/
+  - slug: 64-thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư (Kì 168+169)
+    pages: ''
+    url: /ttt/168-169/64-thi-giai-toan-qua-thu/
 - issue: 187
   month: 10
   year: 2018

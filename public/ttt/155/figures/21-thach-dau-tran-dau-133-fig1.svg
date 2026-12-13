@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 255" width="360" height="255">
+  <rect width="360" height="255" fill="#ffffff"/>
+  <circle cx="227.3" cy="153.5" r="71.5" fill="none" stroke="#0b77b7" stroke-width="1.6"/>
+  <line x1="266.8" y1="22.5" x2="40.0" y2="225.0" stroke="#0b77b7" stroke-width="1.7"/>
+  <line x1="40.0" y1="225.0" x2="320.0" y2="225.0" stroke="#0b77b7" stroke-width="1.7"/>
+  <line x1="320.0" y1="225.0" x2="266.8" y2="22.5" stroke="#0b77b7" stroke-width="1.7"/>
+  <line x1="266.8" y1="22.5" x2="132.7" y2="225.0" stroke="#0b77b7" stroke-width="1.4"/>
+  <line x1="227.3" y1="82.1" x2="227.3" y2="225.0" stroke="#0b77b7" stroke-width="1.4"/>
+  <line x1="180.0" y1="153.5" x2="180.0" y2="225.0" stroke="#0b77b7" stroke-width="1.4"/>
+  <line x1="180.0" y1="153.5" x2="227.3" y2="153.5" stroke="#0b77b7" stroke-width="1.4"/>
+  <line x1="266.8" y1="22.5" x2="266.8" y2="165.4" stroke="#0b77b7" stroke-width="1.4"/>
+  <line x1="227.3" y1="225.0" x2="266.8" y2="165.4" stroke="#0b77b7" stroke-width="1.4"/>
+  <circle cx="266.8" cy="22.5" r="2.4" fill="#111"/>
+  <circle cx="40.0" cy="225.0" r="2.4" fill="#111"/>
+  <circle cx="320.0" cy="225.0" r="2.4" fill="#111"/>
+  <circle cx="227.3" cy="153.5" r="2.4" fill="#111"/>
+  <circle cx="180.0" cy="153.5" r="2.4" fill="#111"/>
+  <circle cx="180.0" cy="225.0" r="2.4" fill="#111"/>
+  <circle cx="227.3" cy="225.0" r="2.4" fill="#111"/>
+  <circle cx="227.3" cy="82.1" r="2.4" fill="#111"/>
+  <circle cx="132.7" cy="225.0" r="2.4" fill="#111"/>
+  <circle cx="266.8" cy="165.4" r="2.4" fill="#111"/>
+  <text x="262.8" y="14.5" font-family="sans-serif" font-size="14" fill="#111">A</text>
+  <text x="34.0" y="242.0" font-family="sans-serif" font-size="14" fill="#111">B</text>
+  <text x="316.0" y="242.0" font-family="sans-serif" font-size="14" fill="#111">C</text>
+  <text x="128.7" y="242.0" font-family="sans-serif" font-size="14" fill="#111">F</text>
+  <text x="175.0" y="242.0" font-family="sans-serif" font-size="14" fill="#111">M</text>
+  <text x="222.3" y="242.0" font-family="sans-serif" font-size="14" fill="#111">D</text>
+  <text x="185.0" y="166.5" font-family="sans-serif" font-size="14" fill="#111">O</text>
+  <text x="233.3" y="157.5" font-family="sans-serif" font-size="14" fill="#111">I</text>
+  <text x="232.3" y="95.1" font-family="sans-serif" font-size="14" fill="#111">E</text>
+  <text x="272.8" y="169.4" font-family="sans-serif" font-size="14" fill="#111">H</text>
+</svg>

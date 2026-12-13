@@ -1,0 +1,23 @@
+---
+layout: ttt_article
+title: "Kết quả thi Olympic Quốc tế năm 2016 các môn Toán, Vật lí, Hóa học, Sinh học và Tin học của Việt Nam"
+slug: "29-ket-qua-thi-olympic-quoc-te-nam-2016-cua-viet-nam"
+section: "Tin tức"
+author: "Hà My"
+issue: "161-162"
+order: 290
+pages: "29"
+magazine_pages: "29"
+month: 9
+year: 2016
+lang: vi
+permalink: /ttt/161-162/29-ket-qua-thi-olympic-quoc-te-nam-2016-cua-viet-nam/
+---
+
+- **Olympic Toán Quốc tế IMO** *(International Mathematical Olympiad)* năm 2016 tổ chức tại Hong Kong từ ngày 6 đến 16/7 với 602 thí sinh đến từ 109 quốc gia và vùng lãnh thổ. Thí sinh thi trong 2 ngày 11 và 12/7. Đoàn Việt Nam giành 1 huy chương Vàng, 4 huy chương Bạc và 1 huy chương Đồng, xếp thứ 11 không chính thức toàn đoàn tham dự. Chủ nhân huy chương Vàng là Vũ Xuân Trung, học sinh lớp 12, trường THPT chuyên Thái Bình, Thái Bình. Đây là lần thứ hai Trung giành huy chương Vàng cho đội tuyển Việt Nam. Đặc biệt, Trung đã từng đoạt huy chương Vàng Olympic Toán Tuổi thơ toàn quốc năm 2012 do Tạp chí Toán Tuổi thơ tổ chức. Đào Vũ Quang, học sinh lớp 12, trường THPT chuyên Hà Nội – Amsterdam, Hà Nội; Phạm Nguyễn Mạnh, học sinh lớp 11 trường Phổ thông Năng Khiếu, Đại học Quốc gia TP. Hồ Chí Minh; Lê Nhật Hoàng, học sinh lớp 12 THPT chuyên Lê Quý Đôn, Bình Định; Hoàng Anh Dũng, học sinh lớp 12, THPT chuyên Lam Sơn, Thanh Hóa đoạt huy chương Bạc. Vũ Đức Tài, học sinh lớp 12, THPT chuyên Lê Hồng Phong, Nam Định giành huy chương Đồng.
+- **Olympic Vật lí Quốc tế IPhO** *(International Physics Olympiad)* năm 2016 do Thụy Sĩ và Lichtenstein cùng đăng cai, được tổ chức tại Thụy Sĩ. Cuộc thi diễn ra từ ngày 10 đến ngày 18/7, với 398 học sinh đến từ 87 quốc gia và lãnh thổ. Thí sinh dự thi của đội tuyển quốc gia Việt Nam đều đoạt huy chương, gồm 2 Huy chương Vàng, 2 Huy chương Bạc và 1 Huy chương Đồng. Cụ thể, các em Đinh Thị Hương Thảo, học sinh lớp 12, trường THPT chuyên Lê Hồng Phong, Nam Định; Nguyễn Thế Quỳnh, học sinh lớp 11, trường THPT chuyên Võ Nguyên Giáp, Quảng Bình đoạt Huy chương Vàng. Nguyễn Quang Nam, học sinh lớp 12, trường THPT chuyên Đại học Sư phạm Hà Nội; Phạm Quang Minh, học sinh lớp 12, Trường Trung học phổ thông chuyên Hà Nội – Amsterdam, TP. Hà Nội đoạt Huy chương Bạc. Một huy chương Đồng thuộc về Phạm Ngọc Nam, học sinh lớp 12, Trường Trung học phổ thông chuyên Lê Hồng Phong, Nam Định. Đặc biệt Đinh Thị Hương Thảo được nhận giải đặc biệt "Nữ sinh châu Á đạt kết quả cao nhất" do Hội Vật lí Châu Á Thái Bình Dương trao tặng.
+- **Olympic Hóa học Quốc tế IChO** *(International Chemistry Olympiad)* lần thứ 48 năm 2016 được tổ chức tại Tbilisi thủ đô Gruzia, có 75 quốc gia và vùng lãnh thổ tham dự với tổng số 280 thí sinh. Có 3/4 thí sinh dự thi của đội tuyển quốc gia Việt Nam đoạt huy chương, gồm 2 huy chương Vàng và 1 huy chương Bạc. Điểm thi của các thí sinh đoạt huy chương đều xếp thứ hạng cao trong cuộc thi. Chủ nhân huy chương Vàng là Đinh Quang Hiếu, lớp 11, THPT chuyên Khoa học Tự nhiên, Đại học Quốc gia Hà Nội và Nguyễn Khánh Duy, lớp 12, THPT chuyên Lam Sơn, Thanh Hóa. Nguyễn Thành Trung, lớp 12, THPT chuyên Lê Hồng Phong, Nam Định đoạt huy chương Bạc.
+- **Cuộc thi Olympic Sinh học Quốc tế IBO** *(International Biological Olympiad)* lần thứ 27 năm 2016 diễn ra từ ngày 17 đến 23/7 năm 2016 tại trường Đại học Sư phạm Hà Nội, Thành phố Hà Nội, Việt Nam. Đây là lần đầu tiên Việt Nam đăng cai tổ chức kì thi này. Sau một tuần diễn ra kì thi, đoàn Việt Nam đã vinh dự giành được kết quả đầy ấn tượng, cả 4/4 em tham dự đều đoạt huy chương, gồm 1 huy chương Vàng, 1 huy chương Bạc và 2 huy chương Đồng. Tấm huy chương Vàng duy nhất của đoàn thuộc về cô gái Vũ Thị Chinh, trường THPT chuyên ĐH Khoa học tự nhiên – ĐH Quốc gia Hà Nội. Huy chương Bạc thuộc về Lê Thị Hồng Hoa, THPT chuyên Hà Nội – Amsterdam. Hai thí sinh khác của đoàn Việt Nam là Nguyễn Ngọc Minh Hải, học sinh trường THPT chuyên Hạ Long, Quảng Ninh và Nguyễn Đắc Hiếu, học sinh trường THPT chuyên Lam Sơn, Thanh Hóa đều đoạt huy chương Đồng.
+- **Olympic Tin học Quốc tế IOI** *(International Olympiad in Informatics)* lần thứ 28 năm 2016 tổ chức tại Cộng hòa Liên Bang Nga với tổng số 308 thí sinh đến từ 81 quốc gia và vùng lãnh thổ. 4 thí sinh của đoàn Việt Nam tham gia đều đoạt huy chương, gồm 2 huy chương Vàng, 1 huy chương Bạc và 1 huy chương Đồng, xếp thứ 7 không chính thức toàn đoàn tham gia. Hai thí sinh đoạt huy chương Vàng là Phan Đức Nhật Minh, lớp 12 và Phạm Cao Nguyên, lớp 11, THPT chuyên Khoa học Tự nhiên, Đại học Quốc gia Hà Nội. Huy chương Bạc thuộc về Trần Tấn Phát, lớp 12, Phổ thông Năng khiếu, Đại học Quốc gia TP. Hồ Chí Minh. Lê Quang Tuấn, lớp 11, THPT chuyên Đại học Sư phạm Hà Nội giành huy chương Đồng.
+
+*HÀ MY*

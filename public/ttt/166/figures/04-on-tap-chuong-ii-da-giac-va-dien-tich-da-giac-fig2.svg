@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 210" width="210" height="210">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 16px; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="210" height="210" fill="#ffffff"/>
+  <rect class="line" x="35" y="35" width="140" height="140"/>
+  <line class="line" x1="90" y1="35" x2="35" y2="90"/>
+  <text class="lbl" x="28" y="26">A</text>
+  <text class="lbl" x="85" y="26">E</text>
+  <text class="lbl" x="170" y="26">B</text>
+  <text class="lbl" x="16" y="96">F</text>
+  <text class="lbl" x="28" y="196">D</text>
+  <text class="lbl" x="170" y="196">C</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 205" width="320" height="205">
+  <rect width="100%" height="100%" fill="white"/>
+  <line x1="95.0" y1="42.0" x2="65.0" y2="178.0" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="65.0" y1="178.0" x2="295.0" y2="178.0" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="295.0" y1="178.0" x2="95.0" y2="42.0" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="95.0" y1="42.0" x2="149.0" y2="178.0" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="120.9" y1="107.3" x2="143.1" y2="74.7" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="120.9" y1="107.3" x2="82.5" y2="98.8" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="135.4" y1="143.8" x2="135.4" y2="178.0" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="135.4" y1="178.0" x2="101.0" y2="91.4" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="40.2" y1="115.6" x2="238.8" y2="36.7" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="65.0" y1="178.0" x2="40.2" y2="115.6" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="295.0" y1="178.0" x2="238.8" y2="36.7" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="65.0" y1="178.0" x2="101.0" y2="91.4" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="295.0" y1="178.0" x2="101.0" y2="91.4" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="65.0" y1="178.0" x2="135.4" y2="143.8" stroke="#0088cc" stroke-width="1.35"/>
+  <line x1="295.0" y1="178.0" x2="135.4" y2="143.8" stroke="#0088cc" stroke-width="1.35"/>
+  <g font-family="serif" font-size="15" font-style="italic" fill="#111111">
+    <text x="90.0" y="34.0">A</text>
+    <text x="234.8" y="28.7">Z</text>
+    <text x="145.1" y="67.7">E</text>
+    <text x="96.0" y="83.4">K</text>
+    <text x="67.5" y="96.8">F</text>
+    <text x="26.2" y="111.6">Y</text>
+    <text x="124.9" y="120.3">P</text>
+    <text x="141.4" y="141.8">Q</text>
+    <text x="55.0" y="196.0">B</text>
+    <text x="129.4" y="196.0">H</text>
+    <text x="152.0" y="196.0">D</text>
+    <text x="298.0" y="196.0">C</text>
+  </g>
+</svg>

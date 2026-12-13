@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 210" width="250" height="210">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 13.5px; fill: #111; }
+  </style>
+  <circle cx="125.0" cy="105.0" r="82.0" fill="none" stroke="#0095da" stroke-width="1.4"/>
+  <line x1="50.7" y1="139.7" x2="206.7" y2="112.1" stroke="#0095da" stroke-width="1.2"/>
+  <line x1="139.2" y1="185.8" x2="45.4" y2="85.4" stroke="#0095da" stroke-width="1.2"/>
+  <line x1="139.2" y1="185.8" x2="193.1" y2="59.4" stroke="#0095da" stroke-width="1.2"/>
+  <line x1="50.7" y1="139.7" x2="45.4" y2="85.4" stroke="#0095da" stroke-width="1.2"/>
+  <line x1="206.7" y1="112.1" x2="45.4" y2="85.4" stroke="#0095da" stroke-width="1.2"/>
+  <line x1="50.7" y1="139.7" x2="193.1" y2="59.4" stroke="#0095da" stroke-width="1.2"/>
+  <line x1="206.7" y1="112.1" x2="193.1" y2="59.4" stroke="#0095da" stroke-width="1.2"/>
+  <line x1="90.3" y1="179.3" x2="50.7" y2="139.7" stroke="#0095da" stroke-width="1.2"/>
+  <line x1="90.3" y1="179.3" x2="206.7" y2="112.1" stroke="#0095da" stroke-width="1.2"/>
+  <circle cx="125.0" cy="105.0" r="2" fill="#0095da"/>
+  <text x="129.0" y="119.0">O</text>
+  <text x="38.7" y="144.7">B</text>
+  <text x="213.7" y="116.1">C</text>
+  <text x="139.2" y="201.8" text-anchor="middle">F</text>
+  <text x="80.3" y="191.3">A</text>
+  <text x="33.4" y="87.4">D</text>
+  <text x="199.1" y="55.4">E</text>
+  <text x="77.7" y="147.8">M</text>
+  <text x="155.7" y="113.0">N</text>
+</svg>

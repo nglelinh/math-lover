@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 215" width="360" height="215">
+  <style>
+    .line { stroke: #1a5276; stroke-width: 1.4; fill: none; }
+    .circ { stroke: #1a5276; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #2980b9; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #111; }
+    .pt { fill: #1a5276; }
+  </style>
+  <circle cx="250.0" cy="108.0" r="68.0" class="circ"/>
+  <line x1="20" y1="134.0" x2="342" y2="134.0" class="line"/>
+  <line x1="46.0" y1="134.0" x2="219.6" y2="47.2" class="line"/>
+  <line x1="46.0" y1="134.0" x2="235.8" y2="174.5" class="line"/>
+  <line x1="219.6" y1="47.2" x2="235.8" y2="174.5" class="line"/>
+  <line x1="46.0" y1="134.0" x2="317.5" y2="99.4" class="line"/>
+  <line x1="219.6" y1="47.2" x2="168.9" y2="183.0" class="aux"/>
+  <line x1="219.6" y1="47.2" x2="312.8" y2="134.0" class="aux"/>
+  <line x1="219.6" y1="47.2" x2="317.5" y2="99.4" class="aux"/>
+  <line x1="219.6" y1="47.2" x2="250.0" y2="108.0" class="aux"/>
+  <line x1="250.0" y1="108.0" x2="250.0" y2="134.0" class="aux"/>
+  <line x1="168.9" y1="183.0" x2="250.0" y2="108.0" class="aux"/>
+  <line x1="250.0" y1="108.0" x2="235.8" y2="174.5" class="aux"/>
+  <circle cx="250.0" cy="108.0" r="2.2" class="pt"/>
+  <text x="24" y="128.0" class="lbl">d</text>
+  <text x="40.0" y="150.0" class="lbl">A</text>
+  <text x="173.2" y="149.0" class="lbl">B</text>
+  <text x="216.6" y="149.0" class="lbl">K</text>
+  <text x="247.0" y="150.0" class="lbl">I</text>
+  <text x="316.8" y="149.0" class="lbl">C</text>
+  <text x="207.6" y="40.2" class="lbl">M</text>
+  <text x="223.8" y="189.5" class="lbl">N</text>
+  <text x="213.7" y="104.8" class="lbl">H</text>
+  <text x="253.0" y="102.0" class="lbl">O</text>
+  <text x="180.2" y="111.1" class="lbl">P</text>
+  <text x="283.7" y="118.1" class="lbl">D</text>
+  <text x="323.5" y="103.4" class="lbl">Q</text>
+  <text x="156.9" y="197.0" class="lbl">E</text>
+</svg>

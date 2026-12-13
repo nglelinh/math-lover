@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 230" width="275" height="230">
+  <rect width="275" height="230" rx="4" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 13px; }
+    .lbl-it { font-size: 13px; font-style: italic; }
+    .lbl-sm { font-size: 11px; }
+    .sub { font-size: 9px; }
+  </style>
+  <line x1="200.0" y1="43.9" x2="45.0" y2="200.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="45.0" y1="200.0" x2="235.0" y2="200.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="235.0" y1="200.0" x2="200.0" y2="43.9" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="200.0" y1="43.9" x2="155.0" y2="200.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="45.0" y1="200.0" x2="218.8" y2="127.6" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="235.0" y1="200.0" x2="129.1" y2="115.2" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="218.8" y1="127.6" x2="129.1" y2="115.2" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="200.0" y1="43.9" x2="200.0" y2="200.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="177.5" y1="121.9" x2="177.5" y2="200.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="45.0" y1="200.0" x2="177.5" y2="121.9" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="235.0" y1="200.0" x2="177.5" y2="121.9" stroke="#0284c7" stroke-width="1.4"/>
+  <polyline points="170.5,200.0 170.5,193.0 177.5,193.0" fill="none" stroke="#0284c7" stroke-width="1"/>
+  <polyline points="193.0,200.0 193.0,193.0 200.0,193.0" fill="none" stroke="#0284c7" stroke-width="1"/>
+  <text x="196.0" y="35.9" class="lbl">A</text>
+  <text x="32.0" y="214.0" class="lbl">B</text>
+  <text x="239.0" y="214.0" class="lbl">C</text>
+  <text x="147.0" y="216.0" class="lbl">A<tspan dy="3" class="sub">1</tspan></text>
+  <text x="173.5" y="216.0" class="lbl">K</text>
+  <text x="196.0" y="216.0" class="lbl">H</text>
+  <text x="223.8" y="131.6" class="lbl">B<tspan dy="3" class="sub">1</tspan></text>
+  <text x="111.1" y="111.2" class="lbl">C<tspan dy="3" class="sub">1</tspan></text>
+  <text x="174.5" y="113.9" class="lbl">I</text>
+  <text x="156.0" y="152.0" class="lbl">O</text>
+</svg>

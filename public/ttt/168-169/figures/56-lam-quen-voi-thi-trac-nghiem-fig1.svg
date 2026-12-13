@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+  <rect width="100%" height="100%" fill="white"/>
+  <!-- axes -->
+  <line x1="42" y1="162" x2="238" y2="162" stroke="#0088cc" stroke-width="1.6"/>
+  <polyline points="231,158 238,162 231,166" fill="none" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="42" y1="162" x2="42" y2="20" stroke="#0088cc" stroke-width="1.6"/>
+  <polyline points="38,27 42,20 46,27" fill="none" stroke="#0088cc" stroke-width="1.6"/>
+  <!-- ray through origin -->
+  <line x1="42" y1="162" x2="215" y2="38" stroke="#0088cc" stroke-width="1.8"/>
+  <g font-family="serif" font-size="16" font-style="italic" fill="#111111">
+    <text x="24" y="32">s</text>
+    <text x="224" y="180">t</text>
+    <text x="28" y="178" font-style="normal">O</text>
+  </g>
+</svg>

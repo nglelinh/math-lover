@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 120" width="290" height="120">
+  <rect width="290" height="120" rx="4" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 13px; }
+    .lbl-it { font-size: 13px; font-style: italic; }
+    .lbl-sm { font-size: 11px; }
+    .sub { font-size: 9px; }
+  </style>
+  <line x1="30" y1="35" x2="250" y2="35" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="30" y1="90" x2="250" y2="90" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="258" y="39" class="lbl">d<tspan dy="3" class="sub">1</tspan></text>
+  <text x="258" y="94" class="lbl">d<tspan dy="3" class="sub">2</tspan></text>
+</svg>

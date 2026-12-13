@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 405" width="385" height="405">
+  <defs>
+    <style>
+      .wall { fill: none; stroke: #0f172a; stroke-width: 2.2; stroke-linejoin: miter; }
+      .thin { fill: none; stroke: #334155; stroke-width: 1.1; }
+      .glass { fill: none; stroke: #0284c7; stroke-width: 1.5; }
+      .dim { fill: none; stroke: #475569; stroke-width: 0.9; }
+      .door { fill: none; stroke: #64748b; stroke-width: 1.0; stroke-dasharray: 3,2; }
+      .txt { font-family: "Times New Roman", Times, serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+      .dtxt { font-family: "Times New Roman", Times, serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="385" height="405" fill="#ffffff"/>
+
+  <!-- Dimension lines -->
+  <!-- Top: 10600 -->
+  <line x1="78.0" y1="22.0" x2="354.0" y2="22.0" class="dim"/>
+  <line x1="78.0" y1="16.0" x2="78.0" y2="38.0" class="dim"/>
+  <line x1="354.0" y1="16.0" x2="354.0" y2="38.0" class="dim"/>
+  <text x="216.0" y="17.0" class="dtxt">10600</text>
+
+  <!-- Left: 12850 -->
+  <line x1="54.0" y1="42.0" x2="54.0" y2="376.0" class="dim"/>
+  <line x1="48.0" y1="42.0" x2="74.0" y2="42.0" class="dim"/>
+  <line x1="48.0" y1="376.0" x2="74.0" y2="376.0" class="dim"/>
+  <text x="44.0" y="209.0" class="dtxt" transform="rotate(90 44.0 209.0)">12850</text>
+
+  <!-- North arrow B on far left -->
+  <line x1="22" y1="130" x2="22" y2="235" stroke="#0284c7" stroke-width="1.6"/>
+  <polygon points="22,120 17,134 27,134" fill="#0284c7"/>
+  <text x="22" y="188" class="dtxt" font-weight="bold">B</text>
+
+  <!-- Outer walls -->
+  <rect x="78.0" y="42.0" width="276.0" height="334.0" class="wall"/>
+  <!-- Double line on North (top) and South (bottom) walls indicating glass -->
+  <line x1="82.0" y1="46.0" x2="350.0" y2="46.0" class="glass"/>
+  <line x1="82.0" y1="372.0" x2="350.0" y2="372.0" class="glass"/>
+
+  <!-- Top row rooms: Phòng khách (left 0..108), Phòng ngủ 2 (108..190), Phòng ngủ 1 (190..276) -->
+  <!-- Height of top rooms: y = 0..112 -->
+  <line x1="186.0" y1="42.0" x2="186.0" y2="154.0" class="wall"/>
+  <line x1="268.0" y1="42.0" x2="268.0" y2="154.0" class="wall"/>
+  <line x1="186.0" y1="154.0" x2="354.0" y2="154.0" class="wall"/>
+
+  <!-- Middle-right: Nhà tắm chính (x=218..276, y=112..192) -->
+  <line x1="296.0" y1="154.0" x2="296.0" y2="234.0" class="wall"/>
+  <line x1="296.0" y1="234.0" x2="354.0" y2="234.0" class="wall"/>
+
+  <!-- Middle-center block: x=108..176 -->
+  <!-- Kho: y=144..170; Nhà tắm: y=170..210 -->
+  <line x1="186.0" y1="186.0" x2="254.0" y2="186.0" class="wall"/>
+  <line x1="186.0" y1="186.0" x2="186.0" y2="354.0" class="wall"/>
+  <line x1="254.0" y1="186.0" x2="254.0" y2="376.0" class="wall"/>
+  <line x1="186.0" y1="212.0" x2="254.0" y2="212.0" class="wall"/>
+  <line x1="186.0" y1="252.0" x2="254.0" y2="252.0" class="wall"/>
+
+  <!-- WC (x=108..134, y=210..268) & Phòng giúp việc (x=134..176, y=210..268) -->
+  <line x1="212.0" y1="252.0" x2="212.0" y2="310.0" class="wall"/>
+  <line x1="186.0" y1="310.0" x2="254.0" y2="310.0" class="wall"/>
+
+  <!-- Bếp (x=44..108, y=216..312) -->
+  <line x1="122.0" y1="258.0" x2="186.0" y2="258.0" class="wall"/>
+  <line x1="122.0" y1="258.0" x2="122.0" y2="376.0" class="wall"/>
+
+  <!-- Sân (x=108..176, y=268..312) & Ban công (x=44..176, y=312..334) -->
+  <line x1="122.0" y1="354.0" x2="254.0" y2="354.0" class="wall"/>
+
+  <!-- Door arcs (stylized) -->
+  <path d="M 252.0,154.0 A 14,14 0 0 1 266.0,140.0" class="door"/>
+  <path d="M 270.0,154.0 A 14,14 0 0 0 284.0,140.0" class="door"/>
+  <path d="M 254.0,202.0 A 14,14 0 0 0 268.0,188.0" class="door"/>
+  <path d="M 312.0,234.0 A 14,14 0 0 1 326.0,220.0" class="door"/>
+
+  <!-- Room labels -->
+  <text x="132.0" y="98.0" class="txt">Phòng</text>
+  <text x="132.0" y="114.0" class="txt">khách</text>
+
+  <text x="227.0" y="92.0" class="txt">Phòng</text>
+  <text x="227.0" y="108.0" class="txt">ngủ</text>
+  <text x="227.0" y="124.0" class="txt">2</text>
+
+  <text x="311.0" y="92.0" class="txt">Phòng</text>
+  <text x="311.0" y="108.0" class="txt">ngủ</text>
+  <text x="311.0" y="124.0" class="txt">1</text>
+
+  <text x="132.0" y="234.0" class="txt">Phòng ăn</text>
+
+  <text x="220.0" y="203.0" class="txt">Kho</text>
+
+  <text x="220.0" y="230.0" class="txt">Nhà</text>
+  <text x="220.0" y="244.0" class="txt">tắm</text>
+
+  <text x="325.0" y="182.0" class="txt">Nhà</text>
+  <text x="325.0" y="197.0" class="txt">tắm</text>
+  <text x="325.0" y="212.0" class="txt">chính</text>
+
+  <text x="154.0" y="312.0" class="txt">Bếp</text>
+
+  <text x="199.0" y="286.0" class="txt" transform="rotate(-90 199.0 286.0)">WC</text>
+
+  <text x="233.0" y="274.0" class="txt" font-size="11">Phòng</text>
+  <text x="233.0" y="287.0" class="txt" font-size="11">giúp</text>
+  <text x="233.0" y="300.0" class="txt" font-size="11">việc</text>
+
+  <text x="220.0" y="337.0" class="txt">Sân</text>
+  <text x="188.0" y="369.0" class="txt">Ban công</text>
+
+  <text x="304.0" y="294.0" class="txt">Phòng</text>
+  <text x="304.0" y="310.0" class="txt">ngủ</text>
+  <text x="304.0" y="326.0" class="txt">chính</text>
+</svg>
