@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 130" width="380" height="130">
+<style>
+  .line { stroke: #1a6b8a; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .line-dark { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { stroke: #1a6b8a; stroke-width: 1.3; fill: none; stroke-dasharray: 4 3; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #111827; font-style: italic; }
+  .lbl-rm { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; fill: #111827; }
+  .lbl-num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 20px; font-weight: 600; fill: #111827; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+</style>
+<rect width="380" height="130" fill="#ffffff"/>
+<path d="M 14,20 h 22 v 66 h 22 v 22 h -44 Z" fill="none" stroke="#1a6b8a" stroke-width="1.6"/>
+<line x1="14" y1="42" x2="36" y2="42" stroke="#1a6b8a" stroke-width="1.1"/>
+<line x1="14" y1="64" x2="36" y2="64" stroke="#1a6b8a" stroke-width="1.1"/>
+<line x1="14" y1="86" x2="36" y2="86" stroke="#1a6b8a" stroke-width="1.1"/>
+<line x1="36" y1="86" x2="36" y2="108" stroke="#1a6b8a" stroke-width="1.1"/>
+<path d="M 72,20 h 22 v 66 h 22 v 22 h -44 Z" fill="none" stroke="#1a6b8a" stroke-width="1.6"/>
+<line x1="72" y1="42" x2="94" y2="42" stroke="#1a6b8a" stroke-width="1.1"/>
+<line x1="72" y1="64" x2="94" y2="64" stroke="#1a6b8a" stroke-width="1.1"/>
+<line x1="72" y1="86" x2="94" y2="86" stroke="#1a6b8a" stroke-width="1.1"/>
+<line x1="94" y1="86" x2="94" y2="108" stroke="#1a6b8a" stroke-width="1.1"/>
+<path d="M 130,20 h 22 v 66 h 22 v 22 h -44 Z" fill="none" stroke="#1a6b8a" stroke-width="1.6"/>
+<line x1="130" y1="42" x2="152" y2="42" stroke="#1a6b8a" stroke-width="1.1"/>
+<line x1="130" y1="64" x2="152" y2="64" stroke="#1a6b8a" stroke-width="1.1"/>
+<line x1="130" y1="86" x2="152" y2="86" stroke="#1a6b8a" stroke-width="1.1"/>
+<line x1="152" y1="86" x2="152" y2="108" stroke="#1a6b8a" stroke-width="1.1"/>
+<path d="M 188,20 h 22 v 66 h 22 v 22 h -44 Z" fill="none" stroke="#1a6b8a" stroke-width="1.6"/>
+<line x1="188" y1="42" x2="210" y2="42" stroke="#1a6b8a" stroke-width="1.1"/>
+<line x1="188" y1="64" x2="210" y2="64" stroke="#1a6b8a" stroke-width="1.1"/>
+<line x1="188" y1="86" x2="210" y2="86" stroke="#1a6b8a" stroke-width="1.1"/>
+<line x1="210" y1="86" x2="210" y2="108" stroke="#1a6b8a" stroke-width="1.1"/>
+<rect x="258" y="12" width="105" height="105" class="line"/>
+<line x1="279" y1="12" x2="279" y2="117" class="dash"/>
+<line x1="258" y1="33" x2="363" y2="33" class="dash"/>
+<line x1="300" y1="12" x2="300" y2="117" class="dash"/>
+<line x1="258" y1="54" x2="363" y2="54" class="dash"/>
+<line x1="321" y1="12" x2="321" y2="117" class="dash"/>
+<line x1="258" y1="75" x2="363" y2="75" class="dash"/>
+<line x1="342" y1="12" x2="342" y2="117" class="dash"/>
+<line x1="258" y1="96" x2="363" y2="96" class="dash"/>
+</svg>

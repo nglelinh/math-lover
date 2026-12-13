@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 475 270" width="475" height="270">
+  <rect width="475" height="270" fill="#ffffff"/>
+  <polygon points="75,20 35,105 115,105" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="51" y1="60" x2="60" y2="65" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="99" y1="60" x2="90" y2="65" stroke="#0284c7" stroke-width="1.3"/>
+  <text x="75.00" y="124.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">Isosceles</text>
+  <polygon points="225,24 180,105 270,105" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="199" y1="62" x2="207" y2="67" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="251" y1="62" x2="243" y2="67" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="225" y1="100" x2="225" y2="110" stroke="#0284c7" stroke-width="1.3"/>
+  <text x="225.00" y="124.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">Equilateral</text>
+  <polygon points="325,105 425,105 445,35" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="385.00" y="124.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">Scalene</text>
+  <polygon points="35,155 35,235 125,235" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <path d="M 35,225 L 45,225 L 45,235" fill="none" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="78.00" y="254.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">Right</text>
+  <polygon points="168,162 200,235 285,235" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="232.00" y="254.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">Obtuse</text>
+  <polygon points="375,155 335,235 435,235" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="385.00" y="254.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">Acute</text>
+</svg>
