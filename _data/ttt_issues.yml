@@ -1673,3 +1673,324 @@ issues:
     title: Thi giải toán qua thư — Kì 196
     pages: 31–32
     url: /ttt/196/31-thi-giai-toan-qua-thu/
+- issue: 199
+  month: 10
+  year: 2019
+  pages: 34
+  cover: /public/ttt/199/photos/cover.webp
+  cover4: /public/ttt/199/photos/cover4.webp
+  highlights:
+  - Một tính chất thường sử dụng trong các bài toán về số nguyên tố và hợp số
+  - Hướng dẫn giải đề thi IMC 2019 (Lớp 6)
+  - Hàm số bậc nhất và một số bài toán cực trị
+  - Hướng dẫn giải đề thi tuyển sinh lớp 10 THPT chuyên TP. Hồ Chí Minh 2019–2020
+  articles:
+  - slug: 02-mot-tinh-chat-thuong-su-dung-ve-so-nguyen-to-va-hop-so
+    section: Giải toán thế nào?
+    title: Một tính chất thường sử dụng trong các bài toán về số nguyên tố và hợp số
+    pages: 2–3
+    url: /ttt/199/02-mot-tinh-chat-thuong-su-dung-ve-so-nguyen-to-va-hop-so/
+  - slug: 04-rung-cuoi-hoa-gi
+    section: Rừng cười
+    title: 'Rừng cười: Hoa gì? & Kết quả: Bến gì? (TTT2 số 196)'
+    pages: '4'
+    url: /ttt/199/04-rung-cuoi-hoa-gi/
+  - slug: 05-do-tri-thong-minh-chon-hinh-nao-dung
+    section: Đo trí thông minh
+    title: 'Đo trí thông minh: Chọn hình nào đúng? & Kết quả: Hình nào thích hợp? (TTT2 số 196)'
+    pages: '5'
+    url: /ttt/199/05-do-tri-thong-minh-chon-hinh-nao-dung/
+  - slug: 06-giai-toan-hoc-anh-problem-7-199
+    section: Giải toán học Anh
+    title: 'Giải toán học Anh: Problem 7(199) & Kết quả Problem 5(196)'
+    pages: '6'
+    url: /ttt/199/06-giai-toan-hoc-anh-problem-7-199/
+  - slug: 06b-duoc-thuong-ki-nay-thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: 'Được thưởng kì này: Thi giải toán qua thư'
+    pages: '6'
+    url: /ttt/199/06b-duoc-thuong-ki-nay-thi-giai-toan-qua-thu/
+  - slug: 07-sai-o-dau-sua-cho-dung-mot-loi-giai-nhu-dung
+    section: Sai ở đâu? Sửa cho đúng
+    title: 'Một lời giải... như đúng & Kết quả: Đã đủ chưa? (TTT2 số 196)'
+    pages: '7'
+    url: /ttt/199/07-sai-o-dau-sua-cho-dung-mot-loi-giai-nhu-dung/
+  - slug: 08-huong-dan-giai-de-thi-imc-2019-lop-6
+    section: Nhìn ra thế giới
+    title: Hướng dẫn giải đề thi IMC 2019 - Lớp 6
+    pages: '8'
+    url: /ttt/199/08-huong-dan-giai-de-thi-imc-2019-lop-6/
+  - slug: 10-bi-mat-nam-trong-bai-tho
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: Bí mật nằm trong bài thơ? & Kết quả Vụ "Đánh bạn trong phòng tin học" (TTT2 số 196)
+    pages: 10–11
+    url: /ttt/199/10-bi-mat-nam-trong-bai-tho/
+  - slug: 12-ham-so-bac-nhat-va-mot-so-bai-toan-cuc-tri
+    section: Vượt vũ môn
+    title: Hàm số bậc nhất và một số bài toán cực trị
+    pages: 12–13
+    url: /ttt/199/12-ham-so-bac-nhat-va-mot-so-bai-toan-cuc-tri/
+  - slug: 14-chu-va-chu-so-ki-44
+    section: Chữ & Chữ số
+    title: Chữ & Chữ số — Kì 44 & Kết quả Kì 42 (TTT2 số 196)
+    pages: '14'
+    url: /ttt/199/14-chu-va-chu-so-ki-44/
+  - slug: 15-co-ton-tai-hay-khong
+    section: Compa vui tính
+    title: Có tồn tại hay không? & Kết quả Không nhỏ hơn! (TTT2 số 196)
+    pages: '15'
+    url: /ttt/199/15-co-ton-tai-hay-khong/
+  - slug: 16-ket-qua-giai-toan-qua-thu
+    section: Kết quả Giải toán qua thư
+    title: Kết quả Giải toán qua thư (TTT2 số 196)
+    pages: '16'
+    url: /ttt/199/16-ket-qua-giai-toan-qua-thu/
+  - slug: 21-tran-dau-thu-165
+    section: Thách đấu
+    title: Trận đấu thứ một trăm sáu mươi lăm & Kết quả Trận đấu thứ 163
+    pages: '21'
+    url: /ttt/199/21-tran-dau-thu-165/
+  - slug: 22-tim-nhieu-loi-giai-cho-mot-bai-toan-tren-toan-tuoi-tho
+    section: Dành cho các nhà toán học nhỏ
+    title: Tìm nhiều lời giải cho một bài toán trên Toán Tuổi Thơ
+    pages: 22–24
+    url: /ttt/199/22-tim-nhieu-loi-giai-cho-mot-bai-toan-tren-toan-tuoi-tho/
+  - slug: 26-huong-dan-giai-de-thi-tuyen-sinh-lop-10-thpt-chuyen-tp-ho-chi-minh-2019-2020
+    section: Hướng dẫn giải đề thi
+    title: Hướng dẫn giải đề thi tuyển sinh lớp 10 THPT chuyên TP. Hồ Chí Minh (Năm học 2019 - 2020)
+    pages: 26-27
+    url: /ttt/199/26-huong-dan-giai-de-thi-tuyen-sinh-lop-10-thpt-chuyen-tp-ho-chi-minh-2019-2020/
+  - slug: 28-o-chu-cac-loai-vat-quen-thuoc
+    section: Vào thăm vườn Anh
+    title: Ô chữ Các loài vật quen thuộc & Kết quả Ô chữ Các loài cây (TTT2 số 196)
+    pages: '28'
+    url: /ttt/199/28-o-chu-cac-loai-vat-quen-thuoc/
+  - slug: 29-de-thi-clb-ttt-ki-28-va-ket-qua-ki-26
+    section: Câu lạc bộ Toán Tuổi Thơ
+    title: Đề thi Câu lạc bộ TTT — Kì 28 & Kết quả Kì 26 (TTT2 số 196)
+    pages: '29'
+    url: /ttt/199/29-de-thi-clb-ttt-ki-28-va-ket-qua-ki-26/
+  - slug: 30-thi-tham-thi-tham-thoi
+    section: Thì thầm... Thì thầm thôi...
+    title: Thì thầm... Thì thầm thôi...
+    pages: '30'
+    url: /ttt/199/30-thi-tham-thi-tham-thoi/
+  - slug: 31-thi-giai-toan-qua-thu-ki-199
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư — Kì 199
+    pages: 31-32
+    url: /ttt/199/31-thi-giai-toan-qua-thu-ki-199/
+- issue: 202
+  month: 12
+  year: 2019
+  pages: 36
+  cover: /public/ttt/202/photos/cover.webp
+  cover4: /public/ttt/202/photos/cover4.webp
+  highlights:
+  - Ba bài toán hay về chứng minh tam giác đều
+  - Hướng dẫn giải đề thi IMC 2019
+  - Phương trình nghiệm nguyên
+  - Đề thi HSG lớp 9 Quận Cầu Giấy & Hướng dẫn giải đề thi tuyển sinh 10 TP. HCM
+  articles:
+  - slug: 02-ba-bai-toan-hay-ve-chung-minh-tam-giac-deu
+    section: Giải toán thế nào?
+    title: Ba bài toán hay về chứng minh tam giác đều
+    pages: 2–3
+    url: /ttt/202/02-ba-bai-toan-hay-ve-chung-minh-tam-giac-deu/
+  - slug: 04-rung-cuoi-loai-chim-nao
+    section: Rừng cười
+    title: 'Rừng cười: Loài chim nào?'
+    pages: '4'
+    url: /ttt/202/04-rung-cuoi-loai-chim-nao/
+  - slug: 05-do-tri-thong-minh-so-nao-thich-hop
+    section: Đo trí thông minh
+    title: 'Đo trí thông minh: Số nào thích hợp?'
+    pages: '5'
+    url: /ttt/202/05-do-tri-thong-minh-so-nao-thich-hop/
+  - slug: 06-giai-toan-hoc-anh-problem-10-202
+    section: Giải toán học Anh
+    title: 'Giải toán học Anh: Problem 10(202)'
+    pages: '6'
+    url: /ttt/202/06-giai-toan-hoc-anh-problem-10-202/
+  - slug: 07-sai-o-dau-sua-cho-dung-ket-luan-nhu-the-da-dung-chua
+    section: Sai ở đâu? Sửa cho đúng
+    title: Kết luận như thế đã đúng chưa?
+    pages: '7'
+    url: /ttt/202/07-sai-o-dau-sua-cho-dung-ket-luan-nhu-the-da-dung-chua/
+  - slug: 08-huong-dan-giai-de-thi-imc-2019
+    section: Nhìn ra thế giới
+    title: Hướng dẫn giải đề thi IMC 2019
+    pages: '8'
+    url: /ttt/202/08-huong-dan-giai-de-thi-imc-2019/
+  - slug: 10-nhung-con-so-tren-dien-thoai-cua-nan-nhan
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: 'Những con số trên điện thoại của nạn nhân & Kết quả: Bí mật nằm trong bài thơ? (TTT2 số 199)'
+    pages: 10–11
+    url: /ttt/202/10-nhung-con-so-tren-dien-thoai-cua-nan-nhan/
+  - slug: 12-mach-kien-thuc-so-va-dai-so-lop-6
+    section: Dạy - Học (Chương trình GDPT mới 2018)
+    title: Mạch kiến thức 'Số và Đại số' — Những yêu cầu cần đạt ở lớp 6
+    pages: 12–13
+    url: /ttt/202/12-mach-kien-thuc-so-va-dai-so-lop-6/
+  - slug: 14-chu-va-chu-so-ki-46
+    section: Chữ & Chữ số
+    title: Chữ & Chữ số — Kì 46 & Kết quả Kì 44 (TTT2 số 199)
+    pages: '14'
+    url: /ttt/202/14-chu-va-chu-so-ki-46/
+  - slug: 15-goc-sut-lon-nhat
+    section: Compa vui tính
+    title: 'Góc sút lớn nhất & Kết quả: Có tồn tại hay không? (TTT2 số 199)'
+    pages: '15'
+    url: /ttt/202/15-goc-sut-lon-nhat/
+  - slug: 16-ket-qua-giai-toan-qua-thu
+    section: Kết quả Giải toán qua thư
+    title: Kết quả Giải toán qua thư (TTT2 số 199)
+    pages: '16'
+    url: /ttt/202/16-ket-qua-giai-toan-qua-thu/
+  - slug: 21-tran-dau-thu-167
+    section: Thách đấu
+    title: Trận đấu thứ một trăm sáu mươi bảy & Kết quả Trận đấu thứ 165
+    pages: '21'
+    url: /ttt/202/21-tran-dau-thu-167/
+  - slug: 22-phuong-trinh-nghiem-nguyen
+    section: Dành cho các nhà toán học nhỏ
+    title: Phương trình nghiệm nguyên
+    pages: 22-24
+    url: /ttt/202/22-phuong-trinh-nghiem-nguyen/
+  - slug: 25-de-thi-hsg-lop-9-quan-cau-giay
+    section: Đề thi
+    title: Đề thi chọn học sinh giỏi lớp 9 quận Cầu Giấy, TP. Hà Nội (Năm học 2019 - 2020)
+    pages: '25'
+    url: /ttt/202/25-de-thi-hsg-lop-9-quan-cau-giay/
+  - slug: 26-huong-dan-giai-de-thi-tuyen-sinh-10-tp-hcm
+    section: Đề thi
+    title: Hướng dẫn giải đề thi tuyển sinh lớp 10 THPT TP. Hồ Chí Minh (Năm học 2019-2020)
+    pages: 26–27
+    url: /ttt/202/26-huong-dan-giai-de-thi-tuyen-sinh-10-tp-hcm/
+  - slug: 28-magic-words
+    section: Vào thăm Vườn Anh
+    title: 'Magic Words & Kết quả: Ô chữ Các loài vật quen thuộc (TTT2 số 199)'
+    pages: '28'
+    url: /ttt/202/28-magic-words/
+  - slug: 29-de-thi-cau-lac-bo-ttt-ki-30
+    section: Câu lạc bộ Toán Tuổi thơ
+    title: Đề thi Câu lạc bộ TTT — Kì 30 & Kết quả Kì 28 (TTT2 số 199)
+    pages: 29, 6
+    url: /ttt/202/29-de-thi-cau-lac-bo-ttt-ki-30/
+  - slug: 30-thi-tham-thi-tham-thoi
+    section: Thì thầm... Thì thầm thôi...
+    title: Thì thầm... Thì thầm thôi...
+    pages: '30'
+    url: /ttt/202/30-thi-tham-thi-tham-thoi/
+  - slug: 31-thi-giai-toan-qua-thu-ki-202
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư — Kì 202
+    pages: 31–32
+    url: /ttt/202/31-thi-giai-toan-qua-thu-ki-202/
+- issue: 203
+  month: 1
+  year: 2020
+  pages: 36
+  cover: /public/ttt/203/photos/cover.webp
+  cover4: /public/ttt/203/photos/cover4.webp
+  highlights:
+  - Chứng minh một số hệ thức lượng trong tam giác
+  - Đề thi IMC 2019 (Lớp 8)
+  - Phương trình nghiệm nguyên (Tiếp theo)
+  - Thử sức trước kì thi vào 10 THPT chuyên & Hướng dẫn giải đề HSG lớp 9 Quận Cầu Giấy
+  articles:
+  - slug: 02-chung-minh-mot-so-he-thuc-luong-trong-tam-giac
+    section: Giải toán thế nào?
+    title: Chứng minh một số hệ thức lượng trong tam giác
+    pages: 2–3
+    url: /ttt/203/02-chung-minh-mot-so-he-thuc-luong-trong-tam-giac/
+  - slug: 04-rung-cuoi-di-gi-danh-gi
+    section: Rừng cười
+    title: 'Rừng cười: Đi gì? & Kết quả: Đánh gì? (TTT2 số 200+201)'
+    pages: '4'
+    url: /ttt/203/04-rung-cuoi-di-gi-danh-gi/
+  - slug: 05-do-tri-thong-minh
+    section: Đo trí thông minh
+    title: 'Đo trí thông minh: Thiếu số nào? & Kết quả: Hình có ba số nào? (TTT2 số 200+201)'
+    pages: '5'
+    url: /ttt/203/05-do-tri-thong-minh/
+  - slug: 06-giai-toan-hoc-anh-problem-10-203
+    section: Giải toán học Anh
+    title: 'Giải toán học Anh: Problem 10(203) & Kết quả Problem 8(200+201)'
+    pages: '6'
+    url: /ttt/203/06-giai-toan-hoc-anh-problem-10-203/
+  - slug: 07-sai-o-dau-sua-cho-dung
+    section: Sai ở đâu? Sửa cho đúng
+    title: 'Sai ở đâu? Sửa cho đúng: Tồn tại hay không tồn tại? & Kết quả: Phương trình có nghiệm hay không? (TTT2 số 200+201)'
+    pages: '7'
+    url: /ttt/203/07-sai-o-dau-sua-cho-dung/
+  - slug: 08-de-thi-imc-2019-lop-8
+    section: Nhìn ra thế giới
+    title: Đề thi IMC 2019 - Lớp 8
+    pages: 8–9
+    url: /ttt/203/08-de-thi-imc-2019-lop-8/
+  - slug: 10-mon-qua-tet-kem-thu-tri-thong-minh
+    section: Phá án cùng thám tử Sê Lốc Cốc
+    title: Món quà Tết kèm thử trí thông minh
+    pages: 10–11
+    url: /ttt/203/10-mon-qua-tet-kem-thu-tri-thong-minh/
+  - slug: 12-nhung-yeu-cau-can-dat-o-lop-6
+    section: Dạy - Học Chương trình giáo dục phổ thông mới - Chương trình 2018
+    title: Những yêu cầu cần đạt ở lớp 6
+    pages: 12–13
+    url: /ttt/203/12-nhung-yeu-cau-can-dat-o-lop-6/
+  - slug: 14-chu-va-chu-so-ki-47
+    section: Chữ & Chữ số
+    title: Chữ và Chữ số – Kì 47 & Kết quả Kì 45 (TTT2 số 200+201)
+    pages: '14'
+    url: /ttt/203/14-chu-va-chu-so-ki-47/
+  - slug: 15-trung-diem-va-trung-truc
+    section: Compa vui... tính
+    title: 'Trung điểm và trung trực & Kết quả: Dựng đường cao thế nào? (TTT2 số 200+201)'
+    pages: '15'
+    url: /ttt/203/15-trung-diem-va-trung-truc/
+  - slug: 16-ket-qua-giai-toan-qua-thu
+    section: Kết quả Giải toán qua thư
+    title: Kết quả Giải toán qua thư (TTT2 số 200+201)
+    pages: '16'
+    url: /ttt/203/16-ket-qua-giai-toan-qua-thu/
+  - slug: 21-tran-dau-thu-168
+    section: Thách đấu! Thách đấu đây!
+    title: Trận đấu thứ 168 & Kết quả Trận đấu thứ 166
+    pages: '21'
+    url: /ttt/203/21-tran-dau-thu-168/
+  - slug: 22-phuong-trinh-nghiem-nguyen
+    section: Dành cho các nhà toán học nhỏ
+    title: Phương trình nghiệm nguyên (Tiếp theo kì trước)
+    pages: 22–24
+    url: /ttt/203/22-phuong-trinh-nghiem-nguyen/
+  - slug: 25-thu-suc-truoc-ki-thi-vao-10-thpt-chuyen
+    section: Thử sức trước kì thi vào 10 THPT chuyên
+    title: Thử sức trước kì thi vào 10 THPT chuyên (Năm học 2020–2021)
+    pages: '25'
+    url: /ttt/203/25-thu-suc-truoc-ki-thi-vao-10-thpt-chuyen/
+  - slug: 26-huong-dan-giai-de-thi-chon-hsg-lop-9-quan-cau-giay-ha-noi
+    section: Hướng dẫn giải đề thi
+    title: Hướng dẫn giải đề thi chọn HSG lớp 9 quận Cầu Giấy, TP. Hà Nội (TTT2 số 202)
+    pages: 26–27
+    url: /ttt/203/26-huong-dan-giai-de-thi-chon-hsg-lop-9-quan-cau-giay-ha-noi/
+  - slug: 28-tim-cac-can-benh
+    section: Vào thăm vườn Anh
+    title: Tìm các căn bệnh & Kết quả WHAT AM I? (TTT2 số 200+201)
+    pages: '28'
+    url: /ttt/203/28-tim-cac-can-benh/
+  - slug: 29-de-thi-cau-lac-bo-ttt-ki-31
+    section: Câu lạc bộ Toán Tuổi Thơ
+    title: Đề thi Câu lạc bộ TTT — Kì 31 & Kết quả Kì 29 (TTT2 số 200+201)
+    pages: '29'
+    url: /ttt/203/29-de-thi-cau-lac-bo-ttt-ki-31/
+  - slug: 30-thi-tham-thi-tham-thoi
+    section: Thì thầm... Thì thầm thôi...
+    title: Thì thầm... Thì thầm thôi...
+    pages: '30'
+    url: /ttt/203/30-thi-tham-thi-tham-thoi/
+  - slug: 31-thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư — Kì 203
+    pages: 31–32
+    url: /ttt/203/31-thi-giai-toan-qua-thu/
