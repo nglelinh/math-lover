@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405 95" width="405" height="95" role="img" aria-label="Bốn quân tetromino trong Bài 10: I, T, L, Z">
+  <style>
+    .cell { stroke: #1e293b; stroke-width: 1.4; }
+    .thin { stroke: #64748b; stroke-width: 0.9; fill: none; }
+    .thick { stroke: #0f172a; stroke-width: 2.2; fill: none; }
+    .lbl { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+    .num { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect class="cell" x="20" y="35" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="42" y="35" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="64" y="35" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="86" y="35" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="162" y="24" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="140" y="46" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="162" y="46" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="184" y="46" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="240" y="13" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="240" y="35" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="240" y="57" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="262" y="57" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="342" y="24" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="364" y="24" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="320" y="46" width="22" height="22" fill="#ffffff"/>
+  <rect class="cell" x="342" y="46" width="22" height="22" fill="#ffffff"/>
+</svg>

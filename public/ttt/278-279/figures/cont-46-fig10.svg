@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 210" width="300" height="203">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+  </marker>
+</defs>
+<rect width="310" height="210" fill="#ffffff"/>
+
+  <rect x="55" y="34" width="200" height="150" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="55,184 255,184 255,79 195,79" fill="#ef4444" fill-opacity="0.85" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="55" y1="184" x2="255" y2="34" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="195" y1="79" x2="255" y2="79" stroke="#1e293b" stroke-width="1.5"/>
+  <polyline points="247,79 247,87 255,87" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+  <circle cx="195" cy="79" r="3" fill="#0f172a"/>
+  <line x1="55" y1="20" x2="255" y2="20" stroke="#334155" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="155" y="14" font-family="Times New Roman, serif" font-size="14" fill="#0f172a" text-anchor="middle">80</text>
+  <line x1="40" y1="34" x2="40" y2="184" stroke="#334155" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="24" y="113" font-family="Times New Roman, serif" font-size="14" fill="#0f172a" text-anchor="middle">60</text>
+  <line x1="268" y1="34" x2="268" y2="79" stroke="#334155" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="282" y="60" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">x</text>
+  <text x="48" y="34" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="end">A</text>
+  <text x="262" y="34" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="start">B</text>
+  <text x="262" y="196" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="start">C</text>
+  <text x="55" y="199" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">D</text>
+  <text x="182" y="70" font-family="Times New Roman, serif" font-size="13" fill="#0f172a" text-anchor="middle">Van E</text>
+  <text x="264" y="84" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="start">F</text>
+  <text x="172" y="152" font-family="Times New Roman, serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">Khu nuôi trồng</text>
+
+</svg>

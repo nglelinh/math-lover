@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 188" width="245" height="188">
+  <style>
+    .s { stroke: #1e293b; stroke-width: 1.4; fill: none; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+  </style>
+  <line x1="68.0" y1="32.0" x2="142.0" y2="24.0" class="s"/>
+  <line x1="142.0" y1="24.0" x2="210.0" y2="130.0" class="s"/>
+  <line x1="210.0" y1="130.0" x2="188.0" y2="162.0" class="s"/>
+  <line x1="188.0" y1="162.0" x2="74.0" y2="158.0" class="s"/>
+  <line x1="74.0" y1="158.0" x2="45.0" y2="130.0" class="s"/>
+  <line x1="45.0" y1="130.0" x2="68.0" y2="32.0" class="s"/>
+  <line x1="68.0" y1="32.0" x2="210.0" y2="130.0" class="s"/>
+  <line x1="142.0" y1="24.0" x2="45.0" y2="130.0" class="s"/>
+  <line x1="45.0" y1="130.0" x2="210.0" y2="130.0" class="s"/>
+  <line x1="68.0" y1="32.0" x2="188.0" y2="162.0" class="s"/>
+  <line x1="142.0" y1="24.0" x2="74.0" y2="158.0" class="s"/>
+  <text x="58.0" y="26.0" class="lbl">A</text>
+  <text x="140.0" y="17.0" class="lbl">B</text>
+  <text x="217.0" y="135.0" class="lbl">C</text>
+  <text x="29.0" y="135.0" class="lbl">D</text>
+  <text x="69.0" y="174.0" class="lbl">X</text>
+  <text x="184.0" y="178.0" class="lbl">Y</text>
+</svg>
