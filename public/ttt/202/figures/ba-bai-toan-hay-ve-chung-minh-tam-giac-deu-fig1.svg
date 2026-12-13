@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 360" width="350" height="360">
+  <rect width="350" height="360" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; }
+    .num { font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 600; fill: #1A1A1A; text-anchor: middle; dominant-baseline: central; }
+    .sub { font-size: 11px; }
+  </style>
+  <line class="seg" x1="103.50" y1="51.16" x2="269.50" y2="338.68"/>
+  <line class="seg" x1="246.50" y1="51.16" x2="80.50" y2="338.68"/>
+  <line class="seg" x1="122.50" y1="84.07" x2="227.50" y2="84.07"/>
+  <line class="seg" x1="252.50" y1="309.23" x2="97.50" y2="309.23"/>
+  <line class="seg" x1="122.50" y1="84.07" x2="97.50" y2="309.23"/>
+  <line class="seg" x1="227.50" y1="84.07" x2="252.50" y2="309.23"/>
+  <line class="seg" x1="227.50" y1="84.07" x2="148.75" y2="129.53"/>
+  <line class="seg" x1="252.50" y1="309.23" x2="136.25" y2="242.12"/>
+  <line class="seg" x1="148.75" y1="129.53" x2="136.25" y2="242.12"/>
+  <line class="seg" x1="148.75" y1="129.53" x2="240.00" y2="196.65"/>
+  <line class="seg" x1="136.25" y1="242.12" x2="240.00" y2="196.65"/>
+  <text class="lbl" x="95.50" y="61.16" text-anchor="middle">x</text>
+  <text class="lbl" x="256.50" y="61.16" text-anchor="middle">z</text>
+  <text class="lbl" x="277.50" y="334.68" text-anchor="middle">y</text>
+  <text class="lbl" x="70.50" y="334.68" text-anchor="middle">t</text>
+  <text class="lbl" x="128.50" y="76.07" text-anchor="middle">A</text>
+  <text class="lbl" x="221.50" y="76.07" text-anchor="middle">B</text>
+  <text class="lbl" x="246.50" y="327.23" text-anchor="middle">C</text>
+  <text class="lbl" x="103.50" y="327.23" text-anchor="middle">D</text>
+  <text class="lbl" x="188.00" y="180.00" text-anchor="middle">O</text>
+  <text class="lbl" x="135.75" y="134.53" text-anchor="middle">M</text>
+  <text class="lbl" x="123.25" y="246.12" text-anchor="middle">N</text>
+  <text class="lbl" x="253.00" y="201.65" text-anchor="middle">P</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 165" width="620" height="165">
+  <style>
+    .ln { stroke: #0082c8; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+    .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 16px; fill: #1a1a1a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <polygon class="ln" points="105.0,18.4 29.0,150.0 181.0,150.0" />
+  <line class="ln" x1="86.8" y1="50.0" x2="123.2" y2="50.0" />
+  <line class="ln" x1="47.2" y1="118.4" x2="65.5" y2="150.0" />
+  <line class="ln" x1="162.8" y1="118.4" x2="144.5" y2="150.0" />
+  <text class="num" x="105.0" y="40.4">3</text>
+  <text class="num" x="47.0" y="139.0">8</text>
+  <text class="num" x="163.0" y="139.0">4</text>
+  <text class="num" x="105.0" y="102.6">44</text>
+  <polygon class="ln" points="310.0,18.4 234.0,150.0 386.0,150.0" />
+  <line class="ln" x1="291.8" y1="50.0" x2="328.2" y2="50.0" />
+  <line class="ln" x1="252.2" y1="118.4" x2="270.5" y2="150.0" />
+  <line class="ln" x1="367.8" y1="118.4" x2="349.5" y2="150.0" />
+  <text class="num" x="310.0" y="40.4">9</text>
+  <text class="num" x="252.0" y="139.0">7</text>
+  <text class="num" x="368.0" y="139.0">2</text>
+  <text class="num" x="310.0" y="102.6">32</text>
+  <polygon class="ln" points="515.0,18.4 439.0,150.0 591.0,150.0" />
+  <line class="ln" x1="496.8" y1="50.0" x2="533.2" y2="50.0" />
+  <line class="ln" x1="457.2" y1="118.4" x2="475.5" y2="150.0" />
+  <line class="ln" x1="572.8" y1="118.4" x2="554.5" y2="150.0" />
+  <text class="num" x="515.0" y="40.4">8</text>
+  <text class="num" x="457.0" y="139.0">7</text>
+  <text class="num" x="573.0" y="139.0">?</text>
+  <text class="num" x="515.0" y="102.6">75</text>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 256" width="280" height="256">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.25; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="280" height="256" fill="#ffffff" rx="4"/>
+  <rect x="44.0" y="32.0" width="192.0" height="192.0" class="ln"/>
+  <line x1="140.0" y1="32.0" x2="140.0" y2="224.0" class="ln-thin"/>
+  <line x1="44.0" y1="128.0" x2="236.0" y2="128.0" class="ln-thin"/>
+  <line x1="84.3" y1="32.0" x2="99.7" y2="224.0" class="ln-thin"/>
+  <circle cx="92.0" cy="128.0" r="2.6" class="dot"/>
+  <circle cx="188.0" cy="128.0" r="2.6" class="dot"/>
+  <circle cx="140.0" cy="80.0" r="2.6" class="dot"/>
+  <circle cx="140.0" cy="176.0" r="2.6" class="dot"/>
+  <text x="44.0" y="23.0" text-anchor="middle" class="lbl">A</text>
+  <text x="84.3" y="23.0" text-anchor="middle" class="lbl">M</text>
+  <text x="140.0" y="23.0" text-anchor="middle" class="lbl">E</text>
+  <text x="236.0" y="23.0" text-anchor="middle" class="lbl">B</text>
+  <text x="32.0" y="133.0" text-anchor="middle" class="lbl">H</text>
+  <text x="248.0" y="133.0" text-anchor="middle" class="lbl">F</text>
+  <text x="44.0" y="242.0" text-anchor="middle" class="lbl">D</text>
+  <text x="99.7" y="242.0" text-anchor="middle" class="lbl">N</text>
+  <text x="140.0" y="242.0" text-anchor="middle" class="lbl">G</text>
+  <text x="236.0" y="242.0" text-anchor="middle" class="lbl">C</text>
+  <text x="84.0" y="144.0" text-anchor="middle" class="lbl">I</text>
+  <text x="151.0" y="85.0" text-anchor="middle" class="lbl">L</text>
+  <text x="188.0" y="119.0" text-anchor="middle" class="lbl">K</text>
+  <text x="151.0" y="181.0" text-anchor="middle" class="lbl">T</text>
+</svg>
