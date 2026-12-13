@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 230" width="220" height="230" style="background:#ffffff;font-family:'Times New Roman',serif;">
+  <circle cx="100.00" cy="155.00" r="58.00" stroke="#0072b2" stroke-width="1.6" fill="none"/>
+  <line x1="49.77" y1="184.00" x2="150.23" y2="184.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="49.77" y1="184.00" x2="167.22" y2="22.34" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="112.06" y1="98.27" x2="150.23" y2="184.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="167.22" y1="22.34" x2="150.23" y2="184.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="100.00" cy="155.00" r="2.2" fill="#1a202c"/>
+  <circle cx="112.06" cy="98.27" r="2.2" fill="#1a202c"/>
+  <circle cx="49.77" cy="184.00" r="2.2" fill="#1a202c"/>
+  <circle cx="150.23" cy="184.00" r="2.2" fill="#1a202c"/>
+  <circle cx="167.22" cy="22.34" r="2.2" fill="#1a202c"/>
+  <text x="100.00" y="147.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">O</text>
+  <text x="102.06" y="90.27" font-size="15" text-anchor="middle" fill="#1a202c" style="">A</text>
+  <text x="39.77" y="198.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">B</text>
+  <text x="160.23" y="198.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">C</text>
+  <text x="179.22" y="24.34" font-size="15" text-anchor="middle" fill="#1a202c" style="">D</text>
+</svg>

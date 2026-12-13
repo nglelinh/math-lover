@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 215" width="265" height="215">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13.5px; fill: #1e293b; font-weight: 500; }
+    .lbl-it { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-style: italic; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 600; }
+    .num-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 10px; fill: #1e293b; font-weight: 600; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dark { stroke: #1e293b; stroke-width: 1.45; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: #7dd3fc; fill-opacity: 0.7; stroke: none; }
+    .arr { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+  </style>
+  <rect width="265" height="215" fill="#ffffff" rx="4"/>
+
+  <rect x="45" y="30" width="180" height="140" class="ln-dark"/>
+  <rect x="45" y="30" width="160" height="160" class="ln-dark"/>
+  <line x1="45" y1="190" x2="225" y2="30" class="ln-dark"/>
+
+  <text x="45" y="23" text-anchor="middle" class="lbl">D</text>
+  <text x="205" y="23" text-anchor="middle" class="lbl">H</text>
+  <text x="227" y="23" text-anchor="middle" class="lbl">C</text>
+  <text x="211" y="60" text-anchor="start" class="lbl">K</text>
+  <text x="35" y="174" text-anchor="end" class="lbl">A</text>
+  <text x="64" y="164" text-anchor="middle" class="lbl">E</text>
+  <text x="234" y="174" text-anchor="start" class="lbl">B</text>
+  <text x="45" y="206" text-anchor="middle" class="lbl">M</text>
+  <text x="205" y="206" text-anchor="middle" class="lbl">N</text>
+
+</svg>

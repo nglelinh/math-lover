@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 215" width="360" height="215">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-it { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 15px; fill: #1e293b; font-weight: 600; }
+    .venn { fill: #e0f2fe; fill-opacity: 0.45; stroke: #0284c7; stroke-width: 1.6; }
+  </style>
+  <rect width="360" height="215" fill="#ffffff" rx="4"/>
+  <!-- Top ellipse: Toán Tuổi thơ -->
+  <ellipse cx="180" cy="70" rx="102" ry="52" class="venn"/>
+  <!-- Bottom-left ellipse: Sách toán -->
+  <ellipse cx="128" cy="142" rx="76" ry="52" class="venn"/>
+  <!-- Bottom-right ellipse: Báo mạng -->
+  <ellipse cx="232" cy="142" rx="76" ry="52" class="venn"/>
+
+  <!-- Set titles -->
+  <text x="180" y="45" text-anchor="middle" class="lbl">Toán Tuổi thơ</text>
+  <text x="112" y="150" text-anchor="middle" class="lbl">Sách</text>
+  <text x="112" y="168" text-anchor="middle" class="lbl">toán</text>
+  <text x="248" y="158" text-anchor="middle" class="lbl">Báo mạng</text>
+
+  <!-- Region variables -->
+  <text x="180" y="72" text-anchor="middle" class="lbl-it">a</text>
+  <text x="74" y="125" text-anchor="middle" class="lbl-it">c</text>
+  <text x="286" y="125" text-anchor="middle" class="lbl-it">b</text>
+  <text x="132" y="108" text-anchor="middle" class="lbl-it">e</text>
+  <text x="228" y="108" text-anchor="middle" class="lbl-it">d</text>
+  <text x="180" y="112" text-anchor="middle" class="lbl-it">m</text>
+  <text x="180" y="160" text-anchor="middle" class="lbl-it">f</text>
+</svg>

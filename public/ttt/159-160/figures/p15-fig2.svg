@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 574 140" width="574" height="140">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blk { stroke: #0f172a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .cap { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-style: italic; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .sym { fill: #0284c7; }
+  </style>
+
+  <rect x="0" y="0" width="574" height="140" fill="#ffffff"/>
+  <polygon points="80.0,28.0 32.0,112.0 128.0,112.0" class="line"/>
+  <text x="80.0" y="15.0" class="lbl">5</text>
+  <text x="20.0" y="124.0" class="lbl">-3</text>
+  <text x="140.0" y="124.0" class="lbl">-18</text>
+  <text x="80.0" y="82.6" class="lbl">-15</text>
+  <polygon points="218.0,28.0 170.0,112.0 266.0,112.0" class="line"/>
+  <text x="218.0" y="15.0" class="lbl">-2</text>
+  <text x="158.0" y="124.0" class="lbl">4</text>
+  <text x="278.0" y="124.0" class="lbl">-4</text>
+  <text x="218.0" y="82.6" class="lbl">-8</text>
+  <polygon points="356.0,28.0 308.0,112.0 404.0,112.0" class="line"/>
+  <text x="356.0" y="15.0" class="lbl">6</text>
+  <text x="296.0" y="124.0" class="lbl">1</text>
+  <text x="416.0" y="124.0" class="lbl">7</text>
+  <text x="356.0" y="82.6" class="lbl">6</text>
+  <polygon points="494.0,28.0 446.0,112.0 542.0,112.0" class="line"/>
+  <text x="494.0" y="15.0" class="lbl">3</text>
+  <text x="434.0" y="124.0" class="lbl">8</text>
+  <text x="554.0" y="124.0" class="lbl">?</text>
+  <text x="494.0" y="82.6" class="lbl">?</text>
+</svg>

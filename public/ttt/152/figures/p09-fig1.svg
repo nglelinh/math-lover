@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 245" width="320" height="245">
+  <style>
+    .ln { stroke: #0284c7; stroke-width: 1.55; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.25; stroke-dasharray: 4,3; fill: none; }
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .sub { font-size: 10px; }
+  </style>
+  <rect width="320" height="245" fill="#ffffff" rx="6"/>
+  <circle cx="190.0" cy="143.2" r="71.8" class="dash"/>
+  <polygon points="66.4,31.8 190.0,215.0 256.5,116.3" class="ln"/>
+  <line x1="123.5" y1="116.3" x2="256.5" y2="116.3" class="ln"/>
+  <line x1="123.5" y1="116.3" x2="165.4" y2="75.8" class="ln"/>
+  <line x1="190.0" y1="215.0" x2="165.4" y2="75.8" class="ln"/>
+  <line x1="123.5" y1="116.3" x2="190.0" y2="86.7" class="ln"/>
+  <line x1="190.0" y1="215.0" x2="190.0" y2="86.7" class="ln"/>
+  <text x="62.4" y="23.8" text-anchor="middle" class="lbl">A</text>
+  <text x="190.0" y="233.0" text-anchor="middle" class="lbl">B</text>
+  <text x="266.5" y="121.3" class="lbl">C</text>
+  <text x="107.5" y="121.3" class="lbl">D</text>
+  <text x="163.4" y="65.8" text-anchor="middle" class="lbl">E<tspan dy="3" class="sub">2</tspan></text>
+  <text x="202.0" y="102.7" class="lbl">E<tspan dy="3" class="sub">1</tspan></text>
+</svg>

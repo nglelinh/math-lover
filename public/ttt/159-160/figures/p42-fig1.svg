@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 205" width="280" height="205">
+  <style>
+    .cell { fill: none; stroke: #0088b8; stroke-width: 1.4; }
+    .dot { fill: #0088b8; }
+    .lbl { font-family: 'Arial', sans-serif; font-size: 14px; font-weight: bold; fill: #111; }
+  </style>
+  <rect x="32" y="24" width="26" height="26" class="cell"/>
+  <rect x="58" y="24" width="26" height="26" class="cell"/>
+  <rect x="84" y="24" width="26" height="26" class="cell"/>
+  <rect x="110" y="24" width="26" height="26" class="cell"/>
+  <rect x="136" y="24" width="26" height="26" class="cell"/>
+  <rect x="162" y="24" width="26" height="26" class="cell"/>
+  <rect x="32" y="50" width="26" height="26" class="cell"/>
+  <rect x="58" y="50" width="26" height="26" class="cell"/>
+  <rect x="84" y="50" width="26" height="26" class="cell"/>
+  <rect x="110" y="50" width="26" height="26" class="cell"/>
+  <rect x="136" y="50" width="26" height="26" class="cell"/>
+  <rect x="162" y="50" width="26" height="26" class="cell"/>
+  <rect x="188" y="50" width="26" height="26" class="cell"/>
+  <rect x="32" y="76" width="26" height="26" class="cell"/>
+  <rect x="58" y="76" width="26" height="26" class="cell"/>
+  <rect x="84" y="76" width="26" height="26" class="cell"/>
+  <rect x="110" y="76" width="26" height="26" class="cell"/>
+  <rect x="136" y="76" width="26" height="26" class="cell"/>
+  <rect x="162" y="76" width="26" height="26" class="cell"/>
+  <rect x="188" y="76" width="26" height="26" class="cell"/>
+  <rect x="214" y="76" width="26" height="26" class="cell"/>
+  <rect x="32" y="102" width="26" height="26" class="cell"/>
+  <rect x="58" y="102" width="26" height="26" class="cell"/>
+  <rect x="84" y="102" width="26" height="26" class="cell"/>
+  <rect x="110" y="102" width="26" height="26" class="cell"/>
+  <rect x="136" y="102" width="26" height="26" class="cell"/>
+  <rect x="162" y="102" width="26" height="26" class="cell"/>
+  <rect x="188" y="102" width="26" height="26" class="cell"/>
+  <rect x="214" y="102" width="26" height="26" class="cell"/>
+  <rect x="58" y="128" width="26" height="26" class="cell"/>
+  <rect x="84" y="128" width="26" height="26" class="cell"/>
+  <rect x="110" y="128" width="26" height="26" class="cell"/>
+  <rect x="136" y="128" width="26" height="26" class="cell"/>
+  <rect x="162" y="128" width="26" height="26" class="cell"/>
+  <rect x="188" y="128" width="26" height="26" class="cell"/>
+  <rect x="214" y="128" width="26" height="26" class="cell"/>
+  <rect x="84" y="154" width="26" height="26" class="cell"/>
+  <rect x="110" y="154" width="26" height="26" class="cell"/>
+  <rect x="136" y="154" width="26" height="26" class="cell"/>
+  <rect x="162" y="154" width="26" height="26" class="cell"/>
+  <rect x="188" y="154" width="26" height="26" class="cell"/>
+  <rect x="214" y="154" width="26" height="26" class="cell"/>
+  <circle cx="32" cy="24" r="3.5" class="dot"/>
+  <text x="14" y="29" class="lbl">A</text>
+  <circle cx="240" cy="180" r="3.5" class="dot"/>
+  <text x="248" y="185" class="lbl">B</text>
+</svg>

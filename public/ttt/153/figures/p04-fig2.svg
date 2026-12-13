@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" width="260" height="200">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .shade { fill: #7dd3fc; fill-opacity: 0.75; stroke: #0284c7; stroke-width: 1.8; stroke-linejoin: round; }
+  </style>
+
+  <rect x="0" y="0" width="260" height="200" fill="#ffffff"/>
+
+  <polygon points="95,28 218,138 142,172 48,138" class="line"/>
+  <line x1="95" y1="28" x2="142" y2="172" class="thin"/>
+  <text x="95" y="14" class="lbl">A</text>
+  <text x="232" y="138" class="lbl">B</text>
+  <text x="142" y="187" class="lbl">C</text>
+  <text x="34" y="138" class="lbl">D</text>
+
+</svg>

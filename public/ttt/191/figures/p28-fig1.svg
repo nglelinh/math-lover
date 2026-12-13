@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 228" width="456" height="228">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .cw { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 16px; fill: #0f172a; font-weight: 700; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .key-cell { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.5; }
+    .cell { fill: #ffffff; stroke: #0284c7; stroke-width: 1.4; }
+  </style>
+  <rect width="456" height="228" fill="#ffffff" rx="4"/>
+  <rect x="46" y="16" width="28" height="28" class="cell"/>
+  <rect x="74" y="16" width="28" height="28" class="cell"/>
+  <rect x="102" y="16" width="28" height="28" class="cell"/>
+  <rect x="130" y="16" width="28" height="28" class="cell"/>
+  <rect x="158" y="16" width="28" height="28" class="cell"/>
+  <rect x="186" y="16" width="28" height="28" class="cell"/>
+  <rect x="214" y="16" width="28" height="28" class="cell"/>
+  <rect x="242" y="16" width="28" height="28" class="key-cell"/>
+  <text x="256.0" y="36.0" text-anchor="middle" class="cw">N</text>
+  <rect x="270" y="16" width="28" height="28" class="cell"/>
+  <rect x="298" y="16" width="28" height="28" class="cell"/>
+  <rect x="158" y="44" width="28" height="28" class="cell"/>
+  <rect x="186" y="44" width="28" height="28" class="cell"/>
+  <rect x="214" y="44" width="28" height="28" class="cell"/>
+  <rect x="242" y="44" width="28" height="28" class="key-cell"/>
+  <text x="256.0" y="64.0" text-anchor="middle" class="cw">E</text>
+  <rect x="270" y="44" width="28" height="28" class="cell"/>
+  <rect x="298" y="44" width="28" height="28" class="cell"/>
+  <rect x="326" y="44" width="28" height="28" class="cell"/>
+  <rect x="354" y="44" width="28" height="28" class="cell"/>
+  <rect x="242" y="72" width="28" height="28" class="key-cell"/>
+  <text x="256.0" y="92.0" text-anchor="middle" class="cw">W</text>
+  <rect x="270" y="72" width="28" height="28" class="cell"/>
+  <rect x="298" y="72" width="28" height="28" class="cell"/>
+  <rect x="326" y="72" width="28" height="28" class="cell"/>
+  <rect x="354" y="72" width="28" height="28" class="cell"/>
+  <rect x="382" y="72" width="28" height="28" class="cell"/>
+  <rect x="410" y="72" width="28" height="28" class="cell"/>
+  <rect x="102" y="100" width="28" height="28" class="cell"/>
+  <rect x="130" y="100" width="28" height="28" class="cell"/>
+  <rect x="158" y="100" width="28" height="28" class="cell"/>
+  <rect x="186" y="100" width="28" height="28" class="cell"/>
+  <rect x="214" y="100" width="28" height="28" class="cell"/>
+  <rect x="242" y="100" width="28" height="28" class="key-cell"/>
+  <text x="256.0" y="120.0" text-anchor="middle" class="cw">Y</text>
+  <rect x="270" y="100" width="28" height="28" class="cell"/>
+  <rect x="298" y="100" width="28" height="28" class="cell"/>
+  <rect x="326" y="100" width="28" height="28" class="cell"/>
+  <rect x="354" y="100" width="28" height="28" class="cell"/>
+  <rect x="18" y="128" width="28" height="28" class="cell"/>
+  <rect x="46" y="128" width="28" height="28" class="cell"/>
+  <rect x="74" y="128" width="28" height="28" class="cell"/>
+  <rect x="102" y="128" width="28" height="28" class="cell"/>
+  <rect x="130" y="128" width="28" height="28" class="cell"/>
+  <rect x="158" y="128" width="28" height="28" class="cell"/>
+  <rect x="186" y="128" width="28" height="28" class="cell"/>
+  <rect x="214" y="128" width="28" height="28" class="cell"/>
+  <rect x="242" y="128" width="28" height="28" class="key-cell"/>
+  <text x="256.0" y="148.0" text-anchor="middle" class="cw">E</text>
+  <rect x="270" y="128" width="28" height="28" class="cell"/>
+  <rect x="214" y="156" width="28" height="28" class="cell"/>
+  <rect x="242" y="156" width="28" height="28" class="key-cell"/>
+  <text x="256.0" y="176.0" text-anchor="middle" class="cw">A</text>
+  <rect x="270" y="156" width="28" height="28" class="cell"/>
+  <rect x="298" y="156" width="28" height="28" class="cell"/>
+  <rect x="326" y="156" width="28" height="28" class="cell"/>
+  <rect x="354" y="156" width="28" height="28" class="cell"/>
+  <rect x="382" y="156" width="28" height="28" class="cell"/>
+  <rect x="410" y="156" width="28" height="28" class="cell"/>
+  <rect x="214" y="184" width="28" height="28" class="cell"/>
+  <rect x="242" y="184" width="28" height="28" class="key-cell"/>
+  <text x="256.0" y="204.0" text-anchor="middle" class="cw">R</text>
+  <rect x="270" y="184" width="28" height="28" class="cell"/>
+  <rect x="298" y="184" width="28" height="28" class="cell"/>
+  <rect x="326" y="184" width="28" height="28" class="cell"/>
+</svg>

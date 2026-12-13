@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" width="220" height="210">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark-line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .right-angle { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .arc { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #111827; font-style: italic; }
+    .label-rm { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; }
+    .label-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+  </style>
+  <circle cx="110.0" cy="105.0" r="85.0" class="line" />
+  <rect x="77.02" y="26.66" width="65.97" height="65.97" class="line" />
+  <rect x="44.03" y="92.63" width="65.97" height="65.97" class="line" />
+  <rect x="110.00" y="92.63" width="65.97" height="65.97" class="line" />
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 231 231" width="231" height="231">
+  <style>
+    .grid { stroke: #444; stroke-width: 0.8; }
+    .blk { fill: #111; }
+    .star { font-family: 'Arial', sans-serif; font-size: 14px; font-weight: bold; fill: #ffffff; text-anchor: middle; }
+  </style>
+  <line x1="18" y1="12" x2="18" y2="219" class="grid"/>
+  <line x1="12" y1="18" x2="219" y2="18" class="grid"/>
+  <line x1="33" y1="12" x2="33" y2="219" class="grid"/>
+  <line x1="12" y1="33" x2="219" y2="33" class="grid"/>
+  <line x1="48" y1="12" x2="48" y2="219" class="grid"/>
+  <line x1="12" y1="48" x2="219" y2="48" class="grid"/>
+  <line x1="63" y1="12" x2="63" y2="219" class="grid"/>
+  <line x1="12" y1="63" x2="219" y2="63" class="grid"/>
+  <line x1="78" y1="12" x2="78" y2="219" class="grid"/>
+  <line x1="12" y1="78" x2="219" y2="78" class="grid"/>
+  <line x1="93" y1="12" x2="93" y2="219" class="grid"/>
+  <line x1="12" y1="93" x2="219" y2="93" class="grid"/>
+  <line x1="108" y1="12" x2="108" y2="219" class="grid"/>
+  <line x1="12" y1="108" x2="219" y2="108" class="grid"/>
+  <line x1="123" y1="12" x2="123" y2="219" class="grid"/>
+  <line x1="12" y1="123" x2="219" y2="123" class="grid"/>
+  <line x1="138" y1="12" x2="138" y2="219" class="grid"/>
+  <line x1="12" y1="138" x2="219" y2="138" class="grid"/>
+  <line x1="153" y1="12" x2="153" y2="219" class="grid"/>
+  <line x1="12" y1="153" x2="219" y2="153" class="grid"/>
+  <line x1="168" y1="12" x2="168" y2="219" class="grid"/>
+  <line x1="12" y1="168" x2="219" y2="168" class="grid"/>
+  <line x1="183" y1="12" x2="183" y2="219" class="grid"/>
+  <line x1="12" y1="183" x2="219" y2="183" class="grid"/>
+  <line x1="198" y1="12" x2="198" y2="219" class="grid"/>
+  <line x1="12" y1="198" x2="219" y2="198" class="grid"/>
+  <line x1="213" y1="12" x2="213" y2="219" class="grid"/>
+  <line x1="12" y1="213" x2="219" y2="213" class="grid"/>
+  <rect x="48.8" y="48.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="48.8" y="63.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="48.8" y="78.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="48.8" y="93.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="48.8" y="108.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="48.8" y="123.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="48.8" y="138.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="48.8" y="153.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="48.8" y="168.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="63.8" y="168.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="78.8" y="48.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="78.8" y="63.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="78.8" y="78.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="78.8" y="93.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="78.8" y="108.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="78.8" y="123.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="78.8" y="138.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="78.8" y="168.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="93.8" y="48.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="93.8" y="138.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="93.8" y="168.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="108.8" y="48.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="108.8" y="78.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="108.8" y="93.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="108.8" y="108.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="108.8" y="138.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="108.8" y="168.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="123.8" y="48.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="123.8" y="78.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="123.8" y="138.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="123.8" y="168.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="138.8" y="48.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="138.8" y="78.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="138.8" y="93.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="138.8" y="108.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="138.8" y="123.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="138.8" y="138.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="138.8" y="168.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="153.8" y="48.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="153.8" y="168.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="168.8" y="48.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="168.8" y="63.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="168.8" y="78.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="168.8" y="93.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="168.8" y="108.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="168.8" y="123.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="168.8" y="138.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="168.8" y="153.8" width="13.4" height="13.4" class="blk"/>
+  <rect x="168.8" y="168.8" width="13.4" height="13.4" class="blk"/>
+  <text x="115.5" y="120.5" class="star">*</text>
+</svg>

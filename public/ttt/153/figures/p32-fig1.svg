@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 225" width="300" height="225">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: DejaVu Sans, Arial, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .num { fill: #1f9bbf; font-size: 16px; font-weight: 600; }
+    .num-bold { fill: #1a1a1a; font-size: 16px; font-weight: 700; }
+    .num-sm { fill: #1f9bbf; font-size: 13px; font-weight: 600; }
+    .num-sm-bold { fill: #1a1a1a; font-size: 13px; font-weight: 700; }
+    .line { stroke: #1f9bbf; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .node { stroke: #1f9bbf; stroke-width: 1.6; fill: #ffffff; }
+  </style>
+  <rect x="65" y="20" width="206" height="168" class="line"/>
+  <line x1="97" y1="20" x2="97" y2="188" class="line"/>
+  <line x1="129" y1="20" x2="129" y2="188" class="line"/>
+  <line x1="239" y1="20" x2="239" y2="188" class="line"/>
+  <line x1="65" y1="46" x2="271" y2="46" class="line"/>
+  <line x1="65" y1="72" x2="271" y2="72" class="line"/>
+  <line x1="65" y1="162" x2="271" y2="162" class="line"/>
+  <text x="43" y="33.0" style="fill:#1a1a1a;font-size:15px;">x<tspan dy="4" font-size="11">1</tspan></text>
+  <text x="43" y="59.0" style="fill:#1a1a1a;font-size:15px;">x<tspan dy="4" font-size="11">2</tspan></text>
+  <circle cx="43" cy="92" r="1.5" fill="#1a1a1a"/>
+  <circle cx="43" cy="112" r="1.5" fill="#1a1a1a"/>
+  <circle cx="43" cy="132" r="1.5" fill="#1a1a1a"/>
+  <circle cx="43" cy="147" r="1.5" fill="#1a1a1a"/>
+  <text x="37" y="175.0" style="fill:#1a1a1a;font-size:15px;">x<tspan dy="4" font-size="10">2015</tspan></text>
+  <text x="81.0" y="208" style="fill:#1a1a1a;font-size:15px;">y<tspan dy="4" font-size="11">1</tspan></text>
+  <text x="113.0" y="208" style="fill:#1a1a1a;font-size:15px;">y<tspan dy="4" font-size="11">2</tspan></text>
+  <circle cx="157" cy="208" r="1.5" fill="#1a1a1a"/>
+  <circle cx="177" cy="208" r="1.5" fill="#1a1a1a"/>
+  <circle cx="197" cy="208" r="1.5" fill="#1a1a1a"/>
+  <circle cx="217" cy="208" r="1.5" fill="#1a1a1a"/>
+  <text x="255.0" y="208" style="fill:#1a1a1a;font-size:15px;">y<tspan dy="4" font-size="10">2015</tspan></text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 526 148" width="526" height="148">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blk { stroke: #0f172a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .cap { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-style: italic; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .sym { fill: #0284c7; }
+  </style>
+
+  <rect x="0" y="0" width="526" height="148" fill="#ffffff"/>
+  <rect x="20" y="16" width="96" height="96" class="blk"/>
+  <text x="68.0" y="130.0" class="cap">Hình 1</text>
+  <line x1="58" y1="60" x2="116" y2="112" class="blk"/>
+  <rect x="150" y="16" width="96" height="96" class="blk"/>
+  <text x="198.0" y="130.0" class="cap">Hình 2</text>
+  <polyline points="150,16 198,64 150,112" class="blk"/>
+  <rect x="280" y="16" width="96" height="96" class="blk"/>
+  <text x="328.0" y="130.0" class="cap">Hình 3</text>
+  <line x1="304" y1="64" x2="336" y2="64" class="blk"/>
+  <line x1="336" y1="64" x2="376" y2="16" class="blk"/>
+  <line x1="336" y1="64" x2="376" y2="112" class="blk"/>
+  <rect x="410" y="16" width="96" height="96" class="blk"/>
+  <text x="458.0" y="130.0" class="cap">Hình 4</text>
+  <polyline points="410,112 438,74 474,74" class="blk"/>
+  <line x1="474" y1="74" x2="506" y2="16" class="blk"/>
+  <line x1="474" y1="74" x2="506" y2="112" class="blk"/>
+</svg>
