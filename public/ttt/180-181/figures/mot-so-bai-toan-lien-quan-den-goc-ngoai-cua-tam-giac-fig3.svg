@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 198" width="330" height="198">
+<style>
+  .line { stroke: #1a6b8a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .mark { stroke: #1a6b8a; stroke-width: 1.1; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; font-style: italic; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #111827; }
+</style>
+<rect width="330" height="198" fill="#ffffff"/>
+<line x1="31.6" y1="30.5" x2="305.0" y2="158.0" class="line"/>
+<line x1="52.0" y1="158.0" x2="305.0" y2="158.0" class="line"/>
+<line x1="78.0" y1="158.0" x2="159.1" y2="90.0" class="line"/>
+<line x1="78.0" y1="158.0" x2="205.5" y2="111.6" class="line"/>
+<line x1="78.0" y1="158.0" x2="31.6" y2="30.5" class="line"/>
+<line x1="159.1" y1="90.0" x2="114.7" y2="185.1" class="line"/>
+<path d="M 96.8,151.2 A 20.0,20.0 0 0 1 98.0,158.0" class="mark"/>
+<path d="M 94.9,143.9 A 22.0,22.0 0 0 1 98.7,150.5" class="mark"/>
+<text x="155.1" y="82.0" class="lbl">A</text>
+<text x="66.0" y="174.0" class="lbl">B</text>
+<text x="309.0" y="174.0" class="lbl">C</text>
+<text x="209.5" y="104.6" class="lbl">D</text>
+<text x="21.6" y="23.5" class="lbl">E</text>
+<text x="144.4" y="144.4" class="lbl">F</text>
+<text x="120.7" y="187.1" class="lbl">x</text>
+</svg>

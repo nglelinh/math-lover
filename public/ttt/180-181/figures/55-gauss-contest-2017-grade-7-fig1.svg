@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="360" height="300">
+  <style>text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #1a202c; }</style>
+  <rect width="360" height="300" fill="#ffffff"/>
+  <text x="195" y="24" text-anchor="middle" font-size="14" font-weight="600">Sports Played by Students</text>
+  <line x1="72" y1="38" x2="72" y2="195" stroke="#1a202c" stroke-width="1.5"/>
+  <line x1="72" y1="195" x2="322" y2="195" stroke="#1a202c" stroke-width="1.5"/>
+  <text x="20" y="122.5" text-anchor="middle" font-size="13" transform="rotate(-90 20 122.5)">Number of Students</text>
+  <text x="197.0" y="290" text-anchor="middle" font-size="13">Sport</text>
+  <text x="62" y="199.0" text-anchor="end" font-size="12">0</text>
+  <line x1="68" y1="166.0" x2="76" y2="166.0" stroke="#1a202c" stroke-width="1.2"/>
+  <text x="62" y="170.0" text-anchor="end" font-size="12">10</text>
+  <line x1="68" y1="137.0" x2="76" y2="137.0" stroke="#1a202c" stroke-width="1.2"/>
+  <text x="62" y="141.0" text-anchor="end" font-size="12">20</text>
+  <line x1="68" y1="108.0" x2="76" y2="108.0" stroke="#1a202c" stroke-width="1.2"/>
+  <text x="62" y="112.0" text-anchor="end" font-size="12">30</text>
+  <line x1="68" y1="79.0" x2="76" y2="79.0" stroke="#1a202c" stroke-width="1.2"/>
+  <text x="62" y="83.0" text-anchor="end" font-size="12">40</text>
+  <line x1="68" y1="50.0" x2="76" y2="50.0" stroke="#1a202c" stroke-width="1.2"/>
+  <text x="62" y="54.0" text-anchor="end" font-size="12">50</text>
+  <rect x="88" y="79.0" width="30" height="116.0" fill="#00a8e8"/>
+  <text x="107.0" y="205" text-anchor="end" font-size="12" transform="rotate(-90 107.0 205)">hockey</text>
+  <rect x="136" y="108.0" width="30" height="87.0" fill="#00a8e8"/>
+  <text x="155.0" y="205" text-anchor="end" font-size="12" transform="rotate(-90 155.0 205)">basketball</text>
+  <rect x="184" y="50.0" width="30" height="145.0" fill="#00a8e8"/>
+  <text x="203.0" y="205" text-anchor="end" font-size="12" transform="rotate(-90 203.0 205)">soccer</text>
+  <rect x="232" y="137.0" width="30" height="58.0" fill="#00a8e8"/>
+  <text x="251.0" y="205" text-anchor="end" font-size="12" transform="rotate(-90 251.0 205)">volleyball</text>
+  <rect x="280" y="166.0" width="30" height="29.0" fill="#00a8e8"/>
+  <text x="299.0" y="205" text-anchor="end" font-size="12" transform="rotate(-90 299.0 205)">badminton</text>
+</svg>

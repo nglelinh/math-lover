@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 164" width="245" height="164">
+  <style>
+    .l { stroke: #008cc8; stroke-width: 1.5; fill: none; }
+    .arc { stroke: #008cc8; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 13px; fill: #111; }
+  </style>
+  <polygon points="125.0,82.0 48.7,30.6 33.7,111.7" fill="#8fd3f4"/>
+  <line x1="125.0" y1="8.0" x2="125.0" y2="156.0" class="l"/>
+  <line x1="33.7" y1="111.7" x2="206.8" y2="55.4" class="l"/>
+  <line x1="201.3" y1="133.4" x2="48.7" y2="30.6" class="l"/>
+  <path d="M 125.0,58.0 A 24,24 0 0,0 102.2,89.4" class="arc"/>
+  <path d="M 148.2,97.7 A 28,28 0 0,0 125.0,54.0" class="arc"/>
+  <text x="111.0" y="99.0" class="lbl">O</text>
+  <text x="87.0" y="52.0" class="lbl">108°</text>
+  <text x="139.0" y="54.0" class="lbl">124°</text>
+</svg>

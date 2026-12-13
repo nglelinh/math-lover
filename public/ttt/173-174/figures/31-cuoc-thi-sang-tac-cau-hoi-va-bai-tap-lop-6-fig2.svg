@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 232" width="250" height="232">
+
+  <style>
+    .line { stroke: #1a5276; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a5276; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2980b9; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #2980b9; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+    .fill-soft { fill: #eaf4fb; stroke: #1a5276; stroke-width: 1.6; }
+    .pt { fill: #1a5276; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; fill: #111; }
+    .lbl-it { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; }
+    .lbl-num { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+  </style>
+
+<line class="line" x1="35" y1="150" x2="215" y2="150"/>
+<text class="lbl-it" x="35" y="143">x</text>
+<text class="lbl-it" x="210" y="143">y</text>
+<line class="line" x1="88" y1="108" x2="104" y2="205"/>
+<text class="lbl-it" x="82" y="102">u</text>
+<text class="lbl-it" x="98" y="220">v</text>
+<circle class="pt" cx="62" cy="36" r="2.8"/>
+<line class="line" x1="62" y1="36" x2="122" y2="68"/>
+<text class="lbl" x="55" y="28">O</text>
+<text class="lbl-it" x="122" y="64">m</text>
+<circle class="pt" cx="204" cy="54" r="2.8"/>
+<circle class="pt" cx="164" cy="126" r="2.8"/>
+<line class="line" x1="204" y1="54" x2="164" y2="126"/>
+<text class="lbl" x="198" y="46">A</text>
+<text class="lbl" x="148" y="132">B</text>
+</svg>

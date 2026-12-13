@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" width="260" height="250">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; fill: #111; font-style: italic; }
+  </style>
+  <line stroke="#2e86c1" stroke-width="1.1" x1="32.0" y1="28.0" x2="32.0" y2="224.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="32.0" y1="28.0" x2="228.0" y2="28.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="60.0" y1="28.0" x2="60.0" y2="224.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="32.0" y1="56.0" x2="228.0" y2="56.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="88.0" y1="28.0" x2="88.0" y2="224.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="32.0" y1="84.0" x2="228.0" y2="84.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="116.0" y1="28.0" x2="116.0" y2="224.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="32.0" y1="112.0" x2="228.0" y2="112.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="144.0" y1="28.0" x2="144.0" y2="224.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="32.0" y1="140.0" x2="228.0" y2="140.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="172.0" y1="28.0" x2="172.0" y2="224.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="32.0" y1="168.0" x2="228.0" y2="168.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="200.0" y1="28.0" x2="200.0" y2="224.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="32.0" y1="196.0" x2="228.0" y2="196.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="228.0" y1="28.0" x2="228.0" y2="224.0"/><line stroke="#2e86c1" stroke-width="1.1" x1="32.0" y1="224.0" x2="228.0" y2="224.0"/>
+  <rect x="32.0" y="28.0" width="196.0" height="196.0" fill="none" stroke="#1a5276" stroke-width="1.5"/>
+  <line stroke="#1a5276" stroke-width="1.5" x1="130.0" y1="28.0" x2="130.0" y2="224.0"/>
+  <line stroke="#1a5276" stroke-width="1.5" x1="32.0" y1="126.0" x2="228.0" y2="126.0"/>
+  <text class="lbl" x="24.0" y="21.0">A</text>
+  <text class="lbl" x="126.0" y="21.0">E</text>
+  <text class="lbl" x="226.0" y="21.0">B</text>
+  <text class="lbl" x="16.0" y="130.0">H</text>
+  <text class="lbl" x="134.0" y="122.0">Q</text>
+  <text class="lbl" x="234.0" y="130.0">F</text>
+  <text class="lbl" x="24.0" y="240.0">D</text>
+  <text class="lbl" x="125.0" y="240.0">G</text>
+  <text class="lbl" x="226.0" y="240.0">C</text>
+</svg>

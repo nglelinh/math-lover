@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 175" width="230" height="175">
+  <style>
+    .box { fill: #ffffff; stroke: #0284c7; stroke-width: 1.5; }
+    .lbl { font-family: Arial, sans-serif; font-size: 15px; fill: #1a1a1a; text-anchor: middle; }
+  </style>
+  <rect x="12" y="10" width="206" height="155" class="box"/>
+  <rect x="24" y="24" width="28" height="25" class="box"/><text x="38" y="42" class="lbl">I</text>
+  <rect x="70" y="28" width="28" height="25" class="box"/><text x="84" y="46" class="lbl">T</text>
+  <rect x="113" y="10" width="28" height="25" class="box"/><text x="127" y="28" class="lbl">M</text>
+  <rect x="160" y="24" width="28" height="25" class="box"/><text x="174" y="42" class="lbl">O</text>
+  <rect x="34" y="140" width="28" height="25" class="box"/><text x="48" y="158" class="lbl">O</text>
+  <rect x="79" y="140" width="28" height="25" class="box"/><text x="93" y="158" class="lbl">M</text>
+  <rect x="124" y="140" width="28" height="25" class="box"/><text x="138" y="158" class="lbl">T</text>
+  <rect x="169" y="140" width="28" height="25" class="box"/><text x="183" y="158" class="lbl">I</text>
+</svg>

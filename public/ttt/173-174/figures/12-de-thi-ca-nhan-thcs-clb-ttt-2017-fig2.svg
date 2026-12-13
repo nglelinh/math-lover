@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 195 162" width="195" height="162">
+  <style>
+    .l { stroke: #008cc8; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 13px; fill: #111; }
+  </style>
+  <line x1="32" y1="144" x2="92" y2="144" class="l"/>
+  <polyline points="55.9,147.5 62.0,144.0 55.9,140.5" class="l"/>
+  <line x1="32" y1="144" x2="32" y2="84" class="l"/>
+  <polyline points="35.5,120.1 32.0,114.0 28.5,120.1" class="l"/>
+  <line x1="32" y1="144" x2="92" y2="84" class="l"/>
+  <polyline points="60.2,120.8 62.0,114.0 55.2,115.8" class="l"/>
+  <line x1="92" y1="144" x2="92" y2="84" class="l"/>
+  <polyline points="95.5,120.1 92.0,114.0 88.5,120.1" class="l"/>
+  <line x1="32" y1="84" x2="92" y2="84" class="l"/>
+  <polyline points="55.9,87.5 62.0,84.0 55.9,80.5" class="l"/>
+  <line x1="92" y1="84" x2="152" y2="84" class="l"/>
+  <polyline points="115.9,87.5 122.0,84.0 115.9,80.5" class="l"/>
+  <line x1="92" y1="84" x2="92" y2="24" class="l"/>
+  <polyline points="95.5,60.1 92.0,54.0 88.5,60.1" class="l"/>
+  <line x1="92" y1="84" x2="152" y2="24" class="l"/>
+  <polyline points="120.2,60.8 122.0,54.0 115.2,55.8" class="l"/>
+  <line x1="152" y1="84" x2="152" y2="24" class="l"/>
+  <polyline points="155.5,60.1 152.0,54.0 148.5,60.1" class="l"/>
+  <line x1="92" y1="24" x2="152" y2="24" class="l"/>
+  <polyline points="115.9,27.5 122.0,24.0 115.9,20.5" class="l"/>
+  <text x="16" y="150" class="lbl">A</text>
+  <text x="136" y="15" class="lbl">home</text>
+</svg>

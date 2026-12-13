@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 200" width="290" height="200">
+<style>
+  .line { stroke: #1a6b8a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .mark { stroke: #1a6b8a; stroke-width: 1.1; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; font-style: italic; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #111827; }
+</style>
+<rect width="290" height="200" fill="#ffffff"/>
+<line x1="40.0" y1="72.0" x2="262.0" y2="72.0" class="line"/>
+<line x1="262.0" y1="72.0" x2="46.0" y2="168.0" class="line"/>
+<line x1="46.0" y1="168.0" x2="195.0" y2="26.0" class="line"/>
+<line x1="195.0" y1="26.0" x2="150.0" y2="174.0" class="line"/>
+<line x1="150.0" y1="174.0" x2="40.0" y2="72.0" class="line"/>
+<text x="25.0" y="76.0" class="lbl">A</text>
+<text x="193.0" y="19.0" class="lbl">B</text>
+<text x="268.0" y="77.0" class="lbl">C</text>
+<text x="146.0" y="190.0" class="lbl">D</text>
+<text x="32.0" y="182.0" class="lbl">E</text>
+<text x="130.7" y="66.0" class="lbl">M</text>
+<text x="187.0" y="66.0" class="lbl">R</text>
+<text x="176.4" y="125.6" class="lbl">Q</text>
+<text x="103.9" y="155.7" class="lbl">P</text>
+<text x="77.1" y="127.2" class="lbl">N</text>
+</svg>

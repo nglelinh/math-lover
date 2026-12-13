@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 270" width="265" height="270">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 11px; fill: #1e293b; font-weight: 500; }
+    .lbl-b { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #0f172a; font-weight: 700; }
+    .ln { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circ { stroke: #0284c7; stroke-width: 1.45; fill: none; }
+    .ra { stroke: #0284c7; stroke-width: 1.05; fill: none; }
+    .dot { fill: #0284c7; }
+    .node { fill: #ffffff; stroke: #0284c7; stroke-width: 1.4; }
+  </style>
+  <rect width="265" height="270" fill="#ffffff" rx="4"/>
+  <polygon points="92.0,15.4 42.0,96.0 222.0,96.0" class="ln"/>
+  <line x1="42.0" y1="96.0" x2="42.0" y2="190.9" class="ln"/>
+  <line x1="222.0" y1="96.0" x2="222.0" y2="249.0" class="ln"/>
+  <line x1="92.0" y1="15.4" x2="42.0" y2="190.9" class="ln-thin"/>
+  <line x1="92.0" y1="15.4" x2="222.0" y2="249.0" class="ln-thin"/>
+  <line x1="42.0" y1="96.0" x2="222.0" y2="249.0" class="ln-thin"/>
+  <line x1="222.0" y1="96.0" x2="42.0" y2="190.9" class="ln-thin"/>
+  <line x1="92.0" y1="15.4" x2="110.9" y2="154.6" class="ln-thin"/>
+  <line x1="110.9" y1="154.6" x2="110.9" y2="96.0" class="ln-thin"/>
+  <line x1="52.3" y1="154.6" x2="169.5" y2="154.6" class="ln-thin"/>
+  <text x="92.0" y="8.4" text-anchor="middle" class="lbl">A</text>
+  <text x="31.0" y="100.0" text-anchor="middle" class="lbl">B</text>
+  <text x="233.0" y="100.0" text-anchor="middle" class="lbl">C</text>
+  <text x="42.0" y="205.9" text-anchor="middle" class="lbl">P</text>
+  <text x="222.0" y="264.0" text-anchor="middle" class="lbl">Q</text>
+  <text x="65.0" y="90.0" text-anchor="middle" class="lbl">M</text>
+  <text x="143.9" y="90.0" text-anchor="middle" class="lbl">N</text>
+  <text x="114.9" y="90.0" text-anchor="middle" class="lbl">H</text>
+  <text x="110.9" y="169.6" text-anchor="middle" class="lbl">E</text>
+  <text x="42.3" y="158.6" text-anchor="middle" class="lbl">K</text>
+  <text x="179.5" y="158.6" text-anchor="middle" class="lbl">G</text>
+</svg>

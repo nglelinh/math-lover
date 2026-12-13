@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 290" width="340" height="290" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="340" height="290" fill="#ffffff"/>
+  <line x1="44.0" y1="14.0" x2="44.0" y2="286.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="78.0" y1="14.0" x2="78.0" y2="286.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="112.0" y1="14.0" x2="112.0" y2="286.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="146.0" y1="14.0" x2="146.0" y2="286.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="180.0" y1="14.0" x2="180.0" y2="286.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="214.0" y1="14.0" x2="214.0" y2="286.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="248.0" y1="14.0" x2="248.0" y2="286.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="282.0" y1="14.0" x2="282.0" y2="286.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="316.0" y1="14.0" x2="316.0" y2="286.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="27.0" y1="252.0" x2="322.8" y2="252.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="27.0" y1="218.0" x2="322.8" y2="218.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="27.0" y1="184.0" x2="322.8" y2="184.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="27.0" y1="150.0" x2="322.8" y2="150.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="27.0" y1="116.0" x2="322.8" y2="116.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="27.0" y1="82.0" x2="322.8" y2="82.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="27.0" y1="48.0" x2="322.8" y2="48.0" stroke="#d9e5ea" stroke-width="1"/>
+  <line x1="27.0" y1="14.0" x2="322.8" y2="14.0" stroke="#d9e5ea" stroke-width="1"/>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1b8a9c"/></marker></defs>
+  <line x1="30.4" y1="150.0" x2="309.2" y2="150.0" stroke="#1b8a9c" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="180.0" y1="272.4" x2="180.0" y2="17.4" stroke="#1b8a9c" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="78.0" y1="146.0" x2="78.0" y2="154.0" stroke="#1b8a9c" stroke-width="1.2"/>
+  <text x="78.0" y="166.0" font-size="12" fill="#1a2430" text-anchor="middle">−3</text>
+  <line x1="112.0" y1="146.0" x2="112.0" y2="154.0" stroke="#1b8a9c" stroke-width="1.2"/>
+  <text x="112.0" y="166.0" font-size="12" fill="#1a2430" text-anchor="middle">−2</text>
+  <line x1="146.0" y1="146.0" x2="146.0" y2="154.0" stroke="#1b8a9c" stroke-width="1.2"/>
+  <text x="146.0" y="166.0" font-size="12" fill="#1a2430" text-anchor="middle">−1</text>
+  <line x1="214.0" y1="146.0" x2="214.0" y2="154.0" stroke="#1b8a9c" stroke-width="1.2"/>
+  <text x="214.0" y="166.0" font-size="12" fill="#1a2430" text-anchor="middle">1</text>
+  <line x1="248.0" y1="146.0" x2="248.0" y2="154.0" stroke="#1b8a9c" stroke-width="1.2"/>
+  <text x="248.0" y="166.0" font-size="12" fill="#1a2430" text-anchor="middle">2</text>
+  <line x1="176.0" y1="252.0" x2="184.0" y2="252.0" stroke="#1b8a9c" stroke-width="1.2"/>
+  <text x="166.0" y="256.0" font-size="12" fill="#1a2430" text-anchor="middle">−3</text>
+  <line x1="176.0" y1="218.0" x2="184.0" y2="218.0" stroke="#1b8a9c" stroke-width="1.2"/>
+  <text x="166.0" y="222.0" font-size="12" fill="#1a2430" text-anchor="middle">−2</text>
+  <line x1="176.0" y1="184.0" x2="184.0" y2="184.0" stroke="#1b8a9c" stroke-width="1.2"/>
+  <text x="166.0" y="188.0" font-size="12" fill="#1a2430" text-anchor="middle">−1</text>
+  <line x1="176.0" y1="116.0" x2="184.0" y2="116.0" stroke="#1b8a9c" stroke-width="1.2"/>
+  <text x="166.0" y="120.0" font-size="12" fill="#1a2430" text-anchor="middle">1</text>
+  <line x1="176.0" y1="82.0" x2="184.0" y2="82.0" stroke="#1b8a9c" stroke-width="1.2"/>
+  <text x="166.0" y="86.0" font-size="12" fill="#1a2430" text-anchor="middle">2</text>
+  <line x1="176.0" y1="48.0" x2="184.0" y2="48.0" stroke="#1b8a9c" stroke-width="1.2"/>
+  <text x="166.0" y="52.0" font-size="12" fill="#1a2430" text-anchor="middle">3</text>
+  <text x="169.0" y="165.0" font-size="12" fill="#1a2430" text-anchor="middle">O</text>
+  <text x="302.4" y="166.0" font-size="13" fill="#1a2430" text-anchor="middle" font-style="italic">x</text>
+  <text x="166.0" y="28.2" font-size="13" fill="#1a2430" text-anchor="middle" font-style="italic">y</text>
+  <line x1="234.4" y1="61.6" x2="234.4" y2="150.0" stroke="#1b8a9c" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="234.4" y1="61.6" x2="180.0" y2="61.6" stroke="#1b8a9c" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="57.6" y1="204.4" x2="57.6" y2="150.0" stroke="#1b8a9c" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="57.6" y1="204.4" x2="180.0" y2="204.4" stroke="#1b8a9c" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="57.6" y1="204.4" x2="234.4" y2="61.6" stroke="#1b8a9c" stroke-width="2.0"/>
+  <circle cx="234.4" cy="61.6" r="3.2" fill="#1b8a9c"/>
+  <circle cx="57.6" cy="204.4" r="3.2" fill="#1b8a9c"/>
+  <text x="244.4" y="53.6" font-size="12" fill="#1a2430" text-anchor="start">A = (x₁; y₁)</text>
+  <text x="63.6" y="222.4" font-size="12" fill="#1a2430" text-anchor="start">B = (x₂; y₂)</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 175" width="300" height="175">
+  <rect width="300" height="175" fill="#fff"/>
+  <g stroke="#008BB0" stroke-width="1.8" fill="none">
+    <rect x="20" y="15" width="260" height="145"/>
+    <rect x="65" y="42" width="160" height="75"/>
+    <!-- top arrow (2 m) -->
+    <line x1="145" y1="15" x2="145" y2="42"/>
+    <polyline points="140,21 145,15 150,21"/>
+    <polyline points="140,36 145,42 150,36"/>
+    <!-- bottom arrow (3 m) -->
+    <line x1="145" y1="117" x2="145" y2="160"/>
+    <polyline points="140,123 145,117 150,123"/>
+    <polyline points="140,154 145,160 150,154"/>
+    <!-- left arrow (3 m) -->
+    <line x1="20" y1="80" x2="65" y2="80"/>
+    <polyline points="26,75 20,80 26,85"/>
+    <polyline points="59,75 65,80 59,85"/>
+    <!-- right arrow (4 m) -->
+    <line x1="225" y1="80" x2="280" y2="80"/>
+    <polyline points="231,75 225,80 231,85"/>
+    <polyline points="274,75 280,80 274,85"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#111">
+    <text x="152" y="33">2 m</text>
+    <text x="152" y="144">3 m</text>
+    <text x="27" y="98">3 m</text>
+    <text x="238" y="73">4 m</text>
+  </g>
+</svg>

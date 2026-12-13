@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180">
+  <style>text { font-family: "Times New Roman", Georgia, serif; fill: #1a202c; }</style>
+  <rect width="220" height="180" fill="#ffffff"/>
+  <rect x="45" y="25" width="130" height="130" fill="none" stroke="#0088b8" stroke-width="2"/>
+  <line x1="45" y1="25" x2="175" y2="155" stroke="#0088b8" stroke-width="1.8"/>
+  <line x1="110" y1="19" x2="110" y2="31" stroke="#0088b8" stroke-width="1.6"/>
+  <line x1="110" y1="149" x2="110" y2="161" stroke="#0088b8" stroke-width="1.6"/>
+  <line x1="39" y1="90" x2="51" y2="90" stroke="#0088b8" stroke-width="1.6"/>
+  <line x1="169" y1="90" x2="181" y2="90" stroke="#0088b8" stroke-width="1.6"/>
+  <text x="155" y="128" font-size="18" font-style="italic">x°</text>
+</svg>

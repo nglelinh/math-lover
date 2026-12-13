@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 225" width="240" height="225">
+  <rect width="240" height="225" fill="#fff"/>
+  <g stroke="#008BB0" stroke-width="1.4" fill="none" stroke-linejoin="round">
+    <circle cx="120.0" cy="112.0" r="86.0"/>
+    <circle cx="87.8" cy="155.0" r="36.7"/>
+    <polygon points="102.1,27.9 45.5,155.0 194.5,155.0"/>
+    <line x1="45.5" y1="155.0" x2="87.8" y2="191.7"/>
+    <line x1="194.5" y1="155.0" x2="87.8" y2="191.7"/>
+    <line x1="87.8" y1="191.7" x2="87.8" y2="118.3"/>
+    <line x1="45.5" y1="155.0" x2="87.8" y2="118.3"/>
+    <line x1="194.5" y1="155.0" x2="87.8" y2="118.3"/>
+    <line x1="68.3" y1="103.8" x2="128.2" y2="63.7"/>
+    <line x1="68.3" y1="103.8" x2="87.8" y2="118.3"/>
+    <line x1="128.2" y1="63.7" x2="87.8" y2="118.3"/>
+    <line x1="98.2" y1="83.8" x2="87.8" y2="118.3"/>
+    <line x1="45.5" y1="155.0" x2="98.2" y2="83.8"/>
+    <line x1="194.5" y1="155.0" x2="98.2" y2="83.8"/>
+  </g>
+  <g font-family="DejaVu Serif, Georgia, serif" font-size="14" fill="#111">
+    <text x="97.1" y="20.9">A</text>
+    <text x="30.5" y="160.0">B</text>
+    <text x="200.5" y="160.0">C</text>
+    <text x="76.8" y="207.7">D</text>
+    <text x="53.3" y="105.8">E</text>
+    <text x="134.2" y="61.7">F</text>
+    <text x="92.2" y="76.8">G</text>
+    <text x="92.8" y="132.3">J</text>
+  </g>
+</svg>

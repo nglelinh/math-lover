@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+  <style>
+    .edge { fill: none; stroke: #0088b8; stroke-width: 2; stroke-linejoin: round; }
+    .aux { stroke: #0088b8; stroke-width: 1.7; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 16px; fill: #1a1a1a; }
+  </style>
+
+  <!-- Triangle ABC: A(115,33), B(35,225), C(259,225) -->
+  <polygon points="115,33 35,225 259,225" class="edge"/>
+  <!-- Altitude AD to BC: D(115,225) -->
+  <line x1="115" y1="33" x2="115" y2="225" class="aux"/>
+  <!-- Altitude BE to AC: E(178.4,117.5) -->
+  <line x1="35" y1="225" x2="178.4" y2="117.5" class="aux"/>
+
+  <!-- Labels -->
+  <text x="115" y="23" text-anchor="middle" class="lbl">A</text>
+  <text x="27" y="244" text-anchor="middle" class="lbl">B</text>
+  <text x="115" y="246" text-anchor="middle" class="lbl">D</text>
+  <text x="267" y="244" text-anchor="middle" class="lbl">C</text>
+  <text x="191" y="114" text-anchor="start" class="lbl">E</text>
+</svg>
