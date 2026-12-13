@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+  <style>
+    text { font-family: "DejaVu Sans", Arial, sans-serif; fill: #0f172a; }
+    .lbl { font-size: 14px; font-style: italic; }
+    .pt { font-size: 14px; font-weight: 500; }
+    .cap { font-size: 13px; font-style: italic; text-anchor: middle; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="35.0,175.0 115.2,70.0 180.2,175.0" fill="none" stroke="#0284c7" stroke-width="1.7"/>
+  <line x1="115.2" y1="70.0" x2="115.2" y2="175.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="140.0" y1="110.0" x2="140.0" y2="175.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="35.0" y1="175.0" x2="140.0" y2="110.0" stroke="#0284c7" stroke-width="1.5"/>
+  <polyline points="115.2,167.0 123.2,167.0 123.2,175.0" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+  <polyline points="140.0,167.0 148.0,167.0 148.0,175.0" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="110.2" y="63.0" class="pt">D</text>
+  <text x="146.0" y="108.0" class="pt">C</text>
+  <text x="29.0" y="192.0" class="pt">B</text>
+  <text x="110.2" y="192.0" class="pt">E</text>
+  <text x="135.0" y="192.0" class="pt">A</text>
+  <text x="177.2" y="192.0" class="pt">F</text>
+
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+  <rect width="220" height="200" fill="#ffffff"/>
+  <g stroke="#0096d6" stroke-width="1.6" fill="none">
+    <line x1="25" y1="135" x2="195" y2="135"/>
+    <polyline points="188,131 195,135 188,139"/>
+    <line x1="90" y1="175" x2="90" y2="15"/>
+    <polyline points="86,22 90,15 94,22"/>
+    <line x1="90" y1="45" x2="120" y2="45" stroke-dasharray="4,3"/>
+    <line x1="120" y1="45" x2="120" y2="135" stroke-dasharray="4,3"/>
+    <line x1="77" y1="174" x2="128" y2="21" stroke-width="1.8"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#111111">
+    <text x="74" y="23">y</text>
+    <text x="188" y="153">x</text>
+    <text x="94" y="152">O</text>
+    <text x="116" y="152">1</text>
+    <text x="73" y="49">a</text>
+    <text x="155" y="65">(I)</text>
+    <text x="38" y="65">(II)</text>
+    <text x="35" y="160">(III)</text>
+    <text x="150" y="163">(IV)</text>
+    <text x="105" y="192" text-anchor="middle" font-size="13">a &gt; 0</text>
+  </g>
+</svg>

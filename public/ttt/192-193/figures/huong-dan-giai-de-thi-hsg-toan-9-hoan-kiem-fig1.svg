@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 295" width="265" height="295">
+  <style>
+    .line { fill: none; stroke: #0099d8; stroke-width: 1.5; stroke-linejoin: round; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  </style>
+  <circle cx="115.0" cy="195.0" r="82.0" class="line"/>
+  <line x1="115.0" y1="31.0" x2="44.0" y2="154.0" class="line"/>
+  <line x1="115.0" y1="31.0" x2="186.0" y2="154.0" class="line"/>
+  <line x1="115.0" y1="31.0" x2="157.6" y2="219.6" class="line"/>
+  <line x1="44.0" y1="154.0" x2="233.4" y2="154.0" class="line"/>
+  <line x1="44.0" y1="154.0" x2="186.0" y2="236.0" class="line"/>
+  <line x1="186.0" y1="154.0" x2="186.0" y2="236.0" class="line"/>
+  <line x1="115.0" y1="195.0" x2="233.4" y2="195.0" class="line"/>
+  <line x1="115.0" y1="195.0" x2="186.0" y2="154.0" class="line"/>
+  <line x1="115.0" y1="195.0" x2="233.4" y2="154.0" class="line"/>
+  <line x1="186.0" y1="236.0" x2="209.7" y2="195.0" class="line"/>
+  <line x1="186.0" y1="236.0" x2="233.4" y2="195.0" class="line"/>
+  <line x1="233.4" y1="154.0" x2="233.4" y2="195.0" class="line"/>
+  <line x1="186.0" y1="154.0" x2="209.7" y2="195.0" class="line"/>
+  <line x1="233.4" y1="154.0" x2="186.0" y2="236.0" class="line"/>
+  <line x1="186.0" y1="170.4" x2="157.6" y2="219.6" class="line"/>
+  <text x="115.0" y="23.0" text-anchor="middle" class="lbl">M</text>
+  <text x="34.0" y="158.0" text-anchor="end" class="lbl">A</text>
+  <text x="188.0" y="147.0" text-anchor="middle" class="lbl">B</text>
+  <text x="233.4" y="147.0" text-anchor="middle" class="lbl">I</text>
+  <text x="111.0" y="211.0" text-anchor="middle" class="lbl">O</text>
+  <text x="176.0" y="173.4" text-anchor="end" class="lbl">F</text>
+  <text x="193.0" y="210.0" text-anchor="start" class="lbl">E</text>
+  <text x="215.7" y="210.0" text-anchor="start" class="lbl">K</text>
+  <text x="241.4" y="199.0" text-anchor="start" class="lbl">D</text>
+  <text x="151.6" y="235.6" text-anchor="middle" class="lbl">G</text>
+  <text x="192.0" y="250.0" text-anchor="start" class="lbl">C</text>
+</svg>

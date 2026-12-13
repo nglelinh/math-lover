@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 165" width="360" height="165">
+  <rect width="360" height="165" fill="#ffffff"/>
+  <polygon points="92.0,17.0 24.0,134.0 160.0,134.0" fill="none" stroke="#0095d9" stroke-width="1.6"/>
+<polygon points="66.2,61.5 75.7,134.0 134.2,89.5" fill="none" stroke="#0095d9" stroke-width="1.6"/>
+<text x="92" y="154" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-style="italic" fill="#1a1a1a">Hình 1</text>
+  <polygon points="268.0,17.0 200.0,134.0 336.0,134.0" fill="none" stroke="#0095d9" stroke-width="1.6"/>
+<polygon points="242.2,61.5 251.7,134.0 310.2,89.5" fill="none" stroke="#0095d9" stroke-width="1.6"/>
+<polygon points="246.4,94.1 278.0,114.0 279.6,76.9" fill="none" stroke="#0095d9" stroke-width="1.6"/>
+<text x="268" y="154" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-style="italic" fill="#1a1a1a">Hình 2</text>
+</svg>

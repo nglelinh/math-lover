@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" width="440" height="190">
+  <rect width="440" height="190" fill="#fff"/>
+  <g stroke="#333" fill="none" stroke-width="1.3">
+    <!-- Top KATE -->
+    <path d="M 165,20 Q 220,38 275,20"/>
+    <path d="M 165,24 Q 220,42 275,24"/>
+  </g>
+  <g font-family="sans-serif" font-weight="bold" font-size="20" text-anchor="middle">
+    <text x="182" y="34" fill="#0088cc">K</text>
+    <text x="207" y="40" fill="#0088cc">A</text>
+    <text x="233" y="40" fill="#0088cc">T</text>
+    <text x="258" y="34" fill="#222">E</text>
+  </g>
+  <!-- (A) reversed E, T, A, reversed K -->
+  <text x="15" y="95" font-family="sans-serif" font-size="14" fill="#222">(A)</text>
+  <path d="M 45,80 Q 95,96 145,80 M 45,84 Q 95,100 145,84" stroke="#333" fill="none" stroke-width="1.2"/>
+  <g font-family="sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <text x="62" y="94" fill="#222" transform="translate(124,0) scale(-1,1)">E</text>
+    <text x="84" y="99" fill="#0088cc">T</text>
+    <text x="106" y="99" fill="#0088cc">A</text>
+    <text x="128" y="94" fill="#0088cc" transform="translate(256,0) scale(-1,1)">K</text>
+  </g>
+  <!-- (B) reversed K, A, T, reversed E -->
+  <text x="160" y="95" font-family="sans-serif" font-size="14" fill="#222">(B)</text>
+  <path d="M 190,80 Q 240,96 290,80 M 190,84 Q 240,100 290,84" stroke="#333" fill="none" stroke-width="1.2"/>
+  <g font-family="sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <text x="207" y="94" fill="#0088cc" transform="translate(414,0) scale(-1,1)">K</text>
+    <text x="229" y="99" fill="#0088cc">A</text>
+    <text x="251" y="99" fill="#0088cc">T</text>
+    <text x="273" y="94" fill="#222" transform="translate(546,0) scale(-1,1)">E</text>
+  </g>
+  <!-- (C) E, T, A, K -->
+  <text x="305" y="95" font-family="sans-serif" font-size="14" fill="#222">(C)</text>
+  <path d="M 335,80 Q 385,96 435,80 M 335,84 Q 385,100 435,84" stroke="#333" fill="none" stroke-width="1.2"/>
+  <g font-family="sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <text x="352" y="94" fill="#222">E</text>
+    <text x="374" y="99" fill="#0088cc">T</text>
+    <text x="396" y="99" fill="#0088cc">A</text>
+    <text x="418" y="94" fill="#0088cc">K</text>
+  </g>
+  <!-- (D) K, upside-down A, upside-down T, E -->
+  <text x="65" y="155" font-family="sans-serif" font-size="14" fill="#222">(D)</text>
+  <path d="M 95,140 Q 145,156 195,140 M 95,144 Q 145,160 195,144" stroke="#333" fill="none" stroke-width="1.2"/>
+  <g font-family="sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <text x="112" y="154" fill="#0088cc">K</text>
+    <text x="134" y="159" fill="#0088cc" transform="rotate(180,134,153)">A</text>
+    <text x="156" y="159" fill="#0088cc" transform="rotate(180,156,153)">T</text>
+    <text x="178" y="154" fill="#222">E</text>
+  </g>
+  <!-- (E) E, T, A, reversed K -->
+  <text x="235" y="155" font-family="sans-serif" font-size="14" fill="#222">(E)</text>
+  <path d="M 265,140 Q 315,156 365,140 M 265,144 Q 315,160 365,144" stroke="#333" fill="none" stroke-width="1.2"/>
+  <g font-family="sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <text x="282" y="154" fill="#222">E</text>
+    <text x="304" y="159" fill="#0088cc">T</text>
+    <text x="326" y="159" fill="#0088cc">A</text>
+    <text x="348" y="154" fill="#0088cc" transform="translate(696,0) scale(-1,1)">K</text>
+  </g>
+</svg>
