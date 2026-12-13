@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 160">
+
+  <rect width="540" height="160" fill="#ffffff"/>
+  <!-- Graph 1: K4 planar -->
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <polygon points="90,25 35,120 145,120"/>
+    <line x1="90" y1="25" x2="90" y2="85"/>
+    <line x1="35" y1="120" x2="90" y2="85"/>
+    <line x1="145" y1="120" x2="90" y2="85"/>
+  </g>
+  <text x="90" y="148" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">Hình 1 (V=4, E=6, R=4)</text>
+  <!-- Graph 2: Cube planar -->
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <rect x="215" y="25" width="90" height="90"/>
+    <rect x="240" y="50" width="40" height="40"/>
+    <line x1="215" y1="25" x2="240" y2="50"/>
+    <line x1="305" y1="25" x2="280" y2="50"/>
+    <line x1="305" y1="115" x2="280" y2="90"/>
+    <line x1="215" y1="115" x2="240" y2="90"/>
+  </g>
+  <text x="260" y="148" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">Hình 2 (V=8, E=12, R=6)</text>
+  <!-- Graph 3: Divided pentagon -->
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <polygon points="440,22 390,60 408,120 472,120 490,60"/>
+    <line x1="440" y1="22" x2="408" y2="120"/>
+    <line x1="440" y1="22" x2="472" y2="120"/>
+    <line x1="390" y1="60" x2="490" y2="60"/>
+  </g>
+  <text x="440" y="148" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">Hình 3</text>
+
+</svg>
