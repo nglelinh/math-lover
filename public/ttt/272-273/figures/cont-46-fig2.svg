@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18.0 20.0 244.0 206.0" width="260" height="220">
+<rect x="18.0" y="20.0" width="244.0" height="206.0" fill="#ffffff"/>
+<line x1="60.00" y1="180.00" x2="60.00" y2="60.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="60.00" y1="60.00" x2="220.00" y2="180.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="220.00" y1="180.00" x2="60.00" y2="180.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="60.00" y1="180.00" x2="117.60" y2="103.20" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="117.60" y1="103.20" x2="60.00" y2="103.20" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="117.60" y1="103.20" x2="117.60" y2="180.00" stroke="#1e293b" stroke-width="1.5"/>
+<polyline points="60.00,171.00 69.00,171.00 69.00,180.00" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+<polyline points="60.00,112.20 69.00,112.20 69.00,103.20" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+<polyline points="108.60,180.00 108.60,171.00 117.60,171.00" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+<text x="48.00" y="186.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+<text x="60.00" y="50.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+<text x="232.00" y="186.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+<text x="127.60" y="95.20" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">H</text>
+<text x="48.00" y="107.20" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">E</text>
+<text x="117.60" y="196.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">F</text>
+<text x="48.00" y="125.00" font-family="Times New Roman, serif" font-size="14" fill="#0f172a" text-anchor="middle">3</text>
+<text x="145.00" y="195.00" font-family="Times New Roman, serif" font-size="14" fill="#0f172a" text-anchor="middle">4</text>
+</svg>

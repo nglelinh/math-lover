@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 138" width="430" height="138">
+  <style>
+    .shape { stroke: #1a1a1a; stroke-width: 1.5; fill: none; }
+    .num { font-family: "Times New Roman", serif; font-size: 18px; fill: #1a1a1a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: "Times New Roman", serif; font-size: 24px; font-weight: bold; fill: #1a1a1a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <circle class="shape" cx="72.0" cy="68.0" r="54.0" />
+  <polygon class="shape" points="72.0,14.0 118.8,95.0 25.2,95.0" />
+  <text class="num" x="38.0" y="56.0">4</text>
+  <text class="num" x="106.0" y="56.0">9</text>
+  <text class="num" x="72.0" y="108.0">7</text>
+  <text class="num" x="72.0" y="74.0">12</text>
+  <circle class="shape" cx="215.0" cy="68.0" r="54.0" />
+  <polygon class="shape" points="215.0,14.0 261.8,95.0 168.2,95.0" />
+  <text class="num" x="181.0" y="56.0">5</text>
+  <text class="num" x="249.0" y="56.0">36</text>
+  <text class="num" x="215.0" y="108.0">29</text>
+  <text class="num" x="215.0" y="74.0">2</text>
+  <circle class="shape" cx="358.0" cy="68.0" r="54.0" />
+  <polygon class="shape" points="358.0,14.0 404.8,95.0 311.2,95.0" />
+  <text class="num" x="324.0" y="56.0">7</text>
+  <text class="num" x="392.0" y="56.0">4</text>
+  <text class="num" x="358.0" y="108.0">43</text>
+  <text class="q" x="358.0" y="74.0">?</text>
+</svg>

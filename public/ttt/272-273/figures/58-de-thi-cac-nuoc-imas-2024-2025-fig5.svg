@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 165" width="430" height="165">
+  <style>
+    .s { stroke: #1e293b; stroke-width: 1.4; fill: none; }
+    .t { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+    .cap { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #0f172a; text-anchor: middle; font-weight: bold; }
+  </style>
+  <!-- Diagram A -->
+  <rect x="20" y="15" width="160" height="115" class="s"/>
+  <line x1="48" y1="15" x2="48" y2="130" class="s"/>
+  <line x1="154" y1="15" x2="154" y2="130" class="s"/>
+  <line x1="20" y1="73" x2="48" y2="73" class="s"/>
+  <line x1="48" y1="42" x2="154" y2="42" class="s"/>
+  <line x1="48" y1="104" x2="154" y2="104" class="s"/>
+  <line x1="65" y1="42" x2="65" y2="104" class="s"/>
+  <line x1="88" y1="42" x2="88" y2="104" class="s"/>
+  <line x1="112" y1="42" x2="112" y2="104" class="s"/>
+  <line x1="134" y1="42" x2="134" y2="104" class="s"/>
+  <line x1="88" y1="73" x2="112" y2="73" class="s"/>
+  <line x1="134" y1="73" x2="154" y2="73" class="s"/>
+  <text x="34" y="48" class="t">4</text>
+  <text x="34" y="104" class="t">5</text>
+  <text x="101" y="33" class="t">3</text>
+  <text x="101" y="122" class="t">6</text>
+  <text x="167" y="77" class="t">1</text>
+  <text x="76" y="77" class="t">10</text>
+  <text x="100" y="61" class="t">9</text>
+  <text x="100" y="92" class="t">11</text>
+  <text x="123" y="77" class="t">8</text>
+  <text x="144" y="61" class="t">2</text>
+  <text x="144" y="92" class="t">7</text>
+  <text x="100" y="152" class="cap">Diagram A</text>
+
+  <!-- Diagram B -->
+  <ellipse cx="320" cy="72" rx="88" ry="56" class="s"/>
+  <line x1="252" y1="36" x2="352" y2="20" class="s"/>
+  <line x1="242" y1="54" x2="375" y2="27" class="s"/>
+  <line x1="244" y1="90" x2="364" y2="52" class="s"/>
+  <line x1="264" y1="108" x2="386" y2="62" class="s"/>
+  <line x1="338" y1="110" x2="376" y2="88" class="s"/>
+  <line x1="252" y1="36" x2="294" y2="108" class="s"/>
+  <line x1="286" y1="26" x2="314" y2="41" class="s"/>
+  <line x1="316" y1="68" x2="338" y2="110" class="s"/>
+  <line x1="342" y1="59" x2="372" y2="115" class="s"/>
+  <line x1="364" y1="52" x2="386" y2="62" class="s"/>
+  <text x="315" y="29" class="t">9</text>
+  <text x="278" y="42" class="t">6</text>
+  <text x="249" y="66" class="t">2</text>
+  <text x="305" y="60" class="t">4</text>
+  <text x="292" y="88" class="t">1</text>
+  <text x="328" y="76" class="t">8</text>
+  <text x="357" y="65" class="t">10</text>
+  <text x="336" y="95" class="t">5</text>
+  <text x="351" y="109" class="t">3</text>
+  <text x="385" y="85" class="t">7</text>
+  <text x="306" y="118" class="t">11</text>
+  <text x="320" y="152" class="cap">Diagram B</text>
+</svg>
