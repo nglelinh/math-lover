@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 220" width="230" height="220">
+  <rect width="100%" height="100%" fill="white"/>
+  <!-- axes -->
+  <line x1="20" y1="175" x2="208" y2="175" stroke="#0088cc" stroke-width="1.6"/>
+  <polyline points="201,171 208,175 201,179" fill="none" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="65" y1="205" x2="65" y2="16" stroke="#0088cc" stroke-width="1.6"/>
+  <polyline points="61,23 65,16 69,23" fill="none" stroke="#0088cc" stroke-width="1.6"/>
+  <!-- line AB through A(65, 55) and B(145, 175) -->
+  <line x1="45" y1="25" x2="158" y2="195" stroke="#0088cc" stroke-width="1.8"/>
+  <circle cx="65" cy="55" r="2.8" fill="#0088cc"/>
+  <circle cx="145" cy="175" r="2.8" fill="#0088cc"/>
+  <g font-family="serif" font-size="15" fill="#111111">
+    <text x="48" y="28" font-style="italic">y</text>
+    <text x="195" y="193" font-style="italic">x</text>
+    <text x="48" y="193">O</text>
+    <text x="48" y="61">3</text>
+    <text x="72" y="55" font-style="italic">A</text>
+    <text x="132" y="194">2</text>
+    <text x="148" y="168" font-style="italic">B</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 185" width="460" height="185">
+  <rect width="460" height="185" fill="#ffffff"/>
+  <style>.t{stroke:#1a7b94;stroke-width:1.4;fill:none;} .l{font-family:Georgia,serif;font-size:12px;fill:#111827;}</style>
+  <text x="12" y="22" class="l">(A)</text>
+  <polygon points="40,18 40,86 92,86" class="t"/>
+  <text x="28" y="55" class="l">4</text><text x="62" y="99" class="l">3</text><text x="72" y="52" class="l">5.2</text>
+  <text x="155" y="22" class="l">(B)</text>
+  <polygon points="215,15 215,92 188,92" class="t"/>
+  <text x="176" y="56" class="l">√5</text><text x="220" y="56" class="l">4</text><text x="199" y="105" class="l">1</text>
+  <text x="280" y="22" class="l">(C)</text>
+  <polygon points="310,20 410,20 410,85" class="t"/>
+  <text x="356" y="15" class="l">8</text><text x="416" y="56" class="l">6</text><text x="342" y="64" class="l">10</text>
+  <text x="40" y="128" class="l">(D)</text>
+  <polygon points="75,125 148,125 75,165" class="t"/>
+  <text x="64" y="148" class="l">1</text><text x="104" y="120" class="l">2.1</text><text x="115" y="155" class="l">3</text>
+  <text x="215" y="128" class="l">(E)</text>
+  <polygon points="245,125 355,125 272,170" class="t"/>
+  <text x="295" y="120" class="l">7</text><text x="246" y="154" class="l">2</text><text x="315" y="158" class="l">3</text>
+</svg>
