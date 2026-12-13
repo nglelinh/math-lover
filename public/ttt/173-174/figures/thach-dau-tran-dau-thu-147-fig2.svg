@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 255" width="305" height="255">
+  <rect width="305" height="255" fill="#fff"/>
+  <g stroke="#008BB0" stroke-width="1.4" fill="none" stroke-linejoin="round">
+    <polygon points="130.0,28.0 35.0,175.0 270.0,175.0"/>
+    <circle cx="138.5" cy="118.6" r="56.4"/>
+    <!-- Circle (S) passing through D, K, P, Q -->
+    <circle cx="152.5" cy="82.4" r="93.6" stroke-dasharray="4,3"/>
+    <line x1="35.0" y1="175.0" x2="138.5" y2="118.6"/>
+    <line x1="270.0" y1="175.0" x2="138.5" y2="118.6"/>
+    <line x1="35.0" y1="175.0" x2="166.5" y2="231.4"/>
+    <line x1="270.0" y1="175.0" x2="166.5" y2="231.4"/>
+    <line x1="138.5" y1="118.6" x2="138.5" y2="175.0"/>
+    <line x1="138.5" y1="118.6" x2="179.3" y2="79.8"/>
+    <line x1="138.5" y1="118.6" x2="91.2" y2="88.1"/>
+    <line x1="166.5" y1="231.4" x2="166.5" y2="175.0"/>
+    <line x1="35.0" y1="175.0" x2="75.8" y2="136.1"/>
+    <line x1="75.8" y1="136.1" x2="179.3" y2="79.8"/>
+    <line x1="270.0" y1="175.0" x2="222.7" y2="144.4"/>
+    <line x1="222.7" y1="144.4" x2="91.2" y2="88.1"/>
+    <line x1="75.8" y1="136.1" x2="166.5" y2="175.0"/>
+    <line x1="222.7" y1="144.4" x2="166.5" y2="175.0"/>
+    <line x1="138.5" y1="118.6" x2="166.5" y2="231.4" stroke-dasharray="3,3"/>
+  </g>
+  <circle cx="152.5" cy="82.4" r="2.3" fill="#008BB0"/>
+  <g font-family="DejaVu Serif, Georgia, serif" font-size="13" fill="#111">
+    <text x="125.0" y="21.0">A</text>
+    <text x="21.0" y="185.0">B</text>
+    <text x="275.0" y="185.0">C</text>
+    <text x="133.5" y="190.0">D</text>
+    <text x="185.3" y="76.8">E</text>
+    <text x="78.2" y="85.1">F</text>
+    <text x="126.5" y="128.6">I</text>
+    <text x="162.5" y="247.4">L</text>
+    <text x="162.5" y="190.0">K</text>
+    <text x="142.5" y="76.4">S</text>
+    <text x="62.8" y="148.1">P</text>
+    <text x="227.7" y="142.4">Q</text>
+  </g>
+</svg>

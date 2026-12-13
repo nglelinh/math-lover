@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 265" width="270" height="265">
+  <style>
+    .ln { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+  </style>
+  <line x1="32" y1="30" x2="32" y2="234" class="ln"/>
+  <line x1="32" y1="30" x2="236" y2="30" class="ln"/>
+  <line x1="100" y1="30" x2="100" y2="234" class="ln"/>
+  <line x1="32" y1="98" x2="236" y2="98" class="ln"/>
+  <line x1="168" y1="30" x2="168" y2="234" class="ln"/>
+  <line x1="32" y1="166" x2="236" y2="166" class="ln"/>
+  <line x1="236" y1="30" x2="236" y2="234" class="ln"/>
+  <line x1="32" y1="234" x2="236" y2="234" class="ln"/>
+  <polygon points="32,98 168,30 236,166 100,234" class="ln"/>
+  <line x1="32" y1="98" x2="236" y2="166" class="ln"/>
+  <line x1="32" y1="166" x2="168" y2="98" class="ln"/>
+  <text x="26" y="22" class="lbl">M</text>
+  <text x="96" y="22" class="lbl">S</text>
+  <text x="164" y="22" class="lbl">P</text>
+  <text x="231" y="22" class="lbl">N</text>
+  <text x="17" y="103" class="lbl">A</text>
+  <text x="155" y="92" class="lbl">E</text>
+  <text x="243" y="103" class="lbl">B</text>
+  <text x="17" y="171" class="lbl">D</text>
+  <text x="243" y="171" class="lbl">C</text>
+  <text x="27" y="252" class="lbl">K</text>
+  <text x="95" y="252" class="lbl">Q</text>
+  <text x="164" y="252" class="lbl">T</text>
+  <text x="231" y="252" class="lbl">H</text>
+</svg>

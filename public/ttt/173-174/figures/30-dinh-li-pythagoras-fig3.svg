@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 190" width="290" height="190">
+
+  <style>
+    .line { stroke: #1a5276; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a5276; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2980b9; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #2980b9; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+    .fill-soft { fill: #eaf4fb; stroke: #1a5276; stroke-width: 1.6; }
+    .pt { fill: #1a5276; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; fill: #111; }
+    .lbl-it { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; }
+    .lbl-num { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+  </style>
+
+<line class="aux" x1="35" y1="68.0" x2="255" y2="68.0"/>
+<line class="line" x1="35" y1="168" x2="255" y2="168"/>
+<line class="thin" x1="42" y1="168" x2="37" y2="176"/>
+<line class="thin" x1="50" y1="168" x2="45" y2="176"/>
+<line class="thin" x1="58" y1="168" x2="53" y2="176"/>
+<line class="thin" x1="66" y1="168" x2="61" y2="176"/>
+<line class="thin" x1="74" y1="168" x2="69" y2="176"/>
+<line class="thin" x1="82" y1="168" x2="77" y2="176"/>
+<line class="thin" x1="90" y1="168" x2="85" y2="176"/>
+<line class="thin" x1="98" y1="168" x2="93" y2="176"/>
+<line class="thin" x1="106" y1="168" x2="101" y2="176"/>
+<line class="thin" x1="114" y1="168" x2="109" y2="176"/>
+<line class="thin" x1="122" y1="168" x2="117" y2="176"/>
+<line class="thin" x1="130" y1="168" x2="125" y2="176"/>
+<line class="thin" x1="138" y1="168" x2="133" y2="176"/>
+<line class="thin" x1="146" y1="168" x2="141" y2="176"/>
+<line class="thin" x1="154" y1="168" x2="149" y2="176"/>
+<line class="thin" x1="162" y1="168" x2="157" y2="176"/>
+<line class="thin" x1="170" y1="168" x2="165" y2="176"/>
+<line class="thin" x1="178" y1="168" x2="173" y2="176"/>
+<line class="thin" x1="186" y1="168" x2="181" y2="176"/>
+<line class="thin" x1="194" y1="168" x2="189" y2="176"/>
+<line class="thin" x1="202" y1="168" x2="197" y2="176"/>
+<line class="thin" x1="210" y1="168" x2="205" y2="176"/>
+<line class="thin" x1="218" y1="168" x2="213" y2="176"/>
+<line class="thin" x1="226" y1="168" x2="221" y2="176"/>
+<line class="thin" x1="234" y1="168" x2="229" y2="176"/>
+<line class="thin" x1="242" y1="168" x2="237" y2="176"/>
+<line class="line" x1="110.0" y1="168.0" x2="110.0" y2="31.0"/>
+<line class="line" x1="110.0" y1="168.0" x2="210.0" y2="64.0"/>
+<polyline class="thin" points="110.0,76.0 118.0,76.0 118.0,68.0"/>
+<circle class="fill-soft" cx="110.0" cy="17.0" r="4.2"/>
+<circle class="fill-soft" cx="115.7" cy="21.1" r="4.2"/>
+<circle class="fill-soft" cx="113.5" cy="27.9" r="4.2"/>
+<circle class="fill-soft" cx="106.5" cy="27.9" r="4.2"/>
+<circle class="fill-soft" cx="104.3" cy="21.1" r="4.2"/>
+<circle cx="110.0" cy="23.0" r="3" fill="#2980b9"/>
+<circle class="fill-soft" cx="215.0" cy="55.0" r="4.2"/>
+<circle class="fill-soft" cx="220.7" cy="59.1" r="4.2"/>
+<circle class="fill-soft" cx="218.5" cy="65.9" r="4.2"/>
+<circle class="fill-soft" cx="211.5" cy="65.9" r="4.2"/>
+<circle class="fill-soft" cx="209.3" cy="59.1" r="4.2"/>
+<circle cx="215.0" cy="61.0" r="3" fill="#2980b9"/>
+<text class="lbl-sm" x="62" y="52">3 cm</text>
+<text class="lbl-sm" x="132" y="88">7 cm</text>
+</svg>

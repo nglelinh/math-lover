@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+  <style>
+    .line { stroke: #1a5276; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #2980b9; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 15px; fill: #111; font-style: italic; }
+  </style>
+  <polygon class="line" points="100.0,105.0 320.0,105.0 265.0,225.0 45.0,225.0"/>
+  <line class="thin" x1="100.0" y1="105.0" x2="265.0" y2="225.0"/>
+  <line class="thin" x1="320.0" y1="105.0" x2="45.0" y2="225.0"/>
+  <line class="line" x1="218.0" y1="58.2" x2="320.0" y2="105.0"/>
+  <line class="line" x1="218.0" y1="58.2" x2="45.0" y2="225.0"/>
+  <line class="thin" x1="100.0" y1="105.0" x2="131.5" y2="141.6"/>
+  <line class="thin" x1="131.5" y1="141.6" x2="182.5" y2="165.0"/>
+  <line class="thin" x1="100.0" y1="105.0" x2="151.0" y2="128.4"/>
+  <line class="thin" x1="151.0" y1="128.4" x2="182.5" y2="165.0"/>
+  <text class="lbl" x="214.0" y="50.2">N</text>
+  <text class="lbl" x="88.0" y="99.0">A</text>
+  <text class="lbl" x="326.0" y="107.0">B</text>
+  <text class="lbl" x="271.0" y="239.0">C</text>
+  <text class="lbl" x="33.0" y="239.0">D</text>
+  <text class="lbl" x="178.5" y="183.0">O</text>
+  <text class="lbl" x="127.5" y="157.6">E</text>
+  <text class="lbl" x="156.0" y="125.4">M</text>
+</svg>

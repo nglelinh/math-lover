@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 212" width="245" height="212">
+  <rect width="245" height="212" rx="4" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 13px; }
+    .lbl-sm { font-size: 11px; }
+  </style>
+  <line x1="108.0" y1="35.0" x2="38.0" y2="185.0" stroke="#0284c7" stroke-width="1.45"/>
+  <line x1="38.0" y1="185.0" x2="178.0" y2="185.0" stroke="#0284c7" stroke-width="1.45"/>
+  <line x1="178.0" y1="185.0" x2="108.0" y2="35.0" stroke="#0284c7" stroke-width="1.45"/>
+  <line x1="108.0" y1="35.0" x2="108.0" y2="185.0" stroke="#0284c7" stroke-width="1.45"/>
+  <line x1="38.0" y1="185.0" x2="203.5" y2="79.6" stroke="#0284c7" stroke-width="1.45"/>
+  <line x1="108.0" y1="35.0" x2="203.5" y2="79.6" stroke="#0284c7" stroke-width="1.45"/>
+  <line x1="108.0" y1="35.0" x2="155.8" y2="110.0" stroke="#0284c7" stroke-width="1.45"/>
+  <text x="104.0" y="28.0" class="lbl">A</text>
+  <text x="32.0" y="201.0" class="lbl">B</text>
+  <text x="176.0" y="201.0" class="lbl">C</text>
+  <text x="209.5" y="83.6" class="lbl">K</text>
+  <text x="159.8" y="124.0" class="lbl">H</text>
+  <text x="112.0" y="152.4" class="lbl">I</text>
+  <text x="60.0" y="182.0" class="lbl-sm">1</text>
+  <text x="52.0" y="171.0" class="lbl-sm">2</text>
+  <text x="98.0" y="153.4" class="lbl-sm">1</text>
+  <text x="111.0" y="131.4" class="lbl-sm">2</text>
+  <text x="185.5" y="83.6" class="lbl-sm">1</text>
+</svg>

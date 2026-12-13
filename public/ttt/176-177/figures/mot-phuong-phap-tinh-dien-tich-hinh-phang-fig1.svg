@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 175" width="256" height="175">
+  <rect width="256" height="175" rx="4" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 13px; }
+    .lbl-sm { font-size: 11px; }
+  </style>
+  <rect x="46.0" y="28.0" width="180" height="120" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="46.0" y1="28.0" x2="166.0" y2="148.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="46.0" y1="28.0" x2="226.0" y2="88.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="166.0" y1="148.0" x2="226.0" y2="88.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="166.0" y1="148.0" x2="136.0" y2="58.0" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="40.0" y="21.0" class="lbl">A</text>
+  <text x="223.0" y="21.0" class="lbl">D</text>
+  <text x="40.0" y="164.0" class="lbl">B</text>
+  <text x="223.0" y="164.0" class="lbl">C</text>
+  <text x="161.0" y="164.0" class="lbl">M</text>
+  <text x="232.0" y="92.0" class="lbl">N</text>
+  <text x="138.0" y="51.0" class="lbl">P</text>
+  <text x="122" y="21.0" class="lbl-sm">3 cm</text>
+  <text x="8" y="92" class="lbl-sm">2 cm</text>
+  <text x="90" y="164.0" class="lbl-sm">2 cm</text>
+</svg>

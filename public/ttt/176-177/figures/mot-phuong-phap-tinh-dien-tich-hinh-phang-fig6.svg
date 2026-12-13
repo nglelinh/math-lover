@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 175" width="268" height="175">
+  <rect width="268" height="175" rx="4" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 13px; }
+    .lbl-sm { font-size: 11px; }
+  </style>
+  <polygon points="35.0,28.0 35.0,148.0 155.0,148.0" fill="#7dd3fc" fill-opacity="0.8"/>
+  <polygon points="155.0,88.0 215.0,88.0 215.0,148.0" fill="#7dd3fc" fill-opacity="0.8"/>
+  <rect x="35.0" y="28.0" width="120" height="120" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="155.0" y="88.0" width="60" height="60" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="35.0" y1="28.0" x2="155.0" y2="148.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="155.0" y1="88.0" x2="215.0" y2="148.0" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="30.0" y="21.0" class="lbl">A</text>
+  <text x="151.0" y="21.0" class="lbl">B</text>
+  <text x="30.0" y="164.0" class="lbl">D</text>
+  <text x="151.0" y="164.0" class="lbl">C</text>
+  <text x="212.0" y="164.0" class="lbl">E</text>
+  <text x="159.0" y="82.0" class="lbl">R</text>
+  <text x="212.0" y="82.0" class="lbl">F</text>
+  <text x="82" y="21.0" class="lbl-sm">4 cm</text>
+  <text x="223.0" y="122" class="lbl-sm">2 cm</text>
+</svg>
