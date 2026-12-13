@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250">
+  <defs>
+    <style>
+      .line { fill: none; stroke: #0284c7; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+      .dash { fill: none; stroke: #0284c7; stroke-width: 1.3; stroke-dasharray: 5,4; }
+      .aux { fill: none; stroke: #0369a1; stroke-width: 1.4; }
+      .pt { fill: #0f172a; }
+      .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+      .num { font-family: "Times New Roman", Times, serif; font-size: 16px; fill: #0f172a; font-weight: bold; }
+      .node { fill: #ffffff; stroke: #0284c7; stroke-width: 1.6; }
+      .poly { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect width="360" height="250" fill="#ffffff"/>
+  <circle cx="118.00" cy="132.00" r="97.62" class="line"/>
+  <circle cx="252.00" cy="132.00" r="82.76" class="line"/>
+  <line x1="30.21" y1="89.32" x2="295.28" y2="61.46" class="line"/>
+  <line x1="41.00" y1="192.00" x2="309.00" y2="192.00" class="line"/>
+  <line x1="195.00" y1="72.00" x2="195.00" y2="192.00" class="line"/>
+  <line x1="30.21" y1="89.32" x2="41.00" y2="192.00" class="line"/>
+  <line x1="295.28" y1="61.46" x2="309.00" y2="192.00" class="line"/>
+  <line x1="195.00" y1="72.00" x2="41.00" y2="192.00" class="dash"/>
+  <line x1="195.00" y1="72.00" x2="309.00" y2="192.00" class="dash"/>
+  <circle cx="195.00" cy="72.00" r="2.4" class="pt"/>
+  <circle cx="195.00" cy="192.00" r="2.4" class="pt"/>
+  <circle cx="30.21" cy="89.32" r="2.4" class="pt"/>
+  <circle cx="295.28" cy="61.46" r="2.4" class="pt"/>
+  <circle cx="41.00" cy="192.00" r="2.4" class="pt"/>
+  <circle cx="309.00" cy="192.00" r="2.4" class="pt"/>
+  <circle cx="118.00" cy="132.00" r="2.2" class="pt"/>
+  <circle cx="252.00" cy="132.00" r="2.2" class="pt"/>
+  <text x="190.0" y="62.0" class="lbl">A</text>
+  <text x="14.2" y="93.3" class="lbl">B</text>
+  <text x="302.3" y="57.5" class="lbl">C</text>
+  <text x="190.0" y="210.0" class="lbl">D</text>
+  <text x="25.0" y="204.0" class="lbl">E</text>
+  <text x="317.0" y="204.0" class="lbl">F</text>
+  <text x="114.0" y="148.0" class="lbl">O</text>
+  <text x="258.0" y="127.0" class="lbl">O'</text>
+</svg>

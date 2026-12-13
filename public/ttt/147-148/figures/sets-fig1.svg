@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" width="320" height="140">
+  <rect x="0" y="0" width="320" height="140" fill="#ffffff"/>
+  <defs>
+    <clipPath id="clipM">
+      <ellipse cx="118" cy="76" rx="88" ry="48"/>
+    </clipPath>
+  </defs>
+  <ellipse cx="202" cy="76" rx="88" ry="48" fill="#93c5fd" clip-path="url(#clipM)"/>
+  <ellipse cx="118" cy="76" rx="88" ry="48" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <ellipse cx="202" cy="76" rx="88" ry="48" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <text x="52" y="28" font-family="serif" font-style="italic" font-size="16" text-anchor="middle" fill="#0f172a">M</text>
+  <text x="268" y="28" font-family="serif" font-style="italic" font-size="16" text-anchor="middle" fill="#0f172a">T</text>
+</svg>

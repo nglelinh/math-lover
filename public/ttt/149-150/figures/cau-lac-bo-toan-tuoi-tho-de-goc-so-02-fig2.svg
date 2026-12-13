@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 215" width="280" height="215">
+  <rect width="280" height="215" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0095DA; stroke-width: 1.5; fill: none; stroke-dasharray: 4,3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; text-anchor: middle; }
+    .sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1A1A1A; text-anchor: middle; }
+    .sub { font-size: 11px; }
+  </style>
+  <line class="seg" x1="140.00" y1="22.00" x2="42.50" y2="190.87"/>
+  <line class="seg" x1="42.50" y1="190.87" x2="237.50" y2="190.87"/>
+  <line class="seg" x1="237.50" y1="190.87" x2="140.00" y2="22.00"/>
+  <line class="seg" x1="107.50" y1="78.29" x2="172.50" y2="78.29"/>
+  <line class="seg" x1="107.50" y1="78.29" x2="172.50" y2="190.87"/>
+  <line class="seg" x1="172.50" y1="78.29" x2="107.50" y2="190.87"/>
+  <line class="seg" x1="75.00" y1="134.58" x2="205.00" y2="134.58"/>
+  <line class="seg" x1="75.00" y1="134.58" x2="107.50" y2="190.87"/>
+  <line class="seg" x1="205.00" y1="134.58" x2="172.50" y2="190.87"/>
+</svg>

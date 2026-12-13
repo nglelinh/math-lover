@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 225" width="310" height="225">
+  <rect width="310" height="225" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0095DA; stroke-width: 1.5; fill: none; stroke-dasharray: 4,3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; text-anchor: middle; }
+    .sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1A1A1A; text-anchor: middle; }
+    .sub { font-size: 11px; }
+  </style>
+  <circle class="seg" cx="78.00" cy="175.00" r="26.00"/>
+  <circle class="seg" cx="78.00" cy="97.00" r="52.00"/>
+  <circle class="seg" cx="208.00" cy="97.00" r="78.00"/>
+  <line class="seg" x1="78.00" y1="175.00" x2="78.00" y2="97.00"/>
+  <line class="seg" x1="78.00" y1="97.00" x2="208.00" y2="97.00"/>
+  <line class="seg" x1="208.00" y1="97.00" x2="208.00" y2="175.00"/>
+  <line class="seg" x1="208.00" y1="175.00" x2="78.00" y2="175.00"/>
+  <text class="lbl" x="76.00" y="193.00">A</text>
+  <text class="lbl" x="76.00" y="89.00">B</text>
+  <text class="lbl" x="210.00" y="89.00">C</text>
+  <text class="lbl" x="210.00" y="193.00">D</text>
+  <text class="lbl" x="143.00" y="193.00">5</text>
+  <text class="lbl" x="222.00" y="141.00">3</text>
+</svg>

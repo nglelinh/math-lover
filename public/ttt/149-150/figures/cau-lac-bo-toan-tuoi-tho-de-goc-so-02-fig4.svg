@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  <rect width="240" height="220" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0095DA; stroke-width: 1.5; fill: none; stroke-dasharray: 4,3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; text-anchor: middle; }
+    .sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1A1A1A; text-anchor: middle; }
+    .sub { font-size: 11px; }
+  </style>
+  <polygon class="seg" points="30.00,20.00 210.00,20.00 210.00,200.00 30.00,200.00"/>
+  <polygon class="seg" points="120.00,20.00 210.00,110.00 120.00,200.00 30.00,110.00"/>
+  <polygon class="seg" points="165.00,65.00 165.00,155.00 75.00,155.00 75.00,65.00"/>
+  <polygon class="dash" points="165.00,110.00 120.00,155.00 75.00,110.00 120.00,65.00"/>
+</svg>

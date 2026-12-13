@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 155" width="330" height="155">
+  <rect width="330" height="155" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0095DA; stroke-width: 1.5; fill: none; stroke-dasharray: 4,3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; text-anchor: middle; }
+    .sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1A1A1A; text-anchor: middle; }
+    .sub { font-size: 11px; }
+  </style>
+  <line class="seg" x1="45.00" y1="38.00" x2="145.00" y2="38.00"/>
+  <line class="seg" x1="145.00" y1="38.00" x2="145.00" y2="122.00"/>
+  <line class="seg" x1="145.00" y1="122.00" x2="45.00" y2="122.00"/>
+  <line class="seg" x1="45.00" y1="122.00" x2="45.00" y2="38.00"/>
+  <line class="seg" x1="145.00" y1="122.00" x2="295.00" y2="122.00"/>
+  <line class="seg" x1="145.00" y1="38.00" x2="295.00" y2="122.00"/>
+  <polyline class="seg" points="145.0,112.0 155.0,112.0 155.0,122.0"/>
+  <text class="lbl" x="37.00" y="30.00">A</text>
+  <text class="lbl" x="149.00" y="30.00">D</text>
+  <text class="lbl" x="37.00" y="140.00">B</text>
+  <text class="lbl" x="145.00" y="140.00">C</text>
+  <text class="lbl" x="303.00" y="140.00">E</text>
+  <text class="lbl" x="95.00" y="30.00">6</text>
+  <text class="lbl" x="31.00" y="85.00">5</text>
+</svg>

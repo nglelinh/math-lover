@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 180" width="260" height="180">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark-line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .dashed-dark { stroke: #1e293b; stroke-width: 1.4; fill: none; stroke-dasharray: 4,3; stroke-linecap: round; }
+    .shaded { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; stroke-linejoin: round; }
+    .shaded-dark { fill: #7dd3fc; stroke: #1e293b; stroke-width: 1.6; stroke-linejoin: round; }
+    .node { fill: #ffffff; stroke: #0284c7; stroke-width: 1.6; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #111827; }
+    .label-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+    .num { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-weight: bold; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+    .num-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; font-weight: bold; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <defs>
+    <marker id="arr4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7" />
+    </marker>
+  </defs>
+  <rect x="50" y="30" width="180" height="120" class="line" />
+  <line x1="110" y1="30" x2="230" y2="150" class="dashed" />
+  <path d="M 175 68 Q 175 96 144 96" class="line" marker-end="url(#arr4)" />
+  <text x="44" y="22" class="label">K</text>
+  <text x="104" y="22" class="label">A</text>
+  <text x="225" y="22" class="label">E</text>
+  <text x="44" y="168" class="label">C</text>
+  <text x="225" y="168" class="label">B</text>
+  <text x="8" y="95" class="label-sm">8 cm</text>
+  <text x="122" y="168" class="label-sm">12 cm</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 205" width="330" height="205">
+  <rect x="0" y="0" width="330" height="205" fill="#ffffff"/>
+  <line x1="121.74" y1="41.85" x2="25.00" y2="175.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="121.74" y1="41.85" x2="305.00" y2="175.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="25.00" y1="175.00" x2="305.00" y2="175.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="121.74" y1="41.85" x2="121.74" y2="175.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="134.03" y1="119.45" x2="134.03" y2="175.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="134.03" y1="119.45" x2="25.00" y2="175.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="134.03" y1="119.45" x2="305.00" y2="175.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="134.03" y1="119.45" x2="121.74" y2="41.85" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <polyline points="121.7,167.0 113.7,167.0 113.7,175.0" fill="none" stroke="#0284c7" stroke-width="1.1"/>
+  <polyline points="134.0,167.0 142.0,167.0 142.0,175.0" fill="none" stroke="#0284c7" stroke-width="1.1"/>
+  <polyline points="116.4,49.1 123.7,54.4 129.0,47.1" fill="none" stroke="#0284c7" stroke-width="1.1"/>
+  <text x="121.74" y="33.85" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">A</text>
+  <text x="17.00" y="191.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">B</text>
+  <text x="313.00" y="191.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">C</text>
+  <text x="119.74" y="191.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">H</text>
+  <text x="136.03" y="191.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">K</text>
+  <text x="141.03" y="112.45" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">I</text>
+</svg>
