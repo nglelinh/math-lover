@@ -1,4 +1,108 @@
 issues:
+- issue: 141
+  volume: 15
+  month: 11
+  year: 2014
+  pages: 32
+  title: Toán Tuổi Thơ 2 — Số 141 (11/2014)
+  url: /ttt/141/
+  cover: /public/ttt/141/photos/cover.webp
+  articles:
+  - slug: 01-sai-lam-khi-giai-bai-toan-ti-le-thuc
+    section: Học ra sao? Giải toán thế nào?
+    title: Một số sai lầm thường gặp khi giải các bài toán về tỉ lệ thức
+    pages: 2–3
+    url: /ttt/141/01-sai-lam-khi-giai-bai-toan-ti-le-thuc/
+  - slug: 02-sai-o-dau-va-the-co
+    section: Sai ở đâu? Sửa cho đúng
+    title: Tìm chiều dài đoạn thẳng & Kết quả Còn cần gì nữa không? & Thế cờ (Kì 66)
+    pages: '4'
+    url: /ttt/141/02-sai-o-dau-va-the-co/
+  - slug: 03-iq-quy-luat-ki-la
+    section: IQ — Đố trí thông minh
+    title: Quy luật kì lạ & Kết quả Điền số nào? (TTT2 số 139)
+    pages: '5'
+    url: /ttt/141/03-iq-quy-luat-ki-la/
+  - slug: 04-nguyen-tac-toan-hoc-cua-may-soi
+    section: Toán quanh ta
+    title: Nguyên tắc toán học của máy soi
+    pages: '6'
+    url: /ttt/141/04-nguyen-tac-toan-hoc-cua-may-soi/
+  - slug: 04b-de-thi-hsg-lop-9-cap-huyen
+    section: Thi ra đề kiểm tra, đề thi Toán
+    title: 'Đề thi học sinh giỏi lớp 9 cấp huyện (Mã đề: RDKTH007)'
+    pages: '7'
+    url: /ttt/141/04b-de-thi-hsg-lop-9-cap-huyen/
+  - slug: 05-loi-giai-kimc-2014
+    section: Nhìn ra thế giới
+    title: Lời giải đề thi Olympic Toán học trẻ Quốc tế tại Hàn Quốc (KIMC 2014 — Junior Section)
+    pages: 8–9
+    url: /ttt/141/05-loi-giai-kimc-2014/
+  - slug: 05b-huong-dan-giai-ptnk-tphcm-2014-2015
+    section: Hướng dẫn giải đề kì trước
+    title: Đề thi tuyển sinh lớp 10 PTNK ĐHQG TP. HCM (2014–2015) & Đề thi HSG huyện Vĩnh Tường, Vĩnh Phúc
+    pages: 10–11
+    url: /ttt/141/05b-huong-dan-giai-ptnk-tphcm-2014-2015/
+  - slug: 05c-ket-qua-giai-toan-qua-thu
+    section: Giải toán qua thư
+    title: Kết quả Giải toán qua thư (TTT2 số 139)
+    pages: 12–14
+    url: /ttt/141/05c-ket-qua-giai-toan-qua-thu/
+  - slug: 06-compa-vui-tinh
+    section: Compa vui tính
+    title: Dựng tứ giác & Kết quả Đáp án nào đúng? (TTT2 số 139) & Tập viết tiếng Hán
+    pages: '15'
+    url: /ttt/141/06-compa-vui-tinh/
+  - slug: 07-chiec-dong-ho-bien-mat
+    section: Phá án cùng thám tử Sêlôccôc
+    title: Chiếc đồng hồ biến mất & Kết quả Một lần về quê (TTT2 số 139)
+    pages: 16–17
+    url: /ttt/141/07-chiec-dong-ho-bien-mat/
+  - slug: 08-ung-dung-bai-tap-sgk
+    section: Chuyên đề
+    title: Ứng dụng bài tập trong sách giáo khoa để giải một số bài toán hay và khó
+    pages: 20, 29
+    url: /ttt/141/08-ung-dung-bai-tap-sgk/
+  - slug: 08b-thach-dau-tran-121
+    section: Thách đấu! Thách đấu đây!
+    title: Trận đấu thứ 121 & Kết quả Trận đấu thứ 119 (TTT2 số 139)
+    pages: '21'
+    url: /ttt/141/08b-thach-dau-tran-121/
+  - slug: 09-dinh-li-wilson
+    section: Dành cho các nhà toán học nhỏ tuổi
+    title: Định lí Wilson
+    pages: 22–23
+    url: /ttt/141/09-dinh-li-wilson/
+  - slug: 10-imo-hong-kong-2013
+    section: Đề thi các nước
+    title: International Mathematical Olympiad Preliminary Selection Contest — Hong Kong 2013
+    pages: 24, 26
+    url: /ttt/141/10-imo-hong-kong-2013/
+  - slug: 10b-giai-toan-danh-cho-nu-sinh
+    section: Cuộc thi giải toán dành cho nữ sinh
+    title: Cuộc thi giải toán dành cho nữ sinh (Bài 19NS–21NS) & Kết quả (TTT2 số 139)
+    pages: 25–26
+    url: /ttt/141/10b-giai-toan-danh-cho-nu-sinh/
+  - slug: 11-vui-cuoi
+    section: Giờ ra chơi — Vui cười
+    title: 'Vui cười: Khâm phục, Ăn kem, Chữ hoa, Quen trước, Cổ tích @, Danh từ'
+    pages: '27'
+    url: /ttt/141/11-vui-cuoi/
+  - slug: 12-duong-cong-eduxus
+    section: Những đường cong toán học
+    title: Đường cong Eduxus
+    pages: '28'
+    url: /ttt/141/12-duong-cong-eduxus/
+  - slug: 13-danh-sach-doat-giai-vui-chao-he-2014
+    section: Vinh danh
+    title: Danh sách đoạt giải cuộc thi Vui chào hè 2014 & Được thưởng kì này
+    pages: '29'
+    url: /ttt/141/13-danh-sach-doat-giai-vui-chao-he-2014/
+  - slug: 14-thi-giai-toan-qua-thu
+    section: Thi giải toán qua thư
+    title: Thi giải toán qua thư — Số 141
+    pages: '32'
+    url: /ttt/141/14-thi-giai-toan-qua-thu/
 - issue: 146
   volume: 16
   month: 4
