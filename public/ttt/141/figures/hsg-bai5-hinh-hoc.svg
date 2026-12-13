@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="100%" style="max-width:480px;display:block;margin:1rem auto;">
+  <rect width="100%" height="100%" fill="#ffffff" rx="6"/>
+  
+  <rect x="45" y="30" width="150" height="190" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="45" y1="30" x2="195" y2="220" stroke="#475569" stroke-width="1.4"/>
+  <line x1="195" y1="30" x2="45" y2="220" stroke="#475569" stroke-width="1.4"/>
+  <line x1="120" y1="30" x2="120" y2="260" stroke="#2563eb" stroke-width="1.4"/>
+  <line x1="45" y1="125" x2="195" y2="30" stroke="#dc2626" stroke-width="1.4"/>
+  <line x1="45" y1="125" x2="120" y2="260" stroke="#dc2626" stroke-width="1.4"/>
+  <line x1="195" y1="220" x2="120" y2="260" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="45" y1="220" x2="120" y2="260" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="32" y="26" font-family="serif" font-size="14" font-weight="bold">A</text>
+  <text x="116" y="23" font-family="serif" font-size="14" font-weight="bold">F</text>
+  <text x="198" y="26" font-family="serif" font-size="14" font-weight="bold">B</text>
+  <text x="108" y="75" font-family="serif" font-size="14" font-weight="bold">K</text>
+  <text x="32" y="130" font-family="serif" font-size="14" font-weight="bold">E</text>
+  <text x="32" y="182" font-family="serif" font-size="14" font-weight="bold">P</text>
+  <text x="32" y="230" font-family="serif" font-size="14" font-weight="bold">D</text>
+  <text x="106" y="234" font-family="serif" font-size="14" font-weight="bold">O</text>
+  <text x="198" y="230" font-family="serif" font-size="14" font-weight="bold">C</text>
+  <text x="116" y="274" font-family="serif" font-size="14" font-weight="bold">M</text>
+
+</svg>
