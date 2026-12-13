@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 140" width="190" height="140">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #111; }
+  </style>
+  <line x1="45" y1="25" x2="45" y2="115" stroke="#0095da" stroke-width="1.8"/>
+  <line x1="45" y1="25" x2="145" y2="25" stroke="#0095da" stroke-width="1.8"/>
+  <line x1="95" y1="25" x2="95" y2="115" stroke="#0095da" stroke-width="1.8"/>
+  <line x1="45" y1="70" x2="145" y2="70" stroke="#0095da" stroke-width="1.8"/>
+  <line x1="145" y1="25" x2="145" y2="115" stroke="#0095da" stroke-width="1.8"/>
+  <line x1="45" y1="115" x2="145" y2="115" stroke="#0095da" stroke-width="1.8"/>
+  <circle cx="45" cy="25" r="3.5" fill="#0095da"/>
+  <circle cx="45" cy="70" r="3.5" fill="#0095da"/>
+  <circle cx="45" cy="115" r="3.5" fill="#0095da"/>
+  <circle cx="95" cy="25" r="3.5" fill="#0095da"/>
+  <circle cx="95" cy="70" r="3.5" fill="#0095da"/>
+  <circle cx="95" cy="115" r="3.5" fill="#0095da"/>
+  <circle cx="145" cy="25" r="3.5" fill="#0095da"/>
+  <circle cx="145" cy="70" r="3.5" fill="#0095da"/>
+  <circle cx="145" cy="115" r="3.5" fill="#0095da"/>
+  <text x="30" y="123" font-size="16" font-weight="bold">A</text>
+  <text x="154" y="30" font-size="16" font-weight="bold">B</text>
+</svg>

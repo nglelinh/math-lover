@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 284" width="296" height="284">
+  <style>.lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0f172a; } .line { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linejoin: round; }</style>
+  <rect x="0" y="0" width="296" height="284" rx="8" fill="#ffffff"/>
+  <circle cx="148.0" cy="142.0" r="112.0" class="line"/>
+  <circle cx="148.0" cy="142.0" r="2.2" fill="#0284c7"/>
+  <polygon points="233.8,214.0 62.2,214.0 167.4,31.7" class="line"/>
+  <line x1="62.2" y1="214.0" x2="233.8" y2="70.0" class="line"/>
+  <line x1="233.8" y1="214.0" x2="233.8" y2="70.0" class="line"/>
+  <line x1="167.4" y1="31.7" x2="233.8" y2="70.0" class="line"/>
+  <line x1="140.9" y1="88.4" x2="267.0" y2="161.2" class="line"/>
+  <text x="237.8" y="230.0" class="lbl">A</text>
+  <text x="50.2" y="230.0" class="lbl">B</text>
+  <text x="163.4" y="23.7" class="lbl">C</text>
+  <text x="239.8" y="66.0" class="lbl">D</text>
+  <text x="206.6" y="116.8" class="lbl">M</text>
+  <text x="221.8" y="156.0" class="lbl">I</text>
+  <text x="154.0" y="156.0" class="lbl">O</text>
+</svg>
