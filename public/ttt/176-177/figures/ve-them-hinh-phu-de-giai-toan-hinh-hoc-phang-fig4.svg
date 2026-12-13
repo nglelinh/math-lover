@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 235" width="270" height="235">
+  <rect width="270" height="235" rx="4" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 13px; }
+    .lbl-sm { font-size: 11px; }
+  </style>
+  <polygon points="90.6,121.0 35.0,210.0 245.0,210.0" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="90.6" y1="121.0" x2="146.3" y2="31.9" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="90.6" y1="121.0" x2="87.5" y2="210.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="90.6" y1="121.0" x2="140.0" y2="210.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="146.3" y1="31.9" x2="140.0" y2="210.0" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="76.6" y="123.0" class="lbl">A</text>
+  <text x="142.3" y="24.9" class="lbl">K</text>
+  <text x="30.0" y="226.0" class="lbl">B</text>
+  <text x="83.5" y="226.0" class="lbl">D</text>
+  <text x="135.0" y="226.0" class="lbl">M</text>
+  <text x="242.0" y="226.0" class="lbl">C</text>
+</svg>

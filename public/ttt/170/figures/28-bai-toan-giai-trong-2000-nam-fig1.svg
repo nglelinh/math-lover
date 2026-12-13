@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 172" width="325" height="172">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 15px; fill: #0f172a; }
+    .lbl-it { font-family: 'Times New Roman', serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+  </style>
+  <rect width="325" height="172" fill="#ffffff"/>
+  <line x1="75" y1="12" x2="75" y2="162" class="line"/>
+  <line x1="25" y1="22" x2="310" y2="95" class="line"/>
+  <line x1="25" y1="138" x2="310" y2="65" class="line"/>
+  <path d="M 75 50 A 15 15 0 0 0 89 39" class="thin"/>
+  <path d="M 75 110 A 15 15 0 0 1 89 121" class="thin"/>
+  <text x="86" y="57" class="lbl">1</text>
+  <text x="86" y="114" class="lbl">2</text>
+  <text x="190" y="55" class="lbl-it">a</text>
+  <text x="190" y="116" class="lbl-it">b</text>
+  <text x="58" y="156" class="lbl-it">c</text>
+
+</svg>

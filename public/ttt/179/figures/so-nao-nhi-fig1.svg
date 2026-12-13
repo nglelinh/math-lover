@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 170" width="520" height="170">
+  <style>
+    .ring { fill: none; stroke: #0088b8; stroke-width: 1.8; }
+    .line { stroke: #0088b8; stroke-width: 1.6; }
+    .num { font-family: Arial, Helvetica, sans-serif; font-size: 20px; fill: #1a1a1a; text-anchor: middle; dominant-baseline: central; }
+    .qmark { font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: bold; fill: #1a1a1a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <!-- Circle 1 -->
+  <circle cx="90" cy="85" r="68" class="ring"/>
+  <line x1="22" y1="85" x2="158" y2="85" class="line"/>
+  <line x1="90" y1="85" x2="54" y2="142.7" class="line"/>
+  <line x1="90" y1="85" x2="126" y2="142.7" class="line"/>
+  <text x="90" y="53" class="num">9</text>
+  <text x="51" y="106" class="num">5</text>
+  <text x="90" y="128" class="num">−4</text>
+  <text x="129" y="106" class="num">2</text>
+
+  <!-- Circle 2 -->
+  <circle cx="260" cy="85" r="68" class="ring"/>
+  <line x1="192" y1="85" x2="328" y2="85" class="line"/>
+  <line x1="260" y1="85" x2="224" y2="142.7" class="line"/>
+  <line x1="260" y1="85" x2="296" y2="142.7" class="line"/>
+  <text x="260" y="53" class="num">15</text>
+  <text x="221" y="106" class="num">−9</text>
+  <text x="260" y="128" class="num">10</text>
+  <text x="299" y="106" class="num">5</text>
+
+  <!-- Circle 3 -->
+  <circle cx="430" cy="85" r="68" class="ring"/>
+  <line x1="362" y1="85" x2="498" y2="85" class="line"/>
+  <line x1="430" y1="85" x2="394" y2="142.7" class="line"/>
+  <line x1="430" y1="85" x2="466" y2="142.7" class="line"/>
+  <text x="430" y="53" class="qmark">?</text>
+  <text x="391" y="106" class="num">9</text>
+  <text x="430" y="128" class="num">11</text>
+  <text x="469" y="106" class="num">−7</text>
+</svg>

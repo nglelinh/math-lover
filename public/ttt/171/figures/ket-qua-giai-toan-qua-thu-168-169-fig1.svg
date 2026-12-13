@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 90" width="360" height="90">
+  <rect width="360" height="90" fill="#fff"/>
+  
+  <g stroke="#008BB0" stroke-width="1.6" fill="none">
+    <polygon points="55,11 89,45 55,79 21,45"/>
+    <line x1="21" y1="45" x2="89" y2="45"/>
+    <line x1="55" y1="11" x2="55" y2="79"/>
+  </g>
+  <g font-family="DejaVu Serif, Georgia, serif" font-size="16" fill="#111" text-anchor="middle">
+    <text x="45" y="40">c</text>
+    <text x="65" y="40">d</text>
+    <text x="45" y="61">f</text>
+    <text x="65" y="61">e</text>
+  </g>
+  <text x="100" y="51" font-family="DejaVu Serif, Georgia, serif" font-size="16" fill="#111">= ce − df</text>
+  
+  <g stroke="#008BB0" stroke-width="1.6" fill="none">
+    <polygon points="235,11 269,45 235,79 201,45"/>
+    <line x1="201" y1="45" x2="269" y2="45"/>
+    <line x1="235" y1="11" x2="235" y2="79"/>
+  </g>
+  <g font-family="DejaVu Serif, Georgia, serif" font-size="16" fill="#111" text-anchor="middle">
+    <text x="225" y="40">2</text>
+    <text x="245" y="40">3</text>
+    <text x="225" y="61">4</text>
+    <text x="245" y="61">1</text>
+  </g>
+  <text x="280" y="51" font-family="DejaVu Serif, Georgia, serif" font-size="16" fill="#111">= −10</text>
+</svg>

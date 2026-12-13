@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 275" width="385" height="275">
+
+  <style>
+    .line { stroke: #1a5276; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a5276; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2980b9; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #2980b9; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+    .fill-soft { fill: #eaf4fb; stroke: #1a5276; stroke-width: 1.6; }
+    .pt { fill: #1a5276; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; fill: #111; }
+    .lbl-it { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; }
+    .lbl-num { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+  </style>
+
+<polygon class="line" points="105.0,100.0 225.0,62.0 340.0,240.0 60.0,240.0"/>
+<line class="line" x1="105.0" y1="100.0" x2="340.0" y2="240.0"/>
+<line class="line" x1="225.0" y1="62.0" x2="60.0" y2="240.0"/>
+<line class="line" x1="60.0" y1="240.0" x2="222.0" y2="57.8"/>
+<line class="line" x1="340.0" y1="240.0" x2="42.6" y2="92.7"/>
+<line class="line" x1="225.0" y1="62.0" x2="145.6" y2="143.7"/>
+<path class="thin" d="M 126.0 93.4 A 22 22 0 0 1 123.9 111.3"/>
+<path class="thin" d="M 129.8 92.2 A 26 26 0 0 1 127.3 113.3"/>
+<path class="thin" d="M 74.6 223.6 A 22 22 0 0 1 82.0 240.0"/>
+<path class="thin" d="M 77.3 220.6 A 26 26 0 0 1 86.0 240.0"/>
+<path class="thin" d="M 315.9 225.7 A 28 28 0 0 1 324.8 216.5"/>
+<path class="thin" d="M 316.0 240.0 A 24 24 0 0 1 318.5 229.3"/>
+<text class="lbl" x="93.0" y="92.0">A</text>
+<text class="lbl" x="231.0" y="56.0">B</text>
+<text class="lbl" x="346.0" y="256.0">C</text>
+<text class="lbl" x="48.0" y="256.0">D</text>
+<text class="lbl" x="131.6" y="137.7">I</text>
+<text class="lbl-it" x="206.0" y="63.8">x</text>
+<text class="lbl-it" x="38.6" y="110.7">y</text>
+</svg>

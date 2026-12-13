@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 152" width="270" height="152">
+  <rect width="270" height="152" rx="4" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 13px; }
+    .lbl-sm { font-size: 11px; }
+  </style>
+  <polygon points="65.0,26.0 35.0,125.0 245.0,125.0" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="65.0" y1="26.0" x2="105.0" y2="125.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="65.0" y1="26.0" x2="175.0" y2="125.0" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="61.0" y="19.0" class="lbl">A</text>
+  <text x="29.0" y="141.0" class="lbl">B</text>
+  <text x="100.0" y="141.0" class="lbl">M</text>
+  <text x="170.0" y="141.0" class="lbl">N</text>
+  <text x="242.0" y="141.0" class="lbl">C</text>
+</svg>

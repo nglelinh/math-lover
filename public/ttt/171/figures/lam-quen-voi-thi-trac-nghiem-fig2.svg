@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 230" width="310" height="230">
+  <rect width="310" height="230" fill="#fff"/>
+  <g stroke="#008BB0" stroke-width="1.6" fill="none">
+    <circle cx="90" cy="115" r="50"/>
+    <circle cx="195" cy="115" r="85"/>
+    <line x1="90" y1="115" x2="195" y2="115"/>
+    <line x1="120" y1="75" x2="120" y2="155"/>
+    <line x1="90" y1="115" x2="120" y2="75"/>
+    <line x1="195" y1="115" x2="120" y2="75"/>
+    <rect x="120" y="107" width="8" height="8" stroke-width="1.1"/>
+  </g>
+  <g font-family="DejaVu Serif, Georgia, serif" font-size="15" fill="#111">
+    <text x="82" y="133">A</text>
+    <text x="114" y="67">B</text>
+    <text x="193" y="134">C</text>
+    <text x="125" y="132">O</text>
+    <text x="114" y="172">E</text>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200" width="440" height="200">
+  <rect width="440" height="200" fill="#ffffff" rx="4"/>
+  <text x="105" y="20" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">Sơ đồ 6 lớp</text>
+  <text x="32" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="end">1</text>
+  <circle cx="42" cy="42" r="3" fill="#0284c7"/>
+  <text x="32" y="72" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="end">2</text>
+  <circle cx="42" cy="68" r="3" fill="#0284c7"/>
+  <text x="32" y="98" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="end">3</text>
+  <circle cx="42" cy="94" r="3" fill="#0284c7"/>
+  <text x="32" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="end">4</text>
+  <circle cx="42" cy="120" r="3" fill="#0284c7"/>
+  <text x="32" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="end">5</text>
+  <circle cx="42" cy="146" r="3" fill="#0284c7"/>
+  <text x="32" y="176" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="end">6</text>
+  <circle cx="42" cy="172" r="3" fill="#0284c7"/>
+  <polyline points="42,42 80,42 80,68 42,68" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="80" y1="55.0" x2="96" y2="55.0" stroke="#0284c7" stroke-width="1.6"/>
+  <polyline points="42,94 80,94 80,120 42,120" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="80" y1="107.0" x2="96" y2="107.0" stroke="#0284c7" stroke-width="1.6"/>
+  <polyline points="42,146 80,146 80,172 42,172" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="80" y1="159.0" x2="96" y2="159.0" stroke="#0284c7" stroke-width="1.6"/>
+  <polyline points="96,55.0 125,55.0 125,107.0 96,107.0" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="125" y1="81.0" x2="141" y2="81.0" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="96" y1="159.0" x2="141" y2="159.0" stroke="#0284c7" stroke-width="1.6"/>
+  <polyline points="141,81.0 168,81.0 168,159.0 141,159.0" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="168" y1="120.0" x2="184" y2="120.0" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="330" y="20" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">Sơ đồ 5 lớp</text>
+  <text x="257" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="end">1</text>
+  <circle cx="267" cy="42" r="3" fill="#0284c7"/>
+  <text x="257" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="end">2</text>
+  <circle cx="267" cy="74" r="3" fill="#0284c7"/>
+  <text x="257" y="110" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="end">3</text>
+  <circle cx="267" cy="106" r="3" fill="#0284c7"/>
+  <text x="257" y="142" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="end">4</text>
+  <circle cx="267" cy="138" r="3" fill="#0284c7"/>
+  <text x="257" y="174" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="end">5</text>
+  <circle cx="267" cy="170" r="3" fill="#0284c7"/>
+  <polyline points="267,42 307,42 307,74 267,74" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="307" y1="58.0" x2="323" y2="58.0" stroke="#0284c7" stroke-width="1.6"/>
+  <polyline points="267,106 307,106 307,138 267,138" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="307" y1="122.0" x2="323" y2="122.0" stroke="#0284c7" stroke-width="1.6"/>
+  <polyline points="323,58.0 353,58.0 353,122.0 323,122.0" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="353" y1="90.0" x2="369" y2="90.0" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="267" y1="170" x2="369" y2="170" stroke="#0284c7" stroke-width="1.6"/>
+  <polyline points="369,90.0 397,90.0 397,170 369,170" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="397" y1="130.0" x2="413" y2="130.0" stroke="#0284c7" stroke-width="1.6"/>
+</svg>

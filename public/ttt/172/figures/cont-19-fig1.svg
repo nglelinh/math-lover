@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 295" width="310" height="295">
+  <rect width="310" height="295" rx="4" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 13px; }
+    .sub { font-size: 9px; }
+  </style>
+  <circle cx="165.0" cy="222.0" r="52.0" fill="none" stroke="#0284c7" stroke-width="1.3"/>
+  <circle cx="167.0" cy="133.7" r="104.0" fill="none" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="174.0" y1="170.8" x2="131.6" y2="261.8" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="131.6" y1="261.8" x2="199.8" y2="260.6" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="199.8" y1="260.6" x2="174.0" y2="170.8" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="131.6" y1="261.8" x2="261.2" y2="177.7" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="199.8" y1="260.6" x2="67.0" y2="162.4" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="261.2" y1="177.7" x2="67.0" y2="162.4" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="174.0" y1="170.8" x2="168.8" y2="237.7" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="215.0" y1="207.7" x2="117.9" y2="200.0" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="216.9" y1="224.9" x2="113.0" y2="222.6" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="168.8" y1="237.7" x2="216.9" y2="224.9" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="168.8" y1="237.7" x2="113.0" y2="222.6" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="174.0" y1="170.8" x2="215.0" y2="207.7" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="174.0" y1="170.8" x2="117.9" y2="200.0" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="261.2" y1="177.7" x2="216.9" y2="224.9" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="170.0" y="163.8" class="lbl">A</text>
+  <text x="117.6" y="271.8" class="lbl">B</text>
+  <text x="205.8" y="270.6" class="lbl">C</text>
+  <text x="165.8" y="252.7" class="lbl">J</text>
+  <text x="193.4" y="220.3" class="lbl">B<tspan dy="3" class="sub">1</tspan></text>
+  <text x="133.5" y="219.4" class="lbl">C<tspan dy="3" class="sub">1</tspan></text>
+  <text x="220.0" y="203.7" class="lbl">B<tspan dy="3" class="sub">0</tspan></text>
+  <text x="99.9" y="198.0" class="lbl">C<tspan dy="3" class="sub">0</tspan></text>
+  <text x="266.2" y="181.7" class="lbl">B<tspan dy="3" class="sub">2</tspan></text>
+  <text x="49.0" y="166.4" class="lbl">C<tspan dy="3" class="sub">2</tspan></text>
+  <text x="221.9" y="230.9" class="lbl">M</text>
+  <text x="99.0" y="228.6" class="lbl">N</text>
+</svg>

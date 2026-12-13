@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <style>
+    .cell { fill: #ffffff; stroke: #0284c7; stroke-width: 1.2; }
+    .bdot { fill: #1a1a1a; stroke: none; }
+    .wdot { fill: #ffffff; stroke: #0284c7; stroke-width: 1.5; }
+    .div { stroke: #1a1a1a; stroke-width: 2.2; }
+  </style>
+  <rect x="16" y="16" width="38" height="38" fill="#0ea5e9" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="54" y="16" width="38" height="38" fill="#0ea5e9" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="92" y="16" width="38" height="38" fill="#0ea5e9" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="130" y="16" width="38" height="38" fill="#0ea5e9" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="168" y="16" width="38" height="38" fill="#0ea5e9" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="206" y="16" width="38" height="38" fill="#ffffff" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="16" y="54" width="38" height="38" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="54" y="54" width="38" height="38" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="92" y="54" width="38" height="38" fill="#0ea5e9" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="130" y="54" width="38" height="38" fill="#ffffff" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="168" y="54" width="38" height="38" fill="#0ea5e9" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="206" y="54" width="38" height="38" fill="#ffffff" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="16" y="92" width="38" height="38" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="54" y="92" width="38" height="38" fill="#0ea5e9" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="92" y="92" width="38" height="38" fill="#0ea5e9" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="130" y="92" width="38" height="38" fill="#ffffff" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="168" y="92" width="38" height="38" fill="#ffffff" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="206" y="92" width="38" height="38" fill="#ffffff" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="16" y="130" width="38" height="38" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="54" y="130" width="38" height="38" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="92" y="130" width="38" height="38" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="130" y="130" width="38" height="38" fill="#a3a3a3" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="168" y="130" width="38" height="38" fill="#a3a3a3" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="206" y="130" width="38" height="38" fill="#ffffff" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="16" y="168" width="38" height="38" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="54" y="168" width="38" height="38" fill="#a3a3a3" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="92" y="168" width="38" height="38" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="130" y="168" width="38" height="38" fill="#a3a3a3" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="168" y="168" width="38" height="38" fill="#ffffff" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="206" y="168" width="38" height="38" fill="#ffffff" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="16" y="206" width="38" height="38" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="54" y="206" width="38" height="38" fill="#a3a3a3" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="92" y="206" width="38" height="38" fill="#a3a3a3" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="130" y="206" width="38" height="38" fill="#a3a3a3" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="168" y="206" width="38" height="38" fill="#a3a3a3" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="206" y="206" width="38" height="38" fill="#a3a3a3" stroke="#0284c7" stroke-width="1.2"/>
+  <circle cx="35.0" cy="35.0" r="9" class="bdot"/>
+  <circle cx="111.0" cy="187.0" r="9" class="bdot"/>
+  <circle cx="149.0" cy="187.0" r="9" class="bdot"/>
+  <circle cx="187.0" cy="187.0" r="9" class="bdot"/>
+  <circle cx="111.0" cy="111.0" r="9" class="wdot"/>
+  <circle cx="149.0" cy="111.0" r="9" class="wdot"/>
+  <circle cx="111.0" cy="149.0" r="9" class="wdot"/>
+  <circle cx="149.0" cy="149.0" r="9" class="wdot"/>
+</svg>

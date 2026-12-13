@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 135" width="470" height="135">
+  <style>
+    .t { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; }
+    .arr { stroke: #0284c7; stroke-width: 1.6; fill: none; }
+  </style>
+  <rect x="0" y="0" width="470" height="135" fill="#ffffff"/>
+  <text class="t" x="95" y="28">Vận tốc xuôi dòng</text>
+  <text class="t" x="190" y="28">&#8722;</text>
+  <text class="t" x="295" y="28">Vận tốc ngược dòng</text>
+  <text class="t" x="415" y="28">= 2 &#183; 2</text>
+  <!-- Arrows -->
+  <line class="arr" x1="95" y1="62" x2="95" y2="38"/><polyline class="arr" points="90,44 95,38 100,44"/>
+  <line class="arr" x1="295" y1="62" x2="295" y2="38"/><polyline class="arr" points="290,44 295,38 300,44"/>
+  <text class="t" x="95" y="80">Khoảng cách AB : 4</text>
+  <text class="t" x="295" y="80">Khoảng cách AB : 5</text>
+  <line class="arr" x1="95" y1="112" x2="95" y2="90"/><polyline class="arr" points="90,96 95,90 100,96"/>
+  <line class="arr" x1="295" y1="112" x2="295" y2="90"/><polyline class="arr" points="290,96 295,90 300,96"/>
+  <text class="t" x="95" y="128">x</text>
+  <text class="t" x="295" y="128">x</text>
+</svg>

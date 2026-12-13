@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 252">
+  <rect width="305" height="252" fill="none"/>
+  <g stroke="#0088cc" stroke-width="1.5" fill="none" stroke-linejoin="round">
+    <polygon points="165.0,118.0 105.0,225.0 225.0,225.0"/>
+    <polygon points="165.0,118.0 105.0,225.0 42.3,119.5"/>
+    <polygon points="165.0,118.0 225.0,225.0 272.0,58.0"/>
+    <line x1="165.0" y1="118.0" x2="165.0" y2="225.0"/>
+    <line x1="105.0" y1="225.0" x2="272.0" y2="58.0"/>
+    <line x1="225.0" y1="225.0" x2="42.3" y2="119.5"/>
+    <line x1="105.0" y1="225.0" x2="165.0" y2="190.4"/>
+    <line x1="225.0" y1="225.0" x2="165.0" y2="165.0"/>
+    <polyline points="169.4,125.9 177.3,121.4 172.9,113.6" stroke-width="1.2"/>
+  </g>
+  <g font-family="sans-serif" font-size="13" fill="#0f172a">
+    <text x="160.0" y="109.0">A</text>
+    <text x="99.0" y="242.0">B</text>
+    <text x="160.0" y="242.0">H</text>
+    <text x="221.0" y="242.0">C</text>
+    <text x="26.3" y="123.5">D</text>
+    <text x="278.0" y="61.0">E</text>
+    <text x="187.9" y="152.1">J</text>
+    <text x="170.0" y="176.0">I</text>
+    <text x="170.0" y="188.4">K</text>
+    <text x="133.9" y="194.1">O</text>
+  </g>
+</svg>

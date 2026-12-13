@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 90" width="430" height="90">
+  <style>
+    .box { fill: #ffffff; stroke: #0284c7; stroke-width: 1.5; }
+    .num { font-family: Arial, sans-serif; font-size: 16px; fill: #0f172a; text-anchor: middle; }
+  </style>
+  <rect x="15" y="12" width="48" height="33" class="box"/>
+  <rect x="15" y="45" width="48" height="33" class="box"/>
+  <text x="39" y="34" class="num">3</text>
+  <text x="39" y="67" class="num">-1</text>
+  <rect x="83" y="12" width="48" height="33" class="box"/>
+  <rect x="83" y="45" width="48" height="33" class="box"/>
+  <text x="107" y="34" class="num">4</text>
+  <text x="107" y="67" class="num">0</text>
+  <rect x="151" y="12" width="48" height="33" class="box"/>
+  <rect x="151" y="45" width="48" height="33" class="box"/>
+  <text x="175" y="34" class="num">6</text>
+  <text x="175" y="67" class="num">3</text>
+  <rect x="219" y="12" width="48" height="33" class="box"/>
+  <rect x="219" y="45" width="48" height="33" class="box"/>
+  <text x="243" y="34" class="num">8</text>
+  <text x="243" y="67" class="num">8</text>
+  <rect x="287" y="12" width="48" height="33" class="box"/>
+  <rect x="287" y="45" width="48" height="33" class="box"/>
+  <text x="311" y="34" class="num">12</text>
+  <text x="311" y="67" class="num">15</text>
+  <rect x="355" y="12" width="48" height="33" class="box"/>
+  <rect x="355" y="45" width="48" height="33" class="box"/>
+  <text x="379" y="34" class="num">?</text>
+  <text x="379" y="67" class="num">?</text>
+</svg>

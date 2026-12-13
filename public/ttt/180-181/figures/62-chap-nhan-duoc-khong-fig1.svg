@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <style>text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #1a202c; }</style>
+  <rect width="300" height="200" fill="#ffffff"/>
+  <circle cx="175" cy="92" r="56" fill="none" stroke="#0088b8" stroke-width="1.8"/>
+  <line x1="25" y1="166" x2="275" y2="166" stroke="#0088b8" stroke-width="1.8"/>
+  <line x1="175" y1="92" x2="175" y2="166" stroke="#0088b8" stroke-width="1.5"/>
+  <line x1="62" y1="166" x2="127.66" y2="62.09" stroke="#0088b8" stroke-width="1.6"/>
+  <line x1="62" y1="166" x2="175" y2="92" stroke="#0088b8" stroke-width="1.5"/>
+  <line x1="175" y1="92" x2="127.66" y2="62.09" stroke="#0088b8" stroke-width="1.5"/>
+  <polyline points="175,157 184,157 184,166" fill="none" stroke="#0088b8" stroke-width="1.2"/>
+  <polyline points="135.3,66.9 130.5,74.5 122.9,69.7" fill="none" stroke="#0088b8" stroke-width="1.2"/>
+  <circle cx="175" cy="92" r="2.5" fill="#0088b8"/>
+  <text x="182" y="95" font-size="14">O</text>
+  <text x="111.6586474096307" y="58.086853476868484" font-size="14">B</text>
+  <text x="62" y="184" text-anchor="middle" font-size="14">A</text>
+  <text x="175" y="184" text-anchor="middle" font-size="14">H</text>
+  <text x="260" y="184" font-size="14" font-style="italic">d</text>
+</svg>

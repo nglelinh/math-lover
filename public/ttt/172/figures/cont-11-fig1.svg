@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210">
+  <rect width="240" height="210" fill="none"/>
+  <!-- Left stick (red) -->
+  <line x1="112" y1="26" x2="46" y2="146" stroke="#3c7a89" stroke-width="14" stroke-linecap="round"/>
+  <!-- Right stick (red) -->
+  <line x1="128" y1="26" x2="194" y2="146" stroke="#3c7a89" stroke-width="14" stroke-linecap="round"/>
+  <!-- Bottom stick (blue) -->
+  <line x1="54" y1="162" x2="186" y2="162" stroke="#5cc4e8" stroke-width="14" stroke-linecap="round"/>
+  <!-- Labels -->
+  <text x="64" y="84" font-family="sans-serif" font-size="14" fill="#1e293b" text-anchor="middle" transform="rotate(-61 64 84)">red</text>
+  <text x="176" y="84" font-family="sans-serif" font-size="14" fill="#1e293b" text-anchor="middle" transform="rotate(61 176 84)">red</text>
+  <text x="120" y="190" font-family="sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">blue</text>
+</svg>

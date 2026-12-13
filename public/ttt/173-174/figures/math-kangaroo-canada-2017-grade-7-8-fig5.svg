@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 60" width="340" height="60">
+  <rect width="340" height="60" fill="#fff"/>
+  <rect x="20" y="27" width="300" height="6" rx="2" fill="#E8F4FA" stroke="#008BB0" stroke-width="1.5"/>
+  <!-- Annie the Ant (2/3 from left = x=220, above) -->
+  <g transform="translate(220,21)" fill="#222">
+    <ellipse cx="-6" cy="0" rx="3" ry="2"/>
+    <ellipse cx="0" cy="0" rx="2.5" ry="1.8"/>
+    <circle cx="5" cy="0" r="2"/>
+    <line x1="-2" y1="2" x2="-4" y2="6" stroke="#222" stroke-width="1"/>
+    <line x1="0" y1="2" x2="0" y2="6" stroke="#222" stroke-width="1"/>
+    <line x1="2" y1="2" x2="4" y2="6" stroke="#222" stroke-width="1"/>
+  </g>
+  <!-- Bob the Beetle (1/4 from left = x=95, below) -->
+  <g transform="translate(95,41)" fill="#008BB0" stroke="#222" stroke-width="1">
+    <ellipse cx="0" cy="0" rx="7" ry="4.5"/>
+    <circle cx="-8" cy="0" r="2.8" fill="#222"/>
+    <line x1="-4" y1="-4" x2="-5" y2="-8"/>
+    <line x1="0" y1="-4.5" x2="0" y2="-8"/>
+    <line x1="4" y1="-4" x2="5" y2="-8"/>
+  </g>
+</svg>

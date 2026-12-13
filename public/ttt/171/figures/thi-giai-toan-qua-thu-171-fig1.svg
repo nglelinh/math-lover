@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 165" width="200" height="165">
+  <defs>
+    <style>
+      .line { fill: none; stroke: #0284c7; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+      .aux { fill: none; stroke: #0369a1; stroke-width: 1.35; }
+      .pt { fill: #0f172a; }
+      .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 17px; fill: #0f172a; }
+    </style>
+  </defs>
+  <rect width="200" height="165" fill="#ffffff"/>
+  <!-- Dividend & divisor -->
+  <text x="34" y="34" class="mono">x 1 0 0</text>
+  <text x="128" y="34" class="mono">x a</text>
+  <!-- Division bar -->
+  <line x1="116" y1="14" x2="116" y2="68" class="line"/>
+  <line x1="116" y1="42" x2="174" y2="42" class="line"/>
+  <!-- First subtraction & quotient -->
+  <text x="34" y="62" class="mono">1 b c</text>
+  <text x="128" y="62" class="mono">e g</text>
+  <line x1="30" y1="70" x2="92" y2="70" class="line"/>
+  <!-- Second step -->
+  <text x="54" y="92" class="mono">1 d 0</text>
+  <text x="54" y="118" class="mono">1 d 0</text>
+  <line x1="50" y1="126" x2="110" y2="126" class="line"/>
+  <!-- Remainder 0 -->
+  <text x="94" y="148" class="mono">0</text>
+</svg>
