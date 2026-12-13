@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" width="160" height="140">
+  <style>
+    .flag { fill: #ffffff; stroke: #0088b8; stroke-width: 1.5; }
+    .pole { stroke: #0088b8; stroke-width: 2.2; stroke-linecap: round; }
+  </style>
+  <line x1="32" y1="12" x2="32" y2="128" class="pole"/>
+  <rect x="32" y="18" width="102" height="68" class="flag"/>
+  <line x1="66" y1="18" x2="66" y2="86" class="flag"/>
+  <line x1="100" y1="18" x2="100" y2="86" class="flag"/>
+  <line x1="32" y1="52" x2="134" y2="52" class="flag"/>
+</svg>

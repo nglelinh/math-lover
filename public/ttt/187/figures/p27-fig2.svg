@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 200" width="230" height="200">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 11px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .dot { fill: #0284c7; }
+  </style>
+  <rect width="230" height="200" fill="#ffffff" rx="4"/>
+  <circle cx="115.0" cy="108.0" r="62.0" class="ln"/>
+  <line x1="111.76" y1="46.08" x2="118.24" y2="169.92" class="ln"/>
+  <line x1="91.77" y1="50.51" x2="54.84" y2="93.00" class="ln-thin"/>
+  <line x1="132.09" y1="48.40" x2="173.26" y2="86.79" class="dash"/>
+  <text x="141.0" y="113.0" text-anchor="middle" class="lbl">I</text>
+  <text x="89.0" y="120.0" text-anchor="middle" class="lbl">II</text>
+  <text x="111.1" y="38.1" text-anchor="middle" class="lbl-sm">M</text>
+  <text x="119.0" y="187.9" text-anchor="middle" class="lbl-sm">N</text>
+  <text x="135.9" y="38.9" text-anchor="middle" class="lbl-sm">A₁</text>
+  <text x="158.1" y="48.2" text-anchor="middle" class="lbl-sm">A₂</text>
+  <text x="176.5" y="64.0" text-anchor="middle" class="lbl-sm">A₃</text>
+  <text x="189.2" y="85.0" text-anchor="middle" class="lbl-sm">A₄</text>
+  <text x="140.7" y="186.7" text-anchor="middle" class="lbl-sm">A₁₀₀₈</text>
+  <text x="86.5" y="41.5" text-anchor="middle" class="lbl-sm">B₁</text>
+  <text x="64.9" y="52.2" text-anchor="middle" class="lbl-sm">B₂</text>
+  <text x="48.9" y="70.7" text-anchor="middle" class="lbl-sm">B₃</text>
+  <text x="39.3" y="93.1" text-anchor="middle" class="lbl-sm">B₄</text>
+  <text x="97.2" y="189.0" text-anchor="middle" class="lbl-sm">B₁₀₀₈</text>
+</svg>

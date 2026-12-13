@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 310" width="310" height="310">
+  <style>
+    .web { stroke: #0088b8; stroke-width: 1.4; fill: none; }
+    .node { fill: #ffffff; stroke: #0088b8; stroke-width: 1.4; }
+    .num { font-family: 'Arial', sans-serif; font-size: 12px; font-weight: bold; fill: #111; text-anchor: middle; }
+  </style>
+  <line x1="155.0" y1="155.0" x2="155.0" y2="23.0" class="web"/>
+  <line x1="155.0" y1="155.0" x2="258.2" y2="72.7" class="web"/>
+  <line x1="155.0" y1="155.0" x2="283.7" y2="184.4" class="web"/>
+  <line x1="155.0" y1="155.0" x2="212.3" y2="273.9" class="web"/>
+  <line x1="155.0" y1="155.0" x2="97.7" y2="273.9" class="web"/>
+  <line x1="155.0" y1="155.0" x2="26.3" y2="184.4" class="web"/>
+  <line x1="155.0" y1="155.0" x2="51.8" y2="72.7" class="web"/>
+  <polygon points="155.0,111.0 189.4,127.6 197.9,164.8 174.1,194.6 135.9,194.6 112.1,164.8 120.6,127.6" class="web"/>
+  <polygon points="155.0,67.0 223.8,100.1 240.8,174.6 193.2,234.3 116.8,234.3 69.2,174.6 86.2,100.1" class="web"/>
+  <polygon points="155.0,23.0 258.2,72.7 283.7,184.4 212.3,273.9 97.7,273.9 26.3,184.4 51.8,72.7" class="web"/>
+  <circle cx="155.0" cy="111.0" r="14" class="node"/>
+  <text x="155.0" y="115.5" class="num">86</text>
+  <circle cx="155.0" cy="67.0" r="14" class="node"/>
+  <circle cx="155.0" cy="23.0" r="14" class="node"/>
+  <circle cx="189.4" cy="127.6" r="14" class="node"/>
+  <circle cx="223.8" cy="100.1" r="14" class="node"/>
+  <circle cx="258.2" cy="72.7" r="14" class="node"/>
+  <text x="258.2" y="77.2" class="num">103</text>
+  <circle cx="197.9" cy="164.8" r="14" class="node"/>
+  <circle cx="240.8" cy="174.6" r="14" class="node"/>
+  <text x="240.8" y="179.1" class="num">99</text>
+  <circle cx="283.7" cy="184.4" r="14" class="node"/>
+  <circle cx="174.1" cy="194.6" r="14" class="node"/>
+  <circle cx="193.2" cy="234.3" r="14" class="node"/>
+  <text x="193.2" y="238.8" class="num">106</text>
+  <circle cx="212.3" cy="273.9" r="14" class="node"/>
+  <circle cx="135.9" cy="194.6" r="14" class="node"/>
+  <text x="135.9" y="199.1" class="num">93</text>
+  <circle cx="116.8" cy="234.3" r="14" class="node"/>
+  <circle cx="97.7" cy="273.9" r="14" class="node"/>
+  <circle cx="112.1" cy="164.8" r="14" class="node"/>
+  <circle cx="69.2" cy="174.6" r="14" class="node"/>
+  <text x="69.2" y="179.1" class="num">89</text>
+  <circle cx="26.3" cy="184.4" r="14" class="node"/>
+  <circle cx="120.6" cy="127.6" r="14" class="node"/>
+  <circle cx="86.2" cy="100.1" r="14" class="node"/>
+  <circle cx="51.8" cy="72.7" r="14" class="node"/>
+  <text x="51.8" y="77.2" class="num">96</text>
+</svg>

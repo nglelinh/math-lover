@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 182" width="290" height="182">
+  <style>
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .cap { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+    .hdr { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect width="290" height="182" fill="#ffffff"/>
+  <line x1="36.0" y1="30.0" x2="256.0" y2="30.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="256.0" y1="30.0" x2="256.0" y2="152.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="256.0" y1="152.0" x2="36.0" y2="152.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="36.0" y1="152.0" x2="36.0" y2="30.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="36.0" y1="86.0" x2="256.0" y2="30.0" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="36.0" y1="86.0" x2="256.0" y2="152.0" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="256.0" y1="30.0" x2="146.0" y2="119.0" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="256.0" y1="152.0" x2="201.0" y2="74.5" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="256.0" y1="30.0" x2="228.5" y2="113.2" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="256.0" y1="152.0" x2="242.2" y2="71.6" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="36.0" y="16.0" class="lbl">A</text>
+  <text x="256.0" y="16.0" class="lbl">B</text>
+  <text x="256.0" y="166.0" class="lbl">C</text>
+  <text x="36.0" y="166.0" class="lbl">D</text>
+  <text x="22.0" y="86.0" class="lbl">E</text>
+  <text x="142.0" y="134.0" class="lbl">F</text>
+  <text x="189.0" y="68.5" class="lbl">G</text>
+  <text x="216.5" y="117.2" class="lbl">H</text>
+  <text x="238.2" y="58.6" class="lbl">I</text>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 295" width="340" height="295">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-it { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 15px; fill: #1e293b; font-weight: 500; }
+    .lbl-q { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 16px; fill: #0284c7; font-weight: 700; }
+    .sub { font-size: 10px; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .num-lg { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 20px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.25; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circ { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .dot { fill: #0284c7; }
+  </style>
+  <rect width="340" height="295" fill="#ffffff" rx="4"/>
+  <polygon points="168.8,270.0 300.5,42.0 37.2,42.0" class="ln"/>
+  <polygon points="170.0,42.0 104.2,158.0 234.1,157.0" class="ln"/>
+  <line x1="170.0" y1="120.0" x2="170.0" y2="42.0" class="ln-thin"/>
+  <line x1="170.0" y1="120.0" x2="104.2" y2="158.0" class="ln-thin"/>
+  <line x1="170.0" y1="120.0" x2="234.1" y2="157.0" class="ln-thin"/>
+  <line x1="188.0" y1="96.0" x2="170.0" y2="42.0" class="ln-thin"/>
+  <line x1="188.0" y1="96.0" x2="104.2" y2="158.0" class="ln-thin"/>
+  <line x1="188.0" y1="96.0" x2="234.1" y2="157.0" class="ln-thin"/>
+  <line x1="188.0" y1="96.0" x2="188.0" y2="42.0" class="ln-thin"/>
+  <line x1="188.0" y1="96.0" x2="98.3" y2="147.8" class="ln-thin"/>
+  <line x1="188.0" y1="96.0" x2="249.0" y2="131.2" class="ln-thin"/>
+  <text x="27.2" y="46.0" text-anchor="end" class="lbl">F</text>
+  <text x="310.5" y="46.0" text-anchor="start" class="lbl">E</text>
+  <text x="168.8" y="288.0" text-anchor="middle" class="lbl">D</text>
+  <text x="168.0" y="34.0" text-anchor="middle" class="lbl">A</text>
+  <text x="192.0" y="34.0" text-anchor="middle" class="lbl">H</text>
+  <text x="94.2" y="174.0" text-anchor="end" class="lbl">B</text>
+  <text x="244.1" y="173.0" text-anchor="start" class="lbl">C</text>
+  <text x="86.3" y="149.8" text-anchor="end" class="lbl">I</text>
+  <text x="259.0" y="137.2" text-anchor="start" class="lbl">K</text>
+  <text x="170.0" y="138.0" text-anchor="middle" class="lbl">T</text>
+  <text x="197.0" y="93.0" text-anchor="start" class="lbl">M</text>
+</svg>

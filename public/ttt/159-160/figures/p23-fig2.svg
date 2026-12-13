@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 195" width="320" height="195">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blk { stroke: #0f172a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .cap { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-style: italic; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .sym { fill: #0284c7; }
+  </style>
+
+  <rect x="0" y="0" width="320" height="195" fill="#ffffff"/>
+
+  <polygon points="70.0,95.0 160.0,43.0 250.0,95.0 160.0,147.0" class="line"/>
+  <line x1="70.0" y1="95.0" x2="250.0" y2="95.0" class="thin"/>
+  <line x1="160.0" y1="43.0" x2="160.0" y2="147.0" class="thin"/>
+  <text x="160.0" y="15.0" class="lbl">(Đỏ)</text>
+  <text x="160.0" y="31.0" class="lbl">P</text>
+  <text x="160.0" y="161.0" class="lbl">Q</text>
+  <text x="160.0" y="177.0" class="lbl">(Vàng)</text>
+  <text x="42.0" y="89.0" class="lbl">M</text>
+  <text x="42.0" y="106.0" class="lbl">(Xanh)</text>
+  <text x="278.0" y="89.0" class="lbl">N</text>
+  <text x="278.0" y="106.0" class="lbl">(Xanh)</text>
+
+</svg>

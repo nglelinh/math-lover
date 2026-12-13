@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 290" width="300" height="290">
+  <rect width="300" height="290" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; text-anchor: middle; }
+  </style>
+  <polygon class="seg" points="150.00,50.00 205.84,68.14 240.35,115.64 240.35,174.36 205.84,221.86 150.00,240.00 94.16,221.86 59.65,174.36 59.65,115.64 94.16,68.14"/>
+  <text class="lbl" x="150.00" y="36.00">A</text>
+  <text class="lbl" x="217.01" y="57.77">B</text>
+  <text class="lbl" x="258.42" y="114.77">C</text>
+  <text class="lbl" x="258.42" y="185.23">D</text>
+  <text class="lbl" x="217.01" y="242.23">E</text>
+  <text class="lbl" x="150.00" y="264.00">F</text>
+  <text class="lbl" x="82.99" y="242.23">G</text>
+  <text class="lbl" x="41.58" y="185.23">H</text>
+  <text class="lbl" x="41.58" y="114.77">I</text>
+  <text class="lbl" x="82.99" y="57.77">J</text>
+</svg>

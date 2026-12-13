@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 155" width="280" height="155" style="background:#ffffff;font-family:'Times New Roman',serif;">
+  <path d="M 40.00 128.00 A 100.00 100.00 0 0 1 240.00 128.00" fill="none" stroke="#0072b2" stroke-width="1.7"/>
+  <line x1="40.00" y1="128.00" x2="240.00" y2="128.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="90.00" y1="41.40" x2="40.00" y2="128.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="90.00" y1="41.40" x2="240.00" y2="128.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="40.00" cy="128.00" r="2.2" fill="#1a202c"/>
+  <circle cx="140.00" cy="128.00" r="2.2" fill="#1a202c"/>
+  <circle cx="240.00" cy="128.00" r="2.2" fill="#1a202c"/>
+  <circle cx="90.00" cy="41.40" r="2.2" fill="#1a202c"/>
+  <text x="36.00" y="145.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">A</text>
+  <text x="140.00" y="145.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">O</text>
+  <text x="244.00" y="145.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">B</text>
+  <text x="86.00" y="31.40" font-size="15" text-anchor="middle" fill="#1a202c" style="">M</text>
+</svg>
