@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 220" width="330" height="220">
+  <rect width="330" height="220" fill="#ffffff"/>
+  <!-- Line d -->
+  <line x1="20" y1="185.0" x2="310" y2="185.0" stroke="#0284c7" stroke-width="1.8"/>
+  <!-- Circles -->
+  <circle cx="105.0" cy="113.0" r="72.0" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="222.6" cy="137.0" r="48.0" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <!-- Segments -->
+  <line x1="105.0" y1="113.0" x2="105.0" y2="185.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="222.6" y1="137.0" x2="222.6" y2="185.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="105.0" y1="113.0" x2="222.6" y2="137.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="105.0" y1="137.0" x2="222.6" y2="137.0" stroke="#0284c7" stroke-width="1.4"/>
+  <!-- Points -->
+  <circle cx="105.0" cy="113.0" r="2.3" fill="#0f172a"/>
+  <circle cx="222.6" cy="137.0" r="2.3" fill="#0f172a"/>
+  <circle cx="175.5" cy="127.4" r="2.3" fill="#0f172a"/>
+  <circle cx="105.0" cy="137.0" r="2.3" fill="#0f172a"/>
+  <!-- Labels -->
+  <text x="83.0" y="109.0" font-family="Times New Roman, serif" font-size="16" fill="#0f172a">O<tspan dy="4" font-size="11">1</tspan></text>
+  <text x="229.6" y="141.0" font-family="Times New Roman, serif" font-size="16" fill="#0f172a">O<tspan dy="4" font-size="11">2</tspan></text>
+  <text x="173.5" y="118.4" font-family="Times New Roman, serif" font-size="16" fill="#0f172a">A</text>
+  <text x="87.0" y="142.0" font-family="Times New Roman, serif" font-size="16" fill="#0f172a">D</text>
+  <text x="100.0" y="204.0" font-family="Times New Roman, serif" font-size="16" fill="#0f172a">B</text>
+  <text x="217.6" y="204.0" font-family="Times New Roman, serif" font-size="16" fill="#0f172a">C</text>
+  <text x="294" y="204.0" font-family="Times New Roman, serif" font-size="16" font-style="italic" fill="#0f172a">d</text>
+</svg>

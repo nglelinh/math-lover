@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 180" width="330" height="180">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="330" height="180" fill="#ffffff"/>
+  <!-- Square DCBA -->
+  <polygon class="line" points="95.0,35.0 205.0,35.0 205.0,145.0 95.0,145.0"/>
+  <!-- Line LK and segments DK, DL, IL -->
+  <line class="line" x1="35.0" y1="145.0" x2="296.7" y2="145.0"/>
+  <line class="line" x1="95.0" y1="35.0" x2="296.7" y2="145.0"/>
+  <line class="line" x1="95.0" y1="35.0" x2="35.0" y2="145.0"/>
+  <line class="line" x1="205.0" y1="95.0" x2="35.0" y2="145.0"/>
+  <!-- Labels -->
+  <text class="lbl" x="89.0" y="27.0">D</text>
+  <text class="lbl" x="200.0" y="27.0">A</text>
+  <text class="lbl" x="211.0" y="93.0">I</text>
+  <text class="lbl" x="30.0" y="165.0">L</text>
+  <text class="lbl" x="90.0" y="165.0">C</text>
+  <text class="lbl" x="200.0" y="165.0">B</text>
+  <text class="lbl" x="292.7" y="165.0">K</text>
+</svg>

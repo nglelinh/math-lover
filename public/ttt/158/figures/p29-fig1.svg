@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 265" width="360" height="265">
+  <style>
+    .seg { stroke: #0284c7; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect width="360" height="265" fill="#ffffff"/>
+  <line class="seg" x1="180.0" y1="47.5" x2="40.0" y2="165.0"/>
+  <line class="seg" x1="180.0" y1="47.5" x2="320.0" y2="165.0"/>
+  <line class="seg" x1="40.0" y1="165.0" x2="320.0" y2="165.0"/>
+  <line class="seg" x1="40.0" y1="165.0" x2="148.3" y2="227.5"/>
+  <line class="seg" x1="320.0" y1="165.0" x2="148.3" y2="227.5"/>
+  <line class="seg" x1="180.0" y1="47.5" x2="148.3" y2="227.5"/>
+  <line class="seg" x1="180.0" y1="47.5" x2="148.3" y2="102.5"/>
+  <line class="seg" x1="40.0" y1="165.0" x2="148.3" y2="102.5"/>
+  <line class="seg" x1="320.0" y1="165.0" x2="148.3" y2="102.5"/>
+  <line class="seg" x1="148.3" y1="102.5" x2="148.3" y2="227.5"/>
+  <circle cx="148.3" cy="102.5" r="2.8" fill="#0f172a"/>
+  <text class="lbl" x="180.0" y="33.5">A</text>
+  <text class="lbl" x="26.0" y="167.0">B</text>
+  <text class="lbl" x="334.0" y="167.0">C</text>
+  <text class="lbl" x="148.3" y="242.5">D</text>
+  <text class="lbl" x="134.3" y="96.5">M</text>
+</svg>

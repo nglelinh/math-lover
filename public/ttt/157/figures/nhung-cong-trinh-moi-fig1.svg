@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 65" width="380" height="65">
+  <style>
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="380" height="65" fill="#ffffff"/>
+  <line x1="40" y1="22" x2="295" y2="22" stroke="#0284c7" stroke-width="2"/>
+  <circle cx="40" cy="22" r="7" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="40" cy="22" r="3" fill="#0284c7"/>
+  <circle cx="195" cy="22" r="4.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="295" cy="22" r="4.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="40" y="48" class="lbl" text-anchor="middle">Hà Nội</text>
+  <text x="195" y="48" class="lbl" text-anchor="middle">Bắc Ninh</text>
+  <text x="295" y="48" class="lbl" text-anchor="middle">Bắc Giang</text>
+  <text x="315" y="27" class="lbl">51 km</text>
+</svg>

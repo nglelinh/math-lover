@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 245" width="360" height="245">
+  <rect width="360" height="245" fill="#ffffff"/>
+  <line x1="18" y1="210.0" x2="342" y2="210.0" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="105.0" cy="128.0" r="82.0" fill="none" stroke="#0284c7" stroke-width="1.7"/>
+  <circle cx="245.3" cy="150.0" r="60.0" fill="none" stroke="#0284c7" stroke-width="1.7"/>
+  <circle cx="180.6" cy="192.6" r="17.4" fill="none" stroke="#0284c7" stroke-width="1.7"/>
+  <!-- Lines -->
+  <line x1="105.0" y1="128.0" x2="105.0" y2="210.0" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="245.3" y1="150.0" x2="245.3" y2="210.0" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="180.6" y1="192.6" x2="180.6" y2="210.0" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="105.0" y1="128.0" x2="245.3" y2="150.0" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="105.0" y1="150.0" x2="245.3" y2="150.0" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="105.0" y1="192.6" x2="245.3" y2="192.6" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="105.0" y1="128.0" x2="180.6" y2="192.6" stroke="#0284c7" stroke-width="1.3"/>
+  <line x1="245.3" y1="150.0" x2="180.6" y2="192.6" stroke="#0284c7" stroke-width="1.3"/>
+  <!-- Points -->
+  <circle cx="105.0" cy="128.0" r="2.2" fill="#0f172a"/>
+  <circle cx="245.3" cy="150.0" r="2.2" fill="#0f172a"/>
+  <circle cx="180.6" cy="192.6" r="2.2" fill="#0f172a"/>
+  <!-- Labels -->
+  <text x="89.0" y="120.0" font-family="Times New Roman, serif" font-size="16" fill="#0f172a">O<tspan dy="4" font-size="11">1</tspan></text>
+  <text x="252.3" y="153.0" font-family="Times New Roman, serif" font-size="16" fill="#0f172a">O<tspan dy="4" font-size="11">2</tspan></text>
+  <text x="175.6" y="184.6" font-family="Times New Roman, serif" font-size="15" fill="#0f172a">O</text>
+  <text x="181.0" y="131.7" font-family="Times New Roman, serif" font-size="15" fill="#0f172a">A</text>
+  <text x="88.0" y="155.0" font-family="Times New Roman, serif" font-size="15" fill="#0f172a">D</text>
+  <text x="86.0" y="196.6" font-family="Times New Roman, serif" font-size="15" fill="#0f172a">M</text>
+  <text x="251.3" y="196.6" font-family="Times New Roman, serif" font-size="15" fill="#0f172a">N</text>
+  <text x="100.0" y="229.0" font-family="Times New Roman, serif" font-size="15" fill="#0f172a">B</text>
+  <text x="175.6" y="229.0" font-family="Times New Roman, serif" font-size="15" fill="#0f172a">E</text>
+  <text x="240.3" y="229.0" font-family="Times New Roman, serif" font-size="15" fill="#0f172a">C</text>
+  <text x="24" y="204.0" font-family="Times New Roman, serif" font-size="15" font-style="italic" fill="#0f172a">d</text>
+</svg>
