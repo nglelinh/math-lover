@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 210" width="270" height="210">
+
+  <style>
+    .line { stroke: #1a5276; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a5276; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2980b9; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .pt { fill: #1a5276; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; fill: #111; }
+  </style>
+
+<circle class="line" cx="135.0" cy="105.0" r="78.0"/>
+<line class="line" x1="57.0" y1="105.0" x2="213.0" y2="105.0"/>
+<line class="line" x1="105.8" y1="32.7" x2="105.8" y2="177.3"/>
+<polygon class="line" points="57.0,105.0 105.8,32.7 213.0,105.0 105.8,177.3"/>
+<circle class="pt" cx="135.0" cy="105.0" r="2.2"/>
+<text class="lbl" x="39.0" y="110.0">B</text>
+<text class="lbl" x="219.0" y="110.0">A</text>
+<text class="lbl" x="99.8" y="24.7">C</text>
+<text class="lbl" x="99.8" y="195.3">E</text>
+<text class="lbl" x="111.8" y="99.0">D</text>
+</svg>

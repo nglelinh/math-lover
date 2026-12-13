@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 350" width="240" height="350">
+  <rect width="240" height="350" fill="#ffffff" rx="4"/>
+  <polygon points="40.0,322.6 200.0,322.6 120.0,24.0" fill="none" stroke="#0284c7" stroke-width="1.7"/>
+  <line x1="149.3" y1="133.3" x2="40.0" y2="322.6" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="120.0" y1="242.6" x2="149.3" y2="133.3" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="120.0" y1="242.6" x2="40.0" y2="322.6" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="120.0" y1="242.6" x2="200.0" y2="322.6" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="120.0" y1="242.6" x2="120.0" y2="24.0" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="120.0" y="16.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">D</text>
+  <text x="163.3" y="131.3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">A</text>
+  <text x="134.0" y="246.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">E</text>
+  <text x="30.0" y="338.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">B</text>
+  <text x="210.0" y="338.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">C</text>
+  <text x="78.0" y="314.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-style="italic" fill="#1e293b" text-anchor="middle">&#946;</text>
+  <text x="85.0" y="288.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-style="italic" fill="#1e293b" text-anchor="middle">&#945;</text>
+  <text x="164.0" y="314.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-style="italic" fill="#1e293b" text-anchor="middle">&#946;</text>
+  <text x="178.0" y="284.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-style="italic" fill="#1e293b" text-anchor="middle">&#947;</text>
+  <text x="131.3" y="167.3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-style="italic" fill="#1e293b" text-anchor="middle">&#945;</text>
+  <text x="151.3" y="169.3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-style="italic" fill="#1e293b" text-anchor="middle">&#947;</text>
+</svg>

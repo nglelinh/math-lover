@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="260" height="225">
+  <rect width="260" height="225" fill="#fff"/>
+  <g stroke="#008BB0" stroke-width="1.4" fill="none">
+    <line x1="15" y1="110" x2="240" y2="110"/>
+    <polyline points="233,106 240,110 233,114"/>
+    <line x1="125" y1="215" x2="125" y2="12"/>
+    <polyline points="121,19 125,12 129,19"/>
+  </g>
+  <polyline points="125,110 99,110 99,84 151,84 151,136 73,136 73,58 177,58 177,162 47,162 47,32 203,32 203,188 151,188" fill="none" stroke="#111" stroke-width="1.7" stroke-linejoin="miter"/>
+  <polyline points="159,183 151,188 159,193" fill="none" stroke="#111" stroke-width="1.7"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111">
+    <text x="244" y="114">x</text>
+    <text x="111" y="18">y</text>
+    <text x="109" y="124">P<tspan dy="3" font-size="9">0</tspan></text>
+    <text x="82" y="106">P<tspan dy="3" font-size="9">1</tspan></text>
+    <text x="85" y="79">P<tspan dy="3" font-size="9">2</tspan></text>
+    <text x="110" y="79">P<tspan dy="3" font-size="9">3</tspan></text>
+    <text x="145" y="79">P<tspan dy="3" font-size="9">4</tspan></text>
+    <text x="155" y="106">P<tspan dy="3" font-size="9">5</tspan></text>
+    <text x="155" y="141">P<tspan dy="3" font-size="9">6</tspan></text>
+  </g>
+</svg>

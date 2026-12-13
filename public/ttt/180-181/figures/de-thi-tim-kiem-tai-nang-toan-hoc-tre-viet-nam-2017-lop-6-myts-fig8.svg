@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220">
+  <rect width="280" height="220" fill="#ffffff" rx="4"/>
+  <polygon points="99.0,39.0 181.0,39.0 205.6,81.6 58.0,110.0" fill="#bae6fd" stroke="none"/>
+  <polygon points="99.0,39.0 181.0,39.0 222.0,110.0 181.0,181.0 99.0,181.0 58.0,110.0" fill="none" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="58.0" y1="110.0" x2="205.6" y2="81.6" stroke="#1e293b" stroke-width="1.6"/>
+  <circle cx="205.6" cy="81.6" r="2.8" fill="#1e293b"/>
+  <text x="93.0" y="29.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">B</text>
+  <text x="187.0" y="29.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">A</text>
+  <text x="217.6" y="79.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">G</text>
+  <text x="235.0" y="115.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">F</text>
+  <text x="189.0" y="197.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">E</text>
+  <text x="91.0" y="197.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">D</text>
+  <text x="44.0" y="115.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">C</text>
+</svg>
