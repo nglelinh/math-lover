@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 225" width="220" height="225">
+  <style>
+    .s { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+  </style>
+  <circle cx="110" cy="110" r="78" class="s"/>
+  <line x1="110.0" y1="32.0" x2="110.0" y2="188.0" class="s"/>
+  <line x1="165.2" y1="54.8" x2="32.0" y2="110.0" class="s"/>
+  <circle cx="110.0" cy="32.0" r="2.6" fill="#0f172a"/>
+  <text x="110.0" y="20.0" text-anchor="middle" class="lbl">A</text>
+  <circle cx="165.2" cy="54.8" r="2.6" fill="#0f172a"/>
+  <text x="176.2" y="46.8" text-anchor="middle" class="lbl">B</text>
+  <circle cx="188.0" cy="110.0" r="2.6" fill="#0f172a"/>
+  <text x="200.0" y="115.0" text-anchor="middle" class="lbl">C</text>
+  <circle cx="165.2" cy="165.2" r="2.6" fill="#0f172a"/>
+  <text x="176.2" y="179.2" text-anchor="middle" class="lbl">D</text>
+  <circle cx="110.0" cy="188.0" r="2.6" fill="#0f172a"/>
+  <text x="110.0" y="206.0" text-anchor="middle" class="lbl">E</text>
+  <circle cx="54.8" cy="165.2" r="2.6" fill="#0f172a"/>
+  <text x="41.8" y="179.2" text-anchor="middle" class="lbl">F</text>
+  <circle cx="32.0" cy="110.0" r="2.6" fill="#0f172a"/>
+  <text x="17.0" y="115.0" text-anchor="middle" class="lbl">G</text>
+  <circle cx="54.8" cy="54.8" r="2.6" fill="#0f172a"/>
+  <text x="41.8" y="46.8" text-anchor="middle" class="lbl">H</text>
+  <text x="120.0" y="91.7" class="lbl">X</text>
+</svg>
