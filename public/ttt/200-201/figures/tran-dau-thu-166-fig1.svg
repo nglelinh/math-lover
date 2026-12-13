@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 208" width="275" height="208">
+  <style>
+    .line { fill: none; stroke: #0099d8; stroke-width: 1.5; stroke-linejoin: round; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  </style>
+  <circle cx="49.4" cy="159.9" r="22.1" class="line"/>
+  <circle cx="167.1" cy="153.0" r="29.0" class="line"/>
+  <line x1="46.0" y1="26.0" x2="24.0" y2="182.0" class="line"/>
+  <line x1="24.0" y1="182.0" x2="254.0" y2="182.0" class="line"/>
+  <line x1="254.0" y1="182.0" x2="46.0" y2="26.0" class="line"/>
+  <line x1="46.0" y1="26.0" x2="76.2" y2="182.0" class="line"/>
+  <line x1="46.0" y1="26.0" x2="151.7" y2="182.0" class="line"/>
+  <line x1="27.6" y1="156.8" x2="184.5" y2="129.9" class="line"/>
+  <line x1="46.0" y1="26.0" x2="49.4" y2="159.9" class="line"/>
+  <line x1="46.0" y1="26.0" x2="167.1" y2="153.0" class="line"/>
+  <line x1="49.4" y1="159.9" x2="27.6" y2="156.8" class="line"/>
+  <line x1="49.4" y1="159.9" x2="48.3" y2="153.2" class="line"/>
+  <line x1="167.1" y1="153.0" x2="184.5" y2="129.9" class="line"/>
+  <line x1="167.1" y1="153.0" x2="163.7" y2="133.4" class="line"/>
+  <line x1="46.0" y1="26.0" x2="67.3" y2="150.0" class="line"/>
+  <text x="46.0" y="18.0" text-anchor="middle" class="lbl">A</text>
+  <text x="24.0" y="198.0" text-anchor="middle" class="lbl">B</text>
+  <text x="76.2" y="198.0" text-anchor="middle" class="lbl">M</text>
+  <text x="151.7" y="198.0" text-anchor="middle" class="lbl">N</text>
+  <text x="254.0" y="198.0" text-anchor="middle" class="lbl">C</text>
+  <text x="17.6" y="160.8" text-anchor="end" class="lbl">X</text>
+  <text x="192.5" y="125.9" text-anchor="start" class="lbl">Y</text>
+  <text x="42.3" y="145.2" text-anchor="end" class="lbl">H₁</text>
+  <text x="159.7" y="125.4" text-anchor="middle" class="lbl">H₂</text>
+  <text x="73.3" y="164.0" text-anchor="start" class="lbl">K</text>
+  <text x="71.0" y="141.7" text-anchor="middle" class="lbl">Z</text>
+  <text x="137.0" y="131.0" text-anchor="end" class="lbl">T</text>
+  <text x="49.4" y="173.9" text-anchor="middle" class="lbl">I₁</text>
+  <text x="167.1" y="168.0" text-anchor="middle" class="lbl">I₂</text>
+</svg>

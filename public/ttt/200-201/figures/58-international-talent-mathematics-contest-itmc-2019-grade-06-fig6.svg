@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" width="280" height="230" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="280" height="230" fill="#ffffff"/>
+  <rect x="34.0" y="56.0" width="114.0" height="134.0" fill="none" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="34.0" y1="100.0" x2="148.0" y2="100.0" stroke="#0095d9" stroke-width="1.5"/>
+  <rect x="81.0" y="73.0" width="20" height="10" fill="#0095d9"/>
+  <rect x="81.0" y="116.0" width="20" height="10" fill="#0095d9"/>
+  <polygon points="34.0,56.0 92.0,26.0 206.0,26.0 148.0,56.0" fill="none" stroke="#0095d9" stroke-width="1.6"/>
+  <polygon points="148.0,56.0 206.0,26.0 206.0,160.0 148.0,190.0" fill="none" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="148.0" y1="100.0" x2="206.0" y2="70.0" stroke="#0095d9" stroke-width="1.4"/>
+  <text x="91.0" y="208.0" font-size="13" fill="#1a2430" text-anchor="middle">36 cm</text>
+  <text x="193.0" y="189.0" font-size="13" fill="#1a2430" text-anchor="middle" transform="rotate(-27,193.0,189.0)">34 cm</text>
+  <text x="232.0" y="52.0" font-size="13" fill="#1a2430" text-anchor="middle">14 cm</text>
+  <text x="232.0" y="119.0" font-size="13" fill="#1a2430" text-anchor="middle">30 cm</text>
+</svg>

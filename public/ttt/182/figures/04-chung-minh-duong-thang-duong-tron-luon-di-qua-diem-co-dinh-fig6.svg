@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 235" width="340" height="235">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+    .fill-l { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 17px; fill: #0f172a; }
+    .lbl-i { font-family: 'Times New Roman', serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 17px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+
+  <circle cx="145" cy="112" r="95" class="thin"/>
+  <circle cx="152" cy="138" r="76" class="line"/>
+  <!-- A=(152,18), B=(80,115), C=(220,130), M=(295,138) -->
+  <!-- Line d through M(295,138) going down-left: E=(222,154), D=(86,184) -->
+  <line x1="50" y1="192" x2="320" y2="132" class="line"/>
+  <line x1="80" y1="115" x2="295" y2="138" class="line"/>
+  <line x1="152" y1="18" x2="80" y2="115" class="thin"/>
+  <line x1="152" y1="18" x2="220" y2="130" class="thin"/>
+  <line x1="152" y1="18" x2="86" y2="184" class="thin"/>
+  <line x1="152" y1="18" x2="222" y2="154" class="thin"/>
+  <line x1="152" y1="18" x2="295" y2="138" class="thin"/>
+  <line x1="80" y1="115" x2="86" y2="184" class="thin"/>
+  <line x1="220" y1="130" x2="222" y2="154" class="thin"/>
+  <circle cx="152" cy="138" r="2.2" class="dot"/>
+  <text x="148" y="14" class="lbl">A</text>
+  <text x="64" y="114" class="lbl">B</text>
+  <text x="212" y="122" class="lbl">C</text>
+  <text x="234" y="80" class="lbl">N</text>
+  <text x="296" y="156" class="lbl">M</text>
+  <text x="226" y="172" class="lbl">E</text>
+  <text x="82" y="205" class="lbl">D</text>
+  <text x="48" y="186" class="lbl">d</text>
+  <text x="146" y="156" class="lbl">O</text>
+
+</svg>

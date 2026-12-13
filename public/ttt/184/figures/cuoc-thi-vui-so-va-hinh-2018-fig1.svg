@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 178" width="270" height="178">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #334155; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; font-style: italic; }
+  .lbl-rm { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #111827; }
+  .lbl-num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; font-weight: 500; fill: #111827; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #111827; }
+</style>
+<rect width="270" height="178" fill="#ffffff"/>
+<rect x="14" y="12" width="44" height="34" class="line"/>
+<rect x="14" y="46" width="44" height="34" class="line"/>
+<text x="36" y="34" text-anchor="middle" class="lbl-num">3</text>
+<text x="36" y="68" text-anchor="middle" class="lbl-num">3</text>
+<rect x="78" y="12" width="44" height="34" class="line"/>
+<rect x="78" y="46" width="44" height="34" class="line"/>
+<text x="100" y="34" text-anchor="middle" class="lbl-num">4</text>
+<text x="100" y="68" text-anchor="middle" class="lbl-num">3</text>
+<rect x="142" y="12" width="44" height="34" class="line"/>
+<rect x="142" y="46" width="44" height="34" class="line"/>
+<text x="164" y="34" text-anchor="middle" class="lbl-num">5</text>
+<text x="164" y="68" text-anchor="middle" class="lbl-num">3</text>
+<rect x="206" y="12" width="44" height="34" class="line"/>
+<rect x="206" y="46" width="44" height="34" class="line"/>
+<text x="228" y="34" text-anchor="middle" class="lbl-num">5</text>
+<text x="228" y="68" text-anchor="middle" class="lbl-num">4</text>
+<rect x="14" y="96" width="44" height="34" class="line"/>
+<rect x="14" y="130" width="44" height="34" class="line"/>
+<text x="36" y="118" text-anchor="middle" class="lbl-num">6</text>
+<text x="36" y="152" text-anchor="middle" class="lbl-num">4</text>
+<rect x="78" y="96" width="44" height="34" class="line"/>
+<rect x="78" y="130" width="44" height="34" class="line"/>
+<text x="100" y="118" text-anchor="middle" class="lbl-num">6</text>
+<text x="100" y="152" text-anchor="middle" class="lbl-num">5</text>
+<rect x="142" y="96" width="44" height="34" class="line"/>
+<rect x="142" y="130" width="44" height="34" class="line"/>
+<text x="164" y="118" text-anchor="middle" class="lbl-num">7</text>
+<text x="164" y="152" text-anchor="middle" class="lbl-num">5</text>
+<rect x="206" y="96" width="44" height="34" class="line"/>
+<rect x="206" y="130" width="44" height="34" class="line"/>
+<text x="228" y="118" text-anchor="middle" class="lbl-num">3</text>
+<text x="228" y="152" text-anchor="middle" class="lbl-num">6</text>
+</svg>

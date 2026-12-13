@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <style>
+    .line { stroke: #1a1a1a; stroke-width: 1.3; fill: none; }
+    .circle { stroke: #1a1a1a; stroke-width: 1.3; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; fill: #1a1a1a; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <!-- Circumcircles (O) and (K) -->
+  <circle class="circle" cx="160.0" cy="170.0" r="79.1" />
+  <circle class="circle" cx="60.0" cy="95.0" r="75.0" />
+
+  <!-- Triangle ABC and extended AC to E -->
+  <line class="line" x1="81.0" y1="23.0" x2="225.0" y2="215.0" />
+  <line class="line" x1="135.0" y1="95.0" x2="95.0" y2="215.0" />
+  <line class="line" x1="95.0" y1="215.0" x2="225.0" y2="215.0" />
+
+  <!-- Altitude AL, AO, BH, CH, OM -->
+  <line class="line" x1="135.0" y1="95.0" x2="135.0" y2="215.0" />
+  <line class="line" x1="135.0" y1="95.0" x2="160.0" y2="170.0" />
+  <line class="line" x1="95.0" y1="215.0" x2="135.0" y2="185.0" />
+  <line class="line" x1="225.0" y1="215.0" x2="135.0" y2="185.0" />
+  <line class="line" x1="160.0" y1="170.0" x2="160.0" y2="215.0" />
+
+  <!-- Line E-N-D-H, KA, KN, AN, K-H-M -->
+  <line class="line" x1="81.0" y1="23.0" x2="135.0" y2="185.0" />
+  <line class="line" x1="60.0" y1="95.0" x2="135.0" y2="95.0" />
+  <line class="line" x1="60.0" y1="95.0" x2="100.5" y2="81.5" />
+  <line class="line" x1="135.0" y1="95.0" x2="100.5" y2="81.5" />
+  <line class="line" x1="60.0" y1="95.0" x2="160.0" y2="215.0" />
+
+  <!-- Points -->
+  <circle class="pt" cx="135.0" cy="95.0" r="2.0" />
+  <circle class="pt" cx="95.0" cy="215.0" r="2.0" />
+  <circle class="pt" cx="225.0" cy="215.0" r="2.0" />
+  <circle class="pt" cx="160.0" cy="170.0" r="2.0" />
+  <circle class="pt" cx="135.0" cy="185.0" r="2.0" />
+  <circle class="pt" cx="135.0" cy="215.0" r="2.0" />
+  <circle class="pt" cx="160.0" cy="215.0" r="2.0" />
+  <circle class="pt" cx="120.0" cy="140.0" r="2.0" />
+  <circle class="pt" cx="81.0" cy="23.0" r="2.0" />
+  <circle class="pt" cx="60.0" cy="95.0" r="2.0" />
+  <circle class="pt" cx="100.5" cy="81.5" r="2.0" />
+
+  <!-- Labels -->
+  <text class="lbl" x="140.0" y="89.0">A</text>
+  <text class="lbl" x="81.0" y="229.0">B</text>
+  <text class="lbl" x="231.0" y="221.0">C</text>
+  <text class="lbl" x="166.0" y="166.0">O</text>
+  <text class="lbl" x="141.0" y="183.0">H</text>
+  <text class="lbl" x="131.0" y="231.0">L</text>
+  <text class="lbl" x="155.0" y="231.0">M</text>
+  <text class="lbl" x="125.0" y="144.0">D</text>
+  <text class="lbl" x="77.0" y="16.0">E</text>
+  <text class="lbl" x="44.0" y="100.0">K</text>
+  <text class="lbl" x="105.5" y="77.5">N</text>
+</svg>

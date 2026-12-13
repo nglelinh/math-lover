@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 205" width="340" height="205">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+    .fill-l { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 17px; fill: #0f172a; }
+    .lbl-i { font-family: 'Times New Roman', serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 17px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+
+  <polygon points="115,28 35,175 295,175" class="line"/>
+  <line x1="75" y1="101.5" x2="205" y2="101.5" class="line"/>
+  <line x1="115" y1="28" x2="115" y2="175" class="thin"/>
+  <line x1="75" y1="101.5" x2="75" y2="175" class="thin"/>
+  <line x1="205" y1="101.5" x2="205" y2="175" class="thin"/>
+  <line x1="75" y1="101.5" x2="115" y2="175" class="thin"/>
+  <line x1="205" y1="101.5" x2="115" y2="175" class="thin"/>
+  <line x1="75" y1="175" x2="205" y2="101.5" class="thin"/>
+  <polyline points="75,166 84,166 84,175" class="thin"/>
+  <polyline points="115,166 124,166 124,175" class="thin"/>
+  <polyline points="205,166 214,166 214,175" class="thin"/>
+  <text x="110" y="21" class="lbl">A</text>
+  <text x="26" y="193" class="lbl">B</text>
+  <text x="70" y="193" class="lbl">D</text>
+  <text x="110" y="193" class="lbl">H</text>
+  <text x="200" y="193" class="lbl">E</text>
+  <text x="292" y="193" class="lbl">C</text>
+  <text x="54" y="102" class="lbl">M</text>
+  <text x="210" y="96" class="lbl">N</text>
+
+</svg>

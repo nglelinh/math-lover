@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 325" width="340" height="325">
+  <defs><style>
+    .circ { stroke: #1a2b3c; stroke-width: 1.4; fill: none; }
+    .seg { stroke: #1a2b3c; stroke-width: 1.35; fill: none; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 700; fill: #1a2b3c; }
+  </style></defs>
+  <circle cx="170.00" cy="165.00" r="135.00" class="circ"/>
+  <circle cx="182.93" cy="170.43" r="46.03" class="circ"/>
+  <line x1="227.05" y1="42.65" x2="59.41" y2="242.43" class="seg"/>
+  <line x1="59.41" y1="242.43" x2="284.49" y2="236.54" class="seg"/>
+  <line x1="284.49" y1="236.54" x2="227.05" y2="42.65" class="seg"/>
+  <line x1="59.41" y1="242.43" x2="268.41" y2="182.25" class="seg"/>
+  <line x1="284.49" y1="236.54" x2="173.41" y2="106.58" class="seg"/>
+  <line x1="268.41" y1="182.25" x2="173.41" y2="106.58" class="seg"/>
+  <line x1="163.91" y1="212.34" x2="228.95" y2="171.56" class="seg"/>
+  <line x1="170.00" y1="165.00" x2="199.79" y2="127.60" class="seg"/>
+  <circle cx="170.00" cy="165.00" r="2.2" fill="#1a2b3c"/>
+  <text x="223.1" y="34.6" class="lbl">A</text>
+  <text x="43.4" y="252.4" class="lbl">B</text>
+  <text x="290.5" y="246.5" class="lbl">C</text>
+  <text x="162.0" y="181.0" class="lbl">O</text>
+  <text x="275.4" y="186.2" class="lbl">P</text>
+  <text x="157.4" y="104.6" class="lbl">Q</text>
+  <text x="158.9" y="229.3" class="lbl">X</text>
+  <text x="214.9" y="183.6" class="lbl">Y</text>
+  <text x="227.9" y="146.4" class="lbl">Z</text>
+  <text x="206.8" y="123.6" class="lbl">T</text>
+</svg>

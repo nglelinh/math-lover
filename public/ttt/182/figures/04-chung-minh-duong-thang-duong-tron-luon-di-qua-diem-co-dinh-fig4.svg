@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" width="340" height="240">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+    .fill-l { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 17px; fill: #0f172a; }
+    .lbl-i { font-family: 'Times New Roman', serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 17px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+
+  <!-- B=(50,190), C=(300,190), O=(175,190), R=125 -->
+  <path d="M 50,190 A 125,125 0 0,1 300,190" class="line"/>
+  <line x1="50" y1="190" x2="300" y2="190" class="line"/>
+  <!-- A=(95,28) -->
+  <line x1="95" y1="28" x2="50" y2="190" class="line"/>
+  <line x1="95" y1="28" x2="300" y2="190" class="line"/>
+  <!-- D on AB & semicircle: approx (69,122), E on AC & semicircle: approx (150,70) -->
+  <circle cx="110" cy="172" r="62" class="thin"/>
+  <line x1="95" y1="28" x2="170" y2="190" class="thin"/>
+  <line x1="69" y1="122" x2="150" y2="70" class="thin"/>
+  <line x1="69" y1="122" x2="122" y2="112" class="thin"/>
+  <line x1="150" y1="70" x2="122" y2="112" class="thin"/>
+  <line x1="122" y1="112" x2="175" y2="190" class="thin"/>
+  <line x1="69" y1="122" x2="175" y2="190" class="thin"/>
+  <line x1="150" y1="70" x2="175" y2="190" class="thin"/>
+  <line x1="78" y1="90" x2="122" y2="112" class="thin"/>
+  <circle cx="110" cy="172" r="2" class="dot"/>
+  <text x="90" y="20" class="lbl">A</text>
+  <text x="150" y="62" class="lbl">E</text>
+  <text x="60" y="92" class="lbl">K</text>
+  <text x="50" y="126" class="lbl">D</text>
+  <text x="128" y="112" class="lbl">M</text>
+  <text x="34" y="202" class="lbl">B</text>
+  <text x="164" y="210" class="lbl">N</text>
+  <text x="180" y="186" class="lbl">O</text>
+  <text x="305" y="202" class="lbl">C</text>
+
+</svg>

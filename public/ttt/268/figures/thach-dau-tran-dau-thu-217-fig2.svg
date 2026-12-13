@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 335" width="340" height="335">
+  <defs><style>
+    .circ { stroke: #9b2242; stroke-width: 1.5; fill: none; }
+    .seg { stroke: #9b2242; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 700; fill: #1a2b3c; }
+  </style></defs>
+  <circle cx="170.00" cy="175.00" r="130.00" class="circ"/>
+  <circle cx="187.83" cy="192.43" r="62.61" class="circ"/>
+  <line x1="210.17" y1="51.36" x2="67.56" y2="255.04" class="seg"/>
+  <line x1="67.56" y1="255.04" x2="272.44" y2="255.04" class="seg"/>
+  <line x1="272.44" y1="255.04" x2="210.17" y2="51.36" class="seg"/>
+  <line x1="210.17" y1="51.36" x2="170.00" y2="305.00" class="seg"/>
+  <line x1="67.56" y1="255.04" x2="170.00" y2="305.00" class="seg"/>
+  <line x1="272.44" y1="255.04" x2="170.00" y2="305.00" class="seg"/>
+  <line x1="247.70" y1="174.12" x2="127.96" y2="210.73" class="seg"/>
+  <line x1="136.54" y1="156.52" x2="239.12" y2="228.34" class="seg"/>
+  <line x1="127.96" y1="210.73" x2="239.12" y2="228.34" class="seg"/>
+  <line x1="170.00" y1="305.00" x2="140.05" y2="207.03" class="seg"/>
+  <line x1="170.00" y1="305.00" x2="127.96" y2="210.73" class="seg"/>
+  <line x1="170.00" y1="305.00" x2="170.00" y2="255.04" class="seg"/>
+  <circle cx="170.00" cy="175.00" r="2.2" fill="#1a2b3c"/>
+  <circle cx="187.83" cy="192.43" r="2.2" fill="#1a2b3c"/>
+  <text x="206.2" y="43.4" class="lbl">A</text>
+  <text x="51.6" y="265.0" class="lbl">B</text>
+  <text x="278.4" y="265.0" class="lbl">C</text>
+  <text x="156.0" y="187.0" class="lbl">O</text>
+  <text x="192.8" y="207.4" class="lbl">I</text>
+  <text x="253.7" y="178.1" class="lbl">E</text>
+  <text x="121.5" y="158.5" class="lbl">F</text>
+  <text x="113.0" y="216.7" class="lbl">K</text>
+  <text x="243.1" y="242.3" class="lbl">L</text>
+  <text x="126.0" y="201.0" class="lbl">H</text>
+  <text x="164.0" y="322.0" class="lbl">M</text>
+  <text x="176.0" y="269.0" class="lbl">N</text>
+</svg>

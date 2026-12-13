@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 118">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-dark { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .fill-blue { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-dark { fill: #0369a1; stroke: #0c4a6e; stroke-width: 1.2; }
+    .fill-gray { fill: #cbd5e1; stroke: #0284c7; stroke-width: 1.3; }
+    .label { font-family: 'Times New Roman', serif; font-size: 16px; fill: #0f172a; }
+    .label-sm { font-family: 'Times New Roman', serif; font-size: 13px; fill: #0f172a; }
+    .sans { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .sans-sm { font-family: Arial, sans-serif; font-size: 11px; fill: #0f172a; }
+  </style>
+
+  <rect x="18" y="77" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <text x="23.5" y="108" text-anchor="middle" class="sans-sm">Hình 1</text>
+  <rect x="52" y="55" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="74" y="55" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="52" y="66" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="63" y="66" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="74" y="66" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="52" y="77" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="63" y="77" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="74" y="77" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <text x="68.5" y="108" text-anchor="middle" class="sans-sm">Hình 2</text>
+  <rect x="108" y="33" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="119" y="33" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="152" y="33" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="108" y="44" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="119" y="44" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="141" y="44" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="152" y="44" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="108" y="55" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="119" y="55" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="130" y="55" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="141" y="55" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="152" y="55" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="108" y="66" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="119" y="66" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="130" y="66" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="141" y="66" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="152" y="66" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="119" y="77" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="152" y="77" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <text x="135.5" y="108" text-anchor="middle" class="sans-sm">Hình 3</text>
+  <rect x="186" y="11" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="197" y="11" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="208" y="11" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="252" y="11" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="186" y="22" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="197" y="22" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="208" y="22" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="241" y="22" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="252" y="22" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="186" y="33" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="197" y="33" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="208" y="33" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="230" y="33" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="241" y="33" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="252" y="33" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="186" y="44" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="197" y="44" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="208" y="44" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="219" y="44" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="230" y="44" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="241" y="44" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="252" y="44" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="186" y="55" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="197" y="55" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="208" y="55" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="219" y="55" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="230" y="55" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="241" y="55" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="252" y="55" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="197" y="66" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="208" y="66" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="241" y="66" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="252" y="66" width="11" height="11" fill="#ffffff" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="208" y="77" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <rect x="252" y="77" width="11" height="11" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.1"/>
+  <text x="224.5" y="108" text-anchor="middle" class="sans-sm">Hình 4</text>
+</svg>

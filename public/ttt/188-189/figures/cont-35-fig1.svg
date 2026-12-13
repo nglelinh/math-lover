@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 165" width="280" height="165">
+  <style>
+    .line { stroke: #0288d1; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #0288d1; stroke-width: 1.25; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect class="line" x="25" y="25" width="230" height="115"/>
+  <line class="thin" x1="140.0" y1="25.0" x2="140.0" y2="140.0"/>
+  <line class="thin" x1="25.0" y1="140.0" x2="55.8" y2="25.0"/>
+  <line class="thin" x1="25.0" y1="140.0" x2="140.0" y2="25.0"/>
+  <line class="thin" x1="25.0" y1="140.0" x2="140.0" y2="109.2"/>
+  <line class="thin" x1="255.0" y1="140.0" x2="140.0" y2="109.2"/>
+  <line class="thin" x1="55.8" y1="25.0" x2="140.0" y2="109.2"/>
+  <line class="thin" x1="55.8" y1="25.0" x2="255.0" y2="140.0"/>
+  <polyline points="140,132 148,132 148,140" fill="none" stroke="#111" stroke-width="1"/>
+  <text class="lbl" x="18" y="19">A</text>
+  <text class="lbl" x="51.8" y="19">H</text>
+  <text class="lbl" x="135" y="19">M</text>
+  <text class="lbl" x="252" y="19">B</text>
+  <text class="lbl" x="18" y="156">D</text>
+  <text class="lbl" x="135" y="156">N</text>
+  <text class="lbl" x="252" y="156">C</text>
+  <text class="lbl" x="105.2" y="49.8">K</text>
+  <text class="lbl" x="146.0" y="106.2">E</text>
+</svg>

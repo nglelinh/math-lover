@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="320" height="210" fill="#ffffff"/>
+  <line x1="36.0" y1="174.0" x2="36.0" y2="34.0" stroke="#0095d9" stroke-width="1.5"/>
+  <line x1="36.0" y1="34.0" x2="278.5" y2="174.0" stroke="#0095d9" stroke-width="1.5"/>
+  <line x1="278.5" y1="174.0" x2="36.0" y2="174.0" stroke="#0095d9" stroke-width="1.5"/>
+  <line x1="36.0" y1="174.0" x2="96.6" y2="69.0" stroke="#0095d9" stroke-width="1.3"/>
+  <line x1="36.0" y1="174.0" x2="157.2" y2="104.0" stroke="#0095d9" stroke-width="1.3"/>
+  <line x1="36.0" y1="174.0" x2="201.6" y2="129.6" stroke="#0095d9" stroke-width="1.3"/>
+  <line x1="278.5" y1="174.0" x2="157.2" y2="141.5" stroke="#0095d9" stroke-width="1.3"/>
+  <line x1="157.2" y1="104.0" x2="157.2" y2="141.5" stroke="#d95f02" stroke-width="1.5"/>
+  <circle cx="36.0" cy="174.0" r="2.2" fill="#1a2430"/>
+  <circle cx="36.0" cy="34.0" r="2.2" fill="#1a2430"/>
+  <circle cx="278.5" cy="174.0" r="2.2" fill="#1a2430"/>
+  <circle cx="96.6" cy="69.0" r="2.2" fill="#1a2430"/>
+  <circle cx="157.2" cy="104.0" r="2.2" fill="#1a2430"/>
+  <circle cx="201.6" cy="129.6" r="2.2" fill="#1a2430"/>
+  <circle cx="157.2" cy="141.5" r="2.2" fill="#1a2430"/>
+  <text x="32.0" y="191.0" font-size="13" fill="#1a2430" text-anchor="middle">A</text>
+  <text x="32.0" y="25.0" font-size="13" fill="#1a2430" text-anchor="middle">B</text>
+  <text x="290.5" y="186.0" font-size="13" fill="#1a2430" text-anchor="middle">C</text>
+  <text x="104.6" y="59.0" font-size="13" fill="#1a2430" text-anchor="middle">H</text>
+  <text x="165.2" y="94.0" font-size="13" fill="#1a2430" text-anchor="middle">M</text>
+  <text x="211.6" y="119.6" font-size="13" fill="#1a2430" text-anchor="middle">D</text>
+  <text x="157.2" y="158.5" font-size="13" fill="#1a2430" text-anchor="middle">I</text>
+</svg>

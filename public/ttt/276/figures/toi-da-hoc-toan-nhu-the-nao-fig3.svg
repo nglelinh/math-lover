@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.6 4.0 413.8 240.0" width="320" height="186">
+  <defs><style> .seg { stroke: #1a2b3c; stroke-width: 1.4; fill: none; } .aux { stroke: #1a2b3c; stroke-width: 1.05; fill: none; } .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; fill: #1a2b3c; } </style></defs>
+  <line x1="175.00" y1="26.00" x2="90.00" y2="185.00" class="seg"/>
+  <line x1="175.00" y1="26.00" x2="125.00" y2="222.00" class="seg"/>
+  <line x1="175.00" y1="26.00" x2="198.00" y2="178.00" class="seg"/>
+  <line x1="136.75" y1="97.55" x2="157.50" y2="94.60" class="seg"/>
+  <line x1="157.50" y1="94.60" x2="187.88" y2="111.12" class="seg"/>
+  <line x1="187.88" y1="111.12" x2="136.75" y2="97.55" class="seg"/>
+  <line x1="90.00" y1="185.00" x2="125.00" y2="222.00" class="seg"/>
+  <line x1="125.00" y1="222.00" x2="198.00" y2="178.00" class="seg"/>
+  <line x1="198.00" y1="178.00" x2="90.00" y2="185.00" class="seg"/>
+  <line x1="136.75" y1="97.55" x2="22.63" y2="113.78" class="aux"/>
+  <line x1="90.00" y1="185.00" x2="22.63" y2="113.78" class="aux"/>
+  <line x1="157.50" y1="94.60" x2="251.53" y2="145.73" class="aux"/>
+  <line x1="125.00" y1="222.00" x2="251.53" y2="145.73" class="aux"/>
+  <line x1="187.88" y1="111.12" x2="392.40" y2="165.40" class="aux"/>
+  <line x1="198.00" y1="178.00" x2="392.40" y2="165.40" class="aux"/>
+  <line x1="22.63" y1="113.78" x2="392.40" y2="165.40" class="seg"/>
+  <text x="170.0" y="19.0" class="lbl">O</text>
+  <text x="122.8" y="99.5" class="lbl">A</text>
+  <text x="163.5" y="96.6" class="lbl">B</text>
+  <text x="193.9" y="109.1" class="lbl">C</text>
+  <text x="72.0" y="195.0" class="lbl">A′</text>
+  <text x="119.0" y="238.0" class="lbl">B′</text>
+  <text x="200.0" y="194.0" class="lbl">C′</text>
+  <text x="253.5" y="139.7" class="lbl">M</text>
+  <text x="398.4" y="169.4" class="lbl">N</text>
+  <text x="7.6" y="117.8" class="lbl">P</text>
+</svg>

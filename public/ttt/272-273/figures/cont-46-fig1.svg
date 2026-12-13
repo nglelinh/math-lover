@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18.0 0.0 244.0 176.0" width="260" height="188">
+<rect x="18.0" y="0.0" width="244.0" height="176.0" fill="#ffffff"/>
+<line x1="220.00" y1="140.00" x2="60.00" y2="140.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="60.00" y1="140.00" x2="220.00" y2="40.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="220.00" y1="40.00" x2="220.00" y2="140.00" stroke="#1e293b" stroke-width="1.5"/>
+<polyline points="211.00,140.00 211.00,131.00 220.00,131.00" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+<path d="M 82.05 126.22 A 26 26 0 0 1 86.00 140.00" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+<text x="232.00" y="146.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+<text x="48.00" y="146.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+<text x="220.00" y="30.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+<text x="95.00" y="134.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">α</text>
+</svg>

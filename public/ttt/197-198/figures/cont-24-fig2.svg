@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 260" width="330" height="260">
+  <style>
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1a202c; font-style: italic; }
+    .lbl-roman { font-family: "Arial", "Helvetica", sans-serif; font-size: 15px; fill: #1a202c; }
+    .lbl-bold { font-family: "Arial", "Helvetica", sans-serif; font-size: 15px; font-weight: bold; fill: #1a202c; }
+    .lbl-sm { font-family: "Arial", "Helvetica", sans-serif; font-size: 13px; fill: #1a202c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="130.0,35.0 45.0,225.0 280.0,225.0" fill="none" stroke="#0088cc" stroke-width="2"/>
+  <line x1="130.0" y1="35.0" x2="162.5" y2="225.0" stroke="#0088cc" stroke-width="1.7"/>
+  <line x1="45.0" y1="225.0" x2="180.0" y2="98.3" stroke="#0088cc" stroke-width="1.7"/>
+  <line x1="45.0" y1="225.0" x2="230.0" y2="161.7" stroke="#0088cc" stroke-width="1.7"/>
+  <line x1="162.5" y1="225.0" x2="230.0" y2="161.7" stroke="#0088cc" stroke-width="1.7"/>
+  <text x="125.0" y="27.0" class="lbl-roman">A</text>
+  <text x="33.0" y="243.0" class="lbl-roman">B</text>
+  <text x="284.0" y="243.0" class="lbl-roman">C</text>
+  <text x="157.5" y="243.0" class="lbl-roman">D</text>
+  <text x="188.0" y="94.3" class="lbl-roman">F</text>
+  <text x="238.0" y="157.7" class="lbl-roman">E</text>
+  <text x="130.2" y="132.0" class="lbl-roman">K</text>
+  <text x="142.0" y="183.0" class="lbl-roman">I</text>
+
+</svg>

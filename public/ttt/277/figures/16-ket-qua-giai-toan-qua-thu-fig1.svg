@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 330" width="430" height="330">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #0f172a; font-style: italic; }
+  </style>
+  <line x1="195.8" y1="38.4" x2="45.0" y2="195.0" class="line"/>
+  <line x1="195.8" y1="38.4" x2="381.4" y2="195.0" class="line"/>
+  <line x1="45.0" y1="195.0" x2="381.4" y2="195.0" class="line"/>
+  <line x1="195.8" y1="38.4" x2="108.3" y2="255.9" class="line"/>
+  <line x1="195.8" y1="38.4" x2="318.1" y2="270.0" class="line"/>
+  <line x1="45.0" y1="195.0" x2="108.3" y2="255.9" class="line"/>
+  <line x1="381.4" y1="195.0" x2="318.1" y2="270.0" class="line"/>
+  <line x1="108.3" y1="255.9" x2="318.1" y2="270.0" class="line"/>
+  <line x1="45.0" y1="195.0" x2="213.2" y2="263.0" class="line"/>
+  <line x1="381.4" y1="195.0" x2="213.2" y2="263.0" class="line"/>
+  <line x1="45.0" y1="195.0" x2="152.0" y2="147.2" class="line"/>
+  <line x1="152.0" y1="147.2" x2="213.2" y2="263.0" class="line"/>
+  <line x1="381.4" y1="195.0" x2="257.0" y2="154.2" class="line"/>
+  <line x1="257.0" y1="154.2" x2="213.2" y2="263.0" class="line"/>
+  <circle cx="195.8" cy="38.4" r="2.2" fill="#0f172a"/>
+  <circle cx="45.0" cy="195.0" r="2.2" fill="#0f172a"/>
+  <circle cx="381.4" cy="195.0" r="2.2" fill="#0f172a"/>
+  <circle cx="132.8" cy="195.0" r="2.2" fill="#0f172a"/>
+  <circle cx="278.5" cy="195.0" r="2.2" fill="#0f172a"/>
+  <circle cx="108.3" cy="255.9" r="2.2" fill="#0f172a"/>
+  <circle cx="318.1" cy="270.0" r="2.2" fill="#0f172a"/>
+  <circle cx="152.0" cy="147.2" r="2.2" fill="#0f172a"/>
+  <circle cx="257.0" cy="154.2" r="2.2" fill="#0f172a"/>
+  <circle cx="213.2" cy="263.0" r="2.2" fill="#0f172a"/>
+  <text x="190.8" y="28.4" class="lbl">A</text>
+  <text x="27.0" y="200.0" class="lbl">B</text>
+  <text x="389.4" y="200.0" class="lbl">C</text>
+  <text x="119.8" y="211.0" class="lbl">I</text>
+  <text x="283.5" y="211.0" class="lbl">J</text>
+  <text x="94.3" y="273.9" class="lbl">D</text>
+  <text x="322.1" y="288.0" class="lbl">E</text>
+  <text x="134.0" y="142.2" class="lbl">N</text>
+  <text x="264.0" y="149.2" class="lbl">K</text>
+  <text x="206.2" y="283.0" class="lbl">M</text>
+</svg>

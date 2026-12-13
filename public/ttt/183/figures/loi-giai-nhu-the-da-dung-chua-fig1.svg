@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 212" width="300" height="212">
+  <style>
+    .ln { stroke: #1a1a1a; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+  </style>
+  <circle cx="195.0" cy="95.0" r="68.0" class="ln"/>
+  <circle cx="195.0" cy="95.0" r="2.2" fill="#1a1a1a"/>
+  <line x1="20" y1="185.0" x2="280" y2="185.0" class="ln"/>
+  <line x1="195.0" y1="95.0" x2="195.0" y2="185.0" class="ln"/>
+  <line x1="45.0" y1="185.0" x2="195.0" y2="95.0" class="ln"/>
+  <line x1="45.0" y1="185.0" x2="140.1" y2="54.9" class="ln"/>
+  <line x1="195.0" y1="95.0" x2="140.1" y2="54.9" class="ln"/>
+  <line x1="195.0" y1="185.0" x2="150.5" y2="146.4" class="ln"/>
+  <line x1="195.0" y1="95.0" x2="150.5" y2="146.4" class="ln"/>
+  <rect x="187.0" y="177.0" width="8" height="8" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="201.0" y="100.0" class="lbl">O</text>
+  <text x="126.1" y="50.9" class="lbl">B</text>
+  <text x="134.5" y="160.4" class="lbl">M</text>
+  <text x="39.0" y="203.0" class="lbl">A</text>
+  <text x="190.0" y="203.0" class="lbl">H</text>
+  <text x="268" y="179.0" class="lbl">d</text>
+</svg>

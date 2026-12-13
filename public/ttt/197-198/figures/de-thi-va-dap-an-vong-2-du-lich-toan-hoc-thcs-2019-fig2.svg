@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 244" width="244" height="244">
+  <style>
+    .grid { stroke: #0099d8; stroke-width: 1.5; fill: none; }
+  </style>
+  <line x1="10" y1="10" x2="10" y2="234" class="grid"/>
+  <line x1="10" y1="10" x2="234" y2="10" class="grid"/>
+  <line x1="38" y1="10" x2="38" y2="234" class="grid"/>
+  <line x1="10" y1="38" x2="234" y2="38" class="grid"/>
+  <line x1="66" y1="10" x2="66" y2="234" class="grid"/>
+  <line x1="10" y1="66" x2="234" y2="66" class="grid"/>
+  <line x1="94" y1="10" x2="94" y2="234" class="grid"/>
+  <line x1="10" y1="94" x2="234" y2="94" class="grid"/>
+  <line x1="122" y1="10" x2="122" y2="234" class="grid"/>
+  <line x1="10" y1="122" x2="234" y2="122" class="grid"/>
+  <line x1="150" y1="10" x2="150" y2="234" class="grid"/>
+  <line x1="10" y1="150" x2="234" y2="150" class="grid"/>
+  <line x1="178" y1="10" x2="178" y2="234" class="grid"/>
+  <line x1="10" y1="178" x2="234" y2="178" class="grid"/>
+  <line x1="206" y1="10" x2="206" y2="234" class="grid"/>
+  <line x1="10" y1="206" x2="234" y2="206" class="grid"/>
+  <line x1="234" y1="10" x2="234" y2="234" class="grid"/>
+  <line x1="10" y1="234" x2="234" y2="234" class="grid"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 235" width="295" height="235">
+  <style>
+    .line { stroke: #1a1a1a; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .arc { stroke: #1a1a1a; stroke-width: 1.1; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #111; }
+    .dim { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <polygon points="48.0,152.0 82.0,93.1 184.0,34.2 252.0,152.0" class="line"/>
+  <line x1="82.0" y1="93.1" x2="150.0" y2="210.9" class="line"/>
+  <line x1="150.0" y1="210.9" x2="252.0" y2="152.0" class="line"/>
+  <path d="M 64.0,152.0 A 16,16 0 0,0 56.0,138.1" class="arc"/>
+  <text x="32.0" y="158.0" class="lbl">A</text>
+  <text x="70.0" y="85.1" class="lbl">B</text>
+  <text x="180.0" y="26.2" class="lbl">C</text>
+  <text x="259.0" y="157.0" class="lbl">D</text>
+  <text x="121.0" y="146.0" class="lbl">E</text>
+  <text x="145.0" y="228.9" class="lbl">K</text>
+  <text x="64" y="146" class="dim">60&#176;</text>
+  <text x="20" y="118" class="dim">1 cm</text>
+  <text x="64" y="168" class="dim">1 cm</text>
+  <text x="155" y="168" class="dim">2 cm</text>
+  <text x="225" y="88" class="dim">2 cm</text>
+  <text x="90" y="42" class="dim">&#8730;3 cm</text>
+</svg>
