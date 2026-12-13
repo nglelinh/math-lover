@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; }
+    .path { stroke: #2563eb; stroke-width: 1.9; fill: none; }
+    .lbl { font-family: Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- Rectangle ABCD -->
+  <rect x="55" y="40" width="160" height="140" class="line"/>
+  <!-- Polyline E-H-G-F -->
+  <polyline points="95,40 55,95 190,180 215,100" class="path"/>
+  <!-- Points -->
+  <circle cx="55" cy="40" r="2.6" class="pt"/>
+  <circle cx="215" cy="40" r="2.6" class="pt"/>
+  <circle cx="215" cy="180" r="2.6" class="pt"/>
+  <circle cx="55" cy="180" r="2.6" class="pt"/>
+  <circle cx="95" cy="40" r="2.6" class="pt"/>
+  <circle cx="55" cy="95" r="2.6" class="pt"/>
+  <circle cx="190" cy="180" r="2.6" class="pt"/>
+  <circle cx="215" cy="100" r="2.6" class="pt"/>
+  <!-- Labels -->
+  <text x="48" y="33" class="lbl">A</text>
+  <text x="91" y="33" class="lbl">E</text>
+  <text x="212" y="33" class="lbl">B</text>
+  <text x="223" y="104" class="lbl">F</text>
+  <text x="216" y="198" class="lbl">C</text>
+  <text x="182" y="198" class="lbl">G</text>
+  <text x="48" y="198" class="lbl">D</text>
+  <text x="38" y="100" class="lbl">H</text>
+  <text x="68" y="33" class="num">20</text>
+  <text x="148" y="33" class="num">60</text>
+  <text x="223" y="74" class="num">30</text>
+  <text x="30" y="142" class="num">70</text>
+</svg>

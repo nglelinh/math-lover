@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 185" width="385" height="185" role="img" aria-label="Kí hiệu các vị trí số a, b, c, d trong phần Kết quả Tìm số vắng mặt">
+  <style>
+    .cell { stroke: #1e293b; stroke-width: 1.4; }
+    .thin { stroke: #64748b; stroke-width: 0.9; fill: none; }
+    .thick { stroke: #0f172a; stroke-width: 2.2; fill: none; }
+    .lbl { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+    .num { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect class="cell" x="30" y="20" width="150" height="130" fill="#ffffff"/>
+  <line class="thick" x1="30" y1="20" x2="105" y2="80"/>
+  <line class="thick" x1="180" y1="20" x2="105" y2="80"/>
+  <line class="thick" x1="105" y1="80" x2="105" y2="150"/>
+  <circle cx="105" cy="80" r="22" fill="#f0f9ff" stroke="#0f172a" stroke-width="1.8"/>
+  <text class="num" x="105" y="42" font-size="18">a</text>
+  <text class="num" x="105" y="80" font-size="18">d</text>
+  <text class="num" x="66" y="122" font-size="18">b</text>
+  <text class="num" x="144" y="122" font-size="18">c</text>
+  <text class="lbl" x="105" y="170">Bài 1</text>
+  <rect class="cell" x="230" y="64" width="42" height="42" fill="#ffffff"/>
+  <text class="num" x="251" y="85" font-size="18">a</text>
+  <rect class="cell" x="272" y="64" width="42" height="42" fill="#ffffff"/>
+  <text class="num" x="293" y="85" font-size="18">b</text>
+  <rect class="cell" x="314" y="64" width="42" height="42" fill="#ffffff"/>
+  <text class="num" x="335" y="85" font-size="18">c</text>
+  <text class="lbl" x="293" y="130">Bài 2</text>
+</svg>

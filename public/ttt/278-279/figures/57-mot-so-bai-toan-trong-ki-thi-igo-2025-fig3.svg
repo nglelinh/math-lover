@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 148" width="250" height="148">
+  <style>
+    .s { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linejoin: round; }
+    .d { stroke: #1e293b; stroke-width: 1.4; stroke-dasharray: 5,4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+  </style>
+  <polygon points="125,25 30,120 220,120" class="s"/>
+  <line x1="125" y1="25" x2="125" y2="120" class="s"/>
+  <line x1="60" y1="90" x2="150" y2="50" class="d"/>
+  <polyline points="125,112 133,112 133,120" stroke="#1e293b" stroke-width="1.1" fill="none"/>
+  <circle cx="77.5" cy="72.5" r="2.2" fill="#0f172a"/>
+  <circle cx="172.5" cy="72.5" r="2.2" fill="#0f172a"/>
+  <circle cx="60" cy="90" r="2.2" fill="#0f172a"/>
+  <circle cx="150" cy="50" r="2.2" fill="#0f172a"/>
+  <text x="120" y="18" class="lbl">A</text>
+  <text x="16" y="134" class="lbl">B</text>
+  <text x="225" y="134" class="lbl">C</text>
+  <text x="119" y="136" class="lbl">M</text>
+  <text x="62.5" y="70.5" class="lbl">K</text>
+  <text x="179.5" y="70.5" class="lbl">N</text>
+  <text x="45" y="88" class="lbl">P</text>
+  <text x="156" y="47" class="lbl">P'</text>
+</svg>
