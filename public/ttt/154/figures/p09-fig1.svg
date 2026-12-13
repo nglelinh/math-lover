@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 232" width="304" height="232">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #0284c7; }
+    .shade { fill: #7dd3fc; stroke: #0284c7; stroke-width: 1.6; stroke-linejoin: round; }
+  </style>
+  <rect width="304" height="232" fill="#ffffff" rx="4"/>
+  <rect x="32" y="20" width="48" height="48" class="ln"/>
+  <text x="56.0" y="49.0" text-anchor="middle" class="lbl">1</text>
+  <rect x="32" y="68" width="48" height="48" class="ln"/>
+  <text x="56.0" y="97.0" text-anchor="middle" class="lbl">2</text>
+  <rect x="80" y="68" width="48" height="48" class="ln"/>
+  <text x="104.0" y="97.0" text-anchor="middle" class="lbl">8</text>
+  <rect x="176" y="68" width="48" height="48" class="ln"/>
+  <text x="200.0" y="97.0" text-anchor="middle" class="lbl">6</text>
+  <rect x="80" y="116" width="48" height="48" class="ln"/>
+  <text x="104.0" y="145.0" text-anchor="middle" class="lbl">3</text>
+  <rect x="128" y="116" width="48" height="48" class="ln"/>
+  <text x="152.0" y="145.0" text-anchor="middle" class="lbl">9</text>
+  <rect x="176" y="116" width="48" height="48" class="ln"/>
+  <text x="200.0" y="145.0" text-anchor="middle" class="lbl">7</text>
+  <rect x="224" y="116" width="48" height="48" class="ln"/>
+  <text x="248.0" y="145.0" text-anchor="middle" class="lbl">5</text>
+  <rect x="128" y="164" width="48" height="48" class="ln"/>
+  <text x="152.0" y="193.0" text-anchor="middle" class="lbl">4</text>
+</svg>

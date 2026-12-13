@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <rect width="100%" height="100%" fill="white"/>
+  <polygon points="130.00,92.00 162.91,111.00 162.91,149.00 130.00,168.00 97.09,149.00 97.09,111.00" fill="none" stroke="#0088cc" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="130.00,56.00 194.09,93.00 194.09,167.00 130.00,204.00 65.91,167.00 65.91,93.00" fill="none" stroke="#0088cc" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="130.00,18.00 226.99,74.00 226.99,186.00 130.00,242.00 33.01,186.00 33.01,74.00" fill="none" stroke="#0088cc" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="130.00" y1="92.00" x2="130.00" y2="18.00" stroke="#0088cc" stroke-width="1.5"/>
+  <line x1="162.91" y1="111.00" x2="226.99" y2="74.00" stroke="#0088cc" stroke-width="1.5"/>
+  <line x1="162.91" y1="149.00" x2="226.99" y2="186.00" stroke="#0088cc" stroke-width="1.5"/>
+  <line x1="130.00" y1="168.00" x2="130.00" y2="242.00" stroke="#0088cc" stroke-width="1.5"/>
+  <line x1="97.09" y1="149.00" x2="33.01" y2="186.00" stroke="#0088cc" stroke-width="1.5"/>
+  <line x1="97.09" y1="111.00" x2="33.01" y2="74.00" stroke="#0088cc" stroke-width="1.5"/>
+  <line x1="162.04" y1="74.50" x2="178.50" y2="46.00" stroke="#0088cc" stroke-width="1.5"/>
+  <line x1="194.09" y1="130.00" x2="226.99" y2="130.00" stroke="#0088cc" stroke-width="1.5"/>
+  <line x1="162.04" y1="185.50" x2="178.50" y2="214.00" stroke="#0088cc" stroke-width="1.5"/>
+  <line x1="97.96" y1="185.50" x2="81.50" y2="214.00" stroke="#0088cc" stroke-width="1.5"/>
+  <line x1="65.91" y1="130.00" x2="33.01" y2="130.00" stroke="#0088cc" stroke-width="1.5"/>
+  <line x1="97.96" y1="74.50" x2="81.50" y2="46.00" stroke="#0088cc" stroke-width="1.5"/>
+  <g font-family="sans-serif" font-size="14" fill="#111111" text-anchor="middle">
+    <text x="130.0" y="136.0">19</text>
+    <text x="154.2" y="93.0">15</text>
+    <text x="150.1" y="53.6">6</text>
+    <text x="190.4" y="76.9">5</text>
+    <text x="178.5" y="135.0">14</text>
+    <text x="210.5" y="111.8">4</text>
+    <text x="210.5" y="158.2">3</text>
+    <text x="154.2" y="177.0">13</text>
+    <text x="190.4" y="193.1">2</text>
+    <text x="150.1" y="216.4">1</text>
+    <text x="105.8" y="177.0">18</text>
+    <text x="109.9" y="216.4">12</text>
+    <text x="69.6" y="193.1">11</text>
+    <text x="81.5" y="135.0">17</text>
+    <text x="49.5" y="158.2">10</text>
+    <text x="49.5" y="111.8">9</text>
+    <text x="105.8" y="93.0">16</text>
+    <text x="69.6" y="76.9">8</text>
+    <text x="109.9" y="53.6">7</text>
+  </g>
+</svg>

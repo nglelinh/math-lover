@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 200" width="365" height="200">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #111; }
+  </style>
+
+  <!-- Top row: folding steps -->
+  <rect x="18" y="16" width="90" height="46" fill="#77ccf5" stroke="#111" stroke-width="1.1"/>
+  <line x1="48" y1="16" x2="48" y2="62" stroke="#111" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="78" y1="16" x2="78" y2="62" stroke="#111" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="122" y="44" font-size="16" style="fill:#0095da">→</text>
+  <!-- Z-fold schematic -->
+  <polygon points="150,24 220,30 226,56 156,50" fill="#77ccf5" stroke="#111" stroke-width="1"/>
+  <polygon points="150,24 214,34 208,60 144,50" fill="#9cd9f8" stroke="#111" stroke-width="1"/>
+  <polygon points="150,24 210,36 218,62 158,50" fill="#77ccf5" stroke="#111" stroke-width="1"/>
+  <text x="242" y="44" font-size="16" style="fill:#0095da">→</text>
+  <!-- Folded & cut piece: top-right corner chamfer, bottom-middle semi-circle -->
+  <path d="M 270 26 L 318 26 L 330 38 L 330 56 L 309 56 A 9 9 0 0 0 291 56 L 270 56 Z" fill="#77ccf5" stroke="#111" stroke-width="1.2"/>
+
+  <!-- Options (A)-(E) -->
+  <!-- (A) -->
+  <text x="12" y="102" font-size="12">(A)</text>
+  <g transform="translate(36, 86)">
+    <path d="M 8 0 L 64 0 L 72 8 L 72 34 L 64 42 L 8 42 L 0 34 L 0 8 Z" fill="#77ccf5" stroke="#111" stroke-width="1.1"/>
+    <line x1="24" y1="0" x2="24" y2="42" stroke="#111" stroke-width="0.9"/>
+    <line x1="48" y1="0" x2="48" y2="42" stroke="#111" stroke-width="0.9"/>
+    <circle cx="24" cy="21" r="7" fill="#fff" stroke="#111" stroke-width="1"/>
+    <circle cx="48" cy="21" r="7" fill="#fff" stroke="#111" stroke-width="1"/>
+  </g>
+  <!-- (B) -->
+  <text x="128" y="102" font-size="12">(B)</text>
+  <g transform="translate(152, 86)">
+    <path d="M 8 0 L 40 0 L 48 8 L 56 0 L 72 0 L 72 14 A 7 7 0 0 0 72 28 L 72 42 L 0 42 L 0 8 Z" fill="#77ccf5" stroke="#111" stroke-width="1.1"/>
+    <line x1="24" y1="0" x2="24" y2="42" stroke="#111" stroke-width="0.9"/>
+    <line x1="48" y1="8" x2="48" y2="42" stroke="#111" stroke-width="0.9"/>
+    <circle cx="24" cy="21" r="7" fill="#fff" stroke="#111" stroke-width="1"/>
+  </g>
+  <!-- (C) -->
+  <text x="244" y="102" font-size="12">(C)</text>
+  <g transform="translate(268, 86)">
+    <path d="M 8 0 L 24 0 L 24 8 L 32 0 L 48 0 L 48 8 L 56 0 L 72 0 L 72 14 A 7 7 0 0 0 72 28 L 72 42 L 0 42 L 0 8 Z" fill="#77ccf5" stroke="#111" stroke-width="1.1"/>
+    <line x1="24" y1="0" x2="24" y2="42" stroke="#111" stroke-width="0.9"/>
+    <line x1="48" y1="0" x2="48" y2="42" stroke="#111" stroke-width="0.9"/>
+    <path d="M 24 14 A 7 7 0 0 0 24 28 Z" fill="#fff" stroke="#111" stroke-width="1"/>
+    <path d="M 48 14 A 7 7 0 0 0 48 28 Z" fill="#fff" stroke="#111" stroke-width="1"/>
+  </g>
+  <!-- (D) -->
+  <text x="64" y="160" font-size="12">(D)</text>
+  <g transform="translate(88, 144)">
+    <path d="M 8 0 L 72 0 L 72 14 A 7 7 0 0 0 72 28 L 72 42 L 0 42 L 0 8 Z" fill="#77ccf5" stroke="#111" stroke-width="1.1"/>
+    <line x1="24" y1="0" x2="24" y2="42" stroke="#111" stroke-width="0.9"/>
+    <line x1="48" y1="0" x2="48" y2="42" stroke="#111" stroke-width="0.9"/>
+    <circle cx="24" cy="21" r="7" fill="#fff" stroke="#111" stroke-width="1"/>
+  </g>
+  <!-- (E) -->
+  <text x="196" y="160" font-size="12">(E)</text>
+  <g transform="translate(220, 144)">
+    <path d="M 8 0 L 64 0 L 72 8 L 72 14 A 7 7 0 0 0 72 28 L 72 42 L 0 42 L 0 8 Z" fill="#77ccf5" stroke="#111" stroke-width="1.1"/>
+    <line x1="24" y1="0" x2="24" y2="42" stroke="#111" stroke-width="0.9"/>
+    <line x1="48" y1="0" x2="48" y2="42" stroke="#111" stroke-width="0.9"/>
+    <circle cx="24" cy="21" r="7" fill="#fff" stroke="#111" stroke-width="1"/>
+  </g>
+
+</svg>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 175" width="270" height="175">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13.5px; fill: #1e293b; font-weight: 500; }
+    .lbl-it { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-style: italic; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 600; }
+    .num-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 10px; fill: #1e293b; font-weight: 600; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dark { stroke: #1e293b; stroke-width: 1.45; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: #7dd3fc; fill-opacity: 0.7; stroke: none; }
+    .arr { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+  </style>
+  <rect width="270" height="175" fill="#ffffff" rx="4"/>
+
+  <rect x="35" y="105" width="200" height="40" class="ln-dark"/>
+  <rect x="35" y="55.56" width="89.44" height="89.44" class="ln-dark"/>
+  <!-- Cut line from P_left(35,65) through E(124.44,105) to M(213.89,145) -->
+  <line x1="35" y1="65" x2="213.89" y2="145" class="ln-dark"/>
+  <!-- Small horizontal cut for piece 4 -->
+  <line x1="103.32" y1="95.56" x2="124.44" y2="95.56" class="ln-dark"/>
+
+  <text x="35" y="48" text-anchor="middle" class="lbl">H</text>
+  <text x="124.44" y="48" text-anchor="middle" class="lbl">K</text>
+  <text x="25" y="109" text-anchor="end" class="lbl">D</text>
+  <text x="131" y="99" text-anchor="start" class="lbl">E</text>
+  <text x="235" y="98" text-anchor="middle" class="lbl">C</text>
+  <text x="35" y="162" text-anchor="middle" class="lbl">A</text>
+  <text x="124.44" y="162" text-anchor="middle" class="lbl">F</text>
+  <text x="213.89" y="162" text-anchor="middle" class="lbl">M</text>
+  <text x="238" y="162" text-anchor="middle" class="lbl">B</text>
+
+  <text x="80" y="130" text-anchor="middle" class="num">1</text>
+  <text x="58" y="96" text-anchor="middle" class="num">2</text>
+  <text x="90" y="78" text-anchor="middle" class="num">3</text>
+  <text x="205" y="128" text-anchor="middle" class="num">3</text>
+  <text x="118" y="103" text-anchor="middle" class="num-sm">4</text>
+
+</svg>

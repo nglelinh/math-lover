@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 275" width="320" height="275">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #0284c7; }
+  </style>
+  <rect width="320" height="275" fill="#ffffff" rx="4"/>
+
+  <!-- Circle (O) -->
+  <circle cx="105.0" cy="175.0" r="64.0" class="ln"/>
+
+  <!-- Line d (vertical through M, P, I, Q) -->
+  <line x1="131.0" y1="18.0" x2="131.0" y2="262.0" class="ln"/>
+
+  <!-- Diameter AB extended to K -->
+  <line x1="41.0" y1="175.0" x2="262.5" y2="175.0" class="ln"/>
+
+  <!-- Triangle MAB -->
+  <line x1="41.0" y1="175.0" x2="131.0" y2="40.0" class="ln"/>
+  <line x1="169.0" y1="175.0" x2="131.0" y2="40.0" class="ln"/>
+
+  <!-- Altitudes AD and BC intersecting at H -->
+  <line x1="41.0" y1="175.0" x2="159.6" y2="141.6" class="ln-thin"/>
+  <line x1="169.0" y1="175.0" x2="80.4" y2="115.9" class="ln-thin"/>
+
+  <!-- Secant CD extended to K -->
+  <line x1="80.4" y1="115.9" x2="262.5" y2="175.0" class="ln"/>
+
+  <!-- Tangents KP and KQ -->
+  <line x1="262.5" y1="175.0" x2="131.0" y2="116.5" class="ln"/>
+  <line x1="262.5" y1="175.0" x2="131.0" y2="233.5" class="ln"/>
+
+  <!-- Auxiliary segments OC, OP, CI -->
+  <line x1="105.0" y1="175.0" x2="80.4" y2="115.9" class="ln-thin"/>
+  <line x1="105.0" y1="175.0" x2="131.0" y2="116.5" class="ln-thin"/>
+  <line x1="80.4" y1="115.9" x2="131.0" y2="175.0" class="ln-thin"/>
+
+  <!-- Right-angle symbol at I -->
+  <polyline points="124.0,175.0 124.0,168.0 131.0,168.0" class="ln-thin"/>
+
+  <!-- Points -->
+  <circle cx="105.0" cy="175.0" r="2.3" class="dot"/>
+  <circle cx="41.0" cy="175.0" r="2.3" class="dot"/>
+  <circle cx="169.0" cy="175.0" r="2.3" class="dot"/>
+  <circle cx="131.0" cy="175.0" r="2.3" class="dot"/>
+  <circle cx="131.0" cy="116.5" r="2.3" class="dot"/>
+  <circle cx="131.0" cy="233.5" r="2.3" class="dot"/>
+  <circle cx="131.0" cy="40.0" r="2.3" class="dot"/>
+  <circle cx="80.4" cy="115.9" r="2.3" class="dot"/>
+  <circle cx="159.6" cy="141.6" r="2.3" class="dot"/>
+  <circle cx="131.0" cy="149.7" r="2.3" class="dot"/>
+  <circle cx="262.5" cy="175.0" r="2.3" class="dot"/>
+
+  <!-- Labels -->
+  <text x="28.0" y="180.0" class="lbl">A</text>
+  <text x="101.0" y="191.0" class="lbl">O</text>
+  <text x="136.0" y="191.0" class="lbl">I</text>
+  <text x="174.0" y="191.0" class="lbl">B</text>
+  <text x="268.5" y="180.0" class="lbl">K</text>
+  <text x="137.0" y="44.0" class="lbl">M</text>
+  <text x="117.0" y="78.0" class="lbl">d</text>
+  <text x="137.0" y="111.5" class="lbl">P</text>
+  <text x="137.0" y="247.5" class="lbl">Q</text>
+  <text x="66.4" y="111.9" class="lbl">C</text>
+  <text x="165.6" y="137.6" class="lbl">D</text>
+  <text x="137.0" y="153.7" class="lbl">H</text>
+</svg>

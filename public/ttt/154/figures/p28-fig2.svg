@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 185" width="280" height="185">
+  <defs>
+    <marker id="arr-p28" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#9d174d"/>
+    </marker>
+  </defs>
+  <style>
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="280" height="185" fill="#ffffff"/>
+  <line x1="76" y1="152" x2="76" y2="28" stroke="#9d174d" stroke-width="1.8"/>
+  <polygon points="76,152 152,76 228,152" fill="none" stroke="#9d174d" stroke-width="1.8" stroke-linejoin="round"/>
+  <polyline points="143.5,84.5 152.0,93.0 160.5,84.5" fill="none" stroke="#9d174d" stroke-width="1.4"/>
+  <path d="M 76 118 A 34 34 0 0 1 110 152" fill="none" stroke="#9d174d" stroke-width="1.5" marker-end="url(#arr-p28)"/>
+  <circle cx="76" cy="62" r="2.2" fill="#9d174d"/>
+  <text x="40" y="40" class="lbl">Bắc</text>
+  <text x="84" y="66" class="lbl">B</text>
+  <text x="147" y="68" class="lbl">Q</text>
+  <text x="71" y="170" class="lbl">P</text>
+  <text x="223" y="170" class="lbl">R</text>
+</svg>

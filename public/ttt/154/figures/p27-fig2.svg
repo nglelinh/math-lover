@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 278" width="350" height="278">
+  <defs>
+    <marker id="arr-north" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <style>
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="350" height="278" fill="#ffffff"/>
+  <line x1="175" y1="138" x2="175.0" y2="50.0" stroke="#0284c7" stroke-width="1.6" marker-end="url(#arr-north)"/><text x="175.0" y="36.0" class="lbl" text-anchor="middle">B (000°)</text><line x1="175" y1="138" x2="237.2" y2="75.8" stroke="#0284c7" stroke-width="1.6"/><text x="247.2" y="67.8" class="lbl" text-anchor="start">ĐB (045°)</text><line x1="175" y1="138" x2="263.0" y2="138.0" stroke="#0284c7" stroke-width="1.6"/><text x="273.0" y="142.0" class="lbl" text-anchor="start">Đ (090°)</text><line x1="175" y1="138" x2="237.2" y2="200.2" stroke="#0284c7" stroke-width="1.6"/><text x="247.2" y="214.2" class="lbl" text-anchor="start">ĐN (135°)</text><line x1="175" y1="138" x2="175.0" y2="226.0" stroke="#0284c7" stroke-width="1.6"/><text x="175.0" y="244.0" class="lbl" text-anchor="middle">N (180°)</text><line x1="175" y1="138" x2="112.8" y2="200.2" stroke="#0284c7" stroke-width="1.6"/><text x="102.8" y="214.2" class="lbl" text-anchor="end">TN (225°)</text><line x1="175" y1="138" x2="87.0" y2="138.0" stroke="#0284c7" stroke-width="1.6"/><text x="77.0" y="142.0" class="lbl" text-anchor="end">T (270°)</text><line x1="175" y1="138" x2="112.8" y2="75.8" stroke="#0284c7" stroke-width="1.6"/><text x="102.8" y="67.8" class="lbl" text-anchor="end">TB (315°)</text>
+  <path d="M 175.0 94.0 A 44 44 0 0 1 206.1 106.9" fill="none" stroke="#0284c7" stroke-width="1.6" marker-end="url(#arr-north)"/>
+  <circle cx="175" cy="138" r="3" fill="#0284c7"/>
+  <circle cx="216.0" cy="97.0" r="3.2" fill="#0284c7"/>
+  <text x="159" y="130" class="lbl">O</text>
+  <text x="202.0" y="91.0" class="lbl">P</text>
+</svg>

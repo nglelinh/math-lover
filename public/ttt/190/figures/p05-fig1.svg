@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 275" width="540" height="275">
+  <style>
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .cap { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+    .hdr { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect width="540" height="275" fill="#ffffff"/>
+  <line x1="36" y1="57" x2="73" y2="98" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="36" y1="57" x2="76" y2="30" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="36" y1="57" x2="136" y2="72" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="76" y1="30" x2="136" y2="72" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="136" y1="72" x2="123" y2="26" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="36" cy="57" r="8.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="73" cy="98" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="76" cy="30" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="136" cy="72" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="123" cy="26" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="86" y="126" class="cap">(A)</text>
+  <line x1="270" y1="86" x2="204" y2="98" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="270" y1="86" x2="213" y2="46" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="204" y1="98" x2="213" y2="46" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="213" y1="46" x2="296" y2="22" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="296" y1="22" x2="334" y2="100" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="270" y1="86" x2="334" y2="100" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="270" cy="86" r="8.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="204" cy="98" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="213" cy="46" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="334" cy="100" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="296" cy="22" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="270" y="126" class="cap">(B)</text>
+  <line x1="404" y1="46" x2="420" y2="98" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="420" y1="98" x2="432" y2="30" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="420" y1="98" x2="476" y2="74" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="432" y1="30" x2="476" y2="74" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="476" y1="74" x2="494" y2="42" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="432" cy="30" r="8.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="420" cy="98" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="404" cy="46" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="476" cy="74" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="494" cy="42" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="450" y="126" class="cap">(C)</text>
+  <line x1="130" y1="232" x2="136" y2="198" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="130" y1="232" x2="168" y2="198" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="136" y1="198" x2="168" y2="198" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="136" y1="198" x2="168" y2="164" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="168" y1="164" x2="198" y2="176" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="168" y1="198" x2="198" y2="176" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="168" cy="198" r="8.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="130" cy="232" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="136" cy="198" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="168" cy="164" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="198" cy="176" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="158" y="260" class="cap">(D)</text>
+  <line x1="314" y1="232" x2="364" y2="162" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="314" y1="232" x2="372" y2="200" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="314" y1="232" x2="442" y2="222" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="364" y1="162" x2="372" y2="200" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="372" y1="200" x2="442" y2="222" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="372" y1="200" x2="446" y2="176" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="314" cy="232" r="8.5" fill="#0284c7" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="364" cy="162" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="372" cy="200" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="442" cy="222" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="446" cy="176" r="8.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="384" y="260" class="cap">(E)</text>
+</svg>

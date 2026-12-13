@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 290" width="330" height="290">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .shade { fill: #7dd3fc; fill-opacity: 0.75; stroke: #0284c7; stroke-width: 1.8; stroke-linejoin: round; }
+  </style>
+
+  <rect x="0" y="0" width="330" height="290" fill="#ffffff"/>
+
+  <rect x="40" y="35" width="250" height="225" class="line"/>
+  <rect x="85" y="105" width="135" height="100" class="shade"/>
+  <!-- Extensions -->
+  <line x1="85" y1="105" x2="85" y2="35" class="line"/>
+  <line x1="220" y1="105" x2="290" y2="105" class="line"/>
+  <line x1="220" y1="205" x2="220" y2="260" class="line"/>
+  <line x1="85" y1="205" x2="40" y2="205" class="line"/>
+  <!-- Labels -->
+  <text x="85" y="23" class="lbl">H</text>
+  <text x="73" y="105" class="lbl">A</text>
+  <text x="222" y="93" class="lbl">B</text>
+  <text x="302" y="105" class="lbl">E</text>
+  <text x="28" y="205" class="lbl">G</text>
+  <text x="85" y="219" class="lbl">D</text>
+  <text x="232" y="205" class="lbl">C</text>
+  <text x="224" y="274" class="lbl">F</text>
+  <!-- Numbers -->
+  <text x="101" y="70.0" class="num">90</text>
+  <text x="255.0" y="120" class="num">80</text>
+  <text x="62.5" y="193" class="num">50</text>
+  <text x="204" y="232.5" class="num">70</text>
+
+</svg>

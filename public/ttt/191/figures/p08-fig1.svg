@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 226 226" width="226" height="226">
+  <style>
+    .shade { fill: #c6e2ee; stroke: none; }
+    .grid { stroke: #0088cc; stroke-width: 1.2; }
+    .poly { fill: none; stroke: #0077b3; stroke-width: 1.8; stroke-linejoin: round; }
+    .dot { fill: #0088cc; }
+    .lbl { font-family: 'Arial', sans-serif; font-size: 11px; fill: #111; text-anchor: middle; }
+  </style>
+  <polygon points="18,56 56,18 94,56 132,18 208,18 170,56 170,94 208,170 170,208 94,170 56,208" class="shade"/>
+  <line x1="18" y1="18" x2="18" y2="208" class="grid"/>
+  <line x1="18" y1="18" x2="208" y2="18" class="grid"/>
+  <line x1="56" y1="18" x2="56" y2="208" class="grid"/>
+  <line x1="18" y1="56" x2="208" y2="56" class="grid"/>
+  <line x1="94" y1="18" x2="94" y2="208" class="grid"/>
+  <line x1="18" y1="94" x2="208" y2="94" class="grid"/>
+  <line x1="132" y1="18" x2="132" y2="208" class="grid"/>
+  <line x1="18" y1="132" x2="208" y2="132" class="grid"/>
+  <line x1="170" y1="18" x2="170" y2="208" class="grid"/>
+  <line x1="18" y1="170" x2="208" y2="170" class="grid"/>
+  <line x1="208" y1="18" x2="208" y2="208" class="grid"/>
+  <line x1="18" y1="208" x2="208" y2="208" class="grid"/>
+  <polygon points="18,56 56,18 94,56 132,18 208,18 170,56 170,94 208,170 170,208 94,170 56,208" class="poly"/>
+  <circle cx="18" cy="18" r="2.8" class="dot"/>
+  <circle cx="56" cy="18" r="2.8" class="dot"/>
+  <circle cx="94" cy="18" r="2.8" class="dot"/>
+  <circle cx="132" cy="18" r="2.8" class="dot"/>
+  <circle cx="170" cy="18" r="2.8" class="dot"/>
+  <circle cx="208" cy="18" r="2.8" class="dot"/>
+  <circle cx="18" cy="56" r="2.8" class="dot"/>
+  <circle cx="56" cy="56" r="2.8" class="dot"/>
+  <circle cx="94" cy="56" r="2.8" class="dot"/>
+  <circle cx="132" cy="56" r="2.8" class="dot"/>
+  <circle cx="170" cy="56" r="2.8" class="dot"/>
+  <circle cx="18" cy="94" r="2.8" class="dot"/>
+  <circle cx="56" cy="94" r="2.8" class="dot"/>
+  <circle cx="94" cy="94" r="2.8" class="dot"/>
+  <circle cx="132" cy="94" r="2.8" class="dot"/>
+  <circle cx="170" cy="94" r="2.8" class="dot"/>
+  <circle cx="208" cy="94" r="2.8" class="dot"/>
+  <circle cx="18" cy="132" r="2.8" class="dot"/>
+  <circle cx="56" cy="132" r="2.8" class="dot"/>
+  <circle cx="94" cy="132" r="2.8" class="dot"/>
+  <circle cx="132" cy="132" r="2.8" class="dot"/>
+  <circle cx="170" cy="132" r="2.8" class="dot"/>
+  <circle cx="208" cy="132" r="2.8" class="dot"/>
+  <circle cx="18" cy="170" r="2.8" class="dot"/>
+  <circle cx="56" cy="170" r="2.8" class="dot"/>
+  <circle cx="94" cy="170" r="2.8" class="dot"/>
+  <circle cx="132" cy="170" r="2.8" class="dot"/>
+  <circle cx="170" cy="170" r="2.8" class="dot"/>
+  <circle cx="208" cy="170" r="2.8" class="dot"/>
+  <circle cx="18" cy="208" r="2.8" class="dot"/>
+  <circle cx="56" cy="208" r="2.8" class="dot"/>
+  <circle cx="94" cy="208" r="2.8" class="dot"/>
+  <circle cx="132" cy="208" r="2.8" class="dot"/>
+  <circle cx="170" cy="208" r="2.8" class="dot"/>
+  <circle cx="208" cy="208" r="2.8" class="dot"/>
+  <text x="42.7" y="45.4" class="lbl">1/2</text>
+  <text x="69.3" y="45.4" class="lbl">1/2</text>
+  <text x="118.7" y="45.4" class="lbl">1/2</text>
+  <text x="151.0" y="38.9" class="lbl">1</text>
+  <text x="183.3" y="34.0" class="lbl">1/2</text>
+  <text x="38.9" y="94.0" class="lbl">2</text>
+  <text x="75.0" y="76.9" class="lbl">1</text>
+  <text x="113.0" y="76.9" class="lbl">1</text>
+  <text x="151.0" y="76.9" class="lbl">1</text>
+  <text x="75.0" y="114.9" class="lbl">1</text>
+  <text x="113.0" y="114.9" class="lbl">1</text>
+  <text x="151.0" y="114.9" class="lbl">1</text>
+  <text x="75.0" y="152.9" class="lbl">1</text>
+  <text x="113.0" y="152.9" class="lbl">1</text>
+  <text x="151.0" y="152.9" class="lbl">1</text>
+  <text x="184.4" y="152.9" class="lbl">1</text>
+  <text x="69.3" y="186.0" class="lbl">1/2</text>
+  <text x="145.3" y="194.7" class="lbl">1</text>
+  <text x="183.3" y="186.0" class="lbl">1/2</text>
+</svg>

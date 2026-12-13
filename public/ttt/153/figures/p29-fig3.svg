@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 345" width="360" height="345">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: DejaVu Sans, Arial, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .num { fill: #1f9bbf; font-size: 16px; font-weight: 600; }
+    .num-bold { fill: #1a1a1a; font-size: 16px; font-weight: 700; }
+    .num-sm { fill: #1f9bbf; font-size: 13px; font-weight: 600; }
+    .num-sm-bold { fill: #1a1a1a; font-size: 13px; font-weight: 700; }
+    .line { stroke: #1f9bbf; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .node { stroke: #1f9bbf; stroke-width: 1.6; fill: #ffffff; }
+  </style>
+  <circle cx="180.0" cy="103.0" r="72" class="line"/>
+  <circle cx="117.6" cy="211.0" r="72" class="line"/>
+  <circle cx="242.4" cy="211.0" r="72" class="line"/>
+  <circle cx="180.0" cy="175.0" r="18" class="node"/>
+  <text x="180.0" y="175.0" class="num-sm">404</text>
+  <circle cx="242.4" cy="139.0" r="18" class="node"/>
+  <text x="242.4" y="139.0" class="num-sm">399</text>
+  <circle cx="117.6" cy="139.0" r="18" class="node"/>
+  <text x="117.6" y="139.0" class="num-sm">402</text>
+  <circle cx="180.0" cy="247.0" r="18" class="node"/>
+  <text x="180.0" y="247.0" class="num-sm">401</text>
+  <circle cx="129.1" cy="52.1" r="18" class="node"/>
+  <text x="129.1" y="52.1" class="num-sm-bold">407</text>
+  <circle cx="230.9" cy="52.1" r="18" class="node"/>
+  <text x="230.9" y="52.1" class="num-sm">403</text>
+  <circle cx="48.1" cy="192.4" r="18" class="node"/>
+  <text x="48.1" y="192.4" class="num-sm">400</text>
+  <circle cx="99.0" cy="280.5" r="18" class="node"/>
+  <text x="99.0" y="280.5" class="num-sm-bold">408</text>
+  <circle cx="311.9" cy="192.4" r="18" class="node"/>
+  <text x="311.9" y="192.4" class="num-sm">405</text>
+  <circle cx="261.0" cy="280.5" r="18" class="node"/>
+  <text x="261.0" y="280.5" class="num-sm">406</text>
+</svg>

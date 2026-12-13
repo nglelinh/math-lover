@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 210" width="290" height="210">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13.5px; fill: #1e293b; font-weight: 500; }
+    .lbl-it { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-style: italic; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 600; }
+    .num-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 10px; fill: #1e293b; font-weight: 600; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dark { stroke: #1e293b; stroke-width: 1.45; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .shade { fill: #7dd3fc; fill-opacity: 0.7; stroke: none; }
+    .arr { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+  </style>
+  <rect width="290" height="210" fill="#ffffff" rx="4"/>
+
+  <!-- Semicircle on FB -->
+  <path d="M 35,175 A 105,105 0 0,1 245,175" class="ln"/>
+  <!-- Main baseline FB -->
+  <line x1="35" y1="175" x2="245" y2="175" class="ln"/>
+  <!-- Outer frame A-E-G-B -->
+  <line x1="90" y1="175" x2="90" y2="82.67" class="ln"/>
+  <line x1="90" y1="82.67" x2="245" y2="82.67" class="ln"/>
+  <line x1="245" y1="82.67" x2="245" y2="175" class="ln"/>
+  <!-- DC, PQ, HK -->
+  <line x1="90" y1="120" x2="245" y2="120" class="ln"/>
+  <line x1="152.67" y1="82.67" x2="152.67" y2="175" class="ln"/>
+  <line x1="182.33" y1="82.67" x2="182.33" y2="175" class="ln"/>
+  <!-- Diagonals FE, EB, AG -->
+  <line x1="35" y1="175" x2="90" y2="82.67" class="ln"/>
+  <line x1="90" y1="82.67" x2="245" y2="175" class="ln"/>
+  <line x1="90" y1="175" x2="245" y2="82.67" class="ln"/>
+
+  <text x="35" y="192" text-anchor="middle" class="lbl">F</text>
+  <text x="90" y="192" text-anchor="middle" class="lbl">A</text>
+  <text x="152.67" y="192" text-anchor="middle" class="lbl">P</text>
+  <text x="182.33" y="192" text-anchor="middle" class="lbl">H</text>
+  <text x="245" y="192" text-anchor="middle" class="lbl">B</text>
+
+  <text x="88" y="75" text-anchor="middle" class="lbl">E</text>
+  <text x="152.67" y="66" text-anchor="middle" class="lbl">Q</text>
+  <text x="182.33" y="75" text-anchor="middle" class="lbl">K</text>
+  <text x="245" y="75" text-anchor="middle" class="lbl">G</text>
+
+  <text x="80" y="124" text-anchor="end" class="lbl">D</text>
+  <text x="253" y="124" text-anchor="start" class="lbl">C</text>
+  <text x="159" y="114" text-anchor="start" class="lbl">N</text>
+  <text x="176" y="135" text-anchor="end" class="lbl">J</text>
+  <text x="158" y="152" text-anchor="start" class="lbl">T</text>
+  <text x="188" y="136" text-anchor="start" class="lbl">M</text>
+
+</svg>
