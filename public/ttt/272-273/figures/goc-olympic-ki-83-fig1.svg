@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 255" width="265" height="255">
+  <defs><style>
+    .seg { stroke: #1a2b3c; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 15px; font-weight: 700; fill: #1a2b3c; }
+  </style></defs>
+  <line x1="115.00" y1="220.00" x2="230.00" y2="220.00" class="seg"/>
+  <line x1="115.00" y1="220.00" x2="115.00" y2="120.00" class="seg"/>
+  <line x1="39.54" y1="54.38" x2="230.00" y2="220.00" class="seg"/>
+  <line x1="115.00" y1="220.00" x2="39.54" y2="54.38" class="seg"/>
+  <line x1="115.00" y1="220.00" x2="190.46" y2="185.62" class="seg"/>
+  <text x="33.5" y="46.4" class="lbl">D</text>
+  <text x="121.0" y="116.0" class="lbl">B</text>
+  <text x="197.5" y="181.6" class="lbl">M</text>
+  <text x="109.0" y="238.0" class="lbl">A</text>
+  <text x="236.0" y="236.0" class="lbl">C</text>
+</svg>

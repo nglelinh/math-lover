@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 195" width="260" height="195">
+  <style>
+    .top { fill: #66bb6a; stroke: #1a1a1a; stroke-width: 1.4; stroke-linejoin: round; }
+    .bot { fill: #8d6e63; stroke: #1a1a1a; stroke-width: 1.4; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; font-style: italic; fill: #111; }
+  </style>
+  <polygon points="105.0,28.0 56.8,126.6 172.7,103.4" class="top"/>
+  <polygon points="56.8,126.6 38.0,165.0 228.0,165.0 172.7,103.4" class="bot"/>
+  <text x="100.0" y="21.0" class="lbl">A</text>
+  <text x="26.0" y="183.0" class="lbl">B</text>
+  <text x="232.0" y="183.0" class="lbl">C</text>
+  <text x="38.8" y="130.6" class="lbl">E</text>
+  <text x="179.7" y="101.4" class="lbl">D</text>
+</svg>

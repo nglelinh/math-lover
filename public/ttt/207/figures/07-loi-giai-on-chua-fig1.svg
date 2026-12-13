@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .label { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <!-- Semicircle (O) -->
+  <path d="M 40.0,175.0 A 95.0,95.0 0 0 1 230.0,175.0" class="line"/>
+  <!-- Circle (O') diameter MH -->
+  <circle cx="164.4" cy="129.8" r="45.2" class="line"/>
+  <!-- Base line A-O-H-B-I -->
+  <line x1="40.0" y1="175.0" x2="303.4" y2="175.0" class="line"/>
+  <!-- Segments -->
+  <line x1="164.4" y1="84.6" x2="40.0" y2="175.0" class="line"/>
+  <line x1="164.4" y1="84.6" x2="230.0" y2="175.0" class="line"/>
+  <line x1="164.4" y1="84.6" x2="164.4" y2="175.0" class="line"/>
+  <line x1="121.4" y1="115.9" x2="303.4" y2="175.0" class="line"/>
+  <line x1="164.4" y1="84.6" x2="303.4" y2="175.0" class="line"/>
+  <line x1="205.6" y1="111.5" x2="230.0" y2="175.0" class="line"/>
+  <line x1="205.6" y1="111.5" x2="207.3" y2="143.8" class="line"/>
+  <!-- Points -->
+  <circle cx="164.4" cy="129.8" r="2.2" fill="#0284c7"/>
+  <!-- Labels -->
+  <text x="34.0" y="193.0" class="label">A</text>
+  <text x="130.0" y="193.0" class="label">O</text>
+  <text x="159.4" y="193.0" class="label">H</text>
+  <text x="225.0" y="193.0" class="label">B</text>
+  <text x="300.4" y="193.0" class="label">I</text>
+  <text x="159.4" y="76.6" class="label">M</text>
+  <text x="107.4" y="113.9" class="label">E</text>
+  <text x="146.4" y="141.8" class="label">O&apos;</text>
+  <text x="195.3" y="155.8" class="label">F</text>
+  <text x="211.6" y="109.5" class="label">C</text>
+</svg>

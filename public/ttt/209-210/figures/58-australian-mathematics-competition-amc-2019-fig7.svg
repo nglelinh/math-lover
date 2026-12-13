@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 185" width="280" height="185">
+  <style>text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #1a202c; }</style>
+  <rect width="280" height="185" fill="#ffffff"/>
+  <!-- x=80, y=120 -> width=200, height=120; rect at (40,22) to (240,142) -->
+  <rect x="40" y="22" width="200" height="120" fill="none" stroke="#0088b8" stroke-width="1.6"/>
+  <polygon points="40,22 120,142 240,62" fill="#7cd3f7" stroke="#0088b8" stroke-width="1.6"/>
+  <text x="26" y="86" text-anchor="middle" font-size="15" font-style="italic">y</text>
+  <text x="80" y="164" text-anchor="middle" font-size="15" font-style="italic">x</text>
+  <text x="180" y="164" text-anchor="middle" font-size="15" font-style="italic">y</text>
+  <text x="256" y="106" text-anchor="middle" font-size="15" font-style="italic">x</text>
+</svg>

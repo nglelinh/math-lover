@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 210" width="390" height="210">
+  <style>
+    .line { stroke: #1a1a1a; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 15px; fill: #1a1a1a; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <!-- Trapezoid ABCD -->
+  <polygon class="line" points="115.0,45.0 215.0,45.0 295.0,175.0 70.0,175.0" />
+  <!-- Parallelograms AMDE and BMFC -->
+  <line class="line" x1="45.0" y1="72.0" x2="115.0" y2="45.0" />
+  <line class="line" x1="45.0" y1="72.0" x2="70.0" y2="175.0" />
+  <line class="line" x1="45.0" y1="72.0" x2="140.0" y2="148.0" />
+  <line class="line" x1="140.0" y1="148.0" x2="115.0" y2="45.0" />
+  <line class="line" x1="140.0" y1="148.0" x2="70.0" y2="175.0" />
+
+  <line class="line" x1="370.0" y1="72.0" x2="215.0" y2="45.0" />
+  <line class="line" x1="370.0" y1="72.0" x2="295.0" y2="175.0" />
+  <line class="line" x1="370.0" y1="72.0" x2="140.0" y2="148.0" />
+  <line class="line" x1="140.0" y1="148.0" x2="215.0" y2="45.0" />
+  <line class="line" x1="140.0" y1="148.0" x2="295.0" y2="175.0" />
+
+  <!-- EF and OI -->
+  <line class="line" x1="45.0" y1="72.0" x2="370.0" y2="72.0" />
+  <line class="line" x1="92.5" y1="110.0" x2="255.0" y2="110.0" />
+
+  <!-- Points -->
+  <circle class="pt" cx="115.0" cy="45.0" r="2.1" />
+  <circle class="pt" cx="215.0" cy="45.0" r="2.1" />
+  <circle class="pt" cx="295.0" cy="175.0" r="2.1" />
+  <circle class="pt" cx="70.0" cy="175.0" r="2.1" />
+  <circle class="pt" cx="140.0" cy="148.0" r="2.1" />
+  <circle class="pt" cx="92.5" cy="110.0" r="2.1" />
+  <circle class="pt" cx="255.0" cy="110.0" r="2.1" />
+  <circle class="pt" cx="45.0" cy="72.0" r="2.1" />
+  <circle class="pt" cx="370.0" cy="72.0" r="2.1" />
+
+  <!-- Labels -->
+  <text class="lbl" x="110.0" y="36.0">A</text>
+  <text class="lbl" x="211.0" y="36.0">B</text>
+  <text class="lbl" x="299.0" y="191.0">C</text>
+  <text class="lbl" x="60.0" y="192.0">D</text>
+  <text class="lbl" x="134.0" y="166.0">M</text>
+  <text class="lbl" x="75.5" y="115.0">O</text>
+  <text class="lbl" x="263.0" y="120.0">I</text>
+  <text class="lbl" x="27.0" y="77.0">E</text>
+  <text class="lbl" x="378.0" y="77.0">F</text>
+</svg>

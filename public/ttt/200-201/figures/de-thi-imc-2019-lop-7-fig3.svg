@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <style>
+      .hex { fill: #ffffff; stroke: #0077b6; stroke-width: 1.8; }
+      .sq { fill: #f7fbff; stroke: #0077b6; stroke-width: 1.5; }
+      .tri { fill: #eef6fc; stroke: #0077b6; stroke-width: 1.5; }
+      .txt { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #1a2b3c; text-anchor: middle; dominant-baseline: central; }
+    </style>
+  </defs>
+  <polygon points="246.00,200.00 223.00,239.84 177.00,239.84 154.00,200.00 177.00,160.16 223.00,160.16" class="hex"/>
+  <polygon points="246.00,200.00 223.00,239.84 262.84,262.84 285.84,223.00" class="sq"/>
+  <polygon points="285.84,223.00 262.84,262.84 302.67,285.84 325.67,246.00" class="sq"/>
+  <polygon points="223.00,239.84 177.00,239.84 177.00,285.84 223.00,285.84" class="sq"/>
+  <polygon points="223.00,285.84 177.00,285.84 177.00,331.84 223.00,331.84" class="sq"/>
+  <polygon points="177.00,239.84 154.00,200.00 114.16,223.00 137.16,262.84" class="sq"/>
+  <polygon points="137.16,262.84 114.16,223.00 74.33,246.00 97.33,285.84" class="sq"/>
+  <polygon points="154.00,200.00 177.00,160.16 137.16,137.16 114.16,177.00" class="sq"/>
+  <polygon points="114.16,177.00 137.16,137.16 97.33,114.16 74.33,154.00" class="sq"/>
+  <polygon points="177.00,160.16 223.00,160.16 223.00,114.16 177.00,114.16" class="sq"/>
+  <polygon points="177.00,114.16 223.00,114.16 223.00,68.16 177.00,68.16" class="sq"/>
+  <polygon points="223.00,160.16 246.00,200.00 285.84,177.00 262.84,137.16" class="sq"/>
+  <polygon points="262.84,137.16 285.84,177.00 325.67,154.00 302.67,114.16" class="sq"/>
+  <polygon points="246.00,200.00 285.84,177.00 285.84,223.00" class="tri"/>
+  <polygon points="285.84,177.00 325.67,154.00 325.67,200.00" class="tri"/>
+  <polygon points="285.84,177.00 325.67,200.00 285.84,223.00" class="tri"/>
+  <polygon points="285.84,223.00 325.67,200.00 325.67,246.00" class="tri"/>
+  <polygon points="223.00,239.84 262.84,262.84 223.00,285.84" class="tri"/>
+  <polygon points="262.84,262.84 302.67,285.84 262.84,308.84" class="tri"/>
+  <polygon points="262.84,262.84 262.84,308.84 223.00,285.84" class="tri"/>
+  <polygon points="223.00,285.84 262.84,308.84 223.00,331.84" class="tri"/>
+  <polygon points="177.00,239.84 177.00,285.84 137.16,262.84" class="tri"/>
+  <polygon points="177.00,285.84 177.00,331.84 137.16,308.84" class="tri"/>
+  <polygon points="177.00,285.84 137.16,308.84 137.16,262.84" class="tri"/>
+  <polygon points="137.16,262.84 137.16,308.84 97.33,285.84" class="tri"/>
+  <polygon points="154.00,200.00 114.16,223.00 114.16,177.00" class="tri"/>
+  <polygon points="114.16,223.00 74.33,246.00 74.33,200.00" class="tri"/>
+  <polygon points="114.16,223.00 74.33,200.00 114.16,177.00" class="tri"/>
+  <polygon points="114.16,177.00 74.33,200.00 74.33,154.00" class="tri"/>
+  <polygon points="177.00,160.16 137.16,137.16 177.00,114.16" class="tri"/>
+  <polygon points="137.16,137.16 97.33,114.16 137.16,91.16" class="tri"/>
+  <polygon points="137.16,137.16 137.16,91.16 177.00,114.16" class="tri"/>
+  <polygon points="177.00,114.16 137.16,91.16 177.00,68.16" class="tri"/>
+  <polygon points="223.00,160.16 223.00,114.16 262.84,137.16" class="tri"/>
+  <polygon points="223.00,114.16 223.00,68.16 262.84,91.16" class="tri"/>
+  <polygon points="223.00,114.16 262.84,91.16 262.84,137.16" class="tri"/>
+  <polygon points="262.84,137.16 262.84,91.16 302.67,114.16" class="tri"/>
+  <text x="200.0" y="200.0" class="txt" style="font-weight:700">Vườn hoa</text>
+  <text x="200.0" y="254.8" class="txt" style="font-size:11px">Vòng</text>
+  <text x="200.0" y="269.8" class="txt" style="font-size:11px">thứ nhất</text>
+  <text x="200.0" y="300.8" class="txt" style="font-size:11px">Vòng</text>
+  <text x="200.0" y="315.8" class="txt" style="font-size:11px">thứ hai</text>
+</svg>

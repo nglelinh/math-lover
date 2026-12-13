@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" width="460" height="120">
+  <style>
+    .line { stroke: #1a1a1a; stroke-width: 1.4; fill: none; }
+    .circ { stroke: #1a1a1a; stroke-width: 1.4; fill: #ffffff; }
+    .num { font-family: "Times New Roman", serif; font-size: 14px; fill: #1a1a1a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <polygon class="line" points="60,24 24,92 96,92" />
+  <circle class="circ" cx="60" cy="24" r="12" />
+  <text class="num" x="60" y="24">1</text>
+  <circle class="circ" cx="24" cy="92" r="12" />
+  <text class="num" x="24" y="92">3</text>
+  <circle class="circ" cx="96" cy="92" r="12" />
+  <text class="num" x="96" y="92">6</text>
+  <circle class="circ" cx="60" cy="67" r="16" />
+  <text class="num" x="60" y="67">220</text>
+  <polygon class="line" points="172,24 136,92 208,92" />
+  <circle class="circ" cx="172" cy="24" r="12" />
+  <text class="num" x="172" y="24">2</text>
+  <circle class="circ" cx="136" cy="92" r="12" />
+  <text class="num" x="136" y="92">7</text>
+  <circle class="circ" cx="208" cy="92" r="12" />
+  <text class="num" x="208" y="92">1</text>
+  <circle class="circ" cx="172" cy="67" r="16" />
+  <text class="num" x="172" y="67">52</text>
+  <polygon class="line" points="284,24 248,92 320,92" />
+  <circle class="circ" cx="284" cy="24" r="12" />
+  <text class="num" x="284" y="24">3</text>
+  <circle class="circ" cx="248" cy="92" r="12" />
+  <text class="num" x="248" y="92">5</text>
+  <circle class="circ" cx="320" cy="92" r="12" />
+  <text class="num" x="320" y="92">2</text>
+  <circle class="circ" cx="284" cy="67" r="16" />
+  <text class="num" x="284" y="67">166</text>
+  <polygon class="line" points="396,24 360,92 432,92" />
+  <circle class="circ" cx="396" cy="24" r="12" />
+  <text class="num" x="396" y="24">4</text>
+  <circle class="circ" cx="360" cy="92" r="12" />
+  <text class="num" x="360" y="92">3</text>
+  <circle class="circ" cx="432" cy="92" r="12" />
+  <text class="num" x="432" y="92">3</text>
+  <circle class="circ" cx="396" cy="67" r="16" />
+  <text class="num" x="396" y="67">?</text>
+</svg>

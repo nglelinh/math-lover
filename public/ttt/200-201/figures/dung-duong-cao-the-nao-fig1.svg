@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 225" width="190" height="225">
+  <style>
+    .line { fill: none; stroke: #0099d8; stroke-width: 1.5; stroke-linejoin: round; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  </style>
+  <line x1="95.0" y1="26.0" x2="49.7" y2="195.0" class="line"/>
+  <line x1="49.7" y1="195.0" x2="140.3" y2="195.0" class="line"/>
+  <line x1="140.3" y1="195.0" x2="95.0" y2="26.0" class="line"/>
+  <line x1="49.7" y1="195.0" x2="134.2" y2="172.4" class="line"/>
+  <text x="95.0" y="18.0" text-anchor="middle" class="lbl">A</text>
+  <text x="45.7" y="211.0" text-anchor="middle" class="lbl">B</text>
+  <text x="144.3" y="211.0" text-anchor="middle" class="lbl">C</text>
+  <text x="146.2" y="176.4" text-anchor="start" class="lbl">H</text>
+</svg>
