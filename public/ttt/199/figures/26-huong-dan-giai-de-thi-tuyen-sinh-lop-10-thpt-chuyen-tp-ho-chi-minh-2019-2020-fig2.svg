@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 280" width="340" height="280">
+  <style>
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0f172a; }
+    .circ { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .line { stroke: #0f172a; stroke-width: 1.4; fill: none; stroke-linejoin: round; }
+  </style>
+  <rect x="0" y="0" width="340" height="280" rx="8" fill="#ffffff"/>
+  <!-- Three circumcircles (ACM), (ABN), (AMN) -->
+  <circle cx="203.2" cy="128.1" r="107.3" class="circ"/>
+  <circle cx="147.0" cy="134.0" r="110.4" class="circ"/>
+  <circle cx="180.2" cy="123.2" r="97.7" class="circ"/>
+  <!-- Triangle ABC and segments -->
+  <polygon points="170.0,26.0 65.0,207.9 275.0,207.9" class="line"/>
+  <line x1="170.0" y1="26.0" x2="131.3" y2="207.9" class="line"/>
+  <line x1="170.0" y1="26.0" x2="229.1" y2="207.9" class="line"/>
+  <line x1="170.0" y1="26.0" x2="192.0" y2="234.8" class="line"/>
+  <line x1="65.0" y1="207.9" x2="192.0" y2="234.8" class="line"/>
+  <line x1="275.0" y1="207.9" x2="192.0" y2="234.8" class="line"/>
+  <line x1="131.3" y1="207.9" x2="192.0" y2="234.8" class="line"/>
+  <line x1="229.1" y1="207.9" x2="192.0" y2="234.8" class="line"/>
+  <!-- Labels -->
+  <text x="165.0" y="18.0" class="lbl">A</text>
+  <text x="51.0" y="221.9" class="lbl">B</text>
+  <text x="280.0" y="221.9" class="lbl">C</text>
+  <text x="135.3" y="201.9" class="lbl">M</text>
+  <text x="235.1" y="222.9" class="lbl">N</text>
+  <text x="176.4" y="224.4" class="lbl">S</text>
+  <text x="180.0" y="250.8" class="lbl">K, T</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 165" width="200" height="165">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #111; }
+  </style>
+
+  <polygon points="32,16 58,148 168,16 168,148" fill="none" stroke="#0095da" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="44" y="56" font-size="14" font-style="italic">z°</text>
+  <text x="58" y="126" font-size="14">60°</text>
+  <text x="140" y="56" font-size="14">45°</text>
+  <text x="140" y="124" font-size="14">50°</text>
+
+</svg>

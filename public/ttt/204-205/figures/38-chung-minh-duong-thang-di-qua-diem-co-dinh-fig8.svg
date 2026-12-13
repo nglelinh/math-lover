@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 236" width="304" height="236">
+  <style>.lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0f172a; } .line { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linejoin: round; }</style>
+  <rect x="0" y="0" width="304" height="236" rx="8" fill="#ffffff"/>
+  <circle cx="182.0" cy="82.0" r="46.0" class="line"/>
+  <circle cx="137.0" cy="141.0" r="74.2" class="line"/>
+  <line x1="20" y1="200" x2="290" y2="200" class="line"/>
+  <line x1="182.0" y1="82.0" x2="182.0" y2="200.0" class="line"/>
+  <line x1="182.0" y1="82.0" x2="92.0" y2="200.0" class="line"/>
+  <line x1="182.0" y1="82.0" x2="138.6" y2="66.8" class="line"/>
+  <line x1="92.0" y1="200.0" x2="138.6" y2="66.8" class="line"/>
+  <line x1="100.3" y1="37.6" x2="277.7" y2="172.9" class="line"/>
+  <text x="26" y="194" class="lbl">d</text>
+  <text x="88.0" y="216.0" class="lbl">I</text>
+  <text x="178.0" y="216.0" class="lbl">H</text>
+  <text x="188.0" y="78.0" class="lbl">O</text>
+  <text x="130.6" y="58.8" class="lbl">M</text>
+  <text x="214.1" y="131.9" class="lbl">N</text>
+  <text x="158.4" y="97.3" class="lbl">Q</text>
+  <text x="168.0" y="111.9" class="lbl">P</text>
+</svg>

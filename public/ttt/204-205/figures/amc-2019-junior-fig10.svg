@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 245" width="280" height="245">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #111; }
+  </style>
+  <circle cx="140" cy="125" r="76" fill="#77ccf5" stroke="#111" stroke-width="1.4"/>
+  <rect x="132.0" y="61.0" width="16" height="12" fill="#fff" stroke="#111" stroke-width="1" transform="rotate(0,140.0,67.0)"/>
+  <text x="140.0" y="29.0" text-anchor="middle" font-size="12.5">John 30</text>
+  <rect x="182.2" y="90.0" width="16" height="12" fill="#fff" stroke="#111" stroke-width="1" transform="rotate(60,190.2,96.0)"/>
+  <text x="239.0" y="80.0" text-anchor="middle" font-size="12.5">Chris 33</text>
+  <rect x="182.2" y="148.0" width="16" height="12" fill="#fff" stroke="#111" stroke-width="1" transform="rotate(120,190.2,154.0)"/>
+  <text x="239.0" y="176.0" text-anchor="middle" font-size="12.5">Anne 32</text>
+  <rect x="132.0" y="177.0" width="16" height="12" fill="#fff" stroke="#111" stroke-width="1" transform="rotate(180,140.0,183.0)"/>
+  <text x="140.0" y="229.0" text-anchor="middle" font-size="12.5">Holly 38</text>
+  <rect x="81.8" y="148.0" width="16" height="12" fill="#fff" stroke="#111" stroke-width="1" transform="rotate(240,89.8,154.0)"/>
+  <text x="39.0" y="176.0" text-anchor="middle" font-size="12.5">Mike 36</text>
+  <rect x="81.8" y="90.0" width="16" height="12" fill="#fff" stroke="#111" stroke-width="1" transform="rotate(300,89.8,96.0)"/>
+  <text x="35.0" y="80.0" text-anchor="middle" font-size="12.5">Norman 41</text>
+</svg>

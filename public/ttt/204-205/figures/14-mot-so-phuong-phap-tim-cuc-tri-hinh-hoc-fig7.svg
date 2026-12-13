@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" style="background:#ffffff;font-family:'Times New Roman',serif;">
+  <path d="M 50.00 170.00 A 100.00 100.00 0 0 1 250.00 170.00" fill="none" stroke="#0072b2" stroke-width="1.7"/>
+  <line x1="50.00" y1="170.00" x2="250.00" y2="170.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="25.54" y1="135.07" x2="159.74" y2="41.10" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="50.00" y1="170.00" x2="25.54" y2="135.07" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="250.00" y1="170.00" x2="159.74" y2="41.10" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="150.00" y1="170.00" x2="92.64" y2="88.08" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="50.00" y1="170.00" x2="184.20" y2="76.03" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="50.00" cy="170.00" r="2.2" fill="#1a202c"/>
+  <circle cx="250.00" cy="170.00" r="2.2" fill="#1a202c"/>
+  <circle cx="150.00" cy="170.00" r="2.2" fill="#1a202c"/>
+  <circle cx="92.64" cy="88.08" r="2.2" fill="#1a202c"/>
+  <circle cx="25.54" cy="135.07" r="2.2" fill="#1a202c"/>
+  <circle cx="159.74" cy="41.10" r="2.2" fill="#1a202c"/>
+  <circle cx="184.20" cy="76.03" r="2.2" fill="#1a202c"/>
+  <text x="46.00" y="187.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">A</text>
+  <text x="150.00" y="187.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">O</text>
+  <text x="254.00" y="187.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">B</text>
+  <text x="84.64" y="78.08" font-size="15" text-anchor="middle" fill="#1a202c" style="">M</text>
+  <text x="13.54" y="139.07" font-size="15" text-anchor="middle" fill="#1a202c" style="">D</text>
+  <text x="161.74" y="32.10" font-size="15" text-anchor="middle" fill="#1a202c" style="">C</text>
+  <text x="195.20" y="72.03" font-size="15" text-anchor="middle" fill="#1a202c" style="">E</text>
+</svg>

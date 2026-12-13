@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="300" height="240">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; }
+    .dash { stroke: #0284c7; stroke-width: 1.6; stroke-dasharray: 5,4; fill: none; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 16px; fill: #0f172a; }
+    .sub { font-size: 11px; }
+  </style>
+  <rect x="0" y="0" width="300" height="240" fill="#ffffff"/>
+  <!-- Square ABCD -->
+  <polygon class="line" points="40.0,42.0 200.0,42.0 200.0,202.0 40.0,202.0"/>
+  <!-- Extension BF and EF -->
+  <line class="line" x1="200.0" y1="42.0" x2="264.0" y2="42.0"/>
+  <line class="line" x1="200.0" y1="106.0" x2="264.0" y2="42.0"/>
+  <!-- Diagonal BD -->
+  <line class="line" x1="200.0" y1="42.0" x2="40.0" y2="202.0"/>
+  <!-- Dashed AE and PA -->
+  <line class="dash" x1="40.0" y1="42.0" x2="200.0" y2="106.0"/>
+  <line class="dash" x1="40.0" y1="42.0" x2="132.8" y2="109.2"/>
+  <!-- Solid PE and PC -->
+  <line class="line" x1="132.8" y1="109.2" x2="200.0" y2="106.0"/>
+  <line class="line" x1="132.8" y1="109.2" x2="200.0" y2="202.0"/>
+  <!-- Labels -->
+  <text class="lbl" x="32.0" y="32.0">A</text>
+  <text class="lbl" x="195.0" y="32.0">B</text>
+  <text class="lbl" x="260.0" y="32.0">F</text>
+  <text class="lbl" x="210.0" y="116.0">E</text>
+  <text class="lbl" x="194.0" y="224.0">C</text>
+  <text class="lbl" x="34.0" y="224.0">D</text>
+  <text class="lbl" x="130.3" y="79.7">P<tspan class="sub" dy="4">0</tspan></text>
+  <text class="lbl" x="118.8" y="131.2">P</text>
+</svg>
