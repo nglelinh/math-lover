@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-dark { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .fill-blue { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-dark { fill: #0369a1; stroke: #0c4a6e; stroke-width: 1.2; }
+    .fill-gray { fill: #cbd5e1; stroke: #0284c7; stroke-width: 1.3; }
+    .label { font-family: 'Times New Roman', serif; font-size: 16px; fill: #0f172a; }
+    .label-sm { font-family: 'Times New Roman', serif; font-size: 13px; fill: #0f172a; }
+    .sans { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .sans-sm { font-family: Arial, sans-serif; font-size: 11px; fill: #0f172a; }
+  </style>
+
+
+  <rect x="25" y="15" width="170" height="120" class="line"/>
+  <!-- Left 2 squares of 6x6 -->
+  <rect x="25" y="15" width="60" height="60" class="line"/>
+  <rect x="25" y="75" width="60" height="60" class="line"/>
+  <!-- Middle: top 8x8, bottom two 4x4 -->
+  <rect x="85" y="15" width="80" height="80" class="line"/>
+  <rect x="85" y="95" width="40" height="40" class="line"/>
+  <rect x="125" y="95" width="40" height="40" class="line"/>
+  <!-- Right: four 3x3 -->
+  <rect x="165" y="15" width="30" height="30" class="line"/>
+  <rect x="165" y="45" width="30" height="30" class="line"/>
+  <rect x="165" y="75" width="30" height="30" class="line"/>
+  <rect x="165" y="105" width="30" height="30" class="line"/>
+
+</svg>

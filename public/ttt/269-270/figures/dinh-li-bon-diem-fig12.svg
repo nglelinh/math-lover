@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="260" height="225">
+  <rect width="260" height="225" fill="#fff"/>
+  <circle cx="165.0" cy="100.0" r="62.0" fill="none" stroke="#1a4e8a" stroke-width="1.6"/>
+  <line x1="40.0" y1="100.0" x2="134.2" y2="46.2" stroke="#1a4e8a" stroke-width="1.5"/>
+  <line x1="40.0" y1="100.0" x2="134.2" y2="153.8" stroke="#1a4e8a" stroke-width="1.5"/>
+  <line x1="134.2" y1="46.2" x2="195.8" y2="153.8" stroke="#1a4e8a" stroke-width="1.5"/>
+  <line x1="134.2" y1="46.2" x2="134.2" y2="189.0" stroke="#1a4e8a" stroke-width="1.5"/>
+  <line x1="195.8" y1="153.8" x2="134.2" y2="189.0" stroke="#1a4e8a" stroke-width="1.5"/>
+  <line x1="40.0" y1="100.0" x2="195.8" y2="153.8" stroke="#1a4e8a" stroke-width="1.5"/>
+  <line x1="165.0" y1="100.0" x2="134.2" y2="189.0" stroke="#1a4e8a" stroke-width="1.5"/>
+  <line x1="40.0" y1="100.0" x2="165.0" y2="100.0" stroke="#1a4e8a" stroke-width="1.5"/>
+  <line x1="40.0" y1="100.0" x2="134.2" y2="189.0" stroke="#1a4e8a" stroke-width="1.5"/>
+  <text x="24.0" y="105.0" font-family="sans-serif" font-size="14" fill="#222">A</text>
+  <text x="130.2" y="38.2" font-family="sans-serif" font-size="14" fill="#222">M</text>
+  <text x="118.2" y="159.8" font-family="sans-serif" font-size="14" fill="#222">N</text>
+  <text x="173.0" y="96.0" font-family="sans-serif" font-size="14" fill="#222">O</text>
+  <text x="203.8" y="163.8" font-family="sans-serif" font-size="14" fill="#222">I</text>
+  <text x="130.2" y="205.0" font-family="sans-serif" font-size="14" fill="#222">K</text>
+</svg>

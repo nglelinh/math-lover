@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18.0 22.8 204.0 163.2" width="250" height="200">
+<rect x="18.0" y="22.8" width="204.0" height="163.2" fill="#ffffff"/>
+<line x1="60.00" y1="150.00" x2="180.00" y2="62.81" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="180.00" y1="62.81" x2="180.00" y2="150.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="180.00" y1="150.00" x2="60.00" y2="150.00" stroke="#1e293b" stroke-width="1.5"/>
+<polyline points="171.00,150.00 171.00,141.00 180.00,141.00" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+<path d="M 79.42 135.89 A 24 24 0 0 1 84.00 150.00" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+<text x="48.00" y="156.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+<text x="180.00" y="52.81" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+<text x="192.00" y="156.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+<text x="98.00" y="142.00" font-family="Times New Roman, serif" font-size="13" fill="#0f172a" text-anchor="middle">36°</text>
+</svg>

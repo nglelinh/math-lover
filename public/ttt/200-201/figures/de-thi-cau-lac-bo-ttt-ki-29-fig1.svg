@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 175" width="300" height="175">
+  <rect width="300" height="175" fill="#ffffff" rx="4"/>
+  <line x1="35.0" y1="145.0" x2="35.0" y2="28.0" stroke="#0284c7" stroke-width="1.7"/>
+  <line x1="35.0" y1="145.0" x2="261.6" y2="145.0" stroke="#0284c7" stroke-width="1.7"/>
+  <line x1="35.0" y1="28.0" x2="265.4" y2="68.6" stroke="#0284c7" stroke-width="1.7"/>
+  <line x1="265.4" y1="68.6" x2="261.6" y2="145.0" stroke="#0284c7" stroke-width="1.7"/>
+  <line x1="35.0" y1="28.0" x2="237.6" y2="145.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="35.0" y1="28.0" x2="261.6" y2="145.0" stroke="#0284c7" stroke-width="1.5"/>
+  <polyline points="45.0,145.0 45.0,135.0 35.0,135.0" fill="none" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="35.0" y="20.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">B</text>
+  <text x="35.0" y="163.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">A</text>
+  <text x="235.6" y="163.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">K</text>
+  <text x="265.6" y="163.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">D</text>
+  <text x="271.4" y="60.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">C</text>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 265" width="300" height="265">
+  <style>
+    .lbl { font-family: "Arial", "Helvetica", sans-serif; font-size: 14px; fill: #1a202c; }
+    .lbl-num { font-family: "Arial", "Helvetica", sans-serif; font-size: 15px; fill: #1a202c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <circle cx="112.7" cy="171.2" r="79.8" fill="none" stroke="#1a202c" stroke-width="1.3"/>
+  <circle cx="209.7" cy="154.7" r="71.1" fill="none" stroke="#1a202c" stroke-width="1.3"/>
+  <line x1="145.0" y1="28.0" x2="48.0" y2="218.0" stroke="#8b2252" stroke-width="1.4"/>
+  <line x1="48.0" y1="218.0" x2="242.0" y2="218.0" stroke="#8b2252" stroke-width="1.4"/>
+  <line x1="242.0" y1="218.0" x2="145.0" y2="28.0" stroke="#8b2252" stroke-width="1.4"/>
+  <line x1="145.0" y1="28.0" x2="177.3" y2="218.0" stroke="#8b2252" stroke-width="1.4"/>
+  <line x1="112.7" y1="91.3" x2="177.3" y2="218.0" stroke="#8b2252" stroke-width="1.4"/>
+  <line x1="112.7" y1="91.3" x2="177.3" y2="91.3" stroke="#8b2252" stroke-width="1.4"/>
+  <line x1="48.0" y1="218.0" x2="158.2" y2="105.6" stroke="#8b2252" stroke-width="1.4"/>
+  <line x1="242.0" y1="218.0" x2="158.2" y2="105.6" stroke="#8b2252" stroke-width="1.4"/>
+  <line x1="112.7" y1="91.3" x2="158.2" y2="105.6" stroke="#8b2252" stroke-width="1.4"/>
+  <line x1="177.3" y1="91.3" x2="158.2" y2="105.6" stroke="#8b2252" stroke-width="1.4"/>
+  <line x1="209.7" y1="154.7" x2="177.3" y2="218.0" stroke="#8b2252" stroke-width="1.4"/>
+  <circle cx="145.0" cy="28.0" r="2.2" fill="#1a202c"/>
+  <circle cx="48.0" cy="218.0" r="2.2" fill="#1a202c"/>
+  <circle cx="242.0" cy="218.0" r="2.2" fill="#1a202c"/>
+  <circle cx="177.3" cy="218.0" r="2.2" fill="#1a202c"/>
+  <circle cx="112.7" cy="91.3" r="2.2" fill="#1a202c"/>
+  <circle cx="177.3" cy="91.3" r="2.2" fill="#1a202c"/>
+  <circle cx="158.2" cy="105.6" r="2.2" fill="#1a202c"/>
+  <circle cx="209.7" cy="154.7" r="2.2" fill="#1a202c"/>
+  <text x="140.0" y="21.0" class="lbl">A</text>
+  <text x="33.0" y="226.0" class="lbl">B</text>
+  <text x="248.0" y="226.0" class="lbl">C</text>
+  <text x="173.3" y="235.0" class="lbl">D</text>
+  <text x="95.7" y="89.3" class="lbl">M</text>
+  <text x="183.3" y="89.3" class="lbl">N</text>
+  <text x="165.2" y="107.6" class="lbl">P</text>
+  <text x="217.7" y="156.7" class="lbl">Q</text>
+
+</svg>

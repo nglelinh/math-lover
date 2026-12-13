@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <rect width="240" height="160" fill="#ffffff"/>
+  <rect x="48" y="28" width="144" height="100" fill="#ffffff" stroke="#0095d9" stroke-width="1.8"/>
+  <line x1="48" y1="28" x2="192" y2="128" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="192" y1="28" x2="48" y2="128" stroke="#0095d9" stroke-width="1.6"/>
+  <text x="44" y="20" font-family="Arial,sans-serif" font-size="14" fill="#1a1a1a">H</text>
+  <text x="188" y="20" font-family="Arial,sans-serif" font-size="14" fill="#1a1a1a">O</text>
+  <text x="44" y="146" font-family="Arial,sans-serif" font-size="14" fill="#1a1a1a">E</text>
+  <text x="188" y="146" font-family="Arial,sans-serif" font-size="14" fill="#1a1a1a">M</text>
+  <text x="120.0" y="20" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#1a1a1a">8</text>
+  <text x="120.0" y="146" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#1a1a1a">8</text>
+  <text x="34" y="83.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#1a1a1a">6</text>
+  <text x="206" y="83.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#1a1a1a">6</text>
+  <text x="82" y="74" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#1a1a1a">5</text>
+  <text x="158" y="74" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#1a1a1a">5</text>
+  <text x="88" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#1a1a1a">5</text>
+  <text x="152" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#1a1a1a">5</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240">
+  <style>text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #1a202c; }</style>
+  <rect width="260" height="240" fill="#ffffff"/>
+  <polygon points="96.3,201.3 163.7,201.3 211.3,153.7 211.3,86.3 163.7,38.7 96.3,38.7 48.7,86.3 48.7,153.7" fill="none" stroke="#1a202c" stroke-width="1.6"/>
+  <line x1="96.3" y1="201.3" x2="128" y2="162" stroke="#1a202c" stroke-width="1.4"/>
+  <line x1="163.7" y1="201.3" x2="128" y2="162" stroke="#1a202c" stroke-width="1.4"/>
+  <circle cx="128" cy="162" r="2.2" fill="#1a202c"/>
+  <text x="128" y="152" text-anchor="middle" font-size="14">P</text>
+  <text x="128" y="180" text-anchor="middle" font-size="13">?</text>
+  <text x="88.3" y="191.3" font-size="11">75°</text>
+  <text x="153.7" y="191.3" font-size="11">85°</text>
+  <text x="90.2" y="221.1" text-anchor="middle" font-size="14">A</text>
+  <text x="169.8" y="221.1" text-anchor="middle" font-size="14">B</text>
+  <text x="226.1" y="164.8" text-anchor="middle" font-size="14">C</text>
+  <text x="226.1" y="85.2" text-anchor="middle" font-size="14">D</text>
+  <text x="169.8" y="28.9" text-anchor="middle" font-size="14">E</text>
+  <text x="90.2" y="28.9" text-anchor="middle" font-size="14">F</text>
+  <text x="33.9" y="85.2" text-anchor="middle" font-size="14">G</text>
+  <text x="33.9" y="164.8" text-anchor="middle" font-size="14">H</text>
+</svg>
