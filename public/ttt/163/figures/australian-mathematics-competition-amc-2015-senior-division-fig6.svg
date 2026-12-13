@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 225" width="265" height="225">
+  <rect x="0" y="0" width="265" height="225" fill="#ffffff"/>
+  <line x1="42.00" y1="68.00" x2="168.00" y2="68.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>  <line x1="168.00" y1="68.00" x2="168.00" y2="194.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>  <line x1="168.00" y1="194.00" x2="42.00" y2="194.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>  <line x1="42.00" y1="194.00" x2="42.00" y2="68.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="42.00" y1="68.00" x2="100.00" y2="30.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>  <line x1="100.00" y1="30.00" x2="226.00" y2="30.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>  <line x1="226.00" y1="30.00" x2="168.00" y2="68.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="226.00" y1="30.00" x2="226.00" y2="156.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>  <line x1="226.00" y1="156.00" x2="168.00" y2="194.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="42.00" y1="194.00" x2="100.00" y2="156.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4,3"/>  <line x1="100.00" y1="156.00" x2="226.00" y2="156.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4,3"/>  <line x1="100.00" y1="156.00" x2="100.00" y2="30.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+  <line x1="100.00" y1="30.00" x2="83.58" y2="194.00" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="31.00" y="73.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">Q</text>
+  <text x="164.00" y="61.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">R</text>
+  <text x="172.00" y="210.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">S</text>
+  <text x="38.00" y="210.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">P</text>
+  <text x="83.58" y="210.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">Z</text>
+  <text x="100.00" y="22.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">V</text>
+  <text x="230.00" y="22.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">U</text>
+  <text x="237.00" y="161.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">T</text>
+  <text x="111.00" y="152.00" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">W</text>
+</svg>

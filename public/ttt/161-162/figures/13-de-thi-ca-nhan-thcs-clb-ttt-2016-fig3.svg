@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 260" width="180" height="260">
+  <style>
+    .l { stroke: #1a8db0; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #111; }
+    .num { font-family: "Times New Roman", serif; font-size: 14px; fill: #111; }
+  </style>
+  <!-- B=(42,232), C=(122,232), D=(122,52), A=(42,16.4) so BD perp AD: (D-B)=(80,-180), (A-D)=(-80,-35.56) -->
+  <polygon points="42,16.4 42,232 122,232 122,52" class="l"/>
+  <line x1="42" y1="232" x2="122" y2="52" class="l"/>
+  <!-- Right angle at C (and B) -->
+  <polyline points="113,232 113,223 122,223" class="l"/>
+  <!-- Right angle at D between DA and DB -->
+  <polyline points="118.1,60.7 109.4,56.8 113.3,48.1" class="l"/>
+  <text x="27" y="21" class="lbl">A</text>
+  <text x="36" y="249" class="lbl">B</text>
+  <text x="120" y="249" class="lbl">C</text>
+  <text x="128" y="55" class="lbl">D</text>
+  <text x="78" y="249" class="num">5</text>
+  <text x="64" y="148" class="num">13</text>
+</svg>

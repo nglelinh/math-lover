@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 248" width="350" height="248">
+  <rect width="350" height="248" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .blk { stroke: #1A1A1A; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0095DA; stroke-width: 1.3; fill: none; stroke-dasharray: 4,3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #1A1A1A; text-anchor: middle; }
+  </style>
+  <line class="seg" x1="38.00" y1="36.00" x2="310.00" y2="36.00"/>
+  <line class="seg" x1="310.00" y1="36.00" x2="310.00" y2="216.00"/>
+  <line class="seg" x1="310.00" y1="216.00" x2="38.00" y2="216.00"/>
+  <line class="seg" x1="38.00" y1="216.00" x2="38.00" y2="36.00"/>
+  <line class="seg" x1="38.00" y1="96.00" x2="310.00" y2="96.00"/>
+  <line class="seg" x1="232.00" y1="36.00" x2="232.00" y2="216.00"/>
+  <line class="seg" x1="38.00" y1="216.00" x2="310.00" y2="96.00"/>
+  <line class="seg" x1="310.00" y1="216.00" x2="232.00" y2="36.00"/>
+  <line class="seg" x1="310.00" y1="36.00" x2="38.00" y2="96.00"/>
+  <line class="seg" x1="38.00" y1="36.00" x2="232.00" y2="216.00"/>
+  <line class="seg" x1="232.00" y1="96.00" x2="38.00" y2="36.00"/>
+  <line class="seg" x1="232.00" y1="96.00" x2="310.00" y2="36.00"/>
+  <line class="seg" x1="232.00" y1="96.00" x2="310.00" y2="216.00"/>
+  <line class="seg" x1="232.00" y1="96.00" x2="38.00" y2="216.00"/>
+  <text class="lbl" x="34.00" y="26.00">A</text>
+  <text class="lbl" x="314.00" y="26.00">B</text>
+  <text class="lbl" x="314.00" y="234.00">C</text>
+  <text class="lbl" x="34.00" y="234.00">D</text>
+  <text class="lbl" x="324.00" y="101.00">M</text>
+  <text class="lbl" x="232.00" y="26.00">N</text>
+  <text class="lbl" x="26.00" y="101.00">P</text>
+  <text class="lbl" x="232.00" y="234.00">Q</text>
+  <text class="lbl" x="224.00" y="90.00">I</text>
+  <text class="lbl" x="278.35" y="127.26">E</text>
+  <text class="lbl" x="246.81" y="63.70">G</text>
+  <text class="lbl" x="94.25" y="76.48">H</text>
+  <text class="lbl" x="165.48" y="175.99">K</text>
+</svg>
