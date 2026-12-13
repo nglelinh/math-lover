@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 325" width="300" height="325">
+  <defs><style>
+    .seg { stroke: #1a2b3c; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #1a2b3c; stroke-width: 1.15; fill: none; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 700; fill: #1a2b3c; }
+    .ang { font-family: Arial, Helvetica, sans-serif; font-size: 11px; fill: #1a2b3c; }
+  </style></defs>
+  <line x1="150.00" y1="28.99" x2="55.00" y2="290.00" class="seg"/>
+  <line x1="55.00" y1="290.00" x2="245.00" y2="290.00" class="seg"/>
+  <line x1="245.00" y1="290.00" x2="150.00" y2="28.99" class="seg"/>
+  <line x1="55.00" y1="290.00" x2="212.01" y2="199.35" class="seg"/>
+  <line x1="150.00" y1="28.99" x2="150.00" y2="235.15" class="seg"/>
+  <line x1="245.00" y1="290.00" x2="150.00" y2="235.15" class="seg"/>
+  <line x1="79.49" y1="222.72" x2="150.00" y2="235.15" class="aux"/>
+  <line x1="150.00" y1="235.15" x2="83.74" y2="211.04" class="aux"/>
+  <line x1="150.00" y1="235.15" x2="216.26" y2="211.04" class="aux"/>
+  <line x1="79.49" y1="222.72" x2="212.01" y2="199.35" class="aux"/>
+  <line x1="125.51" y1="96.27" x2="212.01" y2="199.35" class="aux"/>
+  <text x="145.0" y="21.0" class="lbl">A</text>
+  <text x="39.0" y="306.0" class="lbl">B</text>
+  <text x="251.0" y="306.0" class="lbl">C</text>
+  <text x="218.0" y="197.4" class="lbl">D</text>
+  <text x="145.0" y="253.2" class="lbl">M</text>
+  <text x="63.5" y="226.7" class="lbl">E</text>
+  <text x="67.7" y="207.0" class="lbl">H</text>
+  <text x="223.3" y="221.0" class="lbl">I</text>
+  <text x="109.5" y="100.3" class="lbl">K</text>
+  <text x="69.0" y="268.0" class="ang">40°</text>
+  <text x="87.0" y="285.0" class="ang">30°</text>
+</svg>

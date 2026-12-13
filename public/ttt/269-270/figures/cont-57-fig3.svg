@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" width="220" height="210">
+  <style>text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #1a202c; }</style>
+  <rect width="220" height="210" fill="#ffffff"/>
+  <polygon points="36,175 184,175 36,25" fill="none" stroke="#1a202c" stroke-width="1.6"/>
+  <line x1="110" y1="175" x2="36" y2="101" stroke="#1a202c" stroke-width="1.4"/>
+  <polyline points="36,165 46,165 46,175" fill="none" stroke="#1a202c" stroke-width="1.2"/>
+  <text x="32" y="194" text-anchor="middle" font-size="14">A</text>
+  <text x="110" y="194" text-anchor="middle" font-size="14">D</text>
+  <text x="184" y="194" text-anchor="middle" font-size="14">B</text>
+  <text x="22" y="28" text-anchor="middle" font-size="14">C</text>
+  <text x="22" y="105" text-anchor="middle" font-size="14">E</text>
+  <text x="22" y="142" text-anchor="middle" font-size="13" font-style="italic">x</text>
+  <text x="147" y="194" text-anchor="middle" font-size="13" font-style="italic">x</text>
+</svg>

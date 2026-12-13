@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 175" width="360" height="175">
+  <style>
+    .line { stroke: #1a1a1a; stroke-width: 1.4; fill: none; stroke-linejoin: round; }
+    .dash { stroke: #1a1a1a; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .txt { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <!-- Square ABCD 105x105 at (28,32) -->
+  <rect x="28" y="32" width="105" height="105" class="line"/>
+  <line x1="63" y1="32" x2="63" y2="137" class="line"/>
+  <line x1="98" y1="32" x2="98" y2="137" class="line"/>
+  <text x="23" y="25" class="lbl">A</text>
+  <text x="58" y="25" class="lbl">E</text>
+  <text x="93" y="25" class="lbl">G</text>
+  <text x="128" y="25" class="lbl">B</text>
+  <text x="23" y="154" class="lbl">D</text>
+  <text x="58" y="154" class="lbl">F</text>
+  <text x="93" y="154" class="lbl">H</text>
+  <text x="128" y="154" class="lbl">C</text>
+  <text x="41" y="50" class="lbl">x</text>
+  <text x="111" y="50" class="lbl">x</text>
+  <text x="140" y="90" class="txt">30 cm</text>
+
+  <!-- Arrow -->
+  <line x1="186" y1="84" x2="218" y2="84" class="line"/>
+  <polyline points="211,80 218,84 211,88" class="line"/>
+
+  <!-- Folded triangular prism on right -->
+  <!-- Top triangle: AB(265,30), E(312,32), G(285,50) -->
+  <!-- Bottom triangle: DC(265,135), F(312,137), H(285,155) -->
+  <polygon points="265,30 312,32 285,50" class="line"/>
+  <line x1="265" y1="30" x2="265" y2="135" class="line"/>
+  <line x1="312" y1="32" x2="312" y2="137" class="line"/>
+  <line x1="285" y1="50" x2="285" y2="155" class="line"/>
+  <polyline points="265,135 285,155 312,137" class="line"/>
+  <line x1="265" y1="135" x2="312" y2="137" class="dash"/>
+  <text x="225" y="34" class="lbl">A &#8801; B</text>
+  <text x="318" y="35" class="lbl">E</text>
+  <text x="290" y="58" class="lbl">G</text>
+  <text x="225" y="140" class="lbl">D &#8801; C</text>
+  <text x="318" y="142" class="lbl">F</text>
+  <text x="280" y="170" class="lbl">H</text>
+</svg>

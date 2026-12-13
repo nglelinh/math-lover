@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 86">
+  <style>
+    .line { stroke: #0077b6; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0077b6; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #0077b6; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #111; }
+  </style>
+  <line class="line" x1="20" y1="56.0" x2="275" y2="56.0"/>
+  <polyline class="line" points="269,52.0 275,56.0 269,60.0"/>
+  <line class="line" x1="54.0" y1="51.0" x2="54.0" y2="61.0"/>
+  <text class="lbl" x="54.0" y="76.0" text-anchor="middle">−2</text>
+  <line class="line" x1="98.0" y1="51.0" x2="98.0" y2="61.0"/>
+  <text class="lbl" x="98.0" y="76.0" text-anchor="middle">−1</text>
+  <line class="line" x1="142.0" y1="51.0" x2="142.0" y2="61.0"/>
+  <text class="lbl" x="142.0" y="76.0" text-anchor="middle">0</text>
+  <line class="line" x1="186.0" y1="51.0" x2="186.0" y2="61.0"/>
+  <text class="lbl" x="186.0" y="76.0" text-anchor="middle">1</text>
+  <line class="line" x1="230.0" y1="51.0" x2="230.0" y2="61.0"/>
+  <text class="lbl" x="230.0" y="76.0" text-anchor="middle">2</text>
+  <line class="thin" x1="133.2" y1="53.5" x2="133.2" y2="58.5"/>
+  <line class="thin" x1="124.4" y1="51.5" x2="124.4" y2="60.5"/>
+  <line class="thin" x1="115.6" y1="53.5" x2="115.6" y2="58.5"/>
+  <line class="thin" x1="106.8" y1="53.5" x2="106.8" y2="58.5"/>
+  <circle class="dot" cx="124.4" cy="56.0" r="2.5"/>
+  <text class="lbl" x="124.4" y="22" text-anchor="middle">−2</text>
+  <line class="thin" x1="114.4" y1="27" x2="134.4" y2="27"/>
+  <text class="lbl" x="124.4" y="40" text-anchor="middle">5</text>
+</svg>
