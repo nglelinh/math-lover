@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 280">
+
+  <rect width="340" height="280" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <!-- Triangle A(110,150), B(110,90), C(190,150) -->
+    <polygon points="110,150 110,90 190,150" fill="#dbeafe"/>
+    <!-- Square on AB (left): (110,90)-(50,90)-(50,150)-(110,150) -->
+    <polygon points="110,90 50,90 50,150 110,150" fill="#fef3c7"/>
+    <!-- Square on AC (bottom): (110,150)-(110,230)-(190,230)-(190,150) -->
+    <polygon points="110,150 110,230 190,230 190,150" fill="#dcfce7"/>
+    <!-- Square on BC (hypotenuse): B(110,90), C(190,150) -> vec(80,60), perp(60,-80) -> R(250,70), S(170,10) -->
+    <polygon points="110,90 190,150 250,70 170,10" fill="#fce7f3"/>
+    <!-- Outer hexagon MNPQRS -->
+    <polyline points="50,90 50,150 110,230 190,230 250,70 170,10 50,90" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3"/>
+  </g>
+  <g font-family="serif" font-size="13" fill="#1e293b">
+    <text x="114" y="145">A</text><text x="113" y="86">B</text><text x="193" y="148">C</text>
+    <text x="36" y="92">M</text><text x="36" y="155">N</text>
+    <text x="95" y="242">P</text><text x="193" y="242">Q</text>
+    <text x="254" y="72">R</text><text x="172" y="14">S</text>
+  </g>
+
+</svg>

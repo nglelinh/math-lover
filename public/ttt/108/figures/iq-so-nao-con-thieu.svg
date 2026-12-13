@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 245" width="320" height="245">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="160" cy="30" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="160" y="36" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">7</text>
+<circle cx="132" cy="76" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="132" y="82" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">4</text>
+<circle cx="188" cy="76" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="188" y="82" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">2</text>
+<circle cx="104" cy="122" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="104" y="128" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">2</text>
+<circle cx="160" cy="122" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="160" y="128" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">9</text>
+<circle cx="216" cy="122" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="216" y="128" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">4</text>
+<circle cx="76" cy="168" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="76" y="174" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">2</text>
+<circle cx="132" cy="168" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="132" y="174" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">3</text>
+<circle cx="188" cy="168" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="188" y="174" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">5</text>
+<circle cx="244" cy="168" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="244" y="174" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">2</text>
+<circle cx="48" cy="214" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="48" y="220" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">2</text>
+<circle cx="104" cy="214" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="104" y="220" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">1</text>
+<circle cx="160" cy="214" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="160" y="220" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#111">?</text>
+<circle cx="216" cy="214" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="216" y="220" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">6</text>
+<circle cx="272" cy="214" r="18" fill="#fff" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="272" y="220" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">8</text>
+
+</svg>
