@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 310" width="320" height="310">
+  <style>
+    .light { fill: #f8fafc; }
+    .dark { fill: #bae6fd; }
+    .border { fill: none; stroke: #0f172a; stroke-width: 1.8; }
+    .coord { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .piece { font-family: "DejaVu Sans", "Segoe UI Symbol", serif; font-size: 26px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="0" y="0" width="320" height="310" fill="#ffffff"/>
+  <rect class="light" x="32" y="24" width="32" height="32"/>
+  <rect class="dark" x="64" y="24" width="32" height="32"/>
+  <rect class="light" x="96" y="24" width="32" height="32"/>
+  <rect class="dark" x="128" y="24" width="32" height="32"/>
+  <rect class="light" x="160" y="24" width="32" height="32"/>
+  <rect class="dark" x="192" y="24" width="32" height="32"/>
+  <rect class="light" x="224" y="24" width="32" height="32"/>
+  <rect class="dark" x="256" y="24" width="32" height="32"/>
+  <text class="coord" x="18" y="40.0">8</text>
+  <text class="coord" x="302" y="40.0">8</text>
+  <rect class="dark" x="32" y="56" width="32" height="32"/>
+  <rect class="light" x="64" y="56" width="32" height="32"/>
+  <rect class="dark" x="96" y="56" width="32" height="32"/>
+  <rect class="light" x="128" y="56" width="32" height="32"/>
+  <rect class="dark" x="160" y="56" width="32" height="32"/>
+  <rect class="light" x="192" y="56" width="32" height="32"/>
+  <rect class="dark" x="224" y="56" width="32" height="32"/>
+  <rect class="light" x="256" y="56" width="32" height="32"/>
+  <text class="coord" x="18" y="72.0">7</text>
+  <text class="coord" x="302" y="72.0">7</text>
+  <rect class="light" x="32" y="88" width="32" height="32"/>
+  <rect class="dark" x="64" y="88" width="32" height="32"/>
+  <rect class="light" x="96" y="88" width="32" height="32"/>
+  <rect class="dark" x="128" y="88" width="32" height="32"/>
+  <rect class="light" x="160" y="88" width="32" height="32"/>
+  <rect class="dark" x="192" y="88" width="32" height="32"/>
+  <rect class="light" x="224" y="88" width="32" height="32"/>
+  <rect class="dark" x="256" y="88" width="32" height="32"/>
+  <text class="coord" x="18" y="104.0">6</text>
+  <text class="coord" x="302" y="104.0">6</text>
+  <rect class="dark" x="32" y="120" width="32" height="32"/>
+  <rect class="light" x="64" y="120" width="32" height="32"/>
+  <rect class="dark" x="96" y="120" width="32" height="32"/>
+  <rect class="light" x="128" y="120" width="32" height="32"/>
+  <rect class="dark" x="160" y="120" width="32" height="32"/>
+  <rect class="light" x="192" y="120" width="32" height="32"/>
+  <rect class="dark" x="224" y="120" width="32" height="32"/>
+  <rect class="light" x="256" y="120" width="32" height="32"/>
+  <text class="coord" x="18" y="136.0">5</text>
+  <text class="coord" x="302" y="136.0">5</text>
+  <rect class="light" x="32" y="152" width="32" height="32"/>
+  <rect class="dark" x="64" y="152" width="32" height="32"/>
+  <rect class="light" x="96" y="152" width="32" height="32"/>
+  <rect class="dark" x="128" y="152" width="32" height="32"/>
+  <rect class="light" x="160" y="152" width="32" height="32"/>
+  <rect class="dark" x="192" y="152" width="32" height="32"/>
+  <rect class="light" x="224" y="152" width="32" height="32"/>
+  <rect class="dark" x="256" y="152" width="32" height="32"/>
+  <text class="coord" x="18" y="168.0">4</text>
+  <text class="coord" x="302" y="168.0">4</text>
+  <rect class="dark" x="32" y="184" width="32" height="32"/>
+  <rect class="light" x="64" y="184" width="32" height="32"/>
+  <rect class="dark" x="96" y="184" width="32" height="32"/>
+  <rect class="light" x="128" y="184" width="32" height="32"/>
+  <rect class="dark" x="160" y="184" width="32" height="32"/>
+  <rect class="light" x="192" y="184" width="32" height="32"/>
+  <rect class="dark" x="224" y="184" width="32" height="32"/>
+  <rect class="light" x="256" y="184" width="32" height="32"/>
+  <text class="coord" x="18" y="200.0">3</text>
+  <text class="coord" x="302" y="200.0">3</text>
+  <rect class="light" x="32" y="216" width="32" height="32"/>
+  <rect class="dark" x="64" y="216" width="32" height="32"/>
+  <rect class="light" x="96" y="216" width="32" height="32"/>
+  <rect class="dark" x="128" y="216" width="32" height="32"/>
+  <rect class="light" x="160" y="216" width="32" height="32"/>
+  <rect class="dark" x="192" y="216" width="32" height="32"/>
+  <rect class="light" x="224" y="216" width="32" height="32"/>
+  <rect class="dark" x="256" y="216" width="32" height="32"/>
+  <text class="coord" x="18" y="232.0">2</text>
+  <text class="coord" x="302" y="232.0">2</text>
+  <rect class="dark" x="32" y="248" width="32" height="32"/>
+  <rect class="light" x="64" y="248" width="32" height="32"/>
+  <rect class="dark" x="96" y="248" width="32" height="32"/>
+  <rect class="light" x="128" y="248" width="32" height="32"/>
+  <rect class="dark" x="160" y="248" width="32" height="32"/>
+  <rect class="light" x="192" y="248" width="32" height="32"/>
+  <rect class="dark" x="224" y="248" width="32" height="32"/>
+  <rect class="light" x="256" y="248" width="32" height="32"/>
+  <text class="coord" x="18" y="264.0">1</text>
+  <text class="coord" x="302" y="264.0">1</text>
+  <text class="coord" x="48.0" y="12">a</text>
+  <text class="coord" x="48.0" y="294">a</text>
+  <text class="coord" x="80.0" y="12">b</text>
+  <text class="coord" x="80.0" y="294">b</text>
+  <text class="coord" x="112.0" y="12">c</text>
+  <text class="coord" x="112.0" y="294">c</text>
+  <text class="coord" x="144.0" y="12">d</text>
+  <text class="coord" x="144.0" y="294">d</text>
+  <text class="coord" x="176.0" y="12">e</text>
+  <text class="coord" x="176.0" y="294">e</text>
+  <text class="coord" x="208.0" y="12">f</text>
+  <text class="coord" x="208.0" y="294">f</text>
+  <text class="coord" x="240.0" y="12">g</text>
+  <text class="coord" x="240.0" y="294">g</text>
+  <text class="coord" x="272.0" y="12">h</text>
+  <text class="coord" x="272.0" y="294">h</text>
+  <rect class="border" x="32" y="24" width="256" height="256"/>
+  <text class="piece" x="80.0" y="41.0">&#9818;</text>
+  <text class="piece" x="176.0" y="73.0">&#9816;</text>
+  <text class="piece" x="144.0" y="105.0">&#9812;</text>
+  <text class="piece" x="272.0" y="265.0">&#9813;</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="360" height="190">
+  <style>
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="360" height="190" fill="#ffffff"/>
+  <!-- Thăng Long - Trần Duy Hưng -->
+  <line x1="25" y1="30" x2="128" y2="75" stroke="#0284c7" stroke-width="2"/>
+  <line x1="128" y1="75" x2="258" y2="52" stroke="#0284c7" stroke-width="2"/>
+  <!-- Vành đai 3 / Khuất Duy Tiến -->
+  <line x1="108" y1="35" x2="180" y2="175" stroke="#0284c7" stroke-width="2"/>
+  <!-- Nguyễn Trãi (Co.opmart - Thanh Xuân - Ngã tư Sở) -->
+  <line x1="30" y1="168" x2="320" y2="112" stroke="#0284c7" stroke-width="2"/>
+  <!-- Đường Láng / Trường Chinh qua Ngã tư Sở -->
+  <line x1="258" y1="18" x2="258" y2="52" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="258" y1="52" x2="294" y2="145" stroke="#0284c7" stroke-width="1.6"/>
+  <!-- Nodes -->
+  <circle cx="128" cy="75" r="4.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="164" cy="142" r="4.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="285" cy="119" r="4.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="54" cy="158" r="3" fill="#0284c7"/>
+  <!-- Labels -->
+  <text x="42" y="34" class="lbl" transform="rotate(24 42 34)">Thăng Long</text>
+  <text x="148" y="64" class="lbl" transform="rotate(-10 148 64)">Trần Duy Hưng</text>
+  <text x="143" y="88" class="lbl" transform="rotate(62 143 88)">Vành đai 3</text>
+  <text x="112" y="85" class="lbl" transform="rotate(62 112 85)">Khuất Duy Tiến</text>
+  <text x="184" y="133" class="lbl" transform="rotate(-11 184 133)">Nguyễn Trãi</text>
+  <text x="36" y="149" class="lbl" transform="rotate(-11 36 149)">Co.opmart</text>
+  <text x="295" y="138" class="lbl">Ngã tư Sở</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 232" width="220" height="232">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.1; fill: none; }
+    .dark-thin { stroke: #1e293b; stroke-width: 1.1; fill: none; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; }
+    .num { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+    .num-q { font-family: Arial, Helvetica, sans-serif; font-size: 19px; font-weight: bold; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="30" y="25" width="160" height="180" class="line" />
+  <rect x="87.0" y="79.0" width="64.0" height="72.0" class="line" />
+  <line x1="30" y1="205" x2="190" y2="25" class="line" />
+  <line x1="190" y1="205" x2="30" y2="25" class="line" />
+  <text x="20" y="20" class="label">D'</text>
+  <text x="190" y="20" class="label">C'</text>
+  <text x="20" y="222" class="label">A'</text>
+  <text x="190" y="222" class="label">B'</text>
+  <text x="83.0" y="73.0" class="label">D</text>
+  <text x="147.0" y="73.0" class="label">C</text>
+  <text x="81.0" y="167.0" class="label">A</text>
+  <text x="147.0" y="167.0" class="label">B</text>
+  <text x="109.0" y="119.0" class="label">E</text>
+</svg>

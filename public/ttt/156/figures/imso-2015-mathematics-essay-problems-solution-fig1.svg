@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 265" width="285" height="265">
+  <rect width="285" height="265" fill="#ffffff"/>
+  <polygon points="35.0,28.0 140.0,28.0 105.0,98.0" fill="#7dd3fc" opacity="0.65"/>
+  <polygon points="161.0,154.0 245.0,98.0 245.0,168.0 192.5,185.5" fill="#7dd3fc" opacity="0.65"/>
+  <rect x="35.0" y="28.0" width="210.0" height="210.0" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="35.00" y1="28.00" x2="245.00" y2="238.00" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="35.00" y1="238.00" x2="140.00" y2="28.00" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="35.00" y1="238.00" x2="245.00" y2="98.00" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="35.00" y1="238.00" x2="245.00" y2="168.00" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="35.00" cy="28.00" r="1.9" fill="#0f172a"/>
+  <circle cx="245.00" cy="28.00" r="1.9" fill="#0f172a"/>
+  <circle cx="245.00" cy="238.00" r="1.9" fill="#0f172a"/>
+  <circle cx="35.00" cy="238.00" r="1.9" fill="#0f172a"/>
+  <circle cx="140.00" cy="28.00" r="1.9" fill="#0f172a"/>
+  <circle cx="245.00" cy="98.00" r="1.9" fill="#0f172a"/>
+  <circle cx="245.00" cy="168.00" r="1.9" fill="#0f172a"/>
+  <circle cx="105.00" cy="98.00" r="1.9" fill="#0f172a"/>
+  <circle cx="161.00" cy="154.00" r="1.9" fill="#0f172a"/>
+  <circle cx="192.50" cy="185.50" r="1.9" fill="#0f172a"/>
+  <text x="25.00" y="22.00" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">A</text>
+  <text x="255.00" y="22.00" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">B</text>
+  <text x="255.00" y="252.00" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">C</text>
+  <text x="25.00" y="252.00" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">D</text>
+  <text x="140.00" y="18.00" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">E</text>
+  <text x="257.00" y="102.00" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">F</text>
+  <text x="257.00" y="172.00" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">G</text>
+  <text x="117.00" y="101.00" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">H</text>
+  <text x="161.00" y="144.00" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">M</text>
+  <text x="186.50" y="200.50" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">P</text>
+  <text x="87.50" y="20.00" font-family="serif" font-size="13" fill="#0f172a" text-anchor="middle">3</text>
+  <text x="192.50" y="20.00" font-family="serif" font-size="13" fill="#0f172a" text-anchor="middle">3</text>
+  <text x="258.00" y="67.00" font-family="serif" font-size="13" fill="#0f172a" text-anchor="middle">2</text>
+  <text x="258.00" y="137.00" font-family="serif" font-size="13" fill="#0f172a" text-anchor="middle">2</text>
+  <text x="258.00" y="207.00" font-family="serif" font-size="13" fill="#0f172a" text-anchor="middle">2</text>
+  <text x="21.00" y="137.00" font-family="serif" font-size="13" fill="#0f172a" text-anchor="middle">6</text>
+  <text x="140.00" y="254.00" font-family="serif" font-size="13" fill="#0f172a" text-anchor="middle">6</text>
+  <text x="93.33" y="55.33" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">x</text>
+  <text x="216.88" y="155.38" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">y</text>
+  <text x="231.50" y="203.17" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">z</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 156" width="200" height="156">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #94a3b8; stroke-width: 1.2; fill: none; stroke-dasharray: 4,3; }
+    .title { font-family: Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; fill: #111827; text-anchor: middle; }
+    .team { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #111827; }
+    .small { font-family: Arial, Helvetica, sans-serif; font-size: 11px; fill: #111827; text-anchor: middle; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <circle cx="115.0" cy="78.0" r="62.0" class="line" />
+  <rect x="93.0" y="56.0" width="44.0" height="44.0" class="line" />
+  <line x1="93.0" y1="56.0" x2="71.2" y2="34.2" class="line" />
+  <line x1="137.0" y1="56.0" x2="158.8" y2="34.2" class="line" />
+  <line x1="137.0" y1="100.0" x2="158.8" y2="121.8" class="line" />
+  <line x1="93.0" y1="100.0" x2="71.2" y2="121.8" class="line" />
+  <text x="32" y="78.0" class="label">r&#8321;</text>
+  <text x="115.0" y="78.0" class="label">r&#8322;</text>
+  <text x="115.0" y="36.0" class="label">r&#8323;</text>
+  <text x="157.0" y="78.0" class="label">r&#8324;</text>
+  <text x="115.0" y="120.0" class="label">r&#8325;</text>
+  <text x="73.0" y="78.0" class="label">r&#8326;</text>
+</svg>

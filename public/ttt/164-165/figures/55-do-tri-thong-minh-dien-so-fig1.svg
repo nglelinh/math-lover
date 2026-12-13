@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 170" width="540" height="170">
+  <style>
+    .ring { fill: none; stroke: #0284c7; stroke-width: 1.8; }
+    .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 16px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect width="540" height="170" fill="#ffffff"/>
+  <circle class="ring" cx="90" cy="85" r="74"/>
+  <circle class="ring" cx="90" cy="85" r="44"/>
+  <text class="num" x="90" y="26">10</text>
+  <text class="num" x="149" y="85">5</text>
+  <text class="num" x="90" y="144">4</text>
+  <text class="num" x="31" y="85">7</text>
+  <text class="num" x="90" y="85">2</text>
+  <circle class="ring" cx="270" cy="85" r="74"/>
+  <circle class="ring" cx="270" cy="85" r="44"/>
+  <text class="num" x="270" y="26">19</text>
+  <text class="num" x="329" y="85">6</text>
+  <text class="num" x="270" y="144">24</text>
+  <text class="num" x="211" y="85">2</text>
+  <text class="num" x="270" y="85">9</text>
+  <circle class="ring" cx="450" cy="85" r="74"/>
+  <circle class="ring" cx="450" cy="85" r="44"/>
+  <text class="num" x="450" y="26">11</text>
+  <text class="num" x="509" y="85">30</text>
+  <text class="num" x="450" y="144">19</text>
+  <text class="num" x="391" y="85">8</text>
+  <text class="q" x="450" y="85">?</text>
+</svg>

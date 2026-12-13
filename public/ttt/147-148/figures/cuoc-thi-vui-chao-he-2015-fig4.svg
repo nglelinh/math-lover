@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 270" width="280" height="270">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark-line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .dashed-dark { stroke: #1e293b; stroke-width: 1.4; fill: none; stroke-dasharray: 4,3; stroke-linecap: round; }
+    .shaded { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; stroke-linejoin: round; }
+    .shaded-dark { fill: #7dd3fc; stroke: #1e293b; stroke-width: 1.6; stroke-linejoin: round; }
+    .node { fill: #ffffff; stroke: #0284c7; stroke-width: 1.6; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #111827; }
+    .label-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+    .num { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-weight: bold; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+    .num-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; font-weight: bold; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <line x1="118.8" y1="115.9" x2="161.2" y2="115.9" class="line" />
+  <line x1="118.8" y1="115.9" x2="95.3" y2="83.5" class="line" />
+  <line x1="140.0" y1="27.0" x2="95.3" y2="83.5" class="line" />
+  <line x1="140.0" y1="27.0" x2="184.7" y2="83.5" class="line" />
+  <line x1="161.2" y1="115.9" x2="174.2" y2="156.1" class="line" />
+  <line x1="161.2" y1="115.9" x2="184.7" y2="83.5" class="line" />
+  <line x1="252.2" y1="108.5" x2="184.7" y2="83.5" class="line" />
+  <line x1="252.2" y1="108.5" x2="212.3" y2="168.5" class="line" />
+  <line x1="174.2" y1="156.1" x2="140.0" y2="181.0" class="line" />
+  <line x1="174.2" y1="156.1" x2="212.3" y2="168.5" class="line" />
+  <line x1="209.4" y1="240.5" x2="212.3" y2="168.5" class="line" />
+  <line x1="209.4" y1="240.5" x2="140.0" y2="221.0" class="line" />
+  <line x1="140.0" y1="181.0" x2="105.8" y2="156.1" class="line" />
+  <line x1="140.0" y1="181.0" x2="140.0" y2="221.0" class="line" />
+  <line x1="70.6" y1="240.5" x2="140.0" y2="221.0" class="line" />
+  <line x1="70.6" y1="240.5" x2="67.7" y2="168.5" class="line" />
+  <line x1="105.8" y1="156.1" x2="118.8" y2="115.9" class="line" />
+  <line x1="105.8" y1="156.1" x2="67.7" y2="168.5" class="line" />
+  <line x1="27.8" y1="108.5" x2="67.7" y2="168.5" class="line" />
+  <line x1="27.8" y1="108.5" x2="95.3" y2="83.5" class="line" />
+  <circle cx="118.8" cy="115.9" r="13" class="node" />
+  <text x="118.8" y="115.9" class="num-sm">402</text>
+  <circle cx="161.2" cy="115.9" r="13" class="node" />
+  <circle cx="174.2" cy="156.1" r="13" class="node" />
+  <text x="174.2" y="156.1" class="num-sm">400</text>
+  <circle cx="140.0" cy="181.0" r="13" class="node" />
+  <circle cx="105.8" cy="156.1" r="13" class="node" />
+  <circle cx="95.3" cy="83.5" r="13" class="node" />
+  <text x="95.3" y="83.5" class="num-sm">399</text>
+  <circle cx="184.7" cy="83.5" r="13" class="node" />
+  <text x="184.7" y="83.5" class="num-sm">397</text>
+  <circle cx="212.3" cy="168.5" r="13" class="node" />
+  <circle cx="140.0" cy="221.0" r="13" class="node" />
+  <text x="140.0" y="221.0" class="num-sm">398</text>
+  <circle cx="67.7" cy="168.5" r="13" class="node" />
+  <text x="67.7" y="168.5" class="num-sm">401</text>
+  <circle cx="140.0" cy="27.0" r="13" class="node" />
+  <circle cx="252.2" cy="108.5" r="13" class="node" />
+  <circle cx="209.4" cy="240.5" r="13" class="node" />
+  <circle cx="70.6" cy="240.5" r="13" class="node" />
+  <circle cx="27.8" cy="108.5" r="13" class="node" />
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" width="460" height="120">
+  <style>
+    .sq { fill: #ffffff; stroke: #0284c7; stroke-width: 1.6; }
+    .c { font-family: Arial, sans-serif; font-size: 14px; fill: #1a1a1a; text-anchor: middle; }
+    .m { font-family: Arial, sans-serif; font-size: 22px; font-weight: bold; fill: #0f172a; text-anchor: middle; }
+  </style>
+  <rect x="25" y="28" width="68" height="68" class="sq"/>
+  <text x="25" y="21" class="c">5</text>
+  <text x="93" y="21" class="c">4</text>
+  <text x="25" y="113" class="c">8</text>
+  <text x="93" y="113" class="c">3</text>
+  <text x="59.0" y="70.0" class="m">18</text>
+  <rect x="135" y="28" width="68" height="68" class="sq"/>
+  <text x="135" y="21" class="c">4</text>
+  <text x="203" y="21" class="c">6</text>
+  <text x="135" y="113" class="c">12</text>
+  <text x="203" y="113" class="c">2</text>
+  <text x="169.0" y="70.0" class="m">20</text>
+  <rect x="245" y="28" width="68" height="68" class="sq"/>
+  <text x="245" y="21" class="c">4</text>
+  <text x="313" y="21" class="c">8</text>
+  <text x="245" y="113" class="c">11</text>
+  <text x="313" y="113" class="c">5</text>
+  <text x="279.0" y="70.0" class="m">22</text>
+  <rect x="355" y="28" width="68" height="68" class="sq"/>
+  <text x="355" y="21" class="c">6</text>
+  <text x="423" y="21" class="c">7</text>
+  <text x="355" y="113" class="c">16</text>
+  <text x="423" y="113" class="c">5</text>
+  <text x="389.0" y="70.0" class="m">?</text>
+</svg>

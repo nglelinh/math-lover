@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; stroke-linecap: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  </style>
+  <rect width="360" height="120" fill="#ffffff"/>
+  <line class="line" x1="25" y1="28" x2="335" y2="28"/>
+  <line class="line" x1="25" y1="92" x2="335" y2="92"/>
+  <line class="line" x1="112" y1="28" x2="90" y2="92"/>
+  <line class="line" x1="168" y1="28" x2="188" y2="92"/>
+  <line class="line" x1="242" y1="28" x2="294" y2="92"/>
+  <text class="lbl" x="30" y="20">x</text>
+  <text class="lbl" x="30" y="108">y</text>
+</svg>

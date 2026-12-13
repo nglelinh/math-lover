@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 215" width="320" height="215">
+  <rect width="100%" height="100%" fill="white"/>
+  <line x1="29.5" y1="185.0" x2="290.0" y2="185.0" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="120.0" y1="185.0" x2="205.0" y2="37.8" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="290.0" y1="185.0" x2="205.0" y2="37.8" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="120.0" y1="185.0" x2="189.3" y2="126.9" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="189.3" y1="126.9" x2="290.0" y2="185.0" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="189.3" y1="126.9" x2="205.0" y2="37.8" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="189.3" y1="126.9" x2="29.5" y2="185.0" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="189.3" y1="126.9" x2="199.5" y2="185.0" stroke="#0088cc" stroke-width="1.6"/>
+  <g font-family="serif" font-size="16" font-style="italic" fill="#111111">
+    <text x="200.0" y="29.8">E</text>
+    <text x="174.3" y="121.9">B</text>
+    <text x="24.5" y="204.0">F</text>
+    <text x="115.0" y="204.0">A</text>
+    <text x="194.5" y="204.0">D</text>
+    <text x="287.0" y="204.0">C</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 165 145" width="165" height="145">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; }
+    .label-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+    .chess-piece { font-family: "DejaVu Sans", "Segoe UI Symbol", Arial, sans-serif; font-size: 24px; text-anchor: middle; dominant-baseline: central; fill: #111827; }
+    .chess-coord { font-family: "Times New Roman", Georgia, serif; font-size: 13px; text-anchor: middle; dominant-baseline: central; fill: #111827; }
+  </style>
+  <line x1="45" y1="35" x2="125" y2="35" class="line" />
+  <line x1="125" y1="35" x2="45" y2="115" class="line" />
+  <line x1="45" y1="115" x2="125" y2="115" class="line" />
+  <line x1="125" y1="35" x2="125" y2="115" class="line" />
+  <path d="M 45 35 Q 22 75 45 115" class="line" />
+  <path d="M 45 35 Q 68 75 45 115" class="line" />
+  <circle cx="133" cy="123" r="10" class="line" />
+  <text x="40" y="26" class="label">A</text>
+  <text x="122" y="26" class="label">B</text>
+  <text x="40" y="133" class="label">C</text>
+  <text x="108" y="133" class="label">D</text>
+  <text x="79" y="26" class="label-sm">e&#8321;</text>
+  <text x="72" y="62" class="label-sm">e&#8322;</text>
+  <text x="79" y="131" class="label-sm">e&#8323;</text>
+  <text x="14" y="80" class="label-sm">e&#8324;</text>
+  <text x="58" y="83" class="label-sm">e&#8325;</text>
+  <text x="131" y="80" class="label-sm">e&#8326;</text>
+  <text x="139" y="110" class="label-sm">e&#8327;</text>
+</svg>

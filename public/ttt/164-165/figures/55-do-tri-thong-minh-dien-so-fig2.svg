@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 120" width="540" height="120">
+  <style>
+    .box { fill: #f8fafc; stroke: #0284c7; stroke-width: 1.8; }
+    .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 16px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect width="540" height="120" fill="#ffffff"/>
+  <rect class="box" x="20" y="14" width="62" height="46"/>
+  <rect class="box" x="20" y="60" width="62" height="46"/>
+  <text class="num" x="51.0" y="37.0">0</text>
+  <text class="num" x="51.0" y="83.0">4</text>
+  <rect class="box" x="106" y="14" width="62" height="46"/>
+  <rect class="box" x="106" y="60" width="62" height="46"/>
+  <text class="num" x="137.0" y="37.0">8</text>
+  <text class="num" x="137.0" y="83.0">1</text>
+  <rect class="box" x="192" y="14" width="62" height="46"/>
+  <rect class="box" x="192" y="60" width="62" height="46"/>
+  <text class="num" x="223.0" y="37.0">4</text>
+  <text class="num" x="223.0" y="83.0">12</text>
+  <rect class="box" x="278" y="14" width="62" height="46"/>
+  <rect class="box" x="278" y="60" width="62" height="46"/>
+  <text class="num" x="309.0" y="37.0">16</text>
+  <text class="num" x="309.0" y="83.0">9</text>
+  <rect class="box" x="364" y="14" width="62" height="46"/>
+  <rect class="box" x="364" y="60" width="62" height="46"/>
+  <text class="num" x="395.0" y="37.0">16</text>
+  <text class="num" x="395.0" y="83.0">20</text>
+  <rect class="box" x="450" y="14" width="62" height="46"/>
+  <rect class="box" x="450" y="60" width="62" height="46"/>
+  <text class="q" x="481.0" y="37.0">?</text>
+  <text class="q" x="481.0" y="83.0">?</text>
+</svg>

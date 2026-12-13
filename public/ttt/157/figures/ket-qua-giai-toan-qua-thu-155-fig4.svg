@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" width="240" height="148">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; }
+    .label-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+    .chess-piece { font-family: "DejaVu Sans", "Segoe UI Symbol", Arial, sans-serif; font-size: 24px; text-anchor: middle; dominant-baseline: central; fill: #111827; }
+    .chess-coord { font-family: "Times New Roman", Georgia, serif; font-size: 13px; text-anchor: middle; dominant-baseline: central; fill: #111827; }
+  </style>
+  <circle cx="38" cy="115" r="11" class="line" />
+  <line x1="49" y1="115" x2="210" y2="115" class="line" />
+  <line x1="125" y1="115" x2="125" y2="38" class="line" />
+  <path d="M 125 38 Q 168 12 210 38" class="line" />
+  <path d="M 125 38 Q 168 64 210 38" class="line" />
+  <circle cx="49" cy="115" r="2.2" fill="#0284c7" />
+  <circle cx="125" cy="115" r="2.2" fill="#0284c7" />
+  <circle cx="210" cy="115" r="2.2" fill="#0284c7" />
+  <circle cx="125" cy="38" r="2.2" fill="#0284c7" />
+  <circle cx="210" cy="38" r="2.2" fill="#0284c7" />
+  <text x="10" y="116" class="label-sm">e&#8321;</text>
+  <text x="51" y="135" class="label">P&#8321;</text>
+  <text x="82" y="133" class="label-sm">e&#8325;</text>
+  <text x="120" y="135" class="label">P&#8324;</text>
+  <text x="163" y="133" class="label-sm">e&#8326;</text>
+  <text x="206" y="135" class="label">P&#8325;</text>
+  <text x="102" y="42" class="label">P&#8322;</text>
+  <text x="216" y="42" class="label">P&#8323;</text>
+  <text x="104" y="80" class="label-sm">e&#8323;</text>
+  <text x="163" y="18" class="label-sm">e&#8322;</text>
+  <text x="163" y="68" class="label-sm">e&#8324;</text>
+</svg>
