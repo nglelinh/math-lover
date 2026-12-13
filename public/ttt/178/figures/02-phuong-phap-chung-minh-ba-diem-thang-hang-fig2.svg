@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 4 3; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 18px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 18px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 22px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+
+  <line x1="25" y1="35" x2="295" y2="35" class="line"/>
+  <line x1="25" y1="85" x2="295" y2="85" class="line"/>
+  <circle cx="65" cy="85" r="3" class="dot"/>
+  <circle cx="160" cy="85" r="3" class="dot"/>
+  <circle cx="260" cy="85" r="3" class="dot"/>
+  <text x="35" y="25" class="lbl">a</text>
+  <text x="58" y="108" class="lbl">A</text>
+  <text x="154" y="108" class="lbl">B</text>
+  <text x="254" y="108" class="lbl">C</text>
+
+</svg>

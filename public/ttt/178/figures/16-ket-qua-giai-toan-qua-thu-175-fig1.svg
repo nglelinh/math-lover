@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 205" width="300" height="205">
+  <style>
+    .main { stroke: #0284c7; stroke-width: 1.6; fill: none; }
+    .thin { stroke: #0284c7; stroke-width: 1.25; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  </style>
+  <polygon points="30.0,175.0 85.0,30.0 270.0,175.0" class="main"/>
+  <line x1="30.0" y1="175.0" x2="157.6" y2="86.9" class="thin"/>
+  <line x1="85.0" y1="30.0" x2="125.4" y2="175.0" class="thin"/>
+  <line x1="270.0" y1="175.0" x2="110.0" y2="119.8" class="thin"/>
+  <line x1="157.6" y1="86.9" x2="125.4" y2="175.0" class="thin"/>
+  <line x1="157.6" y1="86.9" x2="173.2" y2="141.6" class="thin"/>
+  <line x1="125.4" y1="175.0" x2="173.2" y2="141.6" class="thin"/>
+  <text x="18.0" y="189.0" class="lbl">A</text>
+  <text x="80.0" y="22.0" class="lbl">B</text>
+  <text x="275.0" y="189.0" class="lbl">C</text>
+  <text x="162.6" y="81.9" class="lbl">D</text>
+  <text x="121.4" y="191.0" class="lbl">E</text>
+  <text x="98.0" y="122.8" class="lbl">I</text>
+  <text x="139.6" y="124.7" class="lbl">H</text>
+  <text x="177.2" y="137.6" class="lbl">J</text>
+</svg>

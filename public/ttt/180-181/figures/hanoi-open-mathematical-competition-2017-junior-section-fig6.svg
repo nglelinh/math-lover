@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 185" width="275" height="185">
+  <rect width="275" height="185" fill="#ffffff" rx="4"/>
+  <polygon points="35,35 35,155 245,155" fill="none" stroke="#0284c7" stroke-width="1.7"/>
+  <line x1="35" y1="35" x2="105.7" y2="155.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="35" y1="155" x2="70.3" y2="95.0" stroke="#0284c7" stroke-width="1.5"/>
+  <polyline points="45,155 45,145 35,145" fill="none" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="57.0" y1="62.5" x2="48.4" y2="67.5" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="92.3" y1="122.5" x2="83.7" y2="127.5" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="48.4" y1="122.5" x2="57.0" y2="127.5" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="35" y="27" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">D</text>
+  <text x="35" y="173" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">H</text>
+  <text x="105.7" y="173" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">F</text>
+  <text x="251" y="173" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">C</text>
+  <text x="83.3" y="93.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">E</text>
+</svg>

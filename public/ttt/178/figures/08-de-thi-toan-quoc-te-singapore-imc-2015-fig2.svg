@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 4 3; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 18px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 18px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 22px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+
+  <circle cx="80" cy="80" r="65" class="line"/>
+  <circle cx="52" cy="72" r="15" class="thin"/>
+  <circle cx="108" cy="72" r="15" class="thin"/>
+  <path d="M 33,124 Q 80,98 127,124" class="thin"/>
+  <text x="80" y="42" class="num">C</text>
+  <text x="52" y="72" class="num">A</text>
+  <text x="108" y="72" class="num">B</text>
+  <text x="80" y="128" class="num">D</text>
+
+</svg>

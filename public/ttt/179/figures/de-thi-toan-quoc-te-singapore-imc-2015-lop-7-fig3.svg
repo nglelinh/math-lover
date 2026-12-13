@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 165" width="240" height="165">
+  <rect width="240" height="165" fill="#fff"/>
+  <g stroke="#008BB0" stroke-width="1.6" fill="#F2FAFE" stroke-linejoin="round">
+    <path d="M 55 18 Q 120 12 185 20 Q 198 60 195 110 Q 190 135 165 142 Q 115 148 52 142 Q 35 115 32 75 Q 35 35 55 18 Z"/>
+    <path d="M 45 45 Q 95 52 158 46 Q 175 40 188 30" fill="none"/>
+    <path d="M 68 48 Q 74 78 70 105 Q 52 108 38 102" fill="none"/>
+    <path d="M 70 105 Q 68 124 62 142" fill="none"/>
+    <path d="M 158 46 Q 152 80 156 112" fill="none"/>
+    <path d="M 70 105 Q 115 104 156 112 Q 176 112 194 110" fill="none"/>
+    <path d="M 125 107 Q 130 126 128 144" fill="none"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111" text-anchor="middle">
+    <text x="115" y="36">RU</text>
+    <text x="51" y="79">SRB</text>
+    <text x="51" y="124">MK</text>
+    <text x="114" y="83">BG</text>
+    <text x="176" y="81">BS</text>
+    <text x="95" y="131">GR</text>
+    <text x="160" y="131">TR</text>
+  </g>
+</svg>

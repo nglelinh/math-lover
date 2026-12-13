@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <style>text { font-family: "Times New Roman", Georgia, serif; fill: #1a202c; }</style>
+  <rect width="260" height="260" fill="#ffffff"/>
+  <circle cx="130" cy="130" r="108" fill="none" stroke="#0088b8" stroke-width="1.8"/>
+  <line x1="130" y1="130" x2="130.00" y2="22.00" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="144.4" y="44.1" text-anchor="middle" font-size="15">1</text>
+  <line x1="130" y1="130" x2="163.37" y2="27.29" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="171.8" y="53.0" text-anchor="middle" font-size="15">2</text>
+  <line x1="130" y1="130" x2="193.48" y2="42.63" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="195.1" y="69.9" text-anchor="middle" font-size="15">3</text>
+  <line x1="130" y1="130" x2="217.37" y2="66.52" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="212.0" y="93.2" text-anchor="middle" font-size="15">4</text>
+  <line x1="130" y1="130" x2="232.71" y2="96.63" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="220.9" y="120.6" text-anchor="middle" font-size="15">5</text>
+  <line x1="130" y1="130" x2="238.00" y2="130.00" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="220.9" y="149.4" text-anchor="middle" font-size="15">6</text>
+  <line x1="130" y1="130" x2="232.71" y2="163.37" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="212.0" y="176.8" text-anchor="middle" font-size="15">7</text>
+  <line x1="130" y1="130" x2="217.37" y2="193.48" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="195.1" y="200.1" text-anchor="middle" font-size="15">8</text>
+  <line x1="130" y1="130" x2="193.48" y2="217.37" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="171.8" y="217.0" text-anchor="middle" font-size="15">9</text>
+  <line x1="130" y1="130" x2="163.37" y2="232.71" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="144.4" y="225.9" text-anchor="middle" font-size="15">10</text>
+  <line x1="130" y1="130" x2="130.00" y2="238.00" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="115.6" y="225.9" text-anchor="middle" font-size="15">11</text>
+  <line x1="130" y1="130" x2="96.63" y2="232.71" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="88.2" y="217.0" text-anchor="middle" font-size="15">12</text>
+  <line x1="130" y1="130" x2="66.52" y2="217.37" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="64.9" y="200.1" text-anchor="middle" font-size="15">13</text>
+  <line x1="130" y1="130" x2="42.63" y2="193.48" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="48.0" y="176.8" text-anchor="middle" font-size="15">14</text>
+  <line x1="130" y1="130" x2="27.29" y2="163.37" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="39.1" y="149.4" text-anchor="middle" font-size="15">15</text>
+  <line x1="130" y1="130" x2="22.00" y2="130.00" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="39.1" y="120.6" text-anchor="middle" font-size="15">16</text>
+  <line x1="130" y1="130" x2="27.29" y2="96.63" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="48.0" y="93.2" text-anchor="middle" font-size="15">17</text>
+  <line x1="130" y1="130" x2="42.63" y2="66.52" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="64.9" y="69.9" text-anchor="middle" font-size="15">18</text>
+  <line x1="130" y1="130" x2="66.52" y2="42.63" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="88.2" y="53.0" text-anchor="middle" font-size="15">19</text>
+  <line x1="130" y1="130" x2="96.63" y2="27.29" stroke="#0088b8" stroke-width="1.1"/>
+  <text x="115.6" y="44.1" text-anchor="middle" font-size="15">20</text>
+  <line x1="130" y1="130" x2="188.0" y2="72.0" stroke="#0088b8" stroke-width="2.5"/>
+  <polygon points="188.0,72.0 180.2,89.7 170.3,79.8" fill="#0088b8"/>
+</svg>

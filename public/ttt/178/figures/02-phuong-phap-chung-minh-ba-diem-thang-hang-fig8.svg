@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 225" width="350" height="225">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 4 3; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 18px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 18px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 22px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+
+  <polygon points="50,190 310,190 180,95.6" class="line"/>
+  <polygon points="50,190 207.2,156.6 99.7,37.2" class="line"/>
+  <line x1="99.7" y1="37.2" x2="310" y2="190" class="line"/>
+  <line x1="207.2" y1="156.6" x2="310" y2="190" class="line"/>
+  <path d="M 96,190 A 46,46 0 0,0 95,180.4" class="thin"/>
+  <path d="M 101,190 A 51,51 0 0,0 99.9,179.4" class="thin"/>
+  <path d="M 164,107 A 20,20 0 0,0 196,107" class="thin"/>
+  <text x="42" y="210" class="lbl">B</text>
+  <text x="312" y="210" class="lbl">C</text>
+  <text x="184" y="88" class="lbl">A</text>
+  <text x="92" y="28" class="lbl">M</text>
+  <text x="212" y="152" class="lbl">O</text>
+  <text x="108" y="187" class="lbl-sm">12°</text>
+  <text x="168" y="122" class="lbl-sm">108°</text>
+
+</svg>
