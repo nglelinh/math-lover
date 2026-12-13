@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 290" width="300" height="290">
+  <style>
+    .circ { stroke: #0284c7; stroke-width: 2.0; fill: none; }
+    .sq { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 16px; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="300" height="290" fill="#ffffff"/>
+  <circle class="circ" cx="150.0" cy="145.0" r="105.0"/>
+  <!-- Top square -->
+  <polygon class="sq" points="109.3,48.2 190.7,48.2 190.7,129.7 109.3,129.7"/>
+  <!-- Bottom two squares -->
+  <polygon class="sq" points="68.5,129.7 231.5,129.7 231.5,211.2 68.5,211.2"/>
+  <!-- Vertical line BC through O -->
+  <line class="aux" x1="150.0" y1="48.2" x2="150.0" y2="211.2"/>
+  <!-- Radii OA and OD -->
+  <line class="aux" x1="150.0" y1="145.0" x2="190.7" y2="48.2"/>
+  <line class="aux" x1="150.0" y1="145.0" x2="231.5" y2="211.2"/>
+  <!-- Labels -->
+  <text class="lbl" x="93.3" y="42.2">E</text>
+  <text class="lbl" x="135.0" y="66.2">B</text>
+  <text class="lbl" x="196.7" y="42.2">A</text>
+  <text class="lbl" x="132.0" y="151.0">O</text>
+  <text class="lbl" x="52.5" y="229.2">F</text>
+  <text class="lbl" x="144.0" y="231.2">C</text>
+  <text class="lbl" x="237.5" y="229.2">D</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 275" width="295" height="275">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: DejaVu Sans, Arial, sans-serif; text-anchor: middle; dominant-baseline: central; fill: #1a1a1a; font-size: 13px; }
+    .teal { stroke: #1f9bbf; stroke-width: 1.7; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dashed { stroke: #1f9bbf; stroke-width: 1.1; fill: none; stroke-dasharray: 3,3; }
+  </style>
+  <circle cx="148.0" cy="138.0" r="106.0" class="teal"/>
+  <polygon points="108.3,39.7 62.2,200.3 233.8,200.3" class="teal"/>
+  <line x1="108.3" y1="39.7" x2="108.3" y2="236.3" class="teal"/>
+  <line x1="62.2" y1="200.3" x2="168.7" y2="117.1" class="teal"/>
+  <line x1="233.8" y1="200.3" x2="75.3" y2="154.9" class="teal"/>
+  <line x1="62.2" y1="200.3" x2="233.8" y2="75.7" class="teal"/>
+  <line x1="108.3" y1="39.7" x2="233.8" y2="75.7" class="teal"/>
+  <line x1="108.3" y1="236.3" x2="233.8" y2="75.7" class="teal"/>
+  <line x1="168.7" y1="117.1" x2="75.3" y2="154.9" class="teal"/>
+  <line x1="168.7" y1="117.1" x2="92.4" y2="95.2" class="teal"/>
+  <line x1="92.4" y1="95.2" x2="186.8" y2="109.8" class="teal"/>
+  <circle cx="148.0" cy="138.0" r="2.2" fill="#1a1a1a"/>
+  <text x="108.3" y="26.7">A</text>
+  <text x="51.2" y="208.3">B</text>
+  <text x="244.8" y="208.3">C</text>
+  <text x="180.7" y="115.1">D</text>
+  <text x="63.3" y="152.9">E</text>
+  <text x="98.3" y="212.3">F</text>
+  <text x="118.3" y="175.3">H</text>
+  <text x="108.3" y="250.3">K</text>
+  <text x="244.8" y="69.7">J</text>
+  <text x="80.4" y="91.2">L</text>
+  <text x="150.0" y="127.0">O</text>
+  <text x="194.8" y="120.8">I</text>
+</svg>

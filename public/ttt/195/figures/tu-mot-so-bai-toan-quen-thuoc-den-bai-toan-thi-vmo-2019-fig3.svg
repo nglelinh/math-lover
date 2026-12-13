@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 295" width="300" height="295">
+  <style>
+    .seg { stroke: #0088cc; stroke-width: 1.35; fill: none; }
+    .dash { stroke: #0088cc; stroke-width: 1.2; stroke-dasharray: 2.5,2.5; fill: none; }
+    .lbl { font-family: 'Arial', sans-serif; font-size: 12px; fill: #111; }
+    .sub { font-size: 9px; }
+  </style>
+  <circle cx="171.8" cy="148.1" r="56.1" class="dash"/>
+  <line x1="135.0" y1="92.0" x2="122.0" y2="178.0" class="seg"/>
+  <line x1="122.0" y1="178.0" x2="224.0" y2="178.0" class="seg"/>
+  <line x1="224.0" y1="178.0" x2="135.0" y2="92.0" class="seg"/>
+  <line x1="211.0" y1="264.0" x2="237.0" y2="92.0" class="seg"/>
+  <line x1="237.0" y1="92.0" x2="33.0" y2="92.0" class="seg"/>
+  <line x1="33.0" y1="92.0" x2="211.0" y2="264.0" class="seg"/>
+  <line x1="119.8" y1="192.9" x2="208.4" y2="162.9" class="seg"/>
+  <line x1="245.8" y1="178.0" x2="140.5" y2="55.6" class="seg"/>
+  <line x1="161.5" y1="117.6" x2="137.0" y2="178.0" class="seg"/>
+  <line x1="122.0" y1="178.0" x2="119.8" y2="192.9" class="seg"/>
+  <line x1="224.0" y1="178.0" x2="245.8" y2="178.0" class="seg"/>
+  <line x1="135.0" y1="92.0" x2="140.5" y2="55.6" class="seg"/>
+  <text x="122.0" y="86.0" class="lbl">A</text>
+  <text x="108.0" y="190.0" class="lbl">B</text>
+  <text x="230.0" y="192.0" class="lbl">C</text>
+  <text x="207.0" y="280.0" class="lbl">X</text>
+  <text x="243.0" y="96.0" class="lbl">Y</text>
+  <text x="19.0" y="88.0" class="lbl">Z</text>
+  <text x="176.8" y="86.0" class="lbl">A'</text>
+  <text x="122.8" y="204.4" class="lbl">B'</text>
+  <text x="234.3" y="158.5" class="lbl">C'</text>
+  <text x="105.8" y="206.9" class="lbl">A<tspan dy="3" class="sub">1</tspan></text>
+  <text x="200.4" y="154.9" class="lbl">A<tspan dy="3" class="sub">2</tspan></text>
+  <text x="253.8" y="183.0" class="lbl">B<tspan dy="3" class="sub">1</tspan></text>
+  <text x="136.5" y="47.6" class="lbl">B<tspan dy="3" class="sub">2</tspan></text>
+  <text x="145.5" y="113.6" class="lbl">C<tspan dy="3" class="sub">1</tspan></text>
+  <text x="143.0" y="176.0" class="lbl">C<tspan dy="3" class="sub">2</tspan></text>
+</svg>

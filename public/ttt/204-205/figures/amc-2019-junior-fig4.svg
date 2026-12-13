@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 120" width="380" height="120">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #111; }
+  </style>
+
+  <text x="20" y="34" font-size="13" font-weight="bold">Original:</text>
+    <g transform="translate(92,28) ">
+    <path d="M -8 -14 L 10 -14 M -8 -14 L -8 14 M -8 -1 L 5 -1" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="square"/>
+  </g>
+  <line x1="15" y1="54" x2="365" y2="54" stroke="#ddd" stroke-width="1"/>
+  <text x="16" y="92" font-size="13">(A)</text>
+    <g transform="translate(55,86) rotate(180)">
+    <path d="M -8 -14 L 10 -14 M -8 -14 L -8 14 M -8 -1 L 5 -1" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="square"/>
+  </g>
+  <text x="88" y="92" font-size="13">(B)</text>
+    <g transform="translate(128,86) rotate(90)">
+    <path d="M -8 -14 L 10 -14 M -8 -14 L -8 14 M -8 -1 L 5 -1" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="square"/>
+  </g>
+  <text x="160" y="92" font-size="13">(C)</text>
+    <g transform="translate(200,86) scale(-1,1)">
+    <path d="M -8 -14 L 10 -14 M -8 -14 L -8 14 M -8 -1 L 5 -1" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="square"/>
+  </g>
+  <text x="232" y="92" font-size="13">(D)</text>
+    <g transform="translate(272,86) rotate(-90)">
+    <path d="M -8 -14 L 10 -14 M -8 -14 L -8 14 M -8 -1 L 5 -1" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="square"/>
+  </g>
+  <text x="304" y="92" font-size="13">(E)</text>
+    <g transform="translate(344,86) scale(1,-1) rotate(90)">
+    <path d="M -8 -14 L 10 -14 M -8 -14 L -8 14 M -8 -1 L 5 -1" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="square"/>
+  </g>
+
+</svg>

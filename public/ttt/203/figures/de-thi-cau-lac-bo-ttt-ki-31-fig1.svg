@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 205" width="280" height="205">
+  <style>
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="280" height="205" fill="#ffffff"/>
+  <polygon points="100.0,35.0 35.0,175.0 245.0,175.0" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="100.0" y1="35.0" x2="100.0" y2="175.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="67.5" y1="105.0" x2="67.5" y2="175.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="172.5" y1="105.0" x2="172.5" y2="175.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="67.5" y1="105.0" x2="172.5" y2="105.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="67.5" y1="105.0" x2="172.5" y2="175.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="172.5" y1="105.0" x2="67.5" y2="175.0" stroke="#0284c7" stroke-width="1.4"/>
+  <!-- Right angle marks at H and K -->
+  <polyline points="100.0,166.0 109.0,166.0 109.0,175.0" fill="none" stroke="#0284c7" stroke-width="1.2"/>
+  <polyline points="172.5,166.0 181.5,166.0 181.5,175.0" fill="none" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="95.0" y="27.0" class="lbl">A</text>
+  <text x="25.0" y="193.0" class="lbl">B</text>
+  <text x="249.0" y="193.0" class="lbl">C</text>
+  <text x="51.5" y="107.0" class="lbl">D</text>
+  <text x="180.5" y="107.0" class="lbl">E</text>
+  <text x="64.5" y="193.0" class="lbl">I</text>
+  <text x="95.0" y="193.0" class="lbl">H</text>
+  <text x="167.5" y="193.0" class="lbl">K</text>
+</svg>
