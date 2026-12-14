@@ -1,0 +1,153 @@
+{% comment %} Chapter rows of the sidebar (needs current_lang and page). Pre-rendered once per language by _plugins/site_indexes.rb
+   for pages outside every chapter (most of them: the Toán Tuổi Thơ issues/articles), see sidebar.html. {% endcomment %}
+    {% assign lang_posts = site.posts | where: "lang", current_lang %}
+    {% assign unsorted_pages = site.pages | where: "lang", current_lang | where: "layout", "page" %}
+    {% assign sequenced_pages = unsorted_pages | where_exp: "node", "node.sequence" | sort: "sequence" %}
+    {% assign unsequenced_pages = unsorted_pages | where_exp: "node", "node.sequence == nil" | sort: "chapter" %}
+    {% assign pages_list = sequenced_pages | concat: unsequenced_pages %}
+    {% assign known_chapters = "|" %}
+
+    <!-- Mỗi chương là một mục menu; submenu lấy mọi bài của ngôn ngữ hiện tại, theo order. -->
+    {% for node in pages_list %}
+      {% if node.title != null and node.chapter %}
+        {% assign known_chapters = known_chapters | append: node.chapter | append: "|" %}
+        {% assign full_name = node.chapter | prepend: "chapter" %}
+        {% assign chapter_posts = lang_posts | where: "chapter", node.chapter %}
+        {% if chapter_posts == nil or chapter_posts.size == 0 %}
+          {% assign chapter_posts = site.categories[full_name] | where: "lang", current_lang %}
+        {% endif %}
+        {% if chapter_posts == nil %}
+          {% assign chapter_posts = "" | split: "" %}
+        {% endif %}
+        {% assign visible_posts = chapter_posts | where_exp: "post", "post.hidden != true" | sort: "title" | sort: "order" %}
+        {% assign archived_posts = chapter_posts | where_exp: "post", "post.hidden == true" | sort: "title" | sort: "order" %}
+        {% if visible_posts == nil %}
+          {% assign visible_posts = "" | split: "" %}
+        {% endif %}
+        {% if archived_posts == nil %}
+          {% assign archived_posts = "" | split: "" %}
+        {% endif %}
+        {% assign menu_posts = visible_posts | concat: archived_posts %}
+        {% assign submenu_id = "sidebar-submenu-" | append: current_lang | append: "-" | append: node.chapter %}
+        {% assign is_current_chapter = false %}
+        {% if page.chapter == node.chapter %}
+          {% assign is_current_chapter = true %}
+        {% endif %}
+        {% assign display_chapter = node.sequence | default: node.chapter %}
+
+        <div class="sidebar-nav-group{% if is_current_chapter %} is-open{% endif %}">
+          <div class="sidebar-nav-group-heading">
+            <a class="sidebar-nav-item sidebar-nav-chapter{% if page.url == node.url %} active{% endif %}" href="{{ node.url | absolute_url }}">
+              <span class="sidebar-nav-title-row">
+                <span class="sidebar-nav-chapter-label">{{ display_chapter }}. {{ node.title }}</span>
+              </span>
+            </a>
+            <button
+              class="sidebar-submenu-toggle"
+              type="button"
+              aria-controls="{{ submenu_id }}"
+              aria-expanded="{% if is_current_chapter %}true{% else %}false{% endif %}"
+              aria-label="{% if current_lang == 'vi' %}Ẩn hiện danh sách bài học chương {{ display_chapter }}{% else %}Toggle lessons for chapter {{ display_chapter }}{% endif %}">
+              <span class="sr-only">
+                {% if current_lang == 'vi' %}
+                  Ẩn hiện danh sách bài học chương {{ display_chapter }}
+                {% else %}
+                  Toggle lessons for chapter {{ display_chapter }}
+                {% endif %}
+              </span>
+            </button>
+          </div>
+
+          <div class="sidebar-submenu" id="{{ submenu_id }}"{% unless is_current_chapter %} hidden{% endunless %}>
+            {% for post in menu_posts %}
+              <a class="sidebar-nav-item sidebar-nav-subitem{% if post.hidden %} is-archived{% endif %}{% if page.url == post.url %} active{% endif %}" href="{{ post.url | absolute_url }}" title="{{ post.title | escape }}">
+                <span class="sidebar-nav-subitem-inner">
+                  <span class="sidebar-nav-subitem-title">{{ post.title }}</span>
+                </span>
+              </a>
+            {% endfor %}
+            {% if menu_posts.size == 0 %}
+              <span class="sidebar-nav-item sidebar-nav-subitem sidebar-nav-empty">
+                {% if current_lang == 'vi' %}
+                  Chương này chưa có bài học.
+                {% else %}
+                  This chapter has no lessons yet.
+                {% endif %}
+              </span>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
+    {% endfor %}
+
+    {% assign orphan_chapters = "" | split: "" %}
+    {% for post in lang_posts %}
+      {% assign chapter_marker = "|" | append: post.chapter | append: "|" %}
+      {% unless known_chapters contains chapter_marker %}
+        {% assign orphan_chapters = orphan_chapters | push: post.chapter %}
+      {% endunless %}
+    {% endfor %}
+    {% assign orphan_chapters = orphan_chapters | uniq | sort %}
+    {% for orphan_chapter in orphan_chapters %}
+      {% assign orphan_posts = lang_posts | where: "chapter", orphan_chapter | sort: "title" | sort: "order" %}
+      {% assign submenu_id = "sidebar-submenu-" | append: current_lang | append: "-" | append: orphan_chapter %}
+      {% assign is_current_chapter = false %}
+      {% if page.chapter == orphan_chapter %}
+        {% assign is_current_chapter = true %}
+      {% endif %}
+      <div class="sidebar-nav-group{% if is_current_chapter %} is-open{% endif %}">
+        <div class="sidebar-nav-group-heading">
+          <span class="sidebar-nav-item sidebar-nav-chapter">
+            <span class="sidebar-nav-title-row">
+              <span class="sidebar-nav-chapter-label">
+                {% if current_lang == 'vi' %}Chương {{ orphan_chapter }}{% else %}Chapter {{ orphan_chapter }}{% endif %}
+              </span>
+            </span>
+          </span>
+          <button
+            class="sidebar-submenu-toggle"
+            type="button"
+            aria-controls="{{ submenu_id }}"
+            aria-expanded="{% if is_current_chapter %}true{% else %}false{% endif %}"
+            aria-label="{% if current_lang == 'vi' %}Ẩn hiện danh sách bài học chương {{ orphan_chapter }}{% else %}Toggle lessons for chapter {{ orphan_chapter }}{% endif %}">
+          </button>
+        </div>
+        <div class="sidebar-submenu" id="{{ submenu_id }}"{% unless is_current_chapter %} hidden{% endunless %}>
+          {% for post in orphan_posts %}
+            <a class="sidebar-nav-item sidebar-nav-subitem{% if page.url == post.url %} active{% endif %}" href="{{ post.url | absolute_url }}" title="{{ post.title | escape }}">
+              <span class="sidebar-nav-subitem-inner">
+                <span class="sidebar-nav-subitem-title">{{ post.title }}</span>
+              </span>
+            </a>
+          {% endfor %}
+        </div>
+      </div>
+    {% endfor %}
+    
+    <!-- Nếu không có nội dung cho ngôn ngữ hiện tại, hiển thị thông báo -->
+    {% assign visible_pages = pages_list | where_exp: "node", "node.hidden != true and node.layout == 'page'" %}
+    {% if visible_pages.size == 0 %}
+      <div class="sidebar-nav-item" style="color: #999; font-style: italic;">
+        {% if current_lang == 'vi' %}
+          Nội dung tiếng Việt đang được cập nhật...
+        {% else %}
+          Content is being updated...
+        {% endif %}
+      </div>
+      
+      <!-- Hiển thị link chuyển sang ngôn ngữ có nội dung -->
+      {% assign other_lang = current_lang == 'en' ? 'vi' : 'en' %}
+      {% assign other_pages = site.pages | where: "lang", other_lang | sort: "chapter" | sort: "sequence" %}
+      {% if other_pages.size > 0 %}
+        <div class="sidebar-nav-item">
+          <a href="{{ '/contents/' | append: other_lang | append: '/chapter01/' | absolute_url }}" style="color: #268bd2;">
+            {% if current_lang == 'vi' %}
+              → Xem nội dung tiếng Anh
+            {% else %}
+              → View Vietnamese content
+            {% endif %}
+          </a>
+        </div>
+      {% endif %}
+    {% endif %}
+    
