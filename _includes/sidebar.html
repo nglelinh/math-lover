@@ -202,6 +202,39 @@
       </div>
     </div>
 
+    {% assign is_ttt1_section = false %}
+    {% if page.url contains '/ttt1/' %}
+      {% assign is_ttt1_section = true %}
+    {% endif %}
+    <div class="sidebar-nav-group{% if is_ttt1_section %} is-open{% endif %}">
+      <div class="sidebar-nav-group-heading">
+        <a class="sidebar-nav-item sidebar-nav-chapter{% if page.url == '/ttt1/' %} active{% endif %}" href="{{ '/ttt1/' | absolute_url }}">
+          <span class="sidebar-nav-title-row">
+            <span class="sidebar-nav-chapter-label">{% if current_lang == 'en' %}Toán Tuổi Thơ 1 (Primary){% else %}Toán Tuổi Thơ 1 (Tiểu học){% endif %}</span>
+          </span>
+        </a>
+        <button
+          class="sidebar-submenu-toggle"
+          type="button"
+          aria-controls="sidebar-submenu-ttt1"
+          aria-expanded="{% if is_ttt1_section %}true{% else %}false{% endif %}"
+          aria-label="Ẩn hiện danh sách các tập Toán Tuổi Thơ 1">
+          <span class="sr-only">Ẩn hiện danh sách các tập Toán Tuổi Thơ 1</span>
+        </button>
+      </div>
+      <div class="sidebar-submenu" id="sidebar-submenu-ttt1"{% unless is_ttt1_section %} hidden{% endunless %}>
+        {% if site.data.ttt1_issues and site.data.ttt1_issues.issues %}
+          {% for item in site.data.ttt1_issues.issues %}
+            <a class="sidebar-nav-item sidebar-nav-subitem{% if page.issue_slug == item.slug %} active{% endif %}" href="{{ item.url | absolute_url }}" title="{{ item.title | escape }}">
+              <span class="sidebar-nav-subitem-inner">
+                <span class="sidebar-nav-subitem-title">{{ item.label }}</span>
+              </span>
+            </a>
+          {% endfor %}
+        {% endif %}
+      </div>
+    </div>
+
     <span class="sidebar-nav-item">Currently v{{ site.version }}</span>
   </nav>
 

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200">
+  <rect width="280" height="200" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="2" fill="none" stroke-linejoin="round">
+    <polygon points="60,30 150,30 240,150 60,150"/><line x1="60" y1="126" x2="222" y2="126"/>
+    <polyline points="60,118 68,118 68,126" stroke-width="1.3"/><polyline points="60,142 68,142 68,150" stroke-width="1.3"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111827">
+    <text x="56" y="22" font-weight="bold">A</text><text x="105" y="22" text-anchor="middle">30 m</text>
+    <text x="150" y="22" font-weight="bold">B</text><text x="245" y="162" font-weight="bold">C</text>
+    <text x="54" y="164" font-weight="bold">D</text><text x="150" y="170" text-anchor="middle">60 m</text>
+    <text x="44" y="130" font-weight="bold">E</text><text x="228" y="128" font-weight="bold">H</text>
+    <text x="50" y="82" text-anchor="end">40 m</text><text x="50" y="144" text-anchor="end">8 m</text>
+  </g>
+</svg>
