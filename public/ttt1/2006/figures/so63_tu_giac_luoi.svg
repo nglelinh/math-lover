@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230">
+  <rect width="320" height="230" fill="#ffffff"/>
+  <!-- Grid: origin (40, 30), cell = 40px, 6 cols x 4 rows -->
+  <g stroke="#64748b" stroke-width="1" stroke-dasharray="3,3">
+    <line x1="80" y1="30" x2="80" y2="190"/>
+    <line x1="120" y1="30" x2="120" y2="190"/>
+    <line x1="160" y1="30" x2="160" y2="190"/>
+    <line x1="200" y1="30" x2="200" y2="190"/>
+    <line x1="240" y1="30" x2="240" y2="190"/>
+    <line x1="40" y1="70" x2="280" y2="70"/>
+    <line x1="40" y1="110" x2="280" y2="110"/>
+    <line x1="40" y1="150" x2="280" y2="150"/>
+  </g>
+  <rect x="40" y="30" width="240" height="160" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Quadrilateral ABCD: A(40,150), B(120,30), C(280,110), D(200,190) -->
+  <polygon points="40,150 120,30 280,110 200,190" fill="#e2e8f0" fill-opacity="0.45" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+  <g font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">
+    <text x="22" y="155">A</text>
+    <text x="115" y="22">B</text>
+    <text x="286" y="115">C</text>
+    <text x="195" y="210">D</text>
+  </g>
+</svg>

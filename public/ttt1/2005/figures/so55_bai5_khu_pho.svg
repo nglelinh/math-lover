@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 155" width="360" height="155">
+  <rect width="360" height="155" fill="#ffffff"/>
+  <!-- Left 2x2 grid K -> O -->
+  <g stroke="#111827" stroke-width="1.5" fill="none">
+    <rect x="20" y="75" width="90" height="60"/>
+    <line x1="65" y1="75" x2="65" y2="135"/>
+    <line x1="20" y1="105" x2="110" y2="105"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111827">
+    <text x="14" y="69" font-weight="bold" font-size="13">K</text>
+    <text x="106" y="69" font-weight="bold" font-size="13">O</text>
+    <text x="40" y="71">1</text><text x="69" y="94">2</text><text x="40" y="101">3</text>
+    <text x="10" y="123">4</text><text x="40" y="148">5</text><text x="69" y="123">6</text>
+    <text x="84" y="101">7</text><text x="115" y="123">8</text>
+  </g>
+  <!-- Right 4x4 grid A -> B -->
+  <g stroke="#111827" stroke-width="1.5" fill="none">
+    <rect x="175" y="30" width="160" height="108"/>
+    <line x1="215" y1="30" x2="215" y2="138"/><line x1="255" y1="30" x2="255" y2="138"/><line x1="295" y1="30" x2="295" y2="138"/>
+    <line x1="175" y1="57" x2="335" y2="57"/><line x1="175" y1="84" x2="335" y2="84"/><line x1="175" y1="111" x2="335" y2="111"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827">
+    <text x="172" y="23" font-weight="bold">A</text><text x="332" y="23" font-weight="bold">B</text>
+    <text x="195" y="18" text-anchor="middle">50 m</text>
+    <text x="140" y="48">30 m</text>
+  </g>
+</svg>

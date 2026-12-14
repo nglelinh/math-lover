@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 210" width="210" height="210">
+  <rect width="210" height="210" fill="#ffffff"/>
+  <!-- 3x3 grid of intersections, cell = 50px, origin (35, 30) -->
+  <!-- Top-left square: (35,30) to (85,80) -->
+  <!-- Bottom 2x2 grid: (35,80) to (185,180) -->
+  <g stroke="#1e293b" stroke-width="1.8" fill="none">
+    <rect x="35" y="30" width="50" height="50"/>
+    <rect x="35" y="80" width="150" height="100"/>
+    <line x1="85" y1="80" x2="85" y2="180"/>
+    <line x1="135" y1="80" x2="135" y2="180"/>
+    <line x1="35" y1="130" x2="185" y2="130"/>
+  </g>
+  <!-- Circle at top-left (35, 30) -->
+  <circle cx="35" cy="30" r="13" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <!-- Triangle at (135, 130) -->
+  <polygon points="135,116 123,140 147,140" fill="#ffffff" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+</svg>

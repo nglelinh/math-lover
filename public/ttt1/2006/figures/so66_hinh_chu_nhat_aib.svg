@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190" width="280" height="190">
+  <rect width="280" height="190" fill="#ffffff"/>
+  <!-- A(35,30), B(245,30), C(245,155), D(35,155) -->
+  <!-- M on CD: DM = 3/4 DC -> x = 35 + 0.75*210 = 192.5, M(192.5, 155) -->
+  <!-- Intersection I of AM and BD:
+       AM: y = 30 + (125/157.5)(x-35)
+       BD: y = 30 + (125/-210)(x-245)
+       t/(1+t) -> DM/AB = 3/4 -> AI/IM = 4/3 -> I = (35 + (4/7)*157.5, 30 + (4/7)*125) = (125, 101.4) -->
+  <polygon points="35,30 245,30 125,101.4" fill="#38bdf8" fill-opacity="0.55"/>
+  <polygon points="35,155 192.5,155 125,101.4" fill="#facc15" fill-opacity="0.6"/>
+  <polygon points="245,30 245,155 192.5,155" fill="#fb7185" fill-opacity="0.55"/>
+  <rect x="35" y="30" width="210" height="125" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="35" y1="30" x2="192.5" y2="155" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="245" y1="30" x2="35" y2="155" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="245" y1="30" x2="192.5" y2="155" stroke="#1e293b" stroke-width="1.8"/>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">
+    <text x="20" y="26">A</text>
+    <text x="250" y="26">B</text>
+    <text x="250" y="168">C</text>
+    <text x="20" y="168">D</text>
+    <text x="187" y="172">M</text>
+    <text x="122" y="122">I</text>
+    <text x="125" y="62" text-anchor="middle" font-size="13">? cm²</text>
+    <text x="229" y="132" text-anchor="middle" font-size="12" transform="rotate(-70, 229, 132)">9 cm²</text>
+  </g>
+</svg>

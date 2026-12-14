@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 140" width="360" height="140">
+  <rect width="360" height="140" fill="#ffffff"/>
+  <!-- Hinh 1 -->
+  <g stroke="#ffffff" stroke-width="1.5" fill="#e11d48">
+    <rect x="20" y="45" width="40" height="40"/>
+    <line x1="20" y1="45" x2="60" y2="85"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827" text-anchor="middle">
+    <text x="20" y="38">A</text><text x="60" y="38">B</text><text x="60" y="100">C</text><text x="20" y="100">D</text>
+    <text x="40" y="125" font-style="italic">Hình 1</text>
+  </g>
+  <!-- Hinh 2 -->
+  <g stroke="#ffffff" stroke-width="1.5" fill="#e11d48">
+    <rect x="105" y="45" width="80" height="40"/>
+    <line x1="145" y1="45" x2="145" y2="85"/>
+    <line x1="105" y1="45" x2="145" y2="85"/>
+    <line x1="145" y1="45" x2="185" y2="85"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827" text-anchor="middle">
+    <text x="105" y="38">A</text><text x="145" y="38">B</text><text x="185" y="38">C</text>
+    <text x="105" y="100">F</text><text x="145" y="100">E</text><text x="185" y="100">D</text>
+    <text x="145" y="125" font-style="italic">Hình 2</text>
+  </g>
+  <!-- Hinh 3 -->
+  <g stroke="#ffffff" stroke-width="1.5" fill="#e11d48">
+    <rect x="235" y="25" width="80" height="80"/>
+    <line x1="275" y1="25" x2="275" y2="105"/>
+    <line x1="235" y1="65" x2="315" y2="65"/>
+    <polygon points="275,25 315,65 275,105 235,65" fill="none"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827" text-anchor="middle">
+    <text x="235" y="18">A</text><text x="275" y="18">B</text><text x="315" y="18">C</text>
+    <text x="223" y="69">F</text><text x="283" y="61" fill="#111827">E</text><text x="326" y="69">D</text>
+    <text x="235" y="120">G</text><text x="275" y="120">H</text><text x="315" y="120">I</text>
+    <text x="275" y="135" font-style="italic">Hình 3</text>
+  </g>
+</svg>

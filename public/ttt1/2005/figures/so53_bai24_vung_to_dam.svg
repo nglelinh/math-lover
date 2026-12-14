@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <rect width="180" height="180" fill="#ffffff"/>
+  <path d="M 30,30 A 60,60 0 0,0 150,30 A 60,60 0 0,1 90,90 A 60,60 0 0,1 150,150 A 60,60 0 0,0 30,150 A 60,60 0 0,1 90,90 A 60,60 0 0,1 30,30 Z" fill="#9ca3af" stroke="#111827" stroke-width="1.8"/>
+  <line x1="30" y1="30" x2="150" y2="30" stroke="#111827" stroke-width="1.8"/>
+  <line x1="30" y1="150" x2="150" y2="150" stroke="#111827" stroke-width="1.8"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 170" width="250" height="170">
+  <rect width="250" height="170" fill="#ffffff"/>
+  <polygon points="30,150 91.4,94.3 220,150" fill="#cbd5e1"/>
+  <polygon points="110,20 30,150 220,150" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="30" y1="150" x2="137.5" y2="52.5" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="220" y1="150" x2="70" y2="85" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="110" y1="20" x2="91.4" y2="94.3" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="110" y="15" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">A</text>
+  <text x="18" y="156" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">B</text>
+  <text x="226" y="156" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">C</text>
+  <text x="58" y="85" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">M</text>
+  <text x="145" y="48" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">N</text>
+  <text x="93" y="112" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">K</text>
+</svg>

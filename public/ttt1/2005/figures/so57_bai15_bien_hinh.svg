@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 165" width="380" height="165">
+  <rect width="380" height="165" fill="#ffffff"/>
+  <rect x="20" y="10" width="340" height="65" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <line x1="190" y1="10" x2="190" y2="75" stroke="#111827" stroke-width="1.5"/>
+  <!-- Left box: pentagon with inner pentagon -> star -->
+  <g stroke="#111827" stroke-width="1.3" fill="none">
+    <polygon points="55,18 82,36 72,66 38,66 28,36"/>
+    <polygon points="55,28 70,39 64,56 46,56 40,39"/>
+    <line x1="92" y1="43" x2="112" y2="43"/><polyline points="107,39 112,43 107,47"/>
+    <polygon points="148,18 175,36 165,66 131,66 121,36"/>
+    <polygon points="148,25 154,39 169,39 157,48 161,62 148,54 135,62 139,48 127,39 142,39"/>
+  </g>
+  <!-- Right box: triangle with midpoints -> ? -->
+  <g stroke="#111827" stroke-width="1.3" fill="none">
+    <polygon points="235,18 210,66 260,66"/>
+    <polygon points="222.5,42 247.5,42 235,66"/>
+    <line x1="272" y1="43" x2="292" y2="43"/><polyline points="287,39 292,43 287,47"/>
+  </g>
+  <text x="320" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#111827" text-anchor="middle">?</text>
+  <!-- Choices A B C D (inverted triangles) -->
+  <g stroke="#111827" stroke-width="1.3" fill="none">
+    <polygon points="45,92 95,92 70,136"/>
+    <polygon points="120,92 170,92 145,136"/>
+    <line x1="145" y1="110" x2="145" y2="136"/><line x1="145" y1="110" x2="130" y2="92"/><line x1="145" y1="110" x2="160" y2="92"/>
+    <polygon points="195,92 245,92 220,136"/>
+    <polygon points="207.5,114 232.5,114 220,92"/>
+    <polygon points="270,92 320,92 295,136"/>
+    <polygon points="282.5,114 295,92 307.5,114"/>
+    <line x1="295" y1="92" x2="295" y2="136"/>
+    <line x1="270" y1="92" x2="307.5" y2="114"/><line x1="320" y1="92" x2="282.5" y2="114"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111827" text-anchor="middle">
+    <text x="70" y="156">(A)</text><text x="145" y="156">(B)</text><text x="220" y="156">(C)</text><text x="295" y="156">(D)</text>
+  </g>
+</svg>

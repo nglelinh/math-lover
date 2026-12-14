@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <rect width="240" height="160" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.8" fill="none" stroke-linejoin="round">
+    <polygon points="75,25 155,25 210,135 30,135" fill="#f8fafc"/>
+    <line x1="75" y1="25" x2="210" y2="135"/>
+    <line x1="155" y1="25" x2="30" y2="135"/>
+    <!-- E is intersection of (75,25)-(210,135) and (155,25)-(30,135) -> approx (123, 64) -->
+    <!-- Altitudes BH and DK to AC -->
+    <line x1="155" y1="25" x2="135" y2="74" stroke-dasharray="3,3" stroke-width="1.4"/>
+    <line x1="30" y1="135" x2="105" y2="49" stroke-dasharray="3,3" stroke-width="1.4"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#111827">
+    <text x="68" y="19">A</text><text x="155" y="19">B</text>
+    <text x="212" y="148">C</text><text x="20" y="148">D</text>
+    <text x="123" y="55">E</text>
+    <text x="103" y="44" font-weight="normal">K</text>
+    <text x="136" y="88" font-weight="normal">H</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 160" width="180" height="160">
+  <rect width="180" height="160" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.8" fill="none" stroke-linejoin="round">
+    <polygon points="90,35 140,35 140,135 40,135"/>
+  </g>
+  <g fill="#111827">
+    <circle cx="40" cy="35" r="3"/><circle cx="90" cy="35" r="3"/><circle cx="140" cy="35" r="3"/>
+    <circle cx="40" cy="85" r="3"/><circle cx="90" cy="85" r="3"/><circle cx="140" cy="85" r="3"/>
+    <circle cx="40" cy="135" r="3"/><circle cx="90" cy="135" r="3"/><circle cx="140" cy="135" r="3"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">
+    <text x="40" y="23">A</text><text x="90" y="23">B</text><text x="140" y="23">C</text>
+    <text x="26" y="90">D</text><text x="104" y="90">E</text><text x="154" y="90">F</text>
+    <text x="40" y="153">G</text><text x="90" y="153">H</text><text x="140" y="153">I</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180">
+  <rect width="220" height="180" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.8" fill="#f8fafc">
+    <rect x="30" y="25" width="160" height="130"/>
+    <!-- Top 3 vertical rectangles: width 160/3 = 53.33, height 78 -->
+    <line x1="83.33" y1="25" x2="83.33" y2="103"/>
+    <line x1="136.67" y1="25" x2="136.67" y2="103"/>
+    <!-- Horizontal divider at y=103 -->
+    <line x1="30" y1="103" x2="190" y2="103"/>
+    <!-- Bottom 2 horizontal rectangles -->
+    <line x1="110" y1="103" x2="110" y2="155"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">
+    <text x="20" y="23">A</text><text x="192" y="23">B</text>
+    <text x="192" y="168">C</text><text x="20" y="168">D</text>
+  </g>
+</svg>

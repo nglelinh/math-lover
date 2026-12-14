@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" width="220" height="260">
+  <rect width="220" height="260" fill="#ffffff"/>
+  <!-- K(50,25), B(50,155), A(50,220), D(180,220), C(136.7,155) -->
+  <polygon points="50,25 50,220 180,220" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="50" y1="155" x2="136.7" y2="155" stroke="#1e293b" stroke-width="2"/>
+  <polyline points="50,145 60,145 60,155" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <polyline points="50,210 60,210 60,220" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <g font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">
+    <text x="45" y="18">K</text>
+    <text x="32" y="160">B</text>
+    <text x="142" y="158">C</text>
+    <text x="32" y="226">A</text>
+    <text x="185" y="226">D</text>
+  </g>
+</svg>

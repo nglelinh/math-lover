@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" width="200" height="190">
+  <rect width="200" height="190" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.8" fill="none" stroke-linejoin="round">
+    <polygon points="105,20 35,165 170,165" fill="#94a3b8"/>
+    <!-- E on AC (35,165)-(105,20), roughly 1/3 up from C: (58, 117) -->
+    <!-- B inside, EB/BD = 1/2 -> B = (88, 130) -->
+    <polygon points="105,20 88,130 35,165 58,117" fill="#ffffff"/>
+    <line x1="105" y1="20" x2="88" y2="130"/>
+    <line x1="58" y1="117" x2="170" y2="165"/>
+    <line x1="35" y1="165" x2="88" y2="130"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">
+    <text x="105" y="14" text-anchor="middle">A</text>
+    <text x="24" y="175">C</text>
+    <text x="172" y="175">D</text>
+    <text x="43" y="116">E</text>
+    <text x="90" y="122">B</text>
+  </g>
+</svg>

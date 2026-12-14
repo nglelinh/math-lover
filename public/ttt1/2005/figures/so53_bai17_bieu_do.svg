@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 185" width="280" height="185">
+  <rect width="280" height="185" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.6" fill="none">
+    <line x1="55" y1="20" x2="55" y2="150"/>
+    <line x1="55" y1="150" x2="255" y2="150"/>
+    <!-- ticks -->
+    <line x1="50" y1="30" x2="60" y2="30"/><line x1="50" y1="50" x2="60" y2="50"/>
+    <line x1="50" y1="70" x2="60" y2="70"/><line x1="50" y1="90" x2="60" y2="90"/>
+    <line x1="50" y1="110" x2="60" y2="110"/><line x1="50" y1="130" x2="60" y2="130"/>
+  </g>
+  <g stroke="#111827" stroke-width="1.5" fill="#9ca3af">
+    <rect x="78" y="110" width="24" height="40"/>
+    <rect x="122" y="100" width="24" height="50"/>
+    <rect x="166" y="60" width="24" height="90"/>
+    <rect x="210" y="130" width="24" height="20"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827" text-anchor="end">
+    <text x="46" y="34">60</text><text x="46" y="54">50</text><text x="46" y="74">40</text>
+    <text x="46" y="94">30</text><text x="46" y="114">20</text><text x="46" y="134">10</text>
+  </g>
+  <text x="20" y="90" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827" text-anchor="middle" transform="rotate(-90 20 90)">% thu nhập</text>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">
+    <text x="90" y="168">A</text><text x="134" y="168">B</text><text x="178" y="168">C</text><text x="222" y="168">D</text>
+  </g>
+</svg>

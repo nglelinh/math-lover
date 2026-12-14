@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 135" width="360" height="135">
+  <rect width="360" height="135" fill="#ffffff"/>
+  <!-- Hinh 1 -->
+  <g stroke="#111827" stroke-width="1.6">
+    <rect x="20" y="15" width="90" height="90" fill="none"/>
+    <circle cx="65" cy="60" r="45" fill="#9ca3af"/>
+  </g>
+  <text x="65" y="125" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">Hình 1</text>
+  <!-- Hinh 2 -->
+  <g stroke="#111827" stroke-width="1.6">
+    <rect x="135" y="15" width="90" height="90" fill="none"/>
+    <circle cx="180" cy="60" r="45" fill="none"/>
+    <rect x="157.5" y="37.5" width="45" height="45" fill="none"/>
+    <circle cx="180" cy="60" r="22.5" fill="#9ca3af"/>
+  </g>
+  <text x="180" y="125" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">Hình 2</text>
+  <!-- Hinh 3 -->
+  <g stroke="#111827" stroke-width="1.6">
+    <rect x="250" y="15" width="90" height="90" fill="none"/>
+    <circle cx="295" cy="60" r="45" fill="none"/>
+    <rect x="272.5" y="37.5" width="45" height="45" fill="none"/>
+    <circle cx="295" cy="60" r="22.5" fill="none"/>
+    <rect x="283.75" y="48.75" width="22.5" height="22.5" fill="none"/>
+    <circle cx="295" cy="60" r="11.25" fill="#9ca3af"/>
+  </g>
+  <text x="295" y="125" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">Hình 3</text>
+</svg>

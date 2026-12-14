@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 230" width="230" height="230">
+  <rect width="230" height="230" fill="#ffffff"/>
+  <polygon points="110,15 205,110 110,205 15,110" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="110" y1="15" x2="110" y2="95" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="110" y1="95" x2="205" y2="110" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="15" y1="110" x2="125" y2="110" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="110" y1="95" x2="110" y2="205" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="95" y="95" width="15" height="15" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="110" y1="95" x2="125" y2="110" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="115" y="90" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1e293b">B</text>
+  <text x="210" y="114" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1e293b">C</text>
+  <text x="110" y="220" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#1e293b">A</text>
+  <text x="155" y="117" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#1e293b">30 cm</text>
+  <text x="126" y="155" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#1e293b">40 cm</text>
+</svg>

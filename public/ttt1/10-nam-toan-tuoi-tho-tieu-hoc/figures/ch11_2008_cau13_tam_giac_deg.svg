@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180">
+  <rect width="220" height="180" fill="#ffffff"/>
+  <!-- A=(80,25), B=(35,150), C=(185,150) -->
+  <!-- D = 1/2 AB = (57.5, 87.5); E = 2/3 BC = (135, 150); G = 1/4 CA from A = (106.25, 56.25) -->
+  <polygon points="80,25 35,150 185,150" fill="#f8fafc" stroke="#111827" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="57.5,87.5 135,150 106.25,56.25" fill="#64748b" stroke="#111827" stroke-width="1.6" stroke-linejoin="round"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">
+    <text x="80" y="18" text-anchor="middle">A</text>
+    <text x="24" y="160">B</text>
+    <text x="189" y="160">C</text>
+    <text x="42" y="90">D</text>
+    <text x="135" y="168" text-anchor="middle">E</text>
+    <text x="114" y="54">G</text>
+  </g>
+</svg>

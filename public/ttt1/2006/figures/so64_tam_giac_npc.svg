@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 215" width="260" height="215">
+  <rect width="260" height="215" fill="#ffffff"/>
+  <!-- A(135, 25), B(30, 180), C(240, 180) -->
+  <!-- P midpoint BC: (135, 180) -->
+  <!-- AP is vertical from (135,25) to (135,180), length 155 -> AM=MN=NP -> each 51.67 -->
+  <!-- M(135, 76.7), N(135, 128.3) -->
+  <polygon points="135,25 30,180 240,180" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="135" y1="25" x2="135" y2="180" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="135" y1="128.3" x2="240" y2="180" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="135" cy="76.7" r="2.8" fill="#0f172a"/>
+  <circle cx="135" cy="128.3" r="2.8" fill="#0f172a"/>
+  <g font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">
+    <text x="130" y="18">A</text>
+    <text x="15" y="186">B</text>
+    <text x="245" y="186">C</text>
+    <text x="130" y="198">P</text>
+    <text x="116" y="81">M</text>
+    <text x="116" y="133">N</text>
+  </g>
+</svg>

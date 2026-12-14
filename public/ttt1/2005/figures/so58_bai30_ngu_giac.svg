@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 165" width="180" height="165">
+  <rect width="180" height="165" fill="#ffffff"/>
+  <polygon points="90,25 148,65 115,140 65,140 32,65" fill="none" stroke="#111827" stroke-width="1.8" stroke-linejoin="round"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">
+    <text x="90" y="18" text-anchor="middle">A</text><text x="155" y="70">B</text>
+    <text x="118" y="156">C</text><text x="54" y="156">D</text><text x="16" y="70">E</text>
+  </g>
+</svg>
