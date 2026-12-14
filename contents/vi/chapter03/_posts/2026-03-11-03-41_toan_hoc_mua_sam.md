@@ -24,7 +24,7 @@ Khi mua hàng, chúng ta cần:
 - Tính giảm giá
 **Tất cả đều cần toán học!**
 
-Ta sẽ tìm hiểu!
+Cùng tìm hiểu nhé!
 
 ---
 

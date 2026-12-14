@@ -22,7 +22,7 @@ Các em hãy tưởng tượng:
 Thế giới sẽ như thế nào?
 
 ![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
-Ta sẽ tìm hiểu thế giới viễn tưởng này!
+Cùng tìm hiểu thế giới viễn tưởng này!
 
 ---
 

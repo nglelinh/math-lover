@@ -1,5 +1,5 @@
 ## Why
-Các bài `05-12` đến `05-16` hiện đang nằm rải trong Chapter 06 dù nội dung của chúng thiên về các tình huống đời sống hằng ngày như đo lường, xem giờ, lịch, và tiền. Nhóm bài này không hoàn toàn khớp với trọng tâm hiện tại của Chapter 06 là số thập phân, tỉ số, phần trăm và liên kết lên giai đoạn 10-12 tuổi.
+Các bài `05-12` đến `05-16` hiện đang nằm rải trong Chapter 06 dù nội dung của chúng thiên về các tình huống đời sống hằng ngày như đo lường, xem giờ, lịch, và tiền. Nhóm bài này không hoàn toàn khớp với trọng tâm hiện tại của Chapter 06 là số thập phân, tỉ số, phần trăm và phần chuyển tiếp lên giai đoạn 10-12 tuổi.
 
 Ngoài ra, repo đã có một proposal riêng để tạo chapter "ứng dụng toán học" cho nhóm bài "Toán học trong ..." ở mức mở rộng. Nhóm bài `05-12` đến `05-16` nên được tách thành một chapter riêng về toán học trong cuộc sống hằng ngày, thay vì gộp vào chapter ứng dụng mở rộng đó.
 

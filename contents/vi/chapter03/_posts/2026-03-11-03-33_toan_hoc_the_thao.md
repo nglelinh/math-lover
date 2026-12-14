@@ -21,7 +21,7 @@ Các em có thích xem thể thao không?
 Bóng đá, bóng rổ, bơi lội, chạy...
 **Toán học có mặt ở khắp nơi trong thể thao!**
 
-Ta sẽ tìm hiểu!
+Cùng tìm hiểu nhé!
 
 ---
 

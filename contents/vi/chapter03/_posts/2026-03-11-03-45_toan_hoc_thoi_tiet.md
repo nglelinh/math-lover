@@ -19,7 +19,7 @@ Trong bài học này, các em sẽ khám phá toán học trong dự báo thờ
 
 Các em xem dự báo thời tiết mỗi ngày không?
 Dự báo thời tiết dựa hoàn toàn vào toán học!
-Ta sẽ tìm hiểu!
+Cùng tìm hiểu nhé!
 
 ---
 
