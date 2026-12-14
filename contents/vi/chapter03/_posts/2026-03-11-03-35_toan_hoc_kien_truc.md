@@ -24,7 +24,7 @@ Các em đã nhìn thấy những công trình kiến trúc đẹp chưa?
 - Nhà thờ Notre Dame
 **Tất cả đều có toán học!**
 
-Hãy cùng khám phá!
+Ta sẽ tìm hiểu!
 
 ---
 

@@ -87,7 +87,7 @@ Không thay thế file PDF gốc; click vào nguồn để tải / xem.
 
 | Tài liệu | Ghi chú |
 | --- | --- |
-| *Chinh phục đề thi vào lớp 6 trường THCS CLC môn Toán* (NXB / Fahasa) | Sách giấy ~30 đề then chốt |
+| *Chinh phục đề thi vào lớp 6 trường THCS CLC môn Toán* (NXB / Fahasa) | Sách giấy ~30 đề quan trọng |
 | Bộ đề Toán–TV–TA CLC 2024–2025 (tài liệu trường tỉnh, vd Bắc Ninh) | PDF nội bộ / website trường |
 | HoaTieu “Bộ đề kiểm tra ĐGNL vào lớp 6” | https://hoatieu.vn/de-thi-vao-lop-6-220939 |
 

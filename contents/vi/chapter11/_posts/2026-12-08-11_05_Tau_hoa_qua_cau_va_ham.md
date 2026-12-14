@@ -21,7 +21,7 @@ Hãy quan sát điểm sáng vàng (**đầu tàu**) và điểm sáng xanh (**�
 
 {% include interactive-frame.html path="interactives/chapter11/train-bridge.html" title="Minh họa: Tàu hỏa qua Cầu" badge="Hoạt hình" height="450px" %}
 
-## Quy tắc cốt lõi
+## Quy tắc chính
 
 - **Tàu chạy qua cột điện / người đứng yên:** $$S = L_{\text{tàu}}$$.
 - **Tàu chạy qua cầu hoặc hầm:** $$S = L_{\text{cầu}} + L_{\text{tàu}}$$.

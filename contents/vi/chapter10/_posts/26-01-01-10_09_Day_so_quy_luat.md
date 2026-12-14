@@ -9,7 +9,7 @@ categories:
 - chapter10
 lesson_type: required
 ---
-**Dãy số / quy luật** là then chốt TDN, AMS và nhiều đề logic.
+**Dãy số / quy luật** là quan trọng TDN, AMS và nhiều đề logic.
 
 ![Ảnh trang đề TDN — dạng quy luật]({{ site.baseurl }}/img/chapter10/tdn-2025-de-1.png)
 

@@ -17,7 +17,7 @@ Thử kéo thanh trượt **Base Split (BM : MC)** và trượt đỉnh **A** sa
 
 {% include interactive-frame.html path="interactives/chapter10/triangle-ratio.html" title="Minh họa: Tỉ lệ diện tích Tam giác chung chiều cao" badge="Hoạt hình" height="450px" %}
 
-## Quy tắc cốt lõi
+## Quy tắc chính
 
 1. **Chung chiều cao:** Nếu hai tam giác $$ABM$$ và $$AMC$$ có chung đường cao hạ từ $$A$$, thì:
    $$\frac{S_{ABM}}{S_{AMC}} = \frac{BM}{MC}.$$

@@ -83,7 +83,7 @@ Mỗi chuyên đề: **mô tả → dấu hiệu trong đề → lesson course �
 
 ---
 
-## Nhóm D — Tư duy & logic (★ ★★) — then chốt TDN / AMS
+## Nhóm D — Tư duy & logic (★ ★★) — quan trọng TDN / AMS
 
 ### D1. Dãy số – quy luật ★★★
 - **Lesson:** `01_15`, `03_07`, `07_08`, `01_02`.  

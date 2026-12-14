@@ -35,7 +35,7 @@ Hôm nay, ta không học kiến thức mới. Ta sẽ kiểm tra xem **khi nào
 Sau bài học này, em có thể:
 
 - nhắc lại ý chính của từng bài trong chương 2
-- chọn đúng cách giải cho từng nhóm bài
+- chọn cách giải cho từng nhóm bài
 - tự kiểm tra điểm mạnh và chỗ còn nhầm
 - chuẩn bị bước sang chương tư duy logic ở chương 3
 

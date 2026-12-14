@@ -40,7 +40,7 @@ Nếu em có thể chọn **hoặc** A **hoặc** B (không chọn cả hai cùn
 
 $$\text{Số cách} = \text{số cách chọn A} + \text{số cách chọn B}$$
 
-**Ví dụ:** 2 loại súp và 3 loại salad. Chọn đúng 1 món khai vị:
+**Ví dụ:** 2 loại súp và 3 loại salad. Chọn 1 món khai vị:
 
 $$2 + 3 = 5 \text{ cách}$$
 

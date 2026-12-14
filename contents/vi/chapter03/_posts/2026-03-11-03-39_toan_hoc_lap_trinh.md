@@ -22,7 +22,7 @@ Máy tính dùng toán học để:
 - Tính toán
 - Xử lý dữ liệu
 - Tạo ra mọi thứ từ game đến internet!
-Hãy cùng khám phá!
+Ta sẽ tìm hiểu!
 
 ---
 

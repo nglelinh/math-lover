@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 04-04 Số nguyên tố - Những viên gạch cơ bản của toán học
+title: 04-04 Số nguyên tố - Các thành phần cơ bản của toán học
 chapter: '05'
 order: 4
 owner: Math Lover Team
@@ -52,7 +52,7 @@ Em đã biết về ước số. Hôm nay, chúng ta sẽ học về một loạ
 
 ### Tại sao số nguyên tố quan trọng?
 
-Số nguyên tố giống như **viên gạch cơ bản** - mọi số đều có thể được tạo ra từ các số nguyên tố!
+Số nguyên tố giống như **thành phần cơ bản** - mọi số đều có thể được tạo ra từ các số nguyên tố!
 
 **Ví dụ:**
 - 6 = 2 × 3

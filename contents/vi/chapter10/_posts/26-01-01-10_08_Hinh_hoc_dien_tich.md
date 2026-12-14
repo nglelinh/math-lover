@@ -15,7 +15,7 @@ Hình học trong đề CLC: **HCN, HV, tam giác, thang, hộp**.
 
 ## Mục tiêu
 
-- thuộc công thức cốt lõi
+- thuộc công thức chính
 - suy diện tích từ tỷ lệ cạnh / trung điểm
 - tính thể tích hộp – lập phương
 

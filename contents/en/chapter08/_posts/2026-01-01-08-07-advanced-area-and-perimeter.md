@@ -9,7 +9,7 @@ categories: [chapter08]
 lesson_type: required
 ---
 
-What if a shape looks messy, like a staircase or a house silhouette? Mathematicians use two superpowers: **splitting** a big shape into neat rectangles, or **subtracting** a missing corner from a larger frame!
+What if a shape looks messy, like a staircase or a house silhouette? Mathematicians use two strength: **splitting** a big shape into neat rectangles, or **subtracting** a missing corner from a larger frame!
 
 ## Learning Objectives
 

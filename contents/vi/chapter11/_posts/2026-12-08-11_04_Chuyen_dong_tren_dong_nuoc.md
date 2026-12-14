@@ -22,7 +22,7 @@ Thay đổi **v_boat** và **v_water** để xem chiếc thuyền xuôi dòng la
 
 {% include interactive-frame.html path="interactives/chapter11/river-boat.html" title="Minh họa: Thuyền Xuôi dòng & Ngược dòng" badge="Hoạt hình" height="450px" %}
 
-## Quy tắc cốt lõi
+## Quy tắc chính
 
 - $$v_{\text{xuôi}} = v_{\text{thuyền}} + v_{\text{nước}}$$
 - $$v_{\text{ngược}} = v_{\text{thuyền}} - v_{\text{nước}}$$

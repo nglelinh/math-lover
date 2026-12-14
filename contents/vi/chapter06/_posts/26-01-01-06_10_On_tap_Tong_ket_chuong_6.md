@@ -19,7 +19,7 @@ Trong bài học này, chúng ta sẽ ôn lại những gì đã học trong ch�
 
 Trong bài học này, em sẽ:
 
-- nối các ý tưởng rời rạc thành một bức tranh lớn
+- nối các ý tưởng rời rạc thành một tổng quan
 - luyện bài tổng hợp có nhiều bước
 - thấy rõ toán học gắn với đo lường và đời sống ra sao
 

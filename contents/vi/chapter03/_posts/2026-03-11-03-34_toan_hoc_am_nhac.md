@@ -22,7 +22,7 @@ Các em có thích nghe nhạc không?
 **Tất cả đều có toán học!**
 
 ![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
-Hãy cùng khám phá thế giới âm thanh qua con mắt toán học!
+Ta sẽ tìm hiểu thế giới âm thanh qua con mắt toán học!
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "02-07 Properties of Operations - The Distributive Superpower"
+title: "02-07 Properties of Operations - The Distributive Strength"
 chapter: '02'
 order: 7
 owner: "Math-Lover Team"

@@ -17,7 +17,7 @@ Thay đổi thời gian chảy riêng của Vòi A và Vòi B để xem khi mở
 
 {% include interactive-frame.html path="interactives/chapter10/pipes-work.html" title="Minh họa: Hai vòi nước cùng chảy vào bể" badge="Hoạt hình" height="450px" %}
 
-## Quy tắc cốt lõi
+## Quy tắc chính
 
 - Nếu vòi A chảy một mình đầy bể trong $$a$$ giờ thì $$1$$ giờ vòi A chảy được $$\frac{1}{a}$$ bể.
 - Nếu vòi B chảy một mình đầy bể trong $$b$$ giờ thì $$1$$ giờ vòi B chảy được $$\frac{1}{b}$$ bể.

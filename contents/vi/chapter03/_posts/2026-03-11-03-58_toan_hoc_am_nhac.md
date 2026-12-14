@@ -21,7 +21,7 @@ Trong bài học này, các em sẽ khám phá toán học trong âm nhạc.
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 Âm nhạc có nhịp điệu và giai điệu!
-Hãy cùng khám phá!
+Ta sẽ tìm hiểu!
 
 ![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---

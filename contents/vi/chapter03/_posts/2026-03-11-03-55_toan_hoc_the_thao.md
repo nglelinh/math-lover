@@ -21,7 +21,7 @@ Trong bài học này, các em sẽ khám phá toán học trong thể thao.
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->
 Thể thao cần nhiều toán học!
-Hãy cùng khám phá!
+Ta sẽ tìm hiểu!
 
 ---
 

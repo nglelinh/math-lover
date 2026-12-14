@@ -171,7 +171,7 @@ Watch a public video that matches this lesson:
 
 ### Why This Matters
 
-Algebraic thinking is a crucial foundation for advanced mathematics:
+Algebraic thinking is an important foundation for advanced mathematics:
 
 - **Problem-solving skills**: Children learn to work backward from answers
 - **Logical reasoning**: They develop "if-then" thinking
@@ -269,7 +269,7 @@ When al-Khwarizmi's book was translated from Arabic to Spanish, the Arabic sound
 
 **The Big Idea:**
 
-You're learning the same powerful tool that al-Khwarizmi invented to solve real-world problems! Algebra helps us figure out mysteries using logic instead of just guessing.
+You're learning the same useful tool that al-Khwarizmi invented to solve real-world problems! Algebra helps us figure out mysteries using logic instead of just guessing.
 
 **Fun Fact:** The word "**algorithm**" (a set of steps to solve a problem) comes from al-Khwarizmi's name!
 

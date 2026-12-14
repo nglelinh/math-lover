@@ -22,7 +22,7 @@ Bấm nút **Mode** để chuyển sang **Catch-Up (Cùng chiều)** và thử �
 
 {% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Minh họa: Đuổi kịp nhau (Cùng chiều)" badge="Hoạt hình" height="450px" %}
 
-## Quy tắc cốt lõi
+## Quy tắc chính
 
 Nếu xe sau (vận tốc $$v_1$$) cách xe trước (vận tốc $$v_2$$, với $$v_1 > v_2$$) một khoảng $$S_{\text{cách}}$$:
 $$t_{\text{đuổi kịp}} = \frac{S_{\text{cách}}}{v_1 - v_2}.$$

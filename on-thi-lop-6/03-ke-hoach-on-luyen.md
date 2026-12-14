@@ -98,10 +98,10 @@ Luyện dạng (LaTeX): [luyen-tap/30-bai-luyen-dang-clc.md](./luyen-tap/30-bai-
 | Tuần | Trọng tâm | Lesson ưu tiên | Đề |
 | --- | --- | --- | --- |
 | 1 | G0 chẩn đoán | — | 1 đề MC/Giảng Võ |
-| 2–4 | 4 phép + ước bội + SNT | ch01–02, ch05 cốt lõi | 1 đề dễ/tuần |
+| 2–4 | 4 phép + ước bội + SNT | ch01–02, ch05 chính | 1 đề dễ/tuần |
 | 5–8 | PS + TP | ch04, ch06 đầu | 1 đề TB |
 | 9–12 | Tỉ lệ % đo lường thời gian | ch06 | Dạng % – tuổi – tiền |
-| 13–16 | Hình | ch08 cốt lõi | Đề có hình |
+| 13–16 | Hình | ch08 chính | Đề có hình |
 | 17–20 | Tư duy, quy luật, ẩn số | ch03, ch09 đầu | NTT / LTV |
 | 21–24 | Mock | — | TDN + NTT + MC; AMS 2 đề |
 

@@ -19,7 +19,7 @@ Trong bài học này, các em sẽ khám phá toán học trong giao thông v�
 
 Các em đã bao giờ đi ô tô, xe buýt, hoặc máy bay chưa?
 Tất cả phương tiện giao thông đều cần toán học!
-Hãy cùng khám phá!
+Ta sẽ tìm hiểu!
 
 ---
 

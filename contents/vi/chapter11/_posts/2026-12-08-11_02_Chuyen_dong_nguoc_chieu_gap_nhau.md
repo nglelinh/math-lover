@@ -22,7 +22,7 @@ Chọn chế độ **Opposite (Ngược chiều)**, thay đổi vận tốc $$v_
 
 {% include interactive-frame.html path="interactives/chapter10/motion-race.html" title="Minh họa: Hai xe đi ngược chiều gặp nhau" badge="Hoạt hình" height="450px" %}
 
-## Quy tắc cốt lõi
+## Quy tắc chính
 
 Khi hai vật cách nhau quãng đường $$S$$ và xuất phát cùng lúc đi ngược chiều:
 $$t_{\text{gặp}} = \frac{S}{v_1 + v_2}.$$

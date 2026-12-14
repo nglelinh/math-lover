@@ -107,7 +107,7 @@ Liệt kê: MP, PM → **2 từ** (không tính MM hay PP vì mỗi thẻ chỉ 
 ## Bài tập luyện tập
 
 ### Bài 1
-Có 3 màu bút: đỏ, xanh, vàng. Em chọn đúng 1 màu. Có bao nhiêu cách?
+Có 3 màu bút: đỏ, xanh, vàng. Em chọn 1 màu. Có bao nhiêu cách?
 
 ### Bài 2
 Ghép 1 trong 2 loại bánh (mì, ngọt) với 1 trong 3 loại nước (cam, táo, dưa). Lập bảng và đếm số bộ.

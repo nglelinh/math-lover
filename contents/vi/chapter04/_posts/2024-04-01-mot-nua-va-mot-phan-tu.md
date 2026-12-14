@@ -74,7 +74,7 @@ Vẽ hoặc tưởng tượng cách bạn sẽ cắt quả táo!
 
 ---
 
-## Ý Tưởng Cốt Lõi
+## Ý chính
 
 ### Phân Số Là Gì?
 

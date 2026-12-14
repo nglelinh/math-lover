@@ -86,7 +86,7 @@ Viết biểu thức:
 
 - Người Babylon (4000 năm trước) dùng bảng tính để giải phương trình
 - Người Ai Cập (3000 năm trước) dùng "phương pháp giả định" để giải toán
-- Al-Khwarizmi hệ thống hóa và đặt nền móng cho đại số hiện đại
+- Al-Khwarizmi hệ thống hóa và làm cơ sở cho đại số hiện đại
 
 ---
 

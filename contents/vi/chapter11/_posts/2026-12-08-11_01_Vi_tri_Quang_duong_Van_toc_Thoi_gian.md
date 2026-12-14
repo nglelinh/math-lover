@@ -22,7 +22,7 @@ Hãy kéo thanh trượt vận tốc $$v$$ và thời gian $$t$$ để xem chấ
 
 {% include interactive-frame.html path="interactives/chapter11/position-time-graph.html" title="Minh họa: Vị trí, Vận tốc & Thời gian" badge="Hoạt hình" height="450px" %}
 
-## Quy tắc cốt lõi
+## Quy tắc chính
 
 - **Quãng đường:** $$s = v \times t$$
 - **Vận tốc:** $$v = s : t$$

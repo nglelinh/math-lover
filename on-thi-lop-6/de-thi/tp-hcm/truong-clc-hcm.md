@@ -92,7 +92,7 @@ Thông tin **định hướng**; hình thức tuyển (xét / khảo sát / ch�
 ## Chiến lược ôn chung (cả 7 trường + TDN)
 
 1. **Cùng một khung năng lực Toán:** quy luật, đếm, chia hết, %, hình diện tích, ẩn số, logic xếp/đặt.  
-2. **Xương sống đề:** [tdn/](./tdn/) 2024–2026 (đã có text).  
+2. **Phần chính đề:** [tdn/](./tdn/) 2024–2026 (đã có text).  
 3. **Mở rộng:** khi có PDF/ảnh Sở–Phòng GD → bỏ vào folder trường tương ứng → chạy OCR (`scripts/ocr_*`).  
 4. **Colette / trường mạnh TA:** thêm 2 buổi Anh/tuần ngoài repo Toán.
 

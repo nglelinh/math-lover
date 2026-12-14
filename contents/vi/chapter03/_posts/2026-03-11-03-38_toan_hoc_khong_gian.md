@@ -22,7 +22,7 @@ Những ngôi sao, Mặt Trăng, các hành tinh...
 **Toán học giúp chúng ta khám phá vũ trụ!**
 
 ![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
-Hãy cùng khám phá!
+Ta sẽ tìm hiểu!
 
 ---
 

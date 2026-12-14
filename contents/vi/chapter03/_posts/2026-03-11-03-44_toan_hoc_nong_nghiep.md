@@ -19,7 +19,7 @@ Trong bài học này, các em sẽ khám phá toán học trong nông nghiệp,
 
 Các em đã bao giờ thấy ruộng lúa, đồng lúa chín, hoặc gà vịt chưa?
 Nông nghiệp cần rất nhiều toán học!
-Hãy cùng khám phá!
+Ta sẽ tìm hiểu!
 
 ---
 

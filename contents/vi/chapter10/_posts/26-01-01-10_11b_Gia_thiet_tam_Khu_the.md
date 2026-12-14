@@ -11,7 +11,7 @@ lesson_type: required
 
 Khi gặp bài toán có **hai loại đối tượng** (như *gà và chó*, *xe 2 bánh và xe 4 bánh*, *câu đúng và câu sai*), ta chỉ cần **giả sử tất cả đều là một loại**, tính phần chênh lệch rồi chia cho độ chênh của mỗi cặp là ra ngay!
 
-## Quy tắc cốt lõi
+## Quy tắc chính
 
 ### 1. Phương pháp Giả thiết tạm (Bài toán Gà – Chó)
 1. **Bước 1:** Giả sử tất cả đều là loại ít chân/ít điểm hơn (ví dụ tất cả đều là gà $$2$$ chân).
