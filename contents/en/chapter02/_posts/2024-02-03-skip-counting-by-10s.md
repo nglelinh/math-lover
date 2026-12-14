@@ -216,7 +216,7 @@ This is called **place value** - the 0 in "50" tells us there are no ones, and t
 
 ---
 
-**Remember:** Counting by 10s is like having a strength - you can count to a million (well, almost!) just by saying numbers 1, 2, 3, 4... with a 0 at the end! The zero is magic!
+**Remember:** Counting by 10s is like having a shortcut - you can count to a million (well, almost!) just by saying numbers 1, 2, 3, 4... with a 0 at the end! The zero is magic!
 
 Keep counting! 🎉
 

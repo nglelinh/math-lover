@@ -33,7 +33,7 @@ Do you know how to count really fast?
 
 Let's try counting from 1 to 20 the normal way: 1, 2, 3, 4, 5... (that's 20 numbers!)
 
-But what if I told you there's a strength way to count that only uses 10 numbers? It's called **skip counting by 2s**!
+But what if I told you there's a faster way to count that only uses 10 numbers? It's called **skip counting by 2s**!
 
 Watch: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20
 
@@ -285,6 +285,6 @@ Skip counting by 2s is hiding everywhere in your daily life!
 
 ---
 
-**Remember:** Skip counting by 2s is like having a strength - you can count to 100 using only 50 numbers! Keep practicing and you'll be a skip counting superhero!
+**Remember:** Skip counting by 2s is like having a shortcut - you can count to 100 using only 50 numbers! Keep practicing and you'll be a skip counting superhero!
 
 Happy counting! 🎉

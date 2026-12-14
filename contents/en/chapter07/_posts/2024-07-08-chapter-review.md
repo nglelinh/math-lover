@@ -13,7 +13,7 @@ Welcome to **Chapter Review - Data, Chance, and Codes**! In this discovery lesso
 
 ## Hook
 
-This chapter taught three strength that work together.
+This chapter taught three tools that work together.
 
 Chance says how likely. Data says what we counted. Charts and summaries say what the counts mean. Binary shows the same numbers wearing a computer costume.
 
