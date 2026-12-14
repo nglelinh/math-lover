@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 230" width="330" height="230">
+  <style>
+    .lbl { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #222; }
+    .main { stroke: #222; stroke-width: 2; fill: none; }
+    .aux { stroke: #1976d2; stroke-width: 1.5; fill: none; }
+    .pt { fill: #222; }
+  </style>
+  <polygon points="130,30 40,200 290,200" class="main"/>
+  <line x1="130" y1="30" x2="140" y2="200" class="aux"/>
+  <line x1="40" y1="200" x2="210" y2="115" class="aux"/>
+  <line x1="137.1" y1="151.4" x2="290" y2="200" class="aux"/>
+  <line x1="140" y1="200" x2="210" y2="115" class="aux"/>
+  <circle cx="210" cy="115" r="3" class="pt"/>
+  <circle cx="140" cy="200" r="3" class="pt"/>
+  <circle cx="137.1" cy="151.4" r="3" class="pt"/>
+  <text x="130" y="22" text-anchor="middle" class="lbl">A</text>
+  <text x="30" y="206" class="lbl">B</text>
+  <text x="296" y="206" class="lbl">C</text>
+  <text x="218" y="113" class="lbl">I</text>
+  <text x="140" y="217" text-anchor="middle" class="lbl">N</text>
+  <text x="123.14285714285714" y="145.42857142857142" class="lbl">M</text>
+</svg>

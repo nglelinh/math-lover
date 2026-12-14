@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 225" width="240" height="225">
+  <rect width="240" height="225" fill="#ffffff"/>
+  <!-- Square ABCD 90x90 at (80,45)..(170,135), center O=(125,90) -->
+  <!-- OE=8 (120px) up-left, OF=6 (90px) down-left -->
+  <!-- E=(35, 30), F=(75, 165)? Check perpendicular: OE=(-90,-60), OF=(-50,75) -> dot=4500-4500=0! -->
+  <polygon points="35,30 125,90 75,165" fill="#9ca3af" stroke="#111827" stroke-width="1.6" stroke-linejoin="round"/>
+  <g stroke="#111827" stroke-width="1.6" fill="none">
+    <rect x="80" y="45" width="90" height="90"/>
+    <line x1="125" y1="45" x2="125" y2="90"/>
+    <line x1="125" y1="90" x2="170" y2="90"/>
+    <!-- Right angle mark at O -->
+    <polyline points="116,84 110,93 119,99"/>
+    <line x1="55" y1="165" x2="125" y2="165" stroke-dasharray="4,3"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111827">
+    <text x="24" y="25" font-weight="bold">E</text>
+    <text x="72" y="182" font-weight="bold">F</text>
+    <text x="80" y="38" font-weight="bold">A</text><text x="172" y="38" font-weight="bold">B</text>
+    <text x="172" y="148" font-weight="bold">C</text><text x="76" y="148" font-weight="bold">D</text>
+    <text x="128" y="106" font-weight="bold">O</text>
+    <text x="64" y="42">8</text><text x="125" y="38" text-anchor="middle">6</text>
+    <text x="131" y="72">3</text><text x="148" y="84">3</text>
+    <text x="93" y="148">6</text>
+  </g>
+</svg>

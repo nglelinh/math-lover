@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 155" width="210" height="155">
+  <rect width="210" height="155" fill="#ffffff"/>
+  <!-- A=(35,125), B=(75,35), C=(125,25), D=(175,125) -->
+  <!-- E on BC at 1/3 from B: (91.7, 31.7); H on AD at 2/3 from A: (128.3, 125) -->
+  <polygon points="35,125 91.7,31.7 125,25 128.3,125" fill="#0284c7" stroke="#111827" stroke-width="1.6"/>
+  <polygon points="35,125 75,35 125,25 175,125" fill="none" stroke="#111827" stroke-width="1.8" stroke-linejoin="round"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">
+    <text x="26" y="142">A</text><text x="62" y="34">B</text><text x="89" y="23">E</text><text x="125" y="18">C</text>
+    <text x="128" y="142" text-anchor="middle">H</text><text x="178" y="142">D</text>
+  </g>
+</svg>

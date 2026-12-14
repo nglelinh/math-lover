@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 165" width="240" height="165">
+  <rect width="240" height="165" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.8" fill="none" stroke-linejoin="round">
+    <polygon points="35,25 35,140 205,140"/>
+    <line x1="35" y1="140" x2="88.4" y2="61.2"/>
+    <polyline points="35,128 47,128 47,140"/>
+    <polyline points="94,69.5 85.7,77.8 77.4,69.5" transform="rotate(-34 88.4 61.2)"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">
+    <text x="20" y="145">A</text><text x="22" y="28">B</text><text x="212" y="145">C</text><text x="94" y="56">H</text>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 254 158" width="254" height="158">
+  <rect width="254" height="158" fill="#ffffff"/>
+  <rect x="15" y="15" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="47" y="15" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="63" y="37" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e293b">5</text>
+  <rect x="79" y="15" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="111" y="15" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="143" y="15" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="175" y="15" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="207" y="15" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="15" y="47" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="47" y="47" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="79" y="47" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="111" y="47" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="143" y="47" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="175" y="47" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="191" y="69" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e293b">1</text>
+  <rect x="207" y="47" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="15" y="79" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="31" y="101" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e293b">6</text>
+  <rect x="47" y="79" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="79" y="79" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="111" y="79" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="143" y="79" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="175" y="79" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="207" y="79" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="15" y="111" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="47" y="111" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="79" y="111" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="95" y="133" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#1e293b">5</text>
+  <rect x="111" y="111" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="143" y="111" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="175" y="111" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="207" y="111" width="32" height="32" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+</svg>

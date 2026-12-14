@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 175" width="420" height="175">
+  <style>
+    .lbl { font-family: Arial, sans-serif; font-size: 13px; fill: #222; }
+    .ttl { font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; fill: #222; }
+    .grid { stroke: #888; stroke-width: 1; stroke-dasharray: 3,3; fill: none; }
+    .outline { stroke: #222; stroke-width: 2; fill: none; }
+    .cut { stroke: #d32f2f; stroke-width: 2.5; fill: none; }
+    .shade { fill: #bbdefb; stroke: none; }
+    .leftp { fill: #fff9c4; stroke: none; }
+  </style>
+  <!-- Cắt -->
+  <text x="20" y="22" class="ttl">Cắt:</text>
+  <g transform="translate(25, 38)">
+    <!-- Left piece cells: (0,0), (0,1),(1,1), (0,2),(1,2),(2,2) -->
+    <polygon points="0,0 36,0 36,27 72,27 72,54 108,54 108,81 0,81" class="leftp"/>
+    <!-- Right shaded piece cells -->
+    <polygon points="36,0 144,0 144,81 108,81 108,54 72,54 72,27 36,27" class="shade"/>
+    <!-- Grid lines -->
+    <line x1="36" y1="0" x2="36" y2="81" class="grid"/>
+    <line x1="72" y1="0" x2="72" y2="81" class="grid"/>
+    <line x1="108" y1="0" x2="108" y2="81" class="grid"/>
+    <line x1="0" y1="27" x2="144" y2="27" class="grid"/>
+    <line x1="0" y1="54" x2="144" y2="54" class="grid"/>
+    <!-- Outer rect -->
+    <rect x="0" y="0" width="144" height="81" class="outline"/>
+    <!-- Cut line -->
+    <polyline points="36,0 36,27 72,27 72,54 108,54 108,81" class="cut"/>
+    <!-- Dimensions -->
+    <text x="72" y="100" text-anchor="middle" class="lbl">16 cm</text>
+    <text x="-8" y="45" text-anchor="end" class="lbl">9 cm</text>
+  </g>
+
+  <!-- Arrow -->
+  <line x1="190" y1="80" x2="230" y2="80" stroke="#444" stroke-width="2"/>
+  <polygon points="230,75 240,80 230,85" fill="#444"/>
+
+  <!-- Ghép -->
+  <text x="260" y="22" class="ttl">Ghép:</text>
+  <g transform="translate(265, 35)">
+    <!-- Left piece shifted down 1 row: (0,1),(0,2),(1,2),(0,3),(1,3),(2,3) -->
+    <polygon points="0,27 36,27 36,54 72,54 72,81 108,81 108,108 0,108" class="leftp"/>
+    <!-- Right piece shifted left 1 col: (0,0)..(2,0), (1,1)..(2,1), (2,2) -->
+    <polygon points="0,0 108,0 108,81 72,81 72,54 36,54 36,27 0,27" class="shade"/>
+    <!-- Grid lines -->
+    <line x1="36" y1="0" x2="36" y2="108" class="grid"/>
+    <line x1="72" y1="0" x2="72" y2="108" class="grid"/>
+    <line x1="0" y1="27" x2="108" y2="27" class="grid"/>
+    <line x1="0" y1="54" x2="108" y2="54" class="grid"/>
+    <line x1="0" y1="81" x2="108" y2="81" class="grid"/>
+    <!-- Outer square -->
+    <rect x="0" y="0" width="108" height="108" class="outline"/>
+    <!-- Seam line -->
+    <polyline points="0,27 36,27 36,54 72,54 72,81 108,81" class="cut"/>
+    <!-- Dimensions -->
+    <text x="54" y="126" text-anchor="middle" class="lbl">12 cm</text>
+    <text x="116" y="58" text-anchor="start" class="lbl">12 cm</text>
+  </g>
+</svg>

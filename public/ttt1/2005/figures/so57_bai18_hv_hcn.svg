@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 175" width="200" height="175">
+  <rect width="200" height="175" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.8" fill="none" stroke-linejoin="round">
+    <rect x="35" y="30" width="100" height="100"/>
+    <!-- E at (97.5, 130), C at (135, 30), G at (167, 42), F at (129.5, 142) -->
+    <polygon points="97.5,130 129.5,142 167,42 135,30"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">
+    <text x="24" y="145">A</text><text x="92" y="148">E</text><text x="138" y="132">B</text>
+    <text x="130" y="158">F</text><text x="172" y="45">G</text><text x="135" y="22">C</text><text x="24" y="24">D</text>
+  </g>
+</svg>

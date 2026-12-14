@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 175" width="360" height="175">
+  <rect width="360" height="175" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.6" fill="none">
+    <rect x="75" y="12" width="210" height="84"/>
+    <line x1="145" y1="12" x2="145" y2="96"/><line x1="215" y1="12" x2="215" y2="96"/>
+    <line x1="75" y1="54" x2="285" y2="54"/>
+    <!-- Choices A B C D -->
+    <rect x="25" y="115" width="60" height="36"/><rect x="108" y="115" width="60" height="36"/>
+    <rect x="191" y="115" width="60" height="36"/><rect x="274" y="115" width="60" height="36"/>
+  </g>
+  <!-- Dots in grid -->
+  <g stroke="#111827" stroke-width="1.3">
+    <!-- Cell (0,0): 2 white left, 2 gray right -->
+    <circle cx="92" cy="24" r="5" fill="#ffffff"/><circle cx="92" cy="42" r="5" fill="#ffffff"/>
+    <circle cx="128" cy="24" r="5" fill="#9ca3af"/><circle cx="128" cy="42" r="5" fill="#9ca3af"/>
+    <!-- Cell (0,1): 2 white -->
+    <circle cx="165" cy="33" r="5" fill="#ffffff"/><circle cx="195" cy="33" r="5" fill="#ffffff"/>
+    <!-- Cell (1,0): 1 gray left, 2 white right -->
+    <circle cx="92" cy="75" r="5" fill="#9ca3af"/>
+    <circle cx="128" cy="66" r="5" fill="#ffffff"/><circle cx="128" cy="84" r="5" fill="#ffffff"/>
+    <!-- Cell (1,1): top 2 white, bottom gray, gray, white -->
+    <circle cx="170" cy="66" r="5" fill="#ffffff"/><circle cx="190" cy="66" r="5" fill="#ffffff"/>
+    <circle cx="160" cy="84" r="5" fill="#9ca3af"/><circle cx="180" cy="84" r="5" fill="#9ca3af"/><circle cx="200" cy="84" r="5" fill="#ffffff"/>
+    <!-- Cell (1,2): top 3 white, bottom gray, white, gray -->
+    <circle cx="230" cy="66" r="5" fill="#ffffff"/><circle cx="250" cy="66" r="5" fill="#ffffff"/><circle cx="270" cy="66" r="5" fill="#ffffff"/>
+    <circle cx="230" cy="84" r="5" fill="#9ca3af"/><circle cx="250" cy="84" r="5" fill="#ffffff"/><circle cx="270" cy="84" r="5" fill="#9ca3af"/>
+    <!-- Choices dots -->
+    <circle cx="55" cy="133" r="5" fill="#9ca3af"/>
+    <circle cx="138" cy="133" r="5" fill="#ffffff"/>
+    <circle cx="211" cy="133" r="5" fill="#9ca3af"/><circle cx="231" cy="133" r="5" fill="#ffffff"/>
+    <circle cx="294" cy="133" r="5" fill="#9ca3af"/><circle cx="314" cy="133" r="5" fill="#9ca3af"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">
+    <text x="250" y="38">?</text>
+    <text x="55" y="168">A</text><text x="138" y="168">B</text><text x="221" y="168">C</text><text x="304" y="168">D</text>
+  </g>
+</svg>

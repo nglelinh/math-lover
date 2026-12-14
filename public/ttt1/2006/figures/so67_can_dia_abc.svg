@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 150" width="460" height="150">
+  <rect width="460" height="150" fill="#ffffff"/>
+  <!-- Left scale: center x=115, fulcrum at y=130 -->
+  <polygon points="115,120 107,138 123,138" fill="#1e293b"/>
+  <line x1="25" y1="120" x2="205" y2="120" stroke="#1e293b" stroke-width="2.5"/>
+  <polyline points="20,108 25,118 100,118 105,108" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <polyline points="125,108 130,118 200,118 205,108" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- 4 B blocks on left pan -->
+  <g fill="#cbd5e1" stroke="#1e293b" stroke-width="1.6">
+    <rect x="33" y="88" width="24" height="28" rx="3"/>
+    <rect x="63" y="88" width="24" height="28" rx="3"/>
+    <rect x="33" y="56" width="24" height="28" rx="3"/>
+    <rect x="63" y="56" width="24" height="28" rx="3"/>
+    <!-- 2 A blocks on right pan -->
+    <rect x="135" y="76" width="28" height="40" rx="4"/>
+    <rect x="169" y="76" width="28" height="40" rx="4"/>
+  </g>
+  <g font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    <text x="45" y="107">B</text><text x="75" y="107">B</text>
+    <text x="45" y="75">B</text><text x="75" y="75">B</text>
+    <text x="149" y="101">A</text><text x="183" y="101">A</text>
+  </g>
+
+  <!-- Right scale: center x=345, fulcrum at y=130 -->
+  <polygon points="345,120 337,138 353,138" fill="#1e293b"/>
+  <line x1="255" y1="120" x2="435" y2="120" stroke="#1e293b" stroke-width="2.5"/>
+  <polyline points="250,108 255,118 330,118 335,108" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <polyline points="355,108 360,118 430,118 435,108" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <g fill="#cbd5e1" stroke="#1e293b" stroke-width="1.6">
+    <!-- 1 B + 1 A on left pan -->
+    <rect x="262" y="88" width="24" height="28" rx="3"/>
+    <rect x="292" y="76" width="28" height="40" rx="4"/>
+    <!-- 3 C blocks on right pan -->
+    <rect x="362" y="92" width="20" height="24" rx="3"/>
+    <rect x="386" y="92" width="20" height="24" rx="3"/>
+    <rect x="410" y="92" width="20" height="24" rx="3"/>
+  </g>
+  <g font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    <text x="274" y="107">B</text>
+    <text x="306" y="101">A</text>
+    <text x="372" y="109" font-size="12">C</text>
+    <text x="396" y="109" font-size="12">C</text>
+    <text x="420" y="109" font-size="12">C</text>
+  </g>
+</svg>

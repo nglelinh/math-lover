@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 150" width="320" height="150">
+  <rect width="320" height="150" fill="#ffffff"/>
+  <rect x="20" y="20" width="280" height="110" fill="#64748b" stroke="#111827" stroke-width="1.8"/>
+  <g fill="#ffffff" stroke="#111827" stroke-width="1.4">
+    <!-- 4 cols x 2 rows of squares (40x40), walkway 16px -->
+    <rect x="20" y="20" width="46" height="46"/><rect x="86" y="20" width="46" height="46"/><rect x="152" y="20" width="46" height="46"/><rect x="218" y="20" width="46" height="46"/>
+    <!-- Wait: let's fit 280 width: 4*55 + 3*20 = 280; 2*46 + 18 = 110 -->
+  </g>
+  <rect x="20" y="20" width="280" height="110" fill="#64748b" stroke="#111827" stroke-width="1.8"/>
+  <g fill="#ffffff" stroke="#111827" stroke-width="1.4">
+    <rect x="20" y="20" width="55" height="46"/><rect x="95" y="20" width="55" height="46"/><rect x="170" y="20" width="55" height="46"/><rect x="245" y="20" width="55" height="46"/>
+    <rect x="20" y="84" width="55" height="46"/><rect x="95" y="84" width="55" height="46"/><rect x="170" y="84" width="55" height="46"/><rect x="245" y="84" width="55" height="46"/>
+  </g>
+</svg>

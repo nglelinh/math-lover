@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <rect width="300" height="200" fill="#ffffff"/>
+  <rect x="40" y="25" width="220" height="145" fill="#f8fafc" stroke="#111827" stroke-width="2"/>
+  <line x1="115" y1="25" x2="115" y2="170" stroke="#111827" stroke-width="1.5"/>
+  <rect x="115" y="160" width="10" height="10" fill="none" stroke="#111827" stroke-width="1.2"/>
+  <line x1="115" y1="25" x2="40" y2="170" stroke="#111827" stroke-width="1.6"/>
+  <line x1="115" y1="25" x2="260" y2="170" stroke="#111827" stroke-width="1.6"/>
+  <line x1="40" y1="65" x2="260" y2="130" stroke="#111827" stroke-width="1.6"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">
+    <text x="32" y="20">A</text>
+    <text x="115" y="18" text-anchor="middle">K</text>
+    <text x="260" y="20">B</text>
+    <text x="24" y="69">M</text>
+    <text x="266" y="135">N</text>
+    <text x="72" y="74">E</text>
+    <text x="200" y="106">F</text>
+    <text x="32" y="186">D</text>
+    <text x="115" y="186" text-anchor="middle">H</text>
+    <text x="260" y="186">C</text>
+  </g>
+</svg>

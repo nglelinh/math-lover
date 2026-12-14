@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <style>
+    .lbl { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #222; }
+    .main { stroke: #222; stroke-width: 2; fill: none; }
+    .aux { stroke: #1976d2; stroke-width: 1.5; fill: none; }
+    .pt { fill: #222; }
+  </style>
+  <polygon points="150,40 120,190 280,190" class="main"/>
+  <line x1="40" y1="190" x2="120" y2="190" class="main"/>
+  <line x1="150" y1="40" x2="40" y2="190" class="main"/>
+  <line x1="215" y1="115" x2="40" y2="190" class="aux"/>
+  <line x1="215" y1="115" x2="200" y2="190" class="aux"/>
+  <circle cx="200" cy="190" r="3" class="pt"/>
+  <circle cx="215" cy="115" r="3" class="pt"/>
+  <text x="150" y="30" text-anchor="middle" class="lbl">A</text>
+  <text x="32" y="206" text-anchor="middle" class="lbl">D</text>
+  <text x="120" y="208" text-anchor="middle" class="lbl">B</text>
+  <text x="200" y="208" text-anchor="middle" class="lbl">E</text>
+  <text x="285" y="206" text-anchor="middle" class="lbl">C</text>
+  <text x="224" y="114" class="lbl">G</text>
+</svg>

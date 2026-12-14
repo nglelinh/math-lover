@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" width="380" height="170">
+  <rect width="380" height="170" fill="#ffffff"/>
+  <line x1="40" y1="15" x2="40" y2="155" stroke="#1e293b" stroke-width="2"/>
+  <line x1="340" y1="15" x2="340" y2="155" stroke="#1e293b" stroke-width="2"/>
+  <line x1="40" y1="30" x2="340" y2="30" stroke="#475569" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <circle cx="40" cy="30" r="3.5" fill="#1e293b"/>
+  <circle cx="150" cy="30" r="3.5" fill="#1e293b"/>
+  <circle cx="340" cy="30" r="3.5" fill="#1e293b"/>
+  <text x="26" y="34" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">A</text>
+  <text x="95" y="22" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#1e293b">6 km</text>
+  <text x="150" y="22" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">C</text>
+  <text x="352" y="34" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">B</text>
+  <path d="M 40,55 L 325,55 A 15,15 0 0 1 325,85 L 55,85 A 15,15 0 0 0 55,115 L 340,115" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="195,50 205,55 195,60" fill="#1e293b"/>
+  <polygon points="195,80 185,85 195,90" fill="#1e293b"/>
+  <polygon points="195,110 185,115 195,120" fill="#1e293b"/>
+  <circle cx="40" cy="55" r="3.5" fill="#1e293b"/>
+  <circle cx="255" cy="85" r="3.5" fill="#1e293b"/>
+  <circle cx="340" cy="115" r="3.5" fill="#1e293b"/>
+  <text x="26" y="59" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">A</text>
+  <text x="255" y="102" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">D</text>
+  <text x="298" y="79" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#1e293b">4 km</text>
+  <text x="352" y="119" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">B</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 125" width="230" height="125">
+  <rect width="230" height="125" fill="#ffffff"/>
+  <rect x="30" y="25" width="140" height="80" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <rect x="30" y="25" width="175" height="60" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <text x="20" y="25" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">A</text>
+  <text x="170" y="19" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">B</text>
+  <text x="205" y="19" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">P</text>
+  <text x="15" y="89" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">M</text>
+  <text x="158" y="79" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">Q</text>
+  <text x="210" y="89" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">N</text>
+  <text x="20" y="112" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">D</text>
+  <text x="175" y="112" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">C</text>
+</svg>

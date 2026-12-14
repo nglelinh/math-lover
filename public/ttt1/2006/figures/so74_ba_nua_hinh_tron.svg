@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" width="320" height="190">
+  <rect width="320" height="190" fill="#ffffff"/>
+  <!-- Semicircle I: diam=72 (r=36), center (65, 70) -->
+  <path d="M 29,70 A 36,36 0 0,1 101,70 Z" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <text x="65" y="88" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">I</text>
+  <!-- Semicircle II: diam=96 (r=48), center (225, 70) -->
+  <path d="M 177,70 A 48,48 0 0,1 273,70 Z" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <text x="225" y="88" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">II</text>
+  <!-- Semicircle III: diam=120 (r=60), center (150, 160) -->
+  <path d="M 90,160 A 60,60 0 0,1 210,160 Z" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <text x="150" y="178" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">III</text>
+</svg>

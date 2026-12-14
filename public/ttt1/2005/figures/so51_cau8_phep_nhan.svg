@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 135" width="220" height="135">
+  <rect width="220" height="135" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.8" fill="none">
+    <rect x="75" y="15" width="28" height="28"/>
+    <rect x="109" y="15" width="28" height="28"/>
+    <rect x="143" y="15" width="28" height="28"/>
+    <rect x="143" y="52" width="28" height="28"/>
+    <line x1="35" y1="88" x2="176" y2="88"/>
+    <rect x="41" y="96" width="28" height="28"/>
+    <rect x="109" y="96" width="28" height="28"/>
+    <rect x="143" y="96" width="28" height="28"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#111827" text-anchor="middle">
+    <text x="55" y="72">×</text>
+    <text x="123" y="72">9</text>
+    <text x="89" y="116">2</text>
+  </g>
+</svg>

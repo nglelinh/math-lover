@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 230" width="230" height="230">
+  <defs><pattern id="hatch78" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="6" stroke="#334155" stroke-width="1.2"/></pattern></defs>
+  <rect width="230" height="230" fill="#ffffff"/>
+  <circle cx="115" cy="115" r="80" fill="url(#hatch78)" stroke="#111827" stroke-width="1.8"/>
+  <rect x="58.43" y="58.43" width="113.14" height="113.14" fill="#ffffff" stroke="#111827" stroke-width="1.8"/>
+  <g stroke="#111827" stroke-width="1.8" fill="none">
+    <rect x="35" y="35" width="160" height="160"/><line x1="58.43" y1="58.43" x2="171.57" y2="171.57"/><line x1="171.57" y1="58.43" x2="58.43" y2="171.57"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">
+    <text x="26" y="28">A</text><text x="115" y="28" text-anchor="middle">E</text><text x="195" y="28">B</text>
+    <text x="26" y="210">D</text><text x="195" y="210">C</text>
+    <text x="64" y="75">M</text><text x="155" y="75">N</text><text x="64" y="165">Q</text><text x="155" y="165">P</text><text x="115" y="135" text-anchor="middle">O</text>
+  </g>
+</svg>
