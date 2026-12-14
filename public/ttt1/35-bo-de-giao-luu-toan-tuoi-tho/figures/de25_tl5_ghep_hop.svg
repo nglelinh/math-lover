@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 150" width="280" height="150">
+  <rect width="280" height="150" fill="#ffffff"/>
+  <!-- 35cm x 20cm block representing 1 box = 700 cm^2: 20x10 (top & bottom on left), 20x5, 20x5, two 10x5 on right -->
+  <!-- Scale: 1cm = 6px -> 35cm = 210px, 20cm = 120px, offset (40, 15) -->
+  <rect x="40" y="15" width="120" height="60" fill="#dbeafe" stroke="#1e293b" stroke-width="1.8"/>
+  <rect x="40" y="75" width="120" height="60" fill="#dbeafe" stroke="#1e293b" stroke-width="1.8"/>
+  <rect x="160" y="15" width="30" height="120" fill="#fef3c7" stroke="#1e293b" stroke-width="1.8"/>
+  <rect x="190" y="15" width="30" height="120" fill="#fef3c7" stroke="#1e293b" stroke-width="1.8"/>
+  <rect x="220" y="15" width="30" height="60" fill="#dcfce7" stroke="#1e293b" stroke-width="1.8"/>
+  <rect x="220" y="75" width="30" height="60" fill="#dcfce7" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="100" y="49" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1e293b">20 × 10</text>
+  <text x="100" y="109" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1e293b">20 × 10</text>
+  <text x="175" y="79" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1e293b" transform="rotate(-90 175 79)">20 × 5</text>
+  <text x="205" y="79" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1e293b" transform="rotate(-90 205 79)">20 × 5</text>
+  <text x="235" y="49" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#1e293b">10×5</text>
+  <text x="235" y="109" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#1e293b">10×5</text>
+  <text x="26" y="108" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#0f172a" transform="rotate(-90 26 108)">10 cm</text>
+  <text x="175" y="147" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#0f172a">5 cm</text>
+</svg>

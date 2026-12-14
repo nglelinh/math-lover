@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 130">
+  <rect width="650" height="130" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="2" fill="none">
+    <!-- 1: 3 triangles from top vertex to base -->
+    <polygon points="65,15 15,110 115,110"/>
+    <line x1="65" y1="15" x2="48.3" y2="110"/>
+    <line x1="65" y1="15" x2="81.7" y2="110"/>
+    <!-- 2: 1/3 on left + 2/3 split from bottom-right -->
+    <polygon points="195,15 145,110 245,110"/>
+    <line x1="195" y1="15" x2="178.3" y2="110"/>
+    <line x1="178.3" y1="110" x2="220" y2="62.5"/>
+    <!-- 3: 1/3 on right + 2/3 split from bottom-left -->
+    <polygon points="325,15 275,110 375,110"/>
+    <line x1="325" y1="15" x2="341.7" y2="110"/>
+    <line x1="341.7" y1="110" x2="300" y2="62.5"/>
+    <!-- 4: 2/3 on left split horizontally, 1/3 on right -->
+    <polygon points="455,15 405,110 505,110"/>
+    <line x1="455" y1="15" x2="471.7" y2="110"/>
+    <line x1="405" y1="110" x2="463.3" y2="62.5"/>
+    <!-- 5: 1/3 on left, 2/3 on right split -->
+    <polygon points="585,15 535,110 635,110"/>
+    <line x1="585" y1="15" x2="568.3" y2="110"/>
+    <line x1="635" y1="110" x2="576.7" y2="62.5"/>
+  </g>
+</svg>

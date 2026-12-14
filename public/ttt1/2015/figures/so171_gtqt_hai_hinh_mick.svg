@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#ffffff"/>
+  <!-- Shaded square MICK -->
+  <rect x="190" y="45" width="80" height="80" fill="#fde047" stroke="#be185d" stroke-width="2"/>
+  <!-- Rectangle ABCD -->
+  <rect x="45" y="30" width="225" height="95" fill="none" stroke="#be185d" stroke-width="2"/>
+  <!-- Square MNPQ -->
+  <rect x="190" y="45" width="125" height="125" fill="none" stroke="#be185d" stroke-width="2"/>
+  <!-- Labels -->
+  <text x="40" y="22" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">A</text>
+  <text x="265" y="22" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">B</text>
+  <text x="274" y="138" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">C</text>
+  <text x="34" y="135" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">D</text>
+  <text x="174" y="50" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">M</text>
+  <text x="320" y="50" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">N</text>
+  <text x="318" y="186" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">P</text>
+  <text x="184" y="186" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">Q</text>
+  <text x="275" y="42" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">I</text>
+  <text x="182" y="142" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">K</text>
+</svg>

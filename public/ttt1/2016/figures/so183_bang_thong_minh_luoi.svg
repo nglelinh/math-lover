@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250">
+<rect width="260" height="250" fill="#ffffff"/>
+<line x1="35" y1="20" x2="35" y2="220" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="35" y1="220" x2="235" y2="220" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="55" y1="20" x2="55" y2="220" stroke="#94a3b8" stroke-width="0.8"/>
+<line x1="35" y1="200" x2="235" y2="200" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="55" y="235" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0f172a">1</text>
+<text x="25" y="204" text-anchor="end" font-family="sans-serif" font-size="10" fill="#0f172a">1</text>
+<line x1="75" y1="20" x2="75" y2="220" stroke="#94a3b8" stroke-width="0.8"/>
+<line x1="35" y1="180" x2="235" y2="180" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="75" y="235" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0f172a">2</text>
+<text x="25" y="184" text-anchor="end" font-family="sans-serif" font-size="10" fill="#0f172a">2</text>
+<line x1="95" y1="20" x2="95" y2="220" stroke="#94a3b8" stroke-width="0.8"/>
+<line x1="35" y1="160" x2="235" y2="160" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="95" y="235" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0f172a">3</text>
+<text x="25" y="164" text-anchor="end" font-family="sans-serif" font-size="10" fill="#0f172a">3</text>
+<line x1="115" y1="20" x2="115" y2="220" stroke="#94a3b8" stroke-width="0.8"/>
+<line x1="35" y1="140" x2="235" y2="140" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="115" y="235" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0f172a">4</text>
+<text x="25" y="144" text-anchor="end" font-family="sans-serif" font-size="10" fill="#0f172a">4</text>
+<line x1="135" y1="20" x2="135" y2="220" stroke="#94a3b8" stroke-width="0.8"/>
+<line x1="35" y1="120" x2="235" y2="120" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="135" y="235" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0f172a">5</text>
+<text x="25" y="124" text-anchor="end" font-family="sans-serif" font-size="10" fill="#0f172a">5</text>
+<line x1="155" y1="20" x2="155" y2="220" stroke="#94a3b8" stroke-width="0.8"/>
+<line x1="35" y1="100" x2="235" y2="100" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="155" y="235" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0f172a">6</text>
+<text x="25" y="104" text-anchor="end" font-family="sans-serif" font-size="10" fill="#0f172a">6</text>
+<line x1="175" y1="20" x2="175" y2="220" stroke="#94a3b8" stroke-width="0.8"/>
+<line x1="35" y1="80" x2="235" y2="80" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="175" y="235" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0f172a">7</text>
+<text x="25" y="84" text-anchor="end" font-family="sans-serif" font-size="10" fill="#0f172a">7</text>
+<line x1="195" y1="20" x2="195" y2="220" stroke="#94a3b8" stroke-width="0.8"/>
+<line x1="35" y1="60" x2="235" y2="60" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="195" y="235" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0f172a">8</text>
+<text x="25" y="64" text-anchor="end" font-family="sans-serif" font-size="10" fill="#0f172a">8</text>
+<line x1="215" y1="20" x2="215" y2="220" stroke="#94a3b8" stroke-width="0.8"/>
+<line x1="35" y1="40" x2="235" y2="40" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="215" y="235" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0f172a">9</text>
+<text x="25" y="44" text-anchor="end" font-family="sans-serif" font-size="10" fill="#0f172a">9</text>
+<line x1="235" y1="20" x2="235" y2="220" stroke="#94a3b8" stroke-width="0.8"/>
+<line x1="35" y1="20" x2="235" y2="20" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="235" y="235" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0f172a">10</text>
+<text x="25" y="24" text-anchor="end" font-family="sans-serif" font-size="10" fill="#0f172a">10</text>
+<text x="25" y="224" text-anchor="end" font-family="sans-serif" font-size="10" fill="#0f172a">0</text>
+<circle cx="55" cy="160" r="4.5" fill="#0f172a"/>
+</svg>

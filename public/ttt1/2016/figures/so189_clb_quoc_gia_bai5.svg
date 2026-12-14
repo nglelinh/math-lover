@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 175">
+  <rect width="260" height="175" fill="#ffffff"/>
+  <!-- E(80,80), G(220,80), H(220,150), D(80,150), A(20,80), B(80,20), C(120,80) -->
+  <rect x="80" y="80" width="140" height="70" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="20" y1="80" x2="80" y2="80" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="80" y1="20" x2="80" y2="80" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="20" y1="80" x2="80" y2="20" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="80" y1="20" x2="120" y2="80" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="20" y1="80" x2="80" y2="150" stroke="#0284c7" stroke-width="1.6"/>
+  <polyline points="80,88 88,88 88,80" fill="none" stroke="#0284c7" stroke-width="1.2"/>
+  <g font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">
+    <text x="76" y="14">B</text>
+    <text x="6" y="85">A</text>
+    <text x="68" y="75">E</text>
+    <text x="122" y="95">C</text>
+    <text x="223" y="85">G</text>
+    <text x="76" y="166">D</text>
+    <text x="220" y="166">H</text>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" width="260" height="200">
+  <rect width="260" height="200" fill="#ffffff"/>
+  <!-- A(120,25), B(35,165), C(225,165) -->
+  <!-- D midpoint AB: (77.5, 95); M on BC (BM=2MC): (161.7, 165); E on AC (AE=1/4 AC): (146.25, 60) -->
+  <polygon points="120,25 35,165 225,165" fill="#f8fafc" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="77.5,95 146.25,60 161.7,165" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="77.5" y1="95" x2="225" y2="165" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="120" y1="25" x2="161.7" y2="165" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="115" y="18" font-family="serif" font-size="15" font-weight="bold" fill="#0f172a">A</text>
+  <text x="20" y="172" font-family="serif" font-size="15" font-weight="bold" fill="#0f172a">B</text>
+  <text x="230" y="172" font-family="serif" font-size="15" font-weight="bold" fill="#0f172a">C</text>
+  <text x="58" y="94" font-family="serif" font-size="15" font-weight="bold" fill="#2563eb">D</text>
+  <text x="152" y="56" font-family="serif" font-size="15" font-weight="bold" fill="#2563eb">E</text>
+  <text x="157" y="182" font-family="serif" font-size="15" font-weight="bold" fill="#2563eb">M</text>
+</svg>

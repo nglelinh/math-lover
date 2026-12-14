@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <rect width="320" height="220" fill="#ffffff"/>
+  <!-- Shaded MNPQ -->
+  <polygon points="103,40 167,60 197,185 113,185" fill="#bae6fd"/>
+  <!-- Quadrilateral ABCD -->
+  <polygon points="60,26 230,80 280,185 30,185" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- Diagonals -->
+  <line x1="60" y1="26" x2="280" y2="185" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="230" y1="80" x2="30" y2="185" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Segments MQ, NP -->
+  <line x1="103" y1="40" x2="113" y2="185" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="167" y1="60" x2="197" y2="185" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Labels -->
+  <text x="52" y="20" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">A</text>
+  <text x="102" y="32" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">M</text>
+  <text x="165" y="52" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">N</text>
+  <text x="234" y="76" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">B</text>
+  <text x="284" y="196" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">C</text>
+  <text x="193" y="202" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">P</text>
+  <text x="108" y="202" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">Q</text>
+  <text x="20" y="198" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">D</text>
+  <text x="150" y="138" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">O</text>
+</svg>

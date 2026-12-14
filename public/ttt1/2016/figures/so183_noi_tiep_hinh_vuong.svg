@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 280">
+  <rect width="260" height="280" fill="#ffffff"/>
+  <!-- Large square ABCD: A(60,30), B(180,30), C(180,150), D(60,150) -->
+  <!-- Small square EGHD below D: D(60,150), E(150,150), G(150,240), H(60,240) -->
+  <!-- K on BC such that BK = DE = 90 => K(180, 120) -->
+  <polygon points="60,240 180,30 180,120" fill="#7dd3fc" fill-opacity="0.7" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="60" y="30" width="120" height="120" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <rect x="60" y="150" width="90" height="90" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="60" y1="240" x2="180" y2="30" stroke="#0369a1" stroke-width="1.8"/>
+  <line x1="60" y1="240" x2="180" y2="120" stroke="#0369a1" stroke-width="1.8"/>
+  <g font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">
+    <text x="52" y="24">A</text>
+    <text x="184" y="24">B</text>
+    <text x="186" y="124">K</text>
+    <text x="186" y="156">C</text>
+    <text x="45" y="155">D</text>
+    <text x="153" y="165">E</text>
+    <text x="55" y="256">H</text>
+    <text x="148" y="256">G</text>
+  </g>
+</svg>

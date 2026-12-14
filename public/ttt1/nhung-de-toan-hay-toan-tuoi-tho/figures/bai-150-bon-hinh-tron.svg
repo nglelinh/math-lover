@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="#ffffff"/>
+  <defs>
+    <clipPath id="bigc"><circle cx="100" cy="100" r="80"/></clipPath>
+  </defs>
+  <g clip-path="url(#bigc)">
+    <path d="M 100,60 m -40,0 a 40,40 0 1,0 80,0 a 40,40 0 1,0 -80,0
+             M 100,140 m -40,0 a 40,40 0 1,0 80,0 a 40,40 0 1,0 -80,0
+             M 60,100 m -40,0 a 40,40 0 1,0 80,0 a 40,40 0 1,0 -80,0
+             M 140,100 m -40,0 a 40,40 0 1,0 80,0 a 40,40 0 1,0 -80,0"
+          fill="#cbd5e1" fill-rule="evenodd"/>
+  </g>
+  <circle cx="100" cy="100" r="80" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="100" cy="60" r="40" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="100" cy="140" r="40" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="60" cy="100" r="40" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="140" cy="100" r="40" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+</svg>

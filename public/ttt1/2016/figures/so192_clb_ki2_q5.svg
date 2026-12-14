@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <rect x="30" y="30" width="160" height="160" fill="none" stroke="#0369a1" stroke-width="2"/>
+  <line x1="30" y1="65" x2="155" y2="65" stroke="#0369a1" stroke-width="1.8"/>
+  <line x1="155" y1="30" x2="155" y2="155" stroke="#0369a1" stroke-width="1.8"/>
+  <line x1="65" y1="155" x2="190" y2="155" stroke="#0369a1" stroke-width="1.8"/>
+  <line x1="65" y1="65" x2="65" y2="190" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="22" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">A</text>
+  <text x="22" y="205" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">B</text>
+  <text x="193" y="205" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">C</text>
+  <text x="193" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">D</text>
+  <text x="70" y="60" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">M</text>
+  <text x="50" y="152" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">N</text>
+  <text x="150" y="172" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">P</text>
+  <text x="160" y="72" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">Q</text>
+</svg>

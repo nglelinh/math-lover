@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" width="140" height="140">
+  <rect width="140" height="140" fill="#ffffff"/>
+  <rect x="10" y="10" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="40" y="10" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="70" y="10" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="100" y="10" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="10" y="40" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="40" y="40" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="70" y="40" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="100" y="40" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="10" y="70" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="40" y="70" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="70" y="70" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="100" y="70" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="10" y="100" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="40" y="100" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="70" y="100" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <rect x="100" y="100" width="30" height="30" fill="#ffffff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+  <polygon points="10,10 70,40 130,10 100,70 130,130 70,100 10,130 40,70" fill="#94a3b8" fill-opacity="0.7" stroke="#1e293b" stroke-width="1.6"/>
+</svg>

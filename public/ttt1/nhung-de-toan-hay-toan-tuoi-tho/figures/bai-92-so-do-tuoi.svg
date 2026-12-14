@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 205" width="430" height="205">
+  <rect width="430" height="205" fill="#ffffff"/>
+  <text x="10" y="28" font-family="sans-serif" font-size="13" fill="#1e293b">Tuổi em (TĐ):</text>
+  <line x1="115" y1="24" x2="141" y2="24" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="115" y1="20" x2="115" y2="28" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="141" y1="20" x2="141" y2="28" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="10" y="54" font-family="sans-serif" font-size="13" fill="#1e293b">Tuổi anh (TĐ):</text>
+  <line x1="115" y1="50" x2="219" y2="50" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="115" y1="46" x2="115" y2="54" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="141" y1="46" x2="141" y2="54" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="167" y1="46" x2="167" y2="54" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="193" y1="46" x2="193" y2="54" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="219" y1="46" x2="219" y2="54" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="10" y="90" font-family="sans-serif" font-size="13" fill="#1e293b">Tuổi em (HN):</text>
+  <line x1="115" y1="86" x2="219" y2="86" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="115" y1="82" x2="115" y2="90" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="141" y1="82" x2="141" y2="90" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="167" y1="82" x2="167" y2="90" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="193" y1="82" x2="193" y2="90" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="219" y1="82" x2="219" y2="90" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="10" y="116" font-family="sans-serif" font-size="13" fill="#1e293b">Tuổi anh (HN):</text>
+  <line x1="115" y1="112" x2="297" y2="112" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="115" y1="108" x2="115" y2="116" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="141" y1="108" x2="141" y2="116" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="167" y1="108" x2="167" y2="116" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="193" y1="108" x2="193" y2="116" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="219" y1="108" x2="219" y2="116" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="245" y1="108" x2="245" y2="116" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="271" y1="108" x2="271" y2="116" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="297" y1="108" x2="297" y2="116" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="10" y="152" font-family="sans-serif" font-size="13" fill="#1e293b">Tuổi em (SN):</text>
+  <line x1="115" y1="148" x2="297" y2="148" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="115" y1="144" x2="115" y2="152" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="141" y1="144" x2="141" y2="152" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="167" y1="144" x2="167" y2="152" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="193" y1="144" x2="193" y2="152" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="219" y1="144" x2="219" y2="152" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="245" y1="144" x2="245" y2="152" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="271" y1="144" x2="271" y2="152" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="297" y1="144" x2="297" y2="152" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="10" y="178" font-family="sans-serif" font-size="13" fill="#1e293b">Tuổi anh (SN):</text>
+  <line x1="115" y1="174" x2="375" y2="174" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="115" y1="170" x2="115" y2="178" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="141" y1="170" x2="141" y2="178" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="167" y1="170" x2="167" y2="178" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="193" y1="170" x2="193" y2="178" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="219" y1="170" x2="219" y2="178" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="245" y1="170" x2="245" y2="178" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="271" y1="170" x2="271" y2="178" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="297" y1="170" x2="297" y2="178" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="323" y1="170" x2="323" y2="178" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="349" y1="170" x2="349" y2="178" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="375" y1="170" x2="375" y2="178" stroke="#1e293b" stroke-width="1.6"/>
+  <path d="M 382 145 Q 400 161 382 177" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="394" y="165" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0284c7">51 tuổi</text>
+</svg>

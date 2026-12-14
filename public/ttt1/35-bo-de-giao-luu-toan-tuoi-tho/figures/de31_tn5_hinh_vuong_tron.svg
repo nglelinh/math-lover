@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <rect width="220" height="220" fill="#ffffff"/>
+  <defs>
+    <clipPath id="c-top"><circle cx="110" cy="70" r="40"/></clipPath>
+    <clipPath id="c-bot"><circle cx="110" cy="150" r="40"/></clipPath>
+  </defs>
+  <!-- Square side 160: (30,30) to (190,190), center (110,110), big R=80, small r=40 -->
+  <rect x="30" y="30" width="160" height="160" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="110" cy="110" r="80" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- 4 small circles -->
+  <circle cx="110" cy="70" r="40" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="110" cy="150" r="40" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="70" cy="110" r="40" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="150" cy="110" r="40" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Shade 2 petals (top-left & bottom-right) or 4-petal indicator cleanly -->
+  <circle cx="70" cy="110" r="40" fill="#cbd5e1" fill-opacity="0.7" clip-path="url(#c-top)"/>
+  <circle cx="150" cy="110" r="40" fill="#cbd5e1" fill-opacity="0.7" clip-path="url(#c-bot)"/>
+  <!-- Re-stroke circles on top -->
+  <circle cx="110" cy="110" r="80" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="110" cy="70" r="40" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="110" cy="150" r="40" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="70" cy="110" r="40" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="150" cy="110" r="40" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 160">
+  <rect width="500" height="160" fill="#ffffff"/>
+  <!-- Way 1: 6 cubes in a row (12x2x2) -->
+  <g stroke="#1e293b" stroke-width="1.8" fill="#e0f2fe">
+    <rect x="20" y="65" width="180" height="30"/>
+    <polygon points="20,65 38,48 218,48 200,65" fill="#bae6fd"/>
+    <polygon points="200,65 218,48 218,78 200,95" fill="#7dd3fc"/>
+    <line x1="50" y1="65" x2="50" y2="95"/><line x1="50" y1="65" x2="68" y2="48"/>
+    <line x1="80" y1="65" x2="80" y2="95"/><line x1="80" y1="65" x2="98" y2="48"/>
+    <line x1="110" y1="65" x2="110" y2="95"/><line x1="110" y1="65" x2="128" y2="48"/>
+    <line x1="140" y1="65" x2="140" y2="95"/><line x1="140" y1="65" x2="158" y2="48"/>
+    <line x1="170" y1="65" x2="170" y2="95"/><line x1="170" y1="65" x2="188" y2="48"/>
+  </g>
+  <text x="115" y="130" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b" text-anchor="middle">Cách 1: 12cm × 2cm × 2cm</text>
+  <!-- Way 2: 3x2 cubes (6x4x2) -->
+  <g stroke="#1e293b" stroke-width="1.8" fill="#fef3c7">
+    <rect x="300" y="55" width="105" height="70"/>
+    <polygon points="300,55 320,38 425,38 405,55" fill="#fde68a"/>
+    <polygon points="405,55 425,38 425,108 405,125" fill="#fcd34d"/>
+    <line x1="300" y1="90" x2="405" y2="90"/>
+    <line x1="405" y1="90" x2="425" y2="73"/>
+    <line x1="335" y1="55" x2="335" y2="125"/><line x1="335" y1="55" x2="355" y2="38"/>
+    <line x1="370" y1="55" x2="370" y2="125"/><line x1="370" y1="55" x2="390" y2="38"/>
+  </g>
+  <text x="360" y="148" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b" text-anchor="middle">Cách 2: 6cm × 4cm × 2cm</text>
+</svg>

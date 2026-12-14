@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 180">
+  <rect width="290" height="180" fill="#ffffff"/>
+  <polygon points="150,25 35,145 255,145" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <!-- D on AB (AD=2DB -> (73.3, 105)), E on AC (AE=2EC -> (220, 105)), G on BC (BG=2GC -> (181.7, 145)) -->
+  <polygon points="73.3,105 220,105 181.7,145" fill="#dbeafe" fill-opacity="0.5" stroke="#2563eb" stroke-width="1.8"/>
+  <line x1="150" y1="25" x2="181.7" y2="145" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="35" y1="145" x2="220" y2="105" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="255" y1="145" x2="73.3" y2="105" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">
+    <text x="145" y="18">A</text>
+    <text x="23" y="162">B</text>
+    <text x="256" y="162">C</text>
+    <text x="56" y="104">D</text>
+    <text x="225" y="104">E</text>
+    <text x="176" y="162">G</text>
+  </g>
+</svg>

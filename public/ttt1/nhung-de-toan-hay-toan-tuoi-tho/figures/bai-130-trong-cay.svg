@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 130" width="220" height="130">
+  <rect width="220" height="130" fill="#ffffff"/>
+  <line x1="30" y1="24" x2="190" y2="24" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="70" y1="64" x2="150" y2="64" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="30" y1="104" x2="190" y2="104" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="110" y1="24" x2="110" y2="104" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="30" y1="24" x2="110" y2="104" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="190" y1="24" x2="110" y2="104" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="110" y1="24" x2="30" y2="104" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="110" y1="24" x2="190" y2="104" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="30" y1="24" x2="190" y2="104" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="190" y1="24" x2="30" y2="104" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <circle cx="30" cy="24" r="5" fill="#16a34a" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="110" cy="24" r="5" fill="#16a34a" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="190" cy="24" r="5" fill="#16a34a" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="70" cy="64" r="5" fill="#16a34a" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="110" cy="64" r="5" fill="#16a34a" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="150" cy="64" r="5" fill="#16a34a" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="30" cy="104" r="5" fill="#16a34a" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="110" cy="104" r="5" fill="#16a34a" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="190" cy="104" r="5" fill="#16a34a" stroke="#1e293b" stroke-width="1.2"/>
+</svg>

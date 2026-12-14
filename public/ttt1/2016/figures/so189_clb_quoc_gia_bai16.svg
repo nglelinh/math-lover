@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 155">
+  <rect width="240" height="155" fill="#ffffff"/>
+  <!-- Small square side 80: E(30,130), D(110,130), M(110,50), F(30,50) -->
+  <!-- Large square side 100: D(110,130), C(210,130), B(210,30), A(110,30) -->
+  <!-- Line EB from (30,130) to (210,30) crosses MD at N(110, 85.5) -->
+  <polygon points="30,130 30,50 110,50 210,30 110,85.5" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.6"/>
+  <rect x="30" y="50" width="80" height="80" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <rect x="110" y="30" width="100" height="100" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="30" y1="130" x2="210" y2="30" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="110" y1="50" x2="210" y2="30" stroke="#0f172a" stroke-width="1.6"/>
+  <g font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">
+    <text x="106" y="22">A</text>
+    <text x="210" y="22">B</text>
+    <text x="210" y="146">C</text>
+    <text x="106" y="146">D</text>
+    <text x="24" y="146">E</text>
+    <text x="24" y="44">F</text>
+    <text x="92" y="48">M</text>
+    <text x="115" y="96">N</text>
+  </g>
+</svg>

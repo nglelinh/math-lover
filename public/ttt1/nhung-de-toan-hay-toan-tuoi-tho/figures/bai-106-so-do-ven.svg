@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240">
+  <rect width="260" height="240" fill="#ffffff"/>
+  <circle cx="130" cy="82" r="56" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="94" cy="148" r="56" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="166" cy="148" r="56" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="130" y="54" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">Bài I</text>
+  <text x="130" y="76" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0284c7">13</text>
+  <text x="74" y="176" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">Bài III</text>
+  <text x="74" y="156" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0284c7">0</text>
+  <text x="186" y="176" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">Bài II</text>
+  <text x="186" y="156" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0284c7">8</text>
+  <text x="103" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0284c7">5</text>
+  <text x="157" y="114" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0284c7">1</text>
+  <text x="130" y="160" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0284c7">4</text>
+  <text x="130" y="130" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">1</text>
+</svg>

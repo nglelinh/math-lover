@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 205" width="240" height="205">
+  <style>
+    text { font-family: "Times New Roman", serif; font-size: 15px; fill: #111; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 16px; font-style: italic; fill: #111; }
+    .lbl-b { font-family: "Times New Roman", serif; font-size: 15px; font-weight: bold; fill: #111; }
+    .line { stroke: #111; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #444; stroke-width: 1; fill: none; }
+    .dash { stroke: #333; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .shade { fill: #d0d7de; stroke: #111; stroke-width: 1.3; }
+  </style>
+<polygon points="110,20 25,180 215,180" class="line"/>
+<line x1="110" y1="20" x2="88.3" y2="180.0" class="line"/>
+<line x1="25" y1="180" x2="180.0" y2="126.7" class="line"/>
+<line x1="215" y1="180" x2="81.7" y2="73.3" class="line"/>
+<text x="110" y="14" text-anchor="middle" class="lbl-b">A</text>
+<text x="13" y="185" class="lbl-b">B</text>
+<text x="221" y="185" class="lbl-b">C</text>
+<text x="65.66666666666667" y="73.33333333333334" class="lbl-b">M</text>
+<text x="188.0" y="126.66666666666666" class="lbl-b">N</text>
+<text x="88.33333333333334" y="196.0" text-anchor="middle" class="lbl-b">P</text>
+<text x="98" y="68" font-size="13">S₁</text>
+<text x="72" y="171" font-size="13">S₂</text>
+<text x="172" y="146" font-size="13">S₃</text>
+<text x="70" y="128" font-size="13">S₄</text>
+<text x="135" y="156" font-size="13">S₅</text>
+<text x="136" y="96" font-size="13">S₆</text>
+<text x="112" y="125" font-size="13">S₇</text>
+</svg>

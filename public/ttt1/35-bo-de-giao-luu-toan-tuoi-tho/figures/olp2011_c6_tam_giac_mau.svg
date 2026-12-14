@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 165" width="245" height="165">
+  <style>
+    text { font-family: "Times New Roman", serif; font-size: 15px; fill: #111; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 16px; font-style: italic; fill: #111; }
+    .lbl-b { font-family: "Times New Roman", serif; font-size: 15px; font-weight: bold; fill: #111; }
+    .line { stroke: #111; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #444; stroke-width: 1; fill: none; }
+    .dash { stroke: #333; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .shade { fill: #d0d7de; stroke: #111; stroke-width: 1.3; }
+  </style>
+<polygon points="25,135 145,135 113.2,82.1" fill="#fde8e8" stroke="#111" stroke-width="1.5"/>
+<polygon points="145,135 217,135 197.9,103.2" fill="#e6f4ea" stroke="#111" stroke-width="1.5"/>
+<polygon points="113.2,82.1 145,135 197.9,103.2 166.2,50.3" fill="#fef7e0" stroke="#111" stroke-width="1.5"/>
+<text x="90" y="118" text-anchor="middle">Đỏ</text>
+<text x="148" y="82" text-anchor="middle">Vàng</text>
+<text x="178" y="122" text-anchor="middle">Xanh</text>
+<text x="85" y="152" text-anchor="middle">10cm</text>
+<text x="181" y="152" text-anchor="middle">6cm</text>
+</svg>

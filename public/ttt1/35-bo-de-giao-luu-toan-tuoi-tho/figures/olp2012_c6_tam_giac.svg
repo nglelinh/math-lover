@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 150" width="225" height="150">
+  <style>
+    text { font-family: "Times New Roman", serif; font-size: 15px; fill: #111; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 16px; font-style: italic; fill: #111; }
+    .lbl-b { font-family: "Times New Roman", serif; font-size: 15px; font-weight: bold; fill: #111; }
+    .line { stroke: #111; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #444; stroke-width: 1; fill: none; }
+    .dash { stroke: #333; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .shade { fill: #d0d7de; stroke: #111; stroke-width: 1.3; }
+  </style>
+<polygon points="95,20 25,125 205,125" class="line"/>
+<line x1="132" y1="55" x2="155" y2="125" class="line"/>
+<text x="95" y="14" text-anchor="middle" class="lbl-b">A</text>
+<text x="15" y="135" class="lbl-b">B</text>
+<text x="208" y="135" class="lbl-b">C</text>
+<text x="137" y="51" class="lbl-b">M</text>
+<text x="155" y="141" text-anchor="middle" class="lbl-b">N</text>
+</svg>

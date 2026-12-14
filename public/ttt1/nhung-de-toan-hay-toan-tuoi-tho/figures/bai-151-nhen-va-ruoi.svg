@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 150" width="280" height="150">
+  <rect width="280" height="150" fill="#ffffff"/>
+  <!-- Front face: (40,65) to (130,90) to (130,125) to (40,100) -->
+  <!-- Right face: (130,90) to (220,50) to (220,85) to (130,125) -->
+  <!-- Top face: (40,65) to (130,25) to (220,50) to (130,90) -->
+  <polygon points="40,65 130,25 220,50 130,90" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="40,65 130,90 130,125 40,100" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="130,90 220,50 220,85 130,125" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Path 1: via top face -->
+  <polyline points="40,100 62,55 220,50" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <!-- Path 2: via front+right faces -->
+  <polyline points="40,100 130,108 220,50" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <circle cx="40" cy="100" r="4" fill="#1e293b"/>
+  <circle cx="220" cy="50" r="4" fill="#1e293b"/>
+  <text x="22" y="104" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Nhện</text>
+  <text x="228" y="48" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Ruồi</text>
+  <text x="72" y="128" font-family="sans-serif" font-size="12" fill="#1e293b">30cm</text>
+  <text x="182" y="118" font-family="sans-serif" font-size="12" fill="#1e293b">30cm</text>
+  <text x="226" y="75" font-family="sans-serif" font-size="12" fill="#1e293b">10cm</text>
+</svg>

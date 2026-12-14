@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170">
+  <rect width="240" height="170" fill="#ffffff"/>
+  <!-- A(90,25), B(45,140), C(200,140) -->
+  <polygon points="90,25 45,140 200,140" fill="none" stroke="#15803d" stroke-width="1.8"/>
+  <!-- Altitude CK onto AB: K approx (67, 83), Altitude BH onto AC: H approx (123, 60) -->
+  <line x1="200" y1="140" x2="67" y2="83" stroke="#15803d" stroke-width="1.4"/>
+  <line x1="45" y1="140" x2="123" y2="60" stroke="#15803d" stroke-width="1.4"/>
+  <g font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">
+    <text x="86" y="18">A</text>
+    <text x="34" y="154">B</text>
+    <text x="203" y="154">C</text>
+    <text x="51" y="84">K</text>
+    <text x="129" y="57">H</text>
+  </g>
+</svg>

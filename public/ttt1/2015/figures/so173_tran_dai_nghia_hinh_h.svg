@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240">
+  <rect width="260" height="240" fill="#ffffff"/>
+  <polygon points="120,25 220,115 120,205 20,115" fill="none" stroke="#be123c" stroke-width="2"/>
+  <line x1="120" y1="25" x2="120" y2="205" stroke="#be123c" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="20" y1="115" x2="220" y2="115" stroke="#be123c" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polyline points="120,103 132,103 132,115" fill="none" stroke="#be123c" stroke-width="1.5"/>
+  <!-- Labels -->
+  <text x="108" y="132" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">A</text>
+  <text x="106" y="26" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">C</text>
+  <text x="192" y="108" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">D</text>
+  <text x="225" y="120" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">B</text>
+  <text x="195" y="132" font-family="sans-serif" font-size="12" fill="#111">1 cm</text>
+</svg>

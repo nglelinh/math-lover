@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150">
+  <style>
+    text { font-family: "Times New Roman", serif; font-size: 15px; fill: #111; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 16px; font-style: italic; fill: #111; }
+    .lbl-b { font-family: "Times New Roman", serif; font-size: 15px; font-weight: bold; fill: #111; }
+    .line { stroke: #111; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #444; stroke-width: 1; fill: none; }
+    .dash { stroke: #333; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .shade { fill: #d0d7de; stroke: #111; stroke-width: 1.3; }
+  </style>
+<rect x="20.0" y="110" width="44" height="28" class="line"/>
+<text x="42.0" y="129" text-anchor="middle">10</text>
+<rect x="64.0" y="110" width="44" height="28" class="line"/>
+<text x="86.0" y="129" text-anchor="middle">8</text>
+<rect x="108.0" y="110" width="44" height="28" class="line"/>
+<text x="130.0" y="129" text-anchor="middle">6</text>
+<rect x="152.0" y="110" width="44" height="28" class="line"/>
+<text x="174.0" y="129" text-anchor="middle">36</text>
+<rect x="42.0" y="82" width="44" height="28" class="line"/>
+<text x="64.0" y="101" text-anchor="middle">9</text>
+<rect x="86.0" y="82" width="44" height="28" class="line"/>
+<text x="108.0" y="101" text-anchor="middle">7</text>
+<rect x="130.0" y="82" width="44" height="28" class="line"/>
+<text x="152.0" y="101" text-anchor="middle">21</text>
+<rect x="64.0" y="54" width="44" height="28" class="line"/>
+<text x="86.0" y="73" text-anchor="middle">a</text>
+<rect x="108.0" y="54" width="44" height="28" class="line"/>
+<text x="130.0" y="73" text-anchor="middle">14</text>
+<rect x="86.0" y="26" width="44" height="28" class="line"/>
+<text x="108.0" y="45" text-anchor="middle">b</text>
+</svg>

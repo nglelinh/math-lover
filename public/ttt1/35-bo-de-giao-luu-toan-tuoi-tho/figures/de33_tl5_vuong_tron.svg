@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <rect width="220" height="220" fill="#ffffff"/>
+  <circle cx="110" cy="110" r="85" fill="#f8fafc" stroke="#2563eb" stroke-width="1.8"/>
+  <!-- Square inscribed in R=85: half-side = 60.1 -> side = 120.2 -->
+  <rect x="49.9" y="49.9" width="120.2" height="120.2" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="110" cy="110" r="60.1" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="49.9" y1="49.9" x2="170.1" y2="170.1" stroke="#64748b" stroke-width="1.4"/>
+  <line x1="170.1" y1="49.9" x2="49.9" y2="170.1" stroke="#64748b" stroke-width="1.4"/>
+  <text x="36" y="46" font-family="serif" font-size="15" font-weight="bold" fill="#0f172a">A</text>
+  <text x="174" y="46" font-family="serif" font-size="15" font-weight="bold" fill="#0f172a">B</text>
+  <text x="174" y="182" font-family="serif" font-size="15" font-weight="bold" fill="#0f172a">C</text>
+  <text x="36" y="182" font-family="serif" font-size="15" font-weight="bold" fill="#0f172a">D</text>
+  <text x="105" y="102" font-family="serif" font-size="13" font-weight="bold" fill="#0f172a">O</text>
+</svg>

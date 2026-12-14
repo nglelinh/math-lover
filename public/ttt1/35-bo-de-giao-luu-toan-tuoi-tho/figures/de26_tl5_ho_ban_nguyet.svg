@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 175" width="260" height="175">
+  <rect width="260" height="175" fill="#ffffff"/>
+  <!-- Outer semicircle + bottom rectangle border -->
+  <path d="M 35,120 A 95,95 0 0,1 225,120 L 225,142 L 35,142 Z" fill="#e2e8f0" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Inner semicircle -->
+  <path d="M 57,120 A 73,73 0 0,1 203,120 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" stroke-linejoin="round"/>
+  <text x="130" y="92" text-anchor="middle" font-family="serif" font-size="15" font-style="italic" fill="#0f172a">628 m²</text>
+  <text x="234" y="135" font-family="serif" font-size="13" fill="#dc2626">2 m</text>
+</svg>

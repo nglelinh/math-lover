@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 180" width="210" height="180">
+  <rect width="210" height="180" fill="#ffffff"/>
+  <!-- Front face: 110x110 at (35,50), depth dx=40, dy=-25 -->
+  <!-- Top face -->
+  <polygon points="35,50 75,25 185,25 145,50" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Right face -->
+  <polygon points="145,50 185,25 185,135 145,160" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Front face -->
+  <rect x="35" y="50" width="110" height="110" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Horizontal line at 3/4 height from top: y = 50 + 82.5 = 132.5 -->
+  <line x1="35" y1="132.5" x2="145" y2="132.5" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="145" y1="132.5" x2="185" y2="107.5" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- 3 vertical slabs on top-right face -->
+  <line x1="158.3" y1="41.7" x2="158.3" y2="124.2" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="171.7" y1="33.3" x2="171.7" y2="115.8" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="48.3" y1="41.7" x2="158.3" y2="41.7" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="61.7" y1="33.3" x2="171.7" y2="33.3" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="151" y="92" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold">1</text>
+  <text x="165" y="83" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold">2</text>
+  <text x="178" y="75" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold">3</text>
+  <text x="165" y="135" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold">4</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 160" width="260" height="160">
+  <rect width="260" height="160" fill="#ffffff"/>
+  <defs>
+    <clipPath id="rect154"><rect x="40" y="30" width="172.7" height="110"/></clipPath>
+  </defs>
+  <g clip-path="url(#rect154)">
+    <rect x="40" y="30" width="172.7" height="110" fill="#cbd5e1"/>
+    <circle cx="40" cy="140" r="110" fill="#ffffff"/>
+    <circle cx="212.7" cy="140" r="110" fill="#ffffff"/>
+  </g>
+  <!-- Overlap of two circles is region 2: let's shade region 2 -->
+  <defs>
+    <clipPath id="cD"><circle cx="40" cy="140" r="110"/></clipPath>
+  </defs>
+  <circle cx="212.7" cy="140" r="110" fill="#cbd5e1" clip-path="url(#cD)"/>
+  <rect x="40" y="30" width="172.7" height="110" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <path d="M 40 30 A 110 110 0 0 1 150 140" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <path d="M 212.7 30 A 110 110 0 0 0 102.7 140" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="32" y="24" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">A</text>
+  <text x="216" y="24" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">B</text>
+  <text x="216" y="154" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">C</text>
+  <text x="32" y="154" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">D</text>
+  <text x="98" y="154" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">G</text>
+  <text x="148" y="154" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">H</text>
+  <text x="126" y="54" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">1</text>
+  <text x="126" y="122" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">2</text>
+</svg>

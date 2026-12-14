@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 210" width="210" height="210">
+  <rect x="89" y="25" width="32" height="32" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="105" y="46" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f172a">6</text>
+  <rect x="89" y="57" width="32" height="32" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="105" y="78" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f172a">9</text>
+  <rect x="89" y="89" width="32" height="32" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="105" y="110" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f172a">5</text>
+  <rect x="89" y="121" width="32" height="32" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="105" y="142" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f172a">4</text>
+  <rect x="89" y="153" width="32" height="32" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="105" y="174" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f172a">1</text>
+  <rect x="25" y="89" width="32" height="32" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="41" y="110" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f172a">3</text>
+  <rect x="57" y="89" width="32" height="32" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="73" y="110" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f172a">7</text>
+  <rect x="121" y="89" width="32" height="32" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="137" y="110" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f172a">2</text>
+  <rect x="153" y="89" width="32" height="32" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="169" y="110" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f172a">8</text>
+</svg>

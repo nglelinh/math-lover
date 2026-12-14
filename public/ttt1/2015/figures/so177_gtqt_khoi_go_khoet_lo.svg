@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240">
+  <rect width="260" height="240" fill="#ffffff"/>
+  <!-- Outer cube -->
+  <!-- Front face: (40,80) to (170,210) -->
+  <polygon points="40,80 170,80 170,210 40,210" fill="#fef3c7" stroke="#1e293b" stroke-width="2"/>
+  <!-- Top face -->
+  <polygon points="40,80 95,35 225,35 170,80" fill="#fde68a" stroke="#1e293b" stroke-width="2"/>
+  <!-- Right face -->
+  <polygon points="170,80 225,35 225,165 170,210" fill="#fcd34d" stroke="#1e293b" stroke-width="2"/>
+  <!-- Carved rectangular hole on top face -->
+  <polygon points="108,52 148,52 135,63 95,63" fill="#d97706" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="108" y1="52" x2="108" y2="63" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Dimension labels -->
+  <text x="105" y="228" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#0f172a">20 cm</text>
+  <text x="233" y="105" font-family="sans-serif" font-size="13" fill="#0f172a">20 cm</text>
+  <text x="165" y="28" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0f172a">20 cm</text>
+</svg>

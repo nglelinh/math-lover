@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 130" width="460" height="130">
+  <rect width="460" height="130" fill="#ffffff"/>
+  <!-- Scale 1 -->
+  <line x1="30" y1="95" x2="200" y2="95" stroke="#1e293b" stroke-width="2.5"/>
+  <polygon points="115,95 105,118 125,118" fill="#475569"/>
+  <line x1="35" y1="90" x2="95" y2="90" stroke="#1e293b" stroke-width="2"/>
+  <line x1="135" y1="90" x2="195" y2="90" stroke="#1e293b" stroke-width="2"/>
+  <!-- 4 B blocks on left -->
+  <rect x="42" y="68" width="22" height="22" rx="2" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="66" y="68" width="22" height="22" rx="2" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="42" y="44" width="22" height="22" rx="2" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="66" y="44" width="22" height="22" rx="2" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="53" y="83" text-anchor="middle" font-family="serif" font-size="12" font-weight="bold">B</text>
+  <text x="77" y="83" text-anchor="middle" font-family="serif" font-size="12" font-weight="bold">B</text>
+  <text x="53" y="59" text-anchor="middle" font-family="serif" font-size="12" font-weight="bold">B</text>
+  <text x="77" y="59" text-anchor="middle" font-family="serif" font-size="12" font-weight="bold">B</text>
+  <!-- 2 A blocks on right -->
+  <rect x="137" y="56" width="26" height="34" rx="2" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="166" y="56" width="26" height="34" rx="2" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="150" y="77" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold">A</text>
+  <text x="179" y="77" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold">A</text>
+
+  <!-- Scale 2 -->
+  <line x1="250" y1="95" x2="430" y2="95" stroke="#1e293b" stroke-width="2.5"/>
+  <polygon points="340,95 330,118 350,118" fill="#475569"/>
+  <line x1="255" y1="90" x2="315" y2="90" stroke="#1e293b" stroke-width="2"/>
+  <line x1="360" y1="90" x2="425" y2="90" stroke="#1e293b" stroke-width="2"/>
+  <!-- B + A on left -->
+  <rect x="260" y="68" width="22" height="22" rx="2" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="271" y="83" text-anchor="middle" font-family="serif" font-size="12" font-weight="bold">B</text>
+  <rect x="286" y="56" width="26" height="34" rx="2" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="299" y="77" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold">A</text>
+  <!-- 3 C blocks on right -->
+  <rect x="364" y="72" width="18" height="18" rx="2" fill="#dcfce7" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="384" y="72" width="18" height="18" rx="2" fill="#dcfce7" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="404" y="72" width="18" height="18" rx="2" fill="#dcfce7" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="373" y="85" text-anchor="middle" font-family="serif" font-size="11" font-weight="bold">C</text>
+  <text x="393" y="85" text-anchor="middle" font-family="serif" font-size="11" font-weight="bold">C</text>
+  <text x="413" y="85" text-anchor="middle" font-family="serif" font-size="11" font-weight="bold">C</text>
+</svg>

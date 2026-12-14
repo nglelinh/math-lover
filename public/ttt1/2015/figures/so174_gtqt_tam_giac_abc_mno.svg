@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 245" width="300" height="245">
+  <rect width="300" height="245" fill="#ffffff"/>
+  <polygon points="150,89 113,173 178,168" fill="#fde047" stroke="#db2777" stroke-width="1.5"/>
+  <polygon points="150,25 40,215 260,215" fill="none" stroke="#db2777" stroke-width="2"/>
+  <line x1="150" y1="25" x2="150" y2="152" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="40" y1="215" x2="150" y2="152" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="260" y1="215" x2="150" y2="152" stroke="#db2777" stroke-width="1.5"/>
+  <text x="145" y="18" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">A</text>
+  <text x="24" y="222" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">B</text>
+  <text x="266" y="222" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">C</text>
+  <text x="144" y="146" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">K</text>
+  <text x="130" y="88" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">M</text>
+  <text x="96" y="176" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">N</text>
+  <text x="184" y="172" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">O</text>
+</svg>

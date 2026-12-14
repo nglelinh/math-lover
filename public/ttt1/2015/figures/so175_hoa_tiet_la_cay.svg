@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <rect width="220" height="220" fill="#ffffff"/>
+  <rect x="35" y="30" width="150" height="150" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- Leaf: quarter circle centered at D(35,180) r=150 from B(185,30) to... wait: centered at A(35,30)? No, from D(35,180) to B(185,30): arc centered at C(185,180) r=150 from A? No, from D(35,180) to B(185,30) centered at C(185,180)? No, centered at A(35,30) r=150 gives arc from B to D! And two quarter circles r=75: one from D(35,180) to O(110,105) centered at (35,105) or (110,180), and one from O(110,105) to B(185,30) -->
+  <path d="M 35,180 A 150,150 0 0,0 185,30 A 75,75 0 0,0 110,105 A 75,75 0 0,1 35,180 Z" fill="#93c5fd" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="24" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">A</text>
+  <text x="188" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">B</text>
+  <text x="188" y="196" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">C</text>
+  <text x="24" y="196" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">D</text>
+</svg>

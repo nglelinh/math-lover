@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 190" width="250" height="190">
+  <rect width="250" height="190" fill="#ffffff"/>
+  <!-- A(95,25), B(35,160), C(220,160) -->
+  <!-- D midpoint AB: (65, 92.5); E on BC (BE=2/3 BC): (158.3, 160); G on CA (CG=3/4 CA => AG=1/4 AC): (126.25, 58.75) -->
+  <polygon points="95,25 35,160 220,160" fill="#f8fafc" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="65,92.5 158.3,160 126.25,58.75" fill="#94a3b8" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="90" y="18" font-family="serif" font-size="15" font-weight="bold">A</text>
+  <text x="20" y="168" font-family="serif" font-size="15" font-weight="bold">B</text>
+  <text x="225" y="168" font-family="serif" font-size="15" font-weight="bold">C</text>
+  <text x="46" y="95" font-family="serif" font-size="15" font-weight="bold">D</text>
+  <text x="154" y="177" font-family="serif" font-size="15" font-weight="bold">E</text>
+  <text x="132" y="54" font-family="serif" font-size="15" font-weight="bold">G</text>
+</svg>

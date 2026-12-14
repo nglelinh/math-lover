@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 160">
+  <rect width="260" height="160" fill="#ffffff"/>
+  <!-- A(100,20), B(25,135), C(235,135) -->
+  <!-- D on BC with DC = 4/7 BC => D(115, 135) -->
+  <!-- E midpoint of AC => E(167.5, 77.5) -->
+  <polygon points="100,20 25,135 235,135" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="100" y1="20" x2="115" y2="135" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="115" y1="135" x2="167.5" y2="77.5" stroke="#0284c7" stroke-width="1.5"/>
+  <g font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">
+    <text x="96" y="14">A</text>
+    <text x="16" y="150">B</text>
+    <text x="111" y="150">D</text>
+    <text x="236" y="150">C</text>
+    <text x="173" y="75">E</text>
+  </g>
+</svg>

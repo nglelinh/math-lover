@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 140"><rect width="340" height="140" fill="#ffffff"/>
+  <polygon points="80,20 25,120 135,120" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <circle cx="80" cy="20" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="25" cy="120" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="135" cy="120" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="39" y="57" width="26" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="95" y="57" width="26" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="67" y="108" width="26" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    <text x="52" y="74">7</text>
+    <text x="108" y="74">8</text>
+    <text x="80" y="125">9</text>
+  </g>
+  <polygon points="250,20 195,120 305,120" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <circle cx="250" cy="20" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="195" cy="120" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="305" cy="120" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="209" y="57" width="26" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="265" y="57" width="26" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="237" y="108" width="26" height="24" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    <text x="222" y="74">11</text>
+    <text x="278" y="74">17</text>
+    <text x="250" y="125">16</text>
+  </g></svg>

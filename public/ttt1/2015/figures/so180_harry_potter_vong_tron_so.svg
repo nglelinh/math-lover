@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" fill="#ffffff"/>
+  <!-- Outer circle r=100, mid r=62, inner r=26 centered at (120,120) -->
+  <circle cx="120" cy="120" r="100" fill="none" stroke="#db2777" stroke-width="2"/>
+  <circle cx="120" cy="120" r="62" fill="none" stroke="#db2777" stroke-width="2"/>
+  <!-- 5 radial lines at -126, -54, 18, 90, 162 deg from inner circle r=26 to outer r=100 -->
+  <line x1="104.7" y1="99.0" x2="61.2" y2="39.1" stroke="#db2777" stroke-width="1.8"/>
+  <line x1="135.3" y1="99.0" x2="178.8" y2="39.1" stroke="#db2777" stroke-width="1.8"/>
+  <line x1="144.7" y1="128.0" x2="215.1" y2="150.9" stroke="#db2777" stroke-width="1.8"/>
+  <line x1="120.0" y1="146.0" x2="120.0" y2="220.0" stroke="#db2777" stroke-width="1.8"/>
+  <line x1="95.3" y1="128.0" x2="24.9" y2="150.9" stroke="#db2777" stroke-width="1.8"/>
+  <circle cx="120" cy="120" r="26" fill="#ffffff" stroke="#db2777" stroke-width="2"/>
+  <!-- Center text -->
+  <text x="120" y="125" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">69</text>
+  <!-- Inner ring numbers (angles -90, -18, 54, 126, 198 deg at r=44) -->
+  <text x="120" y="81" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">22</text>
+  <text x="162" y="111" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">58</text>
+  <text x="146" y="160" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">37</text>
+  <text x="94" y="160" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">45</text>
+  <text x="78" y="111" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">16</text>
+  <!-- Outer ring numbers (r=81) -->
+  <text x="120" y="44" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">?</text>
+  <text x="197" y="100" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">?</text>
+  <text x="168" y="190" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">?</text>
+  <text x="72" y="190" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">24</text>
+  <text x="43" y="100" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f172a">53</text>
+</svg>

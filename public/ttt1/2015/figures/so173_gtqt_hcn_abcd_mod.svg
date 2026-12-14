@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#ffffff"/>
+  <!-- Shaded triangle MOD -->
+  <polygon points="180,35 208,76 40,165" fill="#fde047"/>
+  <!-- Rectangle ABCD -->
+  <rect x="40" y="35" width="240" height="130" fill="none" stroke="#db2777" stroke-width="2"/>
+  <line x1="180" y1="35" x2="40" y2="165" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="180" y1="35" x2="280" y2="165" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="280" y1="35" x2="40" y2="165" stroke="#db2777" stroke-width="1.5"/>
+  <!-- Labels -->
+  <text x="34" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">A</text>
+  <text x="176" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">M</text>
+  <text x="278" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">B</text>
+  <text x="278" y="182" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">C</text>
+  <text x="34" y="182" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">D</text>
+  <text x="214" y="88" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">O</text>
+</svg>

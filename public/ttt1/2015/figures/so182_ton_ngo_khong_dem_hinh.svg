@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 140" width="280" height="140">
+  <rect width="280" height="140" fill="#ffffff"/>
+  <!-- Base horizontal segment -->
+  <line x1="20" y1="120" x2="210" y2="120" stroke="#1e3a8a" stroke-width="2"/>
+  <!-- Left vertical segment -->
+  <line x1="20" y1="75" x2="20" y2="120" stroke="#1e3a8a" stroke-width="2"/>
+  <!-- Slanted top line from (20,75) to (250,40) -->
+  <line x1="20" y1="75" x2="250" y2="40" stroke="#1e3a8a" stroke-width="2"/>
+  <!-- Right outer edge from (250,40) to (210,120) -->
+  <line x1="250" y1="40" x2="210" y2="120" stroke="#1e3a8a" stroke-width="2"/>
+  <!-- Inner zig-zag / sail lines -->
+  <!-- Peak at (125,18) down-left to (20,120) and down-right to (210,120) -->
+  <line x1="20" y1="120" x2="125" y2="18" stroke="#1e3a8a" stroke-width="2"/>
+  <line x1="125" y1="18" x2="210" y2="120" stroke="#1e3a8a" stroke-width="2"/>
+  <!-- Intersection of (20,75)-(250,40) and (20,120)-(125,18): -->
+  <!-- Let's also draw the V from (66,68) down to (108,120) and up to (156,54) -->
+  <line x1="66" y1="68" x2="108" y2="120" stroke="#1e3a8a" stroke-width="2"/>
+  <line x1="108" y1="120" x2="156" y2="54" stroke="#1e3a8a" stroke-width="2"/>
+</svg>

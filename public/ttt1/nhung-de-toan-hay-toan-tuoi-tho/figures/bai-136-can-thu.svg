@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <rect width="300" height="220" fill="#ffffff"/>
+  <rect x="135" y="39" width="30" height="26" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="65" y1="43" x2="235" y2="43" stroke="#1e293b" stroke-width="2"/>
+  <line x1="65" y1="43" x2="65" y2="33" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="235" y1="43" x2="235" y2="33" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="20" y1="33" x2="110" y2="33" stroke="#1e293b" stroke-width="2"/>
+  <line x1="190" y1="33" x2="280" y2="33" stroke="#1e293b" stroke-width="2"/>
+  <text x="65" y="25" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Gà + Gấu + Mèo</text>
+  <text x="235" y="25" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Chó + Chó + Chó</text>
+  <rect x="135" y="109" width="30" height="26" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="65" y1="113" x2="235" y2="113" stroke="#1e293b" stroke-width="2"/>
+  <line x1="65" y1="113" x2="65" y2="103" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="235" y1="113" x2="235" y2="103" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="20" y1="103" x2="110" y2="103" stroke="#1e293b" stroke-width="2"/>
+  <line x1="190" y1="103" x2="280" y2="103" stroke="#1e293b" stroke-width="2"/>
+  <text x="65" y="95" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Gấu + Chó + Mèo</text>
+  <text x="235" y="95" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Chó + Chó + Gà</text>
+  <rect x="135" y="179" width="30" height="26" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="65" y1="193" x2="235" y2="173" stroke="#1e293b" stroke-width="2"/>
+  <line x1="65" y1="193" x2="65" y2="183" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="235" y1="173" x2="235" y2="163" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="20" y1="183" x2="110" y2="183" stroke="#1e293b" stroke-width="2"/>
+  <line x1="190" y1="163" x2="280" y2="163" stroke="#1e293b" stroke-width="2"/>
+  <text x="65" y="175" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Mèo + Chó</text>
+  <text x="235" y="155" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Gấu + Gà</text>
+</svg>

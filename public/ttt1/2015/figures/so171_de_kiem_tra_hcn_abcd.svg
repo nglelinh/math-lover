@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" width="340" height="210">
+  <rect width="340" height="210" fill="#ffffff"/>
+  <rect x="40" y="30" width="220" height="145" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="40" y1="175" x2="260" y2="85" stroke="#1d4ed8" stroke-width="2"/>
+  <circle cx="260" cy="85" r="3" fill="#1d4ed8"/>
+  <text x="34" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">A</text>
+  <text x="260" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">B</text>
+  <text x="260" y="192" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">C</text>
+  <text x="34" y="192" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">D</text>
+  <text x="270" y="90" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">M</text>
+  <text x="270" y="62" font-family="sans-serif" font-size="13" fill="#111">15 cm</text>
+  <text x="270" y="138" font-family="sans-serif" font-size="13" fill="#111">25 cm</text>
+</svg>

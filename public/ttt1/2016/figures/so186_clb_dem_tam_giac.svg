@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <rect width="240" height="190" fill="#ffffff"/>
+  <!-- Outer triangle: Top(120,20), BL(25,170), BR(215,170) -->
+  <polygon points="120,20 25,170 215,170" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <!-- Top horizontal line at y=55: x from 97.8 to 142.2 -->
+  <line x1="97.8" y1="55" x2="142.2" y2="55" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Bottom horizontal line at y=135: x from 47.2 to 192.8 -->
+  <line x1="47.2" y1="135" x2="192.8" y2="135" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Inverted inner triangle from (120,55) to (80,170) and (160,170) -->
+  <line x1="120" y1="55" x2="72" y2="170" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="120" y1="55" x2="168" y2="170" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Small segments from (47.2,135) to (72,170) and (192.8,135) to (168,170) -->
+  <line x1="47.2" y1="135" x2="72" y2="170" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="192.8" y1="135" x2="168" y2="170" stroke="#0284c7" stroke-width="1.5"/>
+</svg>

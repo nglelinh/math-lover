@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <rect width="320" height="220" fill="#ffffff"/>
+  <!-- Square ABCD (side 140) -->
+  <rect x="40" y="35" width="140" height="140" fill="none" stroke="#db2777" stroke-width="2"/>
+  <!-- Square EGHD (side 90) -->
+  <rect x="180" y="85" width="90" height="90" fill="none" stroke="#db2777" stroke-width="2"/>
+  <!-- Segment from K(130,35) through E(180,85) to H(270,175) -->
+  <line x1="130" y1="35" x2="270" y2="175" stroke="#db2777" stroke-width="2"/>
+  <text x="34" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">B</text>
+  <text x="126" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">K</text>
+  <text x="176" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">C</text>
+  <text x="186" y="78" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">E</text>
+  <text x="272" y="78" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">G</text>
+  <text x="34" y="192" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">A</text>
+  <text x="176" y="192" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">D</text>
+  <text x="272" y="192" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">H</text>
+</svg>

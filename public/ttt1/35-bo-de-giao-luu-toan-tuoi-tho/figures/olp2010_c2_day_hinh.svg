@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 145" width="400" height="145">
+  <style>
+    text { font-family: "Times New Roman", serif; font-size: 15px; fill: #111; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 16px; font-style: italic; fill: #111; }
+    .lbl-b { font-family: "Times New Roman", serif; font-size: 15px; font-weight: bold; fill: #111; }
+    .line { stroke: #111; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #444; stroke-width: 1; fill: none; }
+    .dash { stroke: #333; stroke-width: 1.2; stroke-dasharray: 4 3; fill: none; }
+    .shade { fill: #d0d7de; stroke: #111; stroke-width: 1.3; }
+  </style>
+<rect x="30" y="88" width="22" height="22" class="line"/>
+<rect x="52" y="88" width="22" height="22" class="shade"/>
+<rect x="74" y="88" width="22" height="22" class="line"/>
+<rect x="52" y="66" width="22" height="22" class="line"/>
+<text x="63" y="132" text-anchor="middle" class="lbl">Hình 1</text>
+<rect x="145" y="88" width="22" height="22" class="line"/>
+<rect x="167" y="88" width="22" height="22" class="shade"/>
+<rect x="189" y="88" width="22" height="22" class="line"/>
+<rect x="145" y="66" width="22" height="22" class="line"/>
+<rect x="167" y="66" width="22" height="22" class="shade"/>
+<rect x="189" y="66" width="22" height="22" class="line"/>
+<rect x="167" y="44" width="22" height="22" class="line"/>
+<text x="178" y="132" text-anchor="middle" class="lbl">Hình 2</text>
+<rect x="260" y="88" width="22" height="22" class="line"/>
+<rect x="282" y="88" width="22" height="22" class="shade"/>
+<rect x="304" y="88" width="22" height="22" class="line"/>
+<rect x="260" y="66" width="22" height="22" class="line"/>
+<rect x="282" y="66" width="22" height="22" class="shade"/>
+<rect x="304" y="66" width="22" height="22" class="line"/>
+<rect x="260" y="44" width="22" height="22" class="line"/>
+<rect x="282" y="44" width="22" height="22" class="shade"/>
+<rect x="304" y="44" width="22" height="22" class="line"/>
+<rect x="282" y="22" width="22" height="22" class="line"/>
+<text x="293" y="132" text-anchor="middle" class="lbl">Hình 3</text>
+<text x="355" y="80" font-size="22">...</text>
+</svg>

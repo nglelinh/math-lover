@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 160">
+  <rect width="210" height="160" fill="#ffffff"/>
+  <!-- 4x3 net: col0(40), col1(80), col2(120), col3(160); row0(15), row1(55), row2(95) -->
+  <!-- Top: (80,15) horizontal blue stripe -->
+  <rect x="80" y="15" width="40" height="40" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="80" y="29" width="40" height="12" fill="#7dd3fc" stroke="#0f172a" stroke-width="1"/>
+  <!-- Middle Left: (40,55) diagonal 3 circles -->
+  <rect x="40" y="55" width="40" height="40" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="50" cy="85" r="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+  <circle cx="60" cy="75" r="5" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.2"/>
+  <circle cx="70" cy="65" r="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+  <!-- Center: (80,55) two intersecting ellipses -->
+  <rect x="80" y="55" width="40" height="40" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <ellipse cx="100" cy="75" rx="16" ry="6" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+  <ellipse cx="100" cy="75" rx="6" ry="16" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+  <!-- Middle Right: (120,55) small circle -->
+  <rect x="120" y="55" width="40" height="40" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="140" cy="75" r="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+  <!-- Far Right: (160,55) grid corner squares + center blue circle -->
+  <rect x="160" y="55" width="40" height="40" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="160" y="55" width="12" height="12" fill="none" stroke="#0f172a" stroke-width="1"/>
+  <rect x="188" y="55" width="12" height="12" fill="none" stroke="#0f172a" stroke-width="1"/>
+  <rect x="160" y="83" width="12" height="12" fill="none" stroke="#0f172a" stroke-width="1"/>
+  <rect x="188" y="83" width="12" height="12" fill="none" stroke="#0f172a" stroke-width="1"/>
+  <circle cx="180" cy="75" r="6" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.2"/>
+  <!-- Bottom: (80,95) blue triangle on left -->
+  <rect x="80" y="95" width="40" height="40" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <polygon points="80,95 120,95 80,115" fill="#7dd3fc" stroke="#0f172a" stroke-width="1"/>
+  <polygon points="80,135 120,135 80,115" fill="#7dd3fc" stroke="#0f172a" stroke-width="1"/>
+</svg>

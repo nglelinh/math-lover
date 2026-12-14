@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" fill="#ffffff"/>
+  <!-- Isometric notched block -->
+  <polygon points="30,75 180,75 230,35 80,35" fill="#e2e8f0" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="30,75 180,75 180,165 30,165" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="180,75 230,35 230,125 180,165" fill="#cbd5e1" stroke="#1e293b" stroke-width="2"/>
+  <!-- Cutout step on front-right -->
+  <polygon points="105,75 180,75 180,120 105,120" fill="#94a3b8" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="105,120 180,120 215,92 140,92" fill="#e2e8f0" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="105,75 140,48 140,92 105,120" fill="#cbd5e1" stroke="#1e293b" stroke-width="2"/>
+  <g font-family="sans-serif" font-size="13" font-style="italic" font-weight="bold" fill="#1e293b">
+    <text x="145" y="26">12dm</text>
+    <text x="72" y="68">3dm</text>
+    <text x="148" y="102">3dm</text>
+    <text x="130" y="138">6dm</text>
+    <text x="2" y="125">6dm</text>
+    <text x="212" y="155">6dm</text>
+  </g>
+</svg>

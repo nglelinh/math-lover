@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <rect width="260" height="260" fill="#ffffff"/>
+  <rect x="40" y="40" width="180" height="180" fill="#fef08a" stroke="#db2777" stroke-width="2"/>
+  <rect x="85" y="85" width="90" height="90" fill="#ffffff" stroke="#db2777" stroke-width="2"/>
+  <line x1="40" y1="40" x2="220" y2="220" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="220" y1="40" x2="40" y2="220" stroke="#db2777" stroke-width="1.5"/>
+  <!-- Circles -->
+  <circle cx="40" cy="40" r="14" fill="#fff" stroke="#db2777" stroke-width="2"/>
+  <text x="40" y="45" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">5</text>
+  <circle cx="220" cy="40" r="14" fill="#fff" stroke="#db2777" stroke-width="2"/>
+  <text x="220" y="45" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">7</text>
+  <circle cx="220" cy="220" r="14" fill="#fff" stroke="#db2777" stroke-width="2"/>
+  <circle cx="40" cy="220" r="14" fill="#fff" stroke="#db2777" stroke-width="2"/>
+  <circle cx="85" cy="85" r="14" fill="#fff" stroke="#db2777" stroke-width="2"/>
+  <text x="85" y="90" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">8</text>
+  <circle cx="175" cy="85" r="14" fill="#fff" stroke="#db2777" stroke-width="2"/>
+  <circle cx="175" cy="175" r="14" fill="#fff" stroke="#db2777" stroke-width="2"/>
+  <text x="175" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">3</text>
+  <circle cx="85" cy="175" r="14" fill="#fff" stroke="#db2777" stroke-width="2"/>
+  <text x="85" y="180" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111">1</text>
+  <!-- Vertex labels -->
+  <text x="34" y="20" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">A</text>
+  <text x="218" y="20" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">B</text>
+  <text x="218" y="248" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">C</text>
+  <text x="34" y="248" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">D</text>
+  <text x="80" y="66" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">M</text>
+  <text x="170" y="66" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">N</text>
+  <text x="170" y="204" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">P</text>
+  <text x="80" y="204" font-family="sans-serif" font-size="13" font-weight="bold" fill="#111">Q</text>
+</svg>

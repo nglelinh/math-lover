@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 160" width="270" height="160">
+  <rect width="270" height="160" fill="#ffffff"/>
+  <!-- Parallelogram A=(30,130), B=(80,30), C=(240,30), D=(190,130) -->
+  <polygon points="30,130 80,30 240,30 190,130" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- Diagonal BD -->
+  <line x1="80" y1="30" x2="190" y2="130" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- N=(55,80) to O=(135,80) -->
+  <line x1="55" y1="80" x2="135" y2="80" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- N=(55,80) to M=(110,130) -->
+  <line x1="55" y1="80" x2="110" y2="130" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- O=(135,80) to M=(110,130) -->
+  <line x1="135" y1="80" x2="110" y2="130" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- P=(160,30) to Q=(215,80) -->
+  <line x1="160" y1="30" x2="215" y2="80" stroke="#1e293b" stroke-width="1.8"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 190">
+  <rect width="270" height="190" fill="#ffffff"/>
+  <!-- A(145,20), C(30,160), B(235,160) -->
+  <!-- Square DEGF on CB: F(75,160), G(125,160), D(75,110), E(125,110) -->
+  <!-- Line CE from (30,160) through (125,110) meets AB (from (145,20) to (235,160)) at M approx (190, 76) -->
+  <!-- MQ perp CB => Q(190,160) -->
+  <!-- PM perp MQ => P(99, 76) on AC -->
+  <polygon points="145,20 30,160 235,160" fill="none" stroke="#db2777" stroke-width="1.8"/>
+  <rect x="75" y="110" width="50" height="50" fill="none" stroke="#db2777" stroke-width="1.5"/>
+  <line x1="30" y1="160" x2="181" y2="76" stroke="#db2777" stroke-width="1.4"/>
+  <line x1="99" y1="76" x2="181" y2="76" stroke="#db2777" stroke-width="1.4"/>
+  <line x1="181" y1="76" x2="181" y2="160" stroke="#db2777" stroke-width="1.4"/>
+  <polyline points="173,160 173,152 181,152" fill="none" stroke="#db2777" stroke-width="1.2"/>
+  <g font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">
+    <text x="142" y="14">A</text>
+    <text x="20" y="175">C</text>
+    <text x="71" y="175">F</text>
+    <text x="121" y="175">G</text>
+    <text x="177" y="175">Q</text>
+    <text x="236" y="175">B</text>
+    <text x="61" y="109">D</text>
+    <text x="126" y="104">E</text>
+    <text x="85" y="75">P</text>
+    <text x="186" y="73">M</text>
+  </g>
+</svg>

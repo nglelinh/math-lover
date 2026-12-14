@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <rect width="220" height="220" fill="#ffffff"/>
+  <rect x="35" y="30" width="150" height="150" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="110" cy="105" r="75" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- 4 pinwheel petals -->
+  <path d="M 110,105 A 37.5,37.5 0 0,1 110,30 A 18.75,18.75 0 0,1 110,67.5 A 18.75,18.75 0 0,0 110,105 Z" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
+  <path d="M 110,105 A 37.5,37.5 0 0,1 185,105 A 18.75,18.75 0 0,1 147.5,105 A 18.75,18.75 0 0,0 110,105 Z" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
+  <path d="M 110,105 A 37.5,37.5 0 0,1 110,180 A 18.75,18.75 0 0,1 110,142.5 A 18.75,18.75 0 0,0 110,105 Z" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
+  <path d="M 110,105 A 37.5,37.5 0 0,1 35,105 A 18.75,18.75 0 0,1 72.5,105 A 18.75,18.75 0 0,0 110,105 Z" fill="#93c5fd" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="110" y1="30" x2="110" y2="180" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="35" y1="105" x2="185" y2="105" stroke="#1e293b" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 190">
+  <rect width="220" height="190" fill="#ffffff"/>
+  <!-- Outer equilateral triangle: Top(110,16), BL(20,172), BR(200,172) -->
+  <polygon points="110,16 20,172 200,172" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Midpoints: M_top_left(65,94), M_top_right(155,94), M_bot(110,172) -->
+  <polygon points="65,94 155,94 110,172" fill="#ffffff" stroke="#0f172a" stroke-width="1.4"/>
+  <!-- Top sub-triangle (110,16)-(65,94)-(155,94), inverted inner shaded -->
+  <polygon points="87.5,55 132.5,55 110,94" fill="#93c5fd" stroke="#0f172a" stroke-width="1.1"/>
+  <!-- Bottom-left sub-triangle (65,94)-(20,172)-(110,172), inverted inner shaded -->
+  <polygon points="42.5,133 87.5,133 65,172" fill="#93c5fd" stroke="#0f172a" stroke-width="1.1"/>
+  <!-- Bottom-right sub-triangle (155,94)-(110,172)-(200,172), divided into 4 with 3 outer shaded -->
+  <polygon points="155,94 132.5,133 177.5,133" fill="#93c5fd" stroke="#0f172a" stroke-width="1.1"/>
+  <polygon points="132.5,133 110,172 155,172" fill="#93c5fd" stroke="#0f172a" stroke-width="1.1"/>
+  <polygon points="177.5,133 155,172 200,172" fill="#93c5fd" stroke="#0f172a" stroke-width="1.1"/>
+  <polygon points="132.5,133 177.5,133 155,172" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+</svg>
