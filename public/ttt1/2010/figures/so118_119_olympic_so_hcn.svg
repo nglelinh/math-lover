@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" width="460" height="120">
+  <rect width="460" height="120" fill="#ffffff"/>
+  <polygon points="25,74 19,85 31,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="43,74 37,85 49,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <text x="34.0" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#111827">2</text>
+  <polygon points="95,74 89,85 101,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="113,74 107,85 119,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="131,74 125,85 137,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="95,56 89,67 101,67" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="113,56 107,67 119,67" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="131,56 125,67 137,67" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <text x="113.0" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#111827">6</text>
+  <polygon points="185,74 179,85 191,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="203,74 197,85 209,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="221,74 215,85 227,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="239,74 233,85 245,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="185,56 179,67 191,67" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="203,56 197,67 209,67" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="221,56 215,67 227,67" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="239,56 233,67 245,67" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="185,38 179,49 191,49" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="203,38 197,49 209,49" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="221,38 215,49 227,49" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="239,38 233,49 245,49" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <text x="212.0" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#111827">12</text>
+  <polygon points="295,74 289,85 301,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="313,74 307,85 319,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="331,74 325,85 337,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="349,74 343,85 355,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="367,74 361,85 373,85" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="295,56 289,67 301,67" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="313,56 307,67 319,67" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="331,56 325,67 337,67" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="349,56 343,67 355,67" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="367,56 361,67 373,67" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="295,38 289,49 301,49" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="313,38 307,49 319,49" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="331,38 325,49 337,49" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="349,38 343,49 355,49" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="367,38 361,49 373,49" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="295,20 289,31 301,31" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="313,20 307,31 319,31" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="331,20 325,31 337,31" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="349,20 343,31 355,31" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="367,20 361,31 373,31" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <text x="331.0" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#111827">20</text>
+  <text x="415" y="75" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="#111827">...</text>
+</svg>

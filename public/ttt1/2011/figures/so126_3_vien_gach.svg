@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 110" width="270" height="110">
+  <rect width="270" height="110" fill="#ffffff"/>
+  <!-- 3 squares: (15,15) side 80 -> x=15..255, y=15..95 -->
+  <!-- Lines: (15,15) to (255,95) and (255,15) to (95,95) -> intersection at (135,55)? Let's compute exact: -->
+  <!-- L1: y-15 = (80/240)(x-15) = (x-15)/3 -->
+  <!-- L2: (255,15) to (95,95): y-15 = (-80/160)(x-255) = -(x-255)/2 -->
+  <!-- (x-15)/3 = -(x-255)/2 => 2x-30 = -3x+765 => 5x=795 => x=159, y=15+144/3=63 -->
+  <!-- Wait: bottom of shaded triangle is on y=95 between x=95 (middle-left bottom) and x=175 (middle-right bottom)! -->
+  <!-- Let's check: line from (15,15) to (255,95) passes through (255,95); line from (95,95) to (255,15) passes through (95,95). Wait in the image, the shaded triangle has base on the bottom edge of the middle square (from (95,95) to (175,95))? No, in image: line 1 goes from top-left (15,15) to bottom-right of 2nd square (175,95)! And line 2 goes from top-right (255,15) to bottom-left of 2nd square (95,95)! -->
+  <!-- Let's verify: L1 from (15,15) to (175,95) has slope 1/2: y = 15 + (x-15)/2. L2 from (255,15) to (95,95) has slope -1/2: y = 15 + (255-x)/2. -->
+  <!-- Intersection: x-15 = 255-x => 2x = 270 => x = 135, y = 75! -->
+  <polygon points="95,95 175,95 135,75" fill="#fde047"/>
+  <g stroke="#db2777" stroke-width="1.8" fill="none">
+    <rect x="15" y="15" width="80" height="80"/>
+    <rect x="95" y="15" width="80" height="80"/>
+    <rect x="175" y="15" width="80" height="80"/>
+    <line x1="15" y1="15" x2="175" y2="95"/>
+    <line x1="255" y1="15" x2="95" y2="95"/>
+  </g>
+</svg>

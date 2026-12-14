@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 185">
+  <rect width="260" height="185" fill="#ffffff"/>
+  <defs>
+    <g id="smiley_light">
+      <circle cx="0" cy="0" r="12" fill="none" stroke="#0088cc" stroke-width="1.8"/>
+      <circle cx="-4" cy="-3" r="1.5" fill="#0088cc"/>
+      <circle cx="4" cy="-3" r="1.5" fill="#0088cc"/>
+      <path d="M -5 3 Q 0 7 5 3" fill="none" stroke="#0088cc" stroke-width="1.5"/>
+    </g>
+    <g id="smiley_dark">
+      <circle cx="0" cy="0" r="12" fill="#0088cc"/>
+      <circle cx="-4" cy="-3" r="1.8" fill="#ffffff"/>
+      <circle cx="4" cy="-3" r="1.8" fill="#ffffff"/>
+      <path d="M -5 3 Q 0 7 5 3" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+    </g>
+    <rect id="sq_fill" x="-11" y="-11" width="22" height="22" fill="#0088cc"/>
+    <rect id="sq_empty" x="-11" y="-11" width="22" height="22" fill="none" stroke="#0088cc" stroke-width="1.8"/>
+    <polygon id="tri_fill" points="0,-12 -12,11 12,11" fill="#0088cc"/>
+    <circle id="circ_ring" cx="0" cy="0" r="11" fill="none" stroke="#0088cc" stroke-width="3.2"/>
+  </defs>
+  <!-- Row 1 -->
+  <use href="#smiley_light" x="65" y="26"/>
+  <use href="#sq_fill" x="100" y="26"/>
+  <use href="#tri_fill" x="135" y="26"/>
+  <use href="#sq_empty" x="170" y="26"/>
+  <use href="#smiley_dark" x="205" y="26"/>
+  <!-- Plus -->
+  <text x="30" y="72" font-family="Arial, sans-serif" font-size="24" fill="#0088cc">+</text>
+  <!-- Row 2 -->
+  <use href="#smiley_light" x="65" y="64"/>
+  <use href="#sq_fill" x="100" y="64"/>
+  <use href="#tri_fill" x="135" y="64"/>
+  <use href="#sq_empty" x="170" y="64"/>
+  <use href="#smiley_dark" x="205" y="64"/>
+  <!-- Row 3 -->
+  <use href="#smiley_light" x="65" y="102"/>
+  <use href="#sq_fill" x="100" y="102"/>
+  <use href="#tri_fill" x="135" y="102"/>
+  <use href="#sq_empty" x="170" y="102"/>
+  <use href="#smiley_dark" x="205" y="102"/>
+  <!-- Line -->
+  <line x1="45" y1="124" x2="225" y2="124" stroke="#111111" stroke-width="1.8"/>
+  <!-- Result Row -->
+  <use href="#circ_ring" x="65" y="150"/>
+  <use href="#sq_fill" x="100" y="150"/>
+  <use href="#smiley_light" x="135" y="150"/>
+  <use href="#sq_empty" x="170" y="150"/>
+  <use href="#smiley_dark" x="205" y="150"/>
+</svg>

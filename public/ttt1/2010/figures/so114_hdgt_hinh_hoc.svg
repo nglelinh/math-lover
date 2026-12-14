@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 165" width="540" height="165">
+  <rect width="540" height="165" fill="#ffffff"/>
+  <!-- Bai 1 -->
+  <polygon points="40,25 100,72 20,135" fill="#bae6fd"/>
+  <polygon points="120,25 100,72 160,135" fill="#bae6fd"/>
+  <g stroke="#0284c7" stroke-width="1.5" fill="none">
+    <polygon points="40,25 120,25 160,135 20,135"/>
+    <line x1="40" y1="25" x2="160" y2="135"/>
+    <line x1="120" y1="25" x2="20" y2="135"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827">
+    <text x="36" y="19">A</text><text x="118" y="19">B</text><text x="86" y="75">O</text>
+    <text x="16" y="150">D</text><text x="158" y="150">C</text>
+  </g>
+  <!-- Bai 2 -->
+  <polygon points="220,25 270,80 245,95" fill="#bae6fd"/>
+  <polygon points="245,95 255,135 190,135" fill="#bae6fd"/>
+  <g stroke="#0284c7" stroke-width="1.5" fill="none">
+    <polygon points="220,25 190,135 320,135"/>
+    <line x1="220" y1="25" x2="255" y2="135"/>
+    <line x1="190" y1="135" x2="270" y2="80"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827">
+    <text x="216" y="19">A</text><text x="274" y="80">E</text><text x="249" y="102">I</text>
+    <text x="186" y="150">B</text><text x="252" y="150">D</text><text x="318" y="150">C</text>
+  </g>
+  <!-- Bai 3 -->
+  <polygon points="370,100 422,115 350,135" fill="#bae6fd"/>
+  <polygon points="465,100 495,135 422,115" fill="#bae6fd"/>
+  <g stroke="#0284c7" stroke-width="1.5" fill="none">
+    <polygon points="410,25 350,135 495,135"/>
+    <line x1="370" y1="100" x2="495" y2="135"/>
+    <line x1="465" y1="100" x2="350" y2="135"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827">
+    <text x="406" y="19">A</text><text x="358" y="100">D</text><text x="470" y="100">E</text><text x="418" y="110">G</text>
+    <text x="344" y="150">B</text><text x="494" y="150">C</text>
+  </g>
+</svg>

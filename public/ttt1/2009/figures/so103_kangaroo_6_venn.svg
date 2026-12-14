@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+  <style>text { font-family: Arial, sans-serif; font-size: 12px; fill: #0f172a; text-anchor: middle; }</style>
+  <rect x="35" y="65" width="150" height="80" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <circle cx="105" cy="105" r="60" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <polygon points="128,15 28,155 128,185" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="120" y="38">8</text>
+  <text x="120" y="56">7</text>
+  <text x="80" y="58">6</text>
+  <text x="135" y="60">9</text>
+  <text x="45" y="92">2</text>
+  <text x="64" y="82">1</text>
+  <text x="102" y="108">13</text>
+  <text x="145" y="108">10</text>
+  <text x="172" y="108">11</text>
+  <text x="50" y="135">3</text>
+  <text x="58" y="156">5</text>
+  <text x="100" y="162">4</text>
+  <text x="136" y="156">12</text>
+</svg>

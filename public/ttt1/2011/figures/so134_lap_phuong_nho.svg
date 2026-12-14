@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 180" width="460" height="180">
+  <rect width="460" height="180" fill="#ffffff"/>
+  <!-- 1x1x1 cube -->
+  <g stroke="#2c3e50" stroke-width="1.5" stroke-linejoin="round">
+    <polygon points="30,85 50,74 70,85 50,96" fill="#e8f4fd"/>
+    <polygon points="30,85 50,96 50,118 30,107" fill="#ffffff"/>
+    <polygon points="50,96 70,85 70,107 50,118" fill="#7fc8f8"/>
+    <text x="50" y="152" stroke="none" fill="#2c3e50" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">1</text>
+  </g>
+  <!-- 2x2x2 cube -->
+  <g stroke="#2c3e50" stroke-width="1.3" stroke-linejoin="round">
+    <polygon points="110,76 144,57 178,76 144,95" fill="#e8f4fd"/>
+    <polygon points="110,76 144,95 144,133 110,114" fill="#ffffff"/>
+    <polygon points="144,95 178,76 178,114 144,133" fill="#7fc8f8"/>
+    <line x1="127" y1="66.5" x2="161" y2="85.5"/><line x1="127" y1="85.5" x2="161" y2="66.5"/>
+    <line x1="127" y1="85.5" x2="127" y2="123.5"/><line x1="110" y1="95" x2="144" y2="114"/>
+    <line x1="161" y1="85.5" x2="161" y2="123.5"/><line x1="144" y1="114" x2="178" y2="95"/>
+    <text x="144" y="152" stroke="none" fill="#2c3e50" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">8</text>
+  </g>
+  <!-- 3x3x3 cube -->
+  <g stroke="#2c3e50" stroke-width="1.2" stroke-linejoin="round">
+    <polygon points="220,66 268,39 316,66 268,93" fill="#e8f4fd"/>
+    <polygon points="220,66 268,93 268,147 220,120" fill="#ffffff"/>
+    <polygon points="268,93 316,66 316,120 268,147" fill="#7fc8f8"/>
+    <line x1="236" y1="57" x2="284" y2="84"/><line x1="252" y1="48" x2="300" y2="75"/>
+    <line x1="236" y1="75" x2="284" y2="48"/><line x1="252" y1="84" x2="300" y2="57"/>
+    <line x1="236" y1="75" x2="236" y2="129"/><line x1="252" y1="84" x2="252" y2="138"/>
+    <line x1="220" y1="84" x2="268" y2="111"/><line x1="220" y1="102" x2="268" y2="129"/>
+    <line x1="284" y1="84" x2="284" y2="138"/><line x1="300" y1="75" x2="300" y2="129"/>
+    <line x1="268" y1="111" x2="316" y2="84"/><line x1="268" y1="129" x2="316" y2="102"/>
+    <text x="268" y="166" stroke="none" fill="#2c3e50" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">27</text>
+  </g>
+  <!-- 4x4x4 cube -->
+  <g stroke="#2c3e50" stroke-width="1.1" stroke-linejoin="round">
+    <polygon points="348,58 400,29 452,58 400,87" fill="#e8f4fd"/>
+    <polygon points="348,58 400,87 400,145 348,116" fill="#ffffff"/>
+    <polygon points="400,87 452,58 452,116 400,145" fill="#7fc8f8"/>
+    <text x="400" y="166" stroke="none" fill="#2c3e50" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">...</text>
+  </g>
+</svg>

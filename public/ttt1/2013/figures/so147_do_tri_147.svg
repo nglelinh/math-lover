@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110">
+  <rect width="360" height="110" fill="none"/>
+  <g stroke="#0284c7" stroke-width="1.6" fill="#bae6fd">
+    <circle cx="60" cy="55" r="40"/>
+    <circle cx="180" cy="55" r="40"/>
+    <circle cx="300" cy="55" r="40"/>
+  </g>
+  <g stroke="#0284c7" stroke-width="1.5">
+    <line x1="60" y1="55" x2="25" y2="35"/>
+    <line x1="60" y1="55" x2="95" y2="35"/>
+    <line x1="60" y1="55" x2="60" y2="95"/>
+    <line x1="180" y1="55" x2="145" y2="35"/>
+    <line x1="180" y1="55" x2="215" y2="35"/>
+    <line x1="180" y1="55" x2="180" y2="95"/>
+    <line x1="300" y1="55" x2="265" y2="35"/>
+    <line x1="300" y1="55" x2="335" y2="35"/>
+    <line x1="300" y1="55" x2="300" y2="95"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="bold">
+    <text x="60" y="34">3</text><text x="42" y="72">7</text><text x="78" y="72">4</text>
+    <text x="180" y="34">6</text><text x="162" y="72">21</text><text x="198" y="72">16</text>
+    <text x="300" y="34">2</text><text x="282" y="72">3</text><text x="318" y="72">?</text>
+  </g>
+</svg>

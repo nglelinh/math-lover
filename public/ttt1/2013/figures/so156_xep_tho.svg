@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 175 205" width="100%" height="100%">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #1e293b; }
+    .lbl { font-weight: bold; }
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .fill-blue { fill: #7dd3fc; stroke: #0284c7; stroke-width: 1.5; }
+    .node { fill: #fde047; stroke: #db2777; stroke-width: 1.8; }
+  </style>
+<rect x="64" y="15" width="44" height="44" class="line"/>
+  <text x="82" y="42" class="lbl">1</text>
+  <rect x="20" y="59" width="44" height="44" class="line"/>
+  <text x="38" y="86" class="lbl">2</text>
+  <rect x="64" y="59" width="44" height="44" class="line"/>
+  <text x="82" y="86" class="lbl">3</text>
+  <rect x="108" y="59" width="44" height="44" class="line"/>
+  <text x="126" y="86" class="lbl">4</text>
+  <rect x="20" y="103" width="44" height="44" class="line"/>
+  <text x="38" y="130" class="lbl">5</text>
+  <rect x="64" y="103" width="44" height="44" class="line"/>
+  <text x="82" y="130" class="lbl">6</text>
+  <rect x="108" y="103" width="44" height="44" class="line"/>
+  <text x="126" y="130" class="lbl">7</text>
+  <rect x="64" y="147" width="44" height="44" class="line"/>
+  <text x="82" y="174" class="lbl">8</text>
+</svg>

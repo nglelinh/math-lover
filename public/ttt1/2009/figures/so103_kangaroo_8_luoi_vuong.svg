@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 135" width="200" height="135">
+  <!-- 6 cols x 4 rows, cell 28x28 -->
+  <g stroke="#0284c7" stroke-width="1.2">
+    <!-- Shaded: (row0,col3), (row1,col0), (row2,col2), (row2,col5), (row3,col2) -->
+    <rect x="16" y="12" width="168" height="112" fill="#ffffff"/>
+    <rect x="100" y="12" width="28" height="28" fill="#7dd3fc"/>
+    <rect x="16" y="40" width="28" height="28" fill="#7dd3fc"/>
+    <rect x="72" y="68" width="28" height="28" fill="#7dd3fc"/>
+    <rect x="156" y="68" width="28" height="28" fill="#7dd3fc"/>
+    <rect x="72" y="96" width="28" height="28" fill="#7dd3fc"/>
+    <!-- Grid lines -->
+    <line x1="44" y1="12" x2="44" y2="124"/><line x1="72" y1="12" x2="72" y2="124"/>
+    <line x1="100" y1="12" x2="100" y2="124"/><line x1="128" y1="12" x2="128" y2="124"/>
+    <line x1="156" y1="12" x2="156" y2="124"/>
+    <line x1="16" y1="40" x2="184" y2="40"/><line x1="16" y1="68" x2="184" y2="68"/>
+    <line x1="16" y1="96" x2="184" y2="96"/>
+  </g>
+</svg>

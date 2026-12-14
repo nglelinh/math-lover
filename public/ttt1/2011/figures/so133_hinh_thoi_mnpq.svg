@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" width="360" height="280">
+  <rect width="360" height="280" fill="#ffffff"/>
+  <!-- Square ABCD: side 160, centered at (180, 140) => x in [100, 260], y in [60, 220] -->
+  <!-- Midpoints of AB and DC: M(180, 60), P(180, 220), MP = 160 -->
+  <!-- Rhombus MNPQ with ratio of diagonals 3:5, vertical MP = 160, horizontal QN = 160 * 5/3 ~ 266.7 => Q(46.7, 140), N(313.3, 140) -->
+  <polygon points="180,60 313,140 180,220 47,140" fill="#e8f4fd" stroke="#2980b9" stroke-width="2.5"/>
+  <rect x="100" y="60" width="160" height="160" fill="none" stroke="#2c3e50" stroke-width="2.5"/>
+  <!-- Diagonals of rhombus -->
+  <line x1="180" y1="60" x2="180" y2="220" stroke="#7f8c8d" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="47" y1="140" x2="313" y2="140" stroke="#7f8c8d" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <!-- Labels -->
+  <g font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2c3e50">
+    <text x="90" y="52" text-anchor="end">A</text>
+    <text x="270" y="52" text-anchor="start">B</text>
+    <text x="270" y="236" text-anchor="start">C</text>
+    <text x="90" y="236" text-anchor="end">D</text>
+    <text x="180" y="48" text-anchor="middle" fill="#2980b9">M</text>
+    <text x="322" y="145" text-anchor="start" fill="#2980b9">N</text>
+    <text x="180" y="240" text-anchor="middle" fill="#2980b9">P</text>
+    <text x="38" y="145" text-anchor="end" fill="#2980b9">Q</text>
+    <text x="188" y="134" font-size="14" fill="#7f8c8d">O</text>
+  </g>
+</svg>

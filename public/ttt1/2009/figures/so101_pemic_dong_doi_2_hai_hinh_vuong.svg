@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 175" width="260" height="175">
+  <style>text { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }</style>
+  <!-- Large square ABCD: side 100 -> B=(40,145), C=(140,145), D=(140,45), A=(40,45) -->
+  <!-- Small square CEFG: side 75 -> C=(140,145), E=(215,145), F=(215,70), G=(140,70) -->
+  <polygon points="40,45 140,145 215,70" fill="#7dd3fc" stroke="none"/>
+  <rect x="40" y="45" width="100" height="100" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <rect x="140" y="70" width="75" height="75" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="40" y1="45" x2="215" y2="70" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="40" y1="45" x2="140" y2="145" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="140" y1="145" x2="215" y2="70" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="32" y="40">A</text><text x="136" y="40">D</text>
+  <text x="146" y="66">G</text><text x="218" y="68">F</text>
+  <text x="32" y="162">B</text><text x="136" y="162">C</text><text x="214" y="162">E</text>
+</svg>

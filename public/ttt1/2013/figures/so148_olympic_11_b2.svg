@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 150">
+  <rect width="380" height="150" fill="none"/>
+  <!-- Base -->
+  <rect x="20" y="120" width="340" height="20" rx="4" fill="#16a34a" stroke="#1e293b" stroke-width="1.5"/>
+  <polygon points="175,120 180,95 200,95 205,120" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="190" y1="118" x2="190" y2="98" stroke="#1e293b" stroke-width="2"/>
+  <!-- Left pan -->
+  <line x1="90" y1="120" x2="90" y2="105" stroke="#1e293b" stroke-width="3"/>
+  <path d="M 35 100 Q 90 112 145 100" fill="none" stroke="#1e293b" stroke-width="3"/>
+  <!-- 8 pomelos + 1 watermelon on left -->
+  <g fill="#eab308" stroke="#854d0e" stroke-width="1.2">
+    <circle cx="55" cy="92" r="9"/>
+    <circle cx="75" cy="92" r="9"/>
+    <circle cx="95" cy="92" r="9"/>
+    <circle cx="65" cy="76" r="9"/>
+    <circle cx="85" cy="76" r="9"/>
+    <circle cx="105" cy="76" r="9"/>
+    <circle cx="75" cy="60" r="9"/>
+    <circle cx="95" cy="60" r="9"/>
+  </g>
+  <ellipse cx="122" cy="88" rx="14" ry="11" fill="#15803d" stroke="#14532d" stroke-width="1.5"/>
+  <!-- Right pan -->
+  <line x1="290" y1="120" x2="290" y2="105" stroke="#1e293b" stroke-width="3"/>
+  <path d="M 235 100 Q 290 112 345 100" fill="none" stroke="#1e293b" stroke-width="3"/>
+  <circle cx="265" cy="92" r="9" fill="#eab308" stroke="#854d0e" stroke-width="1.2"/>
+  <circle cx="285" cy="92" r="9" fill="#eab308" stroke="#854d0e" stroke-width="1.2"/>
+  <text x="315" y="96" font-family="sans-serif" font-size="28" font-weight="bold" fill="#1e293b">?</text>
+</svg>

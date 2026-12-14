@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 170" width="260" height="170">
+  <style>text { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }</style>
+  <!-- B=(30,140), C=(180,140), D=(240,140), A=(130,25) -->
+  <polygon points="30,140 240,140 130,25" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="130" y1="25" x2="180" y2="140" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Ticks on BD: 5 parts on BC (30px each), 2 parts on CD (30px each) -->
+  <g stroke="#0284c7" stroke-width="1.5">
+    <line x1="60" y1="136" x2="60" y2="144"/><line x1="90" y1="136" x2="90" y2="144"/>
+    <line x1="120" y1="136" x2="120" y2="144"/><line x1="150" y1="136" x2="150" y2="144"/>
+    <line x1="210" y1="136" x2="210" y2="144"/>
+  </g>
+  <text x="126" y="18">A</text><text x="24" y="158">B</text>
+  <text x="176" y="158">C</text><text x="236" y="158">D</text>
+  <text x="184" y="122">24 m²</text>
+</svg>

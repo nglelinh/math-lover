@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120">
+  <rect width="440" height="120" fill="#ffffff"/>
+  <!-- 4 diamonds centered at x=60, 165, 270, 375, y=60 -->
+  <g stroke="#0284c7" stroke-width="1.8" fill="#e0f2fe">
+    <polygon points="60,32 88,60 60,88 32,60"/>
+    <polygon points="165,32 193,60 165,88 137,60"/>
+    <polygon points="270,32 298,60 270,88 242,60"/>
+    <polygon points="375,32 403,60 375,88 347,60"/>
+  </g>
+  <g text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">
+    <!-- D1: top 5, left 3, center 5, right 4, bottom 4 -->
+    <text x="60" y="23">5</text><text x="20" y="65">3</text><text x="60" y="65">5</text><text x="100" y="65">4</text><text x="60" y="108">4</text>
+    <!-- D2: top 4, left 6, center 8, right 8, bottom 10 -->
+    <text x="165" y="23">4</text><text x="125" y="65">6</text><text x="165" y="65">8</text><text x="205" y="65">8</text><text x="165" y="108">10</text>
+    <!-- D3: top 6, left 9, center 9, right 10, bottom 7 -->
+    <text x="270" y="23">6</text><text x="230" y="65">9</text><text x="270" y="65">9</text><text x="312" y="65">10</text><text x="270" y="108">7</text>
+    <!-- D4: top 14, left 6, center ?, right 12, bottom 8 -->
+    <text x="375" y="23">14</text><text x="335" y="65">6</text><text x="375" y="65" fill="#dc2626">?</text><text x="417" y="65">12</text><text x="375" y="108">8</text>
+  </g>
+</svg>

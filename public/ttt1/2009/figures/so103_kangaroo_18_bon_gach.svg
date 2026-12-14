@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <style>text { font-family: Arial, sans-serif; font-size: 12px; fill: #0f172a; }</style>
+  <!-- Squares: 16 (top-left), 24 (top-mid), 40 (bottom-left), 64 (right) -> scale 1.5 -->
+  <!-- Wait: 16->24px, 24->36px, 40->60px, 64->96px -->
+  <rect x="45" y="42" width="24" height="24" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="69" y="30" width="36" height="36" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="45" y="66" width="60" height="60" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="105" y="30" width="96" height="96" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="35" y1="42" x2="35" y2="66" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="35" y1="66" x2="35" y2="126" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="14" y="58">16</text><text x="14" y="100">40</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120">
+  <g fill="#ffffff" stroke="#0f172a" stroke-width="1.5">
+    <!-- Shape 1: Z-like octagon -->
+    <polygon points="20,15 70,15 90,48 65,78 85,105 35,105 55,78 30,48"/>
+    <!-- Shape 2: stepped polygon -->
+    <polygon points="155,15 215,15 190,62 195,95 160,105 165,68 125,68"/>
+    <!-- Shape 3: arrow-like hexagon -->
+    <polygon points="265,15 315,15 340,50 295,105 245,50 280,50"/>
+  </g>
+</svg>

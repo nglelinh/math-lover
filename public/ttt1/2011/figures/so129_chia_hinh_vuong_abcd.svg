@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="#ffffff"/>
+  <rect x="10" y="10" width="180" height="180" fill="#fbcfe8" stroke="#db2777" stroke-width="2"/>
+  <g stroke="#db2777" stroke-width="1.2" fill="none">
+    <path d="M40,10v180 M70,10v180 M100,10v180 M130,10v180 M160,10v180"/>
+    <path d="M10,40h180 M10,70h180 M10,100h180 M10,130h180 M10,160h180"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle" dominant-baseline="central">
+    <!-- Row 1: . A . C . D -->
+    <text x="55" y="25">A</text><text x="115" y="25">C</text><text x="175" y="25">D</text>
+    <!-- Row 2: . C D B . A -->
+    <text x="55" y="55">C</text><text x="85" y="55">D</text><text x="115" y="55">B</text><text x="175" y="55">A</text>
+    <!-- Row 3: . A . B . . -->
+    <text x="55" y="85">A</text><text x="115" y="85">B</text>
+    <!-- Row 4: . . B A . C -->
+    <text x="85" y="115">B</text><text x="115" y="115">A</text><text x="175" y="115">C</text>
+    <!-- Row 5: C . . . . B -->
+    <text x="25" y="145">C</text><text x="175" y="145">B</text>
+    <!-- Row 6: . . D . D . -->
+    <text x="85" y="175">D</text><text x="145" y="175">D</text>
+  </g>
+</svg>

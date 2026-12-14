@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 175" width="300" height="175">
+  <rect width="300" height="175" fill="#ffffff"/>
+  <polygon points="35,30 100,56 35,135" fill="#bae6fd"/>
+  <polygon points="100,56 265,30 227,109" fill="#bae6fd"/>
+  <polygon points="227,109 265,30 265,135" fill="#bae6fd"/>
+  <g stroke="#0284c7" stroke-width="1.6" fill="none">
+    <rect x="35" y="30" width="230" height="105"/>
+    <line x1="35" y1="30" x2="265" y2="135"/>
+    <line x1="35" y1="135" x2="100" y2="56"/>
+    <line x1="100" y1="56" x2="265" y2="30"/>
+    <line x1="265" y1="30" x2="227" y2="109"/>
+  </g>
+  <g fill="#0284c7">
+    <circle cx="73" cy="47" r="2.5"/><circle cx="112" cy="65" r="2.5"/><circle cx="150" cy="82" r="2.5"/><circle cx="188" cy="100" r="2.5"/><circle cx="227" cy="118" r="2.5"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111827">
+    <text x="32" y="23">B</text><text x="262" y="23">C</text>
+    <text x="32" y="152">A</text><text x="262" y="152">D</text>
+    <text x="70" y="64">P</text><text x="108" y="82">Q</text><text x="145" y="99">R</text><text x="184" y="116">S</text><text x="223" y="133">T</text>
+  </g>
+</svg>

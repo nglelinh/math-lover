@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <style>text { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }</style>
+  <!-- Tilted rectangle: bottom-left (40,160), bottom-right A=(130,200), top-right C=(190,65), top-left D=(100,25) -->
+  <!-- Water surface horizontal at y=155: intersects left edge? Wait: (40,160) to (100,25) -> y=160 is at bottom-left, so horizontal line y=160 goes from (40,160) to right edge at y=160! -->
+  <!-- Right edge from A(130,200) to C(190,65): t = (200-160)/(200-65) = 40/135 -> x = 130 + 60*(40/135) = 147.8, y=160 -> B=(147.8,160) -->
+  <polygon points="40,160 130,200 147.8,160" fill="#7dd3fc" stroke="none"/>
+  <polygon points="40,160 130,200 190,65 100,25" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="40" y1="160" x2="147.8" y2="160" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="54" y="88" transform="rotate(-66 54,88)">90 cm</text>
+  <text x="128" y="216">A</text>
+  <text x="155" y="164">B</text>
+</svg>

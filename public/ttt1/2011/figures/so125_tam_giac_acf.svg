@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" width="220" height="260">
+  <rect width="220" height="260" fill="#ffffff"/>
+  <!-- Square ABCD: side=120 -> x=50..170, y=110..230 -->
+  <!-- Rectangle BEFH: B(170,110), E(170,50), F(80,50), H(80,110) -->
+  <!-- Shaded triangle ACF: A(50,110), C(170,230), F(80,50) -->
+  <polygon points="50,110 170,230 80,50" fill="#fde047" stroke="#db2777" stroke-width="1.5" stroke-linejoin="round"/>
+  <g stroke="#db2777" stroke-width="1.8" fill="none">
+    <rect x="50" y="110" width="120" height="120"/>
+    <rect x="80" y="50" width="90" height="60"/>
+  </g>
+  <g font-family="sans-serif" font-size="13" fill="#111827" text-anchor="middle">
+    <text x="38" y="114">A</text>
+    <text x="182" y="114">B</text>
+    <text x="176" y="246">C</text>
+    <text x="44" y="246">D</text>
+    <text x="174" y="42">E</text>
+    <text x="78" y="42">F</text>
+    <text x="80" y="126">H</text>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <style>
+    text { font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; text-anchor: middle; }
+    circle, line { stroke: #0284c7; stroke-width: 2; fill: none; }
+  </style>
+  <!-- Top-left: circle + 1 horizontal line -> 2 -->
+  <circle cx="70" cy="55" r="38"/>
+  <line x1="18" y1="55" x2="122" y2="55"/>
+  <text x="70" y="114">2</text>
+  <!-- Top-right: circle + 2 horizontal lines -> 4 -->
+  <circle cx="210" cy="55" r="38"/>
+  <line x1="158" y1="42" x2="262" y2="42"/>
+  <line x1="158" y1="68" x2="262" y2="68"/>
+  <text x="210" y="114">4</text>
+  <!-- Bottom-left: circle + 2 perpendicular lines -> 5 -->
+  <circle cx="70" cy="180" r="38"/>
+  <line x1="18" y1="180" x2="122" y2="180"/>
+  <line x1="70" y1="128" x2="70" y2="232"/>
+  <text x="70" y="242">5</text>
+  <!-- Bottom-right: circle + 3 lines forming triangle -> ? -->
+  <circle cx="210" cy="180" r="38"/>
+  <line x1="160" y1="202" x2="260" y2="202"/>
+  <line x1="168" y1="212" x2="220" y2="128"/>
+  <line x1="252" y1="212" x2="200" y2="128"/>
+  <text x="210" y="242">?</text>
+</svg>

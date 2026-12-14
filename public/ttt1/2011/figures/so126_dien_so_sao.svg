@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" width="600" height="210">
+  <rect width="600" height="210" fill="#ffffff"/>
+  <g font-family="sans-serif" text-anchor="middle" dominant-baseline="central">
+    <!-- Star 1 -->
+    <g transform="translate(100,105)">
+      <polygon points="0,-78 67.5,39 -67.5,39" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+      <polygon points="0,78 67.5,-39 -67.5,-39" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+      <g font-size="14" fill="#111827">
+        <text x="0" y="-52">1</text><text x="-45" y="-24">2</text><text x="45" y="-24">3</text>
+        <text x="-45" y="25">6</text><text x="45" y="25">4</text><text x="0" y="53">5</text>
+        <text x="0" y="0" font-weight="bold" font-size="18" fill="#0284c7">9</text>
+      </g>
+    </g>
+    <!-- Star 2 -->
+    <g transform="translate(300,105)">
+      <polygon points="0,-78 67.5,39 -67.5,39" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+      <polygon points="0,78 67.5,-39 -67.5,-39" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+      <g font-size="14" fill="#111827">
+        <text x="0" y="-52">3</text><text x="-45" y="-24">7</text><text x="45" y="-24">2</text>
+        <text x="-45" y="25">11</text><text x="45" y="25">8</text><text x="0" y="53">4</text>
+        <text x="0" y="0" font-weight="bold" font-size="18" fill="#0284c7">11</text>
+      </g>
+    </g>
+    <!-- Star 3 -->
+    <g transform="translate(500,105)">
+      <polygon points="0,-78 67.5,39 -67.5,39" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+      <polygon points="0,78 67.5,-39 -67.5,-39" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+      <g font-size="14" fill="#111827">
+        <text x="0" y="-52">4</text><text x="-45" y="-24">6</text><text x="45" y="-24">5</text>
+        <text x="-45" y="25">2</text><text x="45" y="25">9</text><text x="0" y="53">9</text>
+        <text x="0" y="0" font-weight="bold" font-size="20" fill="#0284c7">?</text>
+      </g>
+    </g>
+  </g>
+</svg>

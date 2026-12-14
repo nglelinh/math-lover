@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 50">
+  <rect width="320" height="50" fill="none"/>
+  <rect x="12" y="10" width="28" height="28" fill="#fff" stroke="#222" stroke-width="1.6"/>
+  <rect x="46" y="10" width="28" height="28" fill="#fff" stroke="#222" stroke-width="1.6"/>
+  <rect x="80" y="10" width="28" height="28" fill="#fff" stroke="#222" stroke-width="1.6"/>
+  <rect x="114" y="10" width="28" height="28" fill="#fff" stroke="#222" stroke-width="1.6"/>
+  <text x="156" y="31" font-family="sans-serif" font-size="18" font-weight="600" fill="#222">× 5 :</text>
+  <rect x="198" y="10" width="28" height="28" fill="#fff" stroke="#222" stroke-width="1.6"/>
+  <text x="236" y="31" font-family="sans-serif" font-size="18" font-weight="600" fill="#222">= 2010</text>
+</svg>

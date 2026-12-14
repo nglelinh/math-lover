@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <rect width="220" height="220" fill="#ffffff"/>
+  <rect x="30" y="30" width="160" height="160" fill="#bae6fd" stroke="#0284c7" stroke-width="1.6"/>
+  <path d="M30,30 L110,30 A80,80 0 0,1 30,110 Z" fill="#ffffff" stroke="#0284c7" stroke-width="1.4"/>
+  <path d="M190,30 L190,110 A80,80 0 0,1 110,30 Z" fill="#ffffff" stroke="#0284c7" stroke-width="1.4"/>
+  <path d="M190,190 L110,190 A80,80 0 0,1 190,110 Z" fill="#ffffff" stroke="#0284c7" stroke-width="1.4"/>
+  <path d="M30,190 L30,110 A80,80 0 0,1 110,190 Z" fill="#ffffff" stroke="#0284c7" stroke-width="1.4"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111827">
+    <text x="24" y="24">A</text><text x="188" y="24">B</text>
+    <text x="24" y="206">D</text><text x="188" y="206">C</text>
+  </g>
+</svg>

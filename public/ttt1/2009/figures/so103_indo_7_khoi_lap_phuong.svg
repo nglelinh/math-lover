@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+  <!-- Simplified 3D cross of 3x3 arms with hollow center 1x1 -->
+  <g stroke="#0f172a" stroke-width="1.2">
+    <!-- Top arm (3x3 front, 3x3 top) -->
+    <rect x="86" y="30" width="48" height="48" fill="#cbd5e1"/>
+    <polygon points="86,30 134,30 152,14 104,14" fill="#e2e8f0"/>
+    <polygon points="106,24 126,24 134,18 114,18" fill="#38bdf8"/>
+    <polygon points="134,30 152,14 152,62 134,78" fill="#94a3b8"/>
+    <!-- Left arm -->
+    <rect x="38" y="78" width="48" height="48" fill="#cbd5e1"/>
+    <polygon points="38,78 86,78 104,62 56,62" fill="#e2e8f0"/>
+    <!-- Right arm -->
+    <rect x="134" y="78" width="48" height="48" fill="#cbd5e1"/>
+    <polygon points="134,78 182,78 200,62 152,62" fill="#e2e8f0"/>
+    <polygon points="182,78 200,62 200,110 182,126" fill="#94a3b8"/>
+    <polygon points="188,88 194,82 194,102 188,108" fill="#38bdf8"/>
+    <!-- Bottom arm -->
+    <rect x="86" y="126" width="48" height="48" fill="#cbd5e1"/>
+    <polygon points="134,126 152,110 152,158 134,174" fill="#94a3b8"/>
+    <!-- Front protruding arm -->
+    <rect x="68" y="94" width="48" height="48" fill="#cbd5e1"/>
+    <rect x="84" y="110" width="16" height="16" fill="#38bdf8"/>
+    <polygon points="68,94 116,94 134,78 86,78" fill="#e2e8f0"/>
+    <polygon points="116,94 134,78 134,126 116,142" fill="#94a3b8"/>
+  </g>
+</svg>

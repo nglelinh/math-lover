@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 220" width="380" height="220">
+  <defs>
+    <g id="die-red">
+      <rect x="-18" y="-18" width="36" height="36" rx="7" fill="#dc2626" stroke="#0f172a" stroke-width="1.5"/>
+    </g>
+    <g id="die-yel">
+      <rect x="-18" y="-18" width="36" height="36" rx="7" fill="#fde047" stroke="#0f172a" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <!-- 10 dice matching layout in page-050 -->
+  <!-- Top-left red 1 -->
+  <g transform="translate(120,42)"><use href="#die-red"/><circle cx="0" cy="0" r="3" fill="#fff"/></g>
+  <!-- Top-right red 1 -->
+  <g transform="translate(260,28)"><use href="#die-red"/><circle cx="0" cy="0" r="3" fill="#fff"/></g>
+  <!-- Mid-left yellow 6 -->
+  <g transform="translate(55,95)"><use href="#die-yel"/>
+    <circle cx="-8" cy="-10" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="-8" cy="0" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="-8" cy="10" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="8" cy="-10" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="8" cy="0" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="8" cy="10" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+  </g>
+  <!-- Center-top yellow 5 -->
+  <g transform="translate(185,68)"><use href="#die-yel"/>
+    <circle cx="-8" cy="-8" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="8" cy="-8" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="0" cy="0" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="-8" cy="8" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="8" cy="8" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+  </g>
+  <!-- Mid red 1 -->
+  <g transform="translate(115,112)"><use href="#die-red"/><circle cx="0" cy="0" r="3" fill="#fff"/></g>
+  <!-- Mid-right red 4 -->
+  <g transform="translate(275,92)"><use href="#die-red"/>
+    <circle cx="-8" cy="-8" r="2.8" fill="#fff"/><circle cx="8" cy="-8" r="2.8" fill="#fff"/>
+    <circle cx="-8" cy="8" r="2.8" fill="#fff"/><circle cx="8" cy="8" r="2.8" fill="#fff"/>
+  </g>
+  <!-- Far-right yellow 3 -->
+  <g transform="translate(335,110)"><use href="#die-yel"/>
+    <circle cx="-8" cy="8" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="0" cy="0" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="8" cy="-8" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+  </g>
+  <!-- Center-bottom yellow 2 -->
+  <g transform="translate(200,136)"><use href="#die-yel"/>
+    <circle cx="-8" cy="8" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="8" cy="-8" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+  </g>
+  <!-- Bottom-right red 1 -->
+  <g transform="translate(270,158)"><use href="#die-red"/><circle cx="0" cy="0" r="3" fill="#fff"/></g>
+  <!-- Bottom-left yellow 4 -->
+  <g transform="translate(135,182)"><use href="#die-yel"/>
+    <circle cx="-8" cy="-8" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="8" cy="-8" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="-8" cy="8" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+    <circle cx="8" cy="8" r="2.8" fill="#fff" stroke="#0f172a" stroke-width="0.6"/>
+  </g>
+</svg>

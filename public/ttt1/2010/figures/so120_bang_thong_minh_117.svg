@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120">
+  <rect width="460" height="120" fill="#ffffff"/>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#111111">
+    <text x="12" y="26">Kết quả</text>
+    <text x="12" y="54">Hiệu hai số</text>
+    <text x="12" y="70">liền kề</text>
+    <text x="12" y="102">Hiệu lần hai</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#111111" text-anchor="middle">
+    <text x="140" y="26">4</text>
+    <text x="205" y="26">12</text>
+    <text x="270" y="26">24</text>
+    <text x="335" y="26">40</text>
+    <text x="400" y="26">60</text>
+    <text x="172.5" y="64">8</text>
+    <text x="237.5" y="64">12</text>
+    <text x="302.5" y="64">16</text>
+    <text x="367.5" y="64">20</text>
+    <text x="205" y="102">4</text>
+    <text x="270" y="102">4</text>
+    <text x="335" y="102">4</text>
+  </g>
+  <g stroke="#0088cc" stroke-width="1.3">
+    <line x1="145" y1="32" x2="167" y2="50"/>
+    <line x1="200" y1="32" x2="178" y2="50"/>
+    <line x1="210" y1="32" x2="232" y2="50"/>
+    <line x1="265" y1="32" x2="243" y2="50"/>
+    <line x1="275" y1="32" x2="297" y2="50"/>
+    <line x1="330" y1="32" x2="308" y2="50"/>
+    <line x1="340" y1="32" x2="362" y2="50"/>
+    <line x1="395" y1="32" x2="373" y2="50"/>
+    <line x1="178" y1="69" x2="200" y2="87"/>
+    <line x1="232" y1="69" x2="210" y2="87"/>
+    <line x1="243" y1="69" x2="265" y2="87"/>
+    <line x1="297" y1="69" x2="275" y2="87"/>
+    <line x1="308" y1="69" x2="330" y2="87"/>
+    <line x1="362" y1="69" x2="340" y2="87"/>
+  </g>
+</svg>

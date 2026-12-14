@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260">
+  <rect x="45" y="25" width="125" height="125" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <rect x="45" y="150" width="100" height="100" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <polygon points="45,25 170,150 145,250" fill="#7dd3fc" stroke="#0284c7" stroke-width="2"/>
+  <line x1="45" y1="25" x2="145" y2="250" stroke="#0284c7" stroke-width="2"/>
+  <g font-family="sans-serif" font-size="13" fill="#0f172a">
+    <text x="38" y="20">A</text>
+    <text x="172" y="20">B</text>
+    <text x="30" y="154">D</text>
+    <text x="148" y="164">E</text>
+    <text x="175" y="154">C</text>
+    <text x="34" y="255">H</text>
+    <text x="145" y="255">G</text>
+    <text x="16" y="92" font-size="12">5 cm</text>
+    <text x="16" y="202" font-size="12">4 cm</text>
+    <text x="110" y="112" font-size="12">1</text>
+    <text x="140" y="182" font-size="12">2</text>
+    <text x="65" y="122" font-size="12">3</text>
+    <text x="80" y="205" font-size="12">4</text>
+  </g>
+</svg>

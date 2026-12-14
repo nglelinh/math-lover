@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200">
+  <rect width="240" height="200" fill="#ffffff"/>
+  <!-- Square ABCD: A(40,30), B(160,30), C(160,150), D(40,150) -->
+  <!-- KC = 2/3 DK => K divides DC at 3:2 => K = (112, 150) -->
+  <!-- Rectangle BEGK: B(160,30), K(112,150). Vector BK = (-48, 120). Perp vector = (48, 19.2)? Wait: (-48,120).(x,y)=0 => (45,18) -->
+  <!-- E = B + (45, 18) = (205, 48); G = K + (45, 18) = (157, 168) -->
+  <rect x="40" y="30" width="120" height="120" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <polygon points="160,30 205,48 157,168 112,150" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <text x="33" y="25" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">A</text>
+  <text x="160" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">B</text>
+  <text x="212" y="52" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">E</text>
+  <text x="157" y="186" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">G</text>
+  <text x="168" y="152" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">C</text>
+  <text x="112" y="168" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">K</text>
+  <text x="33" y="166" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">D</text>
+</svg>

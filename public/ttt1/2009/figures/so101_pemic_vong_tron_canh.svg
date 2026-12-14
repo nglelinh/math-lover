@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect x="40" y="40" width="120" height="120" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <!-- 8 circles on sides: 2 on each side -->
+  <g fill="#ffffff" stroke="#0284c7" stroke-width="1.8">
+    <circle cx="76" cy="40" r="14"/><circle cx="124" cy="40" r="14"/>
+    <circle cx="160" cy="76" r="14"/><circle cx="160" cy="124" r="14"/>
+    <circle cx="124" cy="160" r="14"/><circle cx="76" cy="160" r="14"/>
+    <circle cx="40" cy="124" r="14"/><circle cx="40" cy="76" r="14"/>
+    <!-- Center circle -->
+    <circle cx="100" cy="100" r="14"/>
+  </g>
+</svg>

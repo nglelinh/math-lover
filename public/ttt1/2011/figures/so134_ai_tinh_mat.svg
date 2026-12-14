@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 130" width="420" height="130">
+  <rect width="420" height="130" fill="#ffffff"/>
+  <!-- Piece a: inverted T (3 wide, 2 tall), unit = 26 -->
+  <g transform="translate(20, 42)" fill="#fdf2fa" stroke="#c0268a" stroke-width="2">
+    <polygon points="0,26 26,26 26,0 52,0 52,26 78,26 78,52 0,52"/>
+  </g>
+  <text x="59" y="114" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3e50">a</text>
+
+  <!-- Piece b: T-pentomino (3 wide, 3 tall), unit = 26 -->
+  <g transform="translate(150, 16)" fill="#fdf2fa" stroke="#c0268a" stroke-width="2">
+    <polygon points="0,0 78,0 78,26 52,26 52,78 26,78 26,26 0,26"/>
+  </g>
+  <text x="189" y="114" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3e50">b</text>
+
+  <!-- Piece c: L-tetromino (3 wide, 2 tall), unit = 26 -->
+  <g transform="translate(290, 42)" fill="#fdf2fa" stroke="#c0268a" stroke-width="2">
+    <polygon points="0,0 26,0 26,26 78,26 78,52 0,52"/>
+  </g>
+  <text x="329" y="114" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3e50">c</text>
+</svg>

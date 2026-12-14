@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 200" width="180" height="200">
+  <style>
+    text { font-family: Arial, sans-serif; font-size: 18px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .shp { fill: none; stroke: #0284c7; stroke-width: 1.8; }
+  </style>
+  <!-- Row 1: circle, square -->
+  <circle cx="115" cy="24" r="11" class="shp"/>
+  <rect x="138" y="13" width="22" height="22" class="shp"/>
+  <!-- Row 2: x  square, circle -->
+  <text x="65" y="56">×</text>
+  <rect x="104" y="45" width="22" height="22" class="shp"/>
+  <circle cx="149" cy="56" r="11" class="shp"/>
+  <line x1="20" y1="76" x2="165" y2="76" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Row 3: circle, circle, square -->
+  <circle cx="81" cy="96" r="11" class="shp"/>
+  <circle cx="115" cy="96" r="11" class="shp"/>
+  <rect x="138" y="85" width="22" height="22" class="shp"/>
+  <!-- Row 4: +  circle, square -->
+  <text x="45" y="128">+</text>
+  <circle cx="81" cy="128" r="11" class="shp"/>
+  <rect x="104" y="117" width="22" height="22" class="shp"/>
+  <line x1="20" y1="148" x2="165" y2="148" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Row 5: circle, square, circle, square -->
+  <circle cx="47" cy="170" r="11" class="shp"/>
+  <rect x="70" y="159" width="22" height="22" class="shp"/>
+  <circle cx="115" cy="170" r="11" class="shp"/>
+  <rect x="138" y="159" width="22" height="22" class="shp"/>
+</svg>

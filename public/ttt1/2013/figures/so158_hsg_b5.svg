@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="100%" height="100%">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #1e293b; }
+    .lbl { font-weight: bold; }
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .pink { stroke: #db2777; stroke-width: 1.8; fill: none; }
+    .fill-blue { fill: #7dd3fc; stroke: #0284c7; stroke-width: 1; }
+  </style>
+<polygon points="120.0,20.0 20.0,160.0 220.0,160.0" class="line"/>
+  <polygon points="70.0,90.0 120.0,160.0 170.0,90.0" class="line"/>
+  <polygon points="95.0,125.0 145.0,125.0 120.0,90.0" class="line"/>
+  <polygon points="120.0,125.0 132.5,107.5 107.5,107.5" class="line"/>
+</svg>

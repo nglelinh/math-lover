@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <rect width="300" height="200" fill="#ffffff"/>
+  <!-- Smaller rectangle MNDE: E(40,160), D(90,160), N(90,80), M(40,80) -->
+  <!-- Larger rectangle ABCD: D(90,160), C(250,160), B(250,40), A(90,40) -->
+  <rect x="40" y="80" width="50" height="80" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <rect x="90" y="40" width="160" height="120" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="90,40 40,80 250,160" fill="#fde047" fill-opacity="0.85" stroke="#1e293b" stroke-width="2"/>
+  <text x="86" y="32" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">A</text>
+  <text x="254" y="36" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">B</text>
+  <text x="254" y="168" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">C</text>
+  <text x="86" y="178" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">D</text>
+  <text x="26" y="168" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">E</text>
+  <text x="24" y="82" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">M</text>
+  <text x="95" y="76" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">N</text>
+  <text x="54" y="176" font-family="sans-serif" font-size="12" fill="#475569">2 cm</text>
+  <text x="155" y="176" font-family="sans-serif" font-size="12" fill="#475569">8 cm</text>
+  <text x="8" y="124" font-family="sans-serif" font-size="12" fill="#475569">4 cm</text>
+  <text x="256" y="104" font-family="sans-serif" font-size="12" fill="#475569">6 cm</text>
+</svg>

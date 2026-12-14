@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 265">
+  <rect width="280" height="265" fill="#ffffff"/>
+  <!-- a = 2u (60px), b = 5u (150px). A=(40,175), B=(190,175), C=(190,235), D=(40,235) -->
+  <!-- M=(40,25), N=(190,25), P=(250,175), Q=(250,235) -->
+  <rect x="40" y="25" width="150" height="150" fill="#f7b6d2" stroke="#111111" stroke-width="1.6"/>
+  <rect x="40" y="175" width="150" height="60" fill="#ffee00" stroke="#111111" stroke-width="1.6"/>
+  <rect x="190" y="175" width="60" height="60" fill="#f7b6d2" stroke="#111111" stroke-width="1.6"/>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#111111">
+    <text x="34" y="19">M</text>
+    <text x="190" y="19">N</text>
+    <text x="24" y="179">A</text>
+    <text x="195" y="170">B</text>
+    <text x="253" y="172">P</text>
+    <text x="34" y="252">D</text>
+    <text x="188" y="252">C</text>
+    <text x="248" y="252">Q</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#111111" text-anchor="middle">
+    <text x="50" y="105">b</text>
+    <text x="115" y="105">(2)</text>
+    <text x="50" y="210">a</text>
+    <text x="115" y="210" font-weight="bold" font-size="18">?</text>
+    <text x="115" y="229">b</text>
+    <text x="220" y="210">(1)</text>
+    <text x="220" y="229">a</text>
+  </g>
+</svg>

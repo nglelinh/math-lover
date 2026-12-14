@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 125" width="280" height="125">
+  <style>text { font-family: Arial, sans-serif; font-size: 12px; fill: #0f172a; text-anchor: middle; }</style>
+  <line x1="20" y1="25" x2="260" y2="25" stroke="#0284c7" stroke-width="2"/>
+  <circle cx="45" cy="25" r="3.5" fill="#0284c7"/><text x="45" y="15">A</text>
+  <circle cx="95" cy="25" r="3" fill="#0284c7"/><text x="95" y="15">C</text>
+  <circle cx="195" cy="25" r="3" fill="#0284c7"/><text x="195" y="15">D</text>
+  <circle cx="235" cy="25" r="3.5" fill="#0284c7"/><text x="235" y="15">B</text>
+  <polyline points="95,25 95,105 195,105 195,25" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <text x="64" y="68">3 km</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <rect width="260" height="220" fill="#ffffff"/>
+  <!-- Overlapping square region -->
+  <rect x="75" y="45" width="110" height="110" fill="#7dd3fc" fill-opacity="0.75"/>
+  <!-- Horizontal rectangle -->
+  <rect x="30" y="45" width="200" height="110" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <!-- Vertical rectangle -->
+  <rect x="75" y="20" width="110" height="165" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+</svg>

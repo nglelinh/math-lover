@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 115">
+  <rect width="315" height="115" fill="none"/>
+  <polygon points="55.0,20.0 17.0,85.8 93.0,85.8" fill="#8ad2f5" stroke="#111" stroke-width="1.2"/><polygon points="155,20 117,85.8 193,85.8" fill="#fff" stroke="#111" stroke-width="1.2"/><polygon points="155.0,20.0 136.0,52.9 174.0,52.9" fill="#8ad2f5" stroke="#111" stroke-width="1.2"/><polygon points="136.0,52.9 117.0,85.8 155.0,85.8" fill="#8ad2f5" stroke="#111" stroke-width="1.2"/><polygon points="174.0,52.9 155.0,85.8 193.0,85.8" fill="#8ad2f5" stroke="#111" stroke-width="1.2"/><polygon points="255,20 217,85.8 293,85.8" fill="#fff" stroke="#111" stroke-width="1.2"/><polygon points="255.0,20.0 245.5,36.5 264.5,36.5" fill="#8ad2f5" stroke="#111" stroke-width="1.2"/><polygon points="245.5,36.5 236.0,52.9 255.0,52.9" fill="#8ad2f5" stroke="#111" stroke-width="1.2"/><polygon points="264.5,36.5 255.0,52.9 274.0,52.9" fill="#8ad2f5" stroke="#111" stroke-width="1.2"/><polygon points="236.0,52.9 226.5,69.4 245.5,69.4" fill="#8ad2f5" stroke="#111" stroke-width="1.2"/><polygon points="226.5,69.4 217.0,85.8 236.0,85.8" fill="#8ad2f5" stroke="#111" stroke-width="1.2"/><polygon points="245.5,69.4 236.0,85.8 255.0,85.8" fill="#8ad2f5" stroke="#111" stroke-width="1.2"/><polygon points="274.0,52.9 264.5,69.4 283.5,69.4" fill="#8ad2f5" stroke="#111" stroke-width="1.2"/><polygon points="264.5,69.4 255.0,85.8 274.0,85.8" fill="#8ad2f5" stroke="#111" stroke-width="1.2"/><polygon points="283.5,69.4 274.0,85.8 293.0,85.8" fill="#8ad2f5" stroke="#111" stroke-width="1.2"/>
+  <g font-family="sans-serif" font-size="13" fill="#222" text-anchor="middle">
+    <text x="55" y="106">Mẫu 1</text>
+    <text x="155" y="106">Mẫu 2</text>
+    <text x="255" y="106">Mẫu 3</text>
+  </g>
+</svg>

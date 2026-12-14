@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+  <style>
+    text { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <!-- 3x3 grid: col widths 100, 50, 50; row heights 75, 50, 25 -->
+  <!-- Row 1 -->
+  <rect x="30" y="20" width="100" height="75" fill="#bae6fd" stroke="#0f172a" stroke-width="1.2"/>
+  <rect x="130" y="20" width="50" height="75" fill="#bae6fd" stroke="#0f172a" stroke-width="1.2"/>
+  <rect x="180" y="20" width="50" height="75" fill="#fde047" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="205" y="57">6 cm²</text>
+  <!-- Row 2 -->
+  <rect x="30" y="95" width="100" height="50" fill="#bae6fd" stroke="#0f172a" stroke-width="1.2"/>
+  <rect x="130" y="95" width="50" height="50" fill="#fde047" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="155" y="112">V</text><text x="155" y="128">4 cm²</text>
+  <rect x="180" y="95" width="50" height="50" fill="#fde047" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="205" y="112">IV</text><text x="205" y="128">4 cm²</text>
+  <!-- Row 3 -->
+  <rect x="30" y="145" width="100" height="25" fill="#fde047" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="80" y="158">4 cm²</text>
+  <rect x="130" y="145" width="50" height="25" fill="#fde047" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="155" y="158">2 cm²</text>
+  <rect x="180" y="145" width="50" height="25" fill="#bae6fd" stroke="#0f172a" stroke-width="1.2"/>
+</svg>

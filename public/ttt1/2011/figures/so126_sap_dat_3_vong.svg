@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 230" width="240" height="230">
+  <rect width="240" height="230" fill="#ffffff"/>
+  <g stroke="#2563eb" stroke-width="1.8" fill="none">
+    <circle cx="120" cy="75" r="55"/>
+    <circle cx="88" cy="135" r="55"/>
+    <circle cx="152" cy="135" r="55"/>
+  </g>
+  <!-- 6 intersection nodes -->
+  <g fill="#fde047" stroke="#2563eb" stroke-width="1.8">
+    <circle cx="65" cy="84" r="11"/>
+    <circle cx="120" cy="84" r="11"/>
+    <circle cx="175" cy="84" r="11"/>
+    <circle cx="92" cy="132" r="11"/>
+    <circle cx="148" cy="132" r="11"/>
+    <circle cx="120" cy="180" r="11"/>
+  </g>
+</svg>

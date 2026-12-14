@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 150" width="280" height="150">
+  <style>text { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }</style>
+  <!-- A=(80,25), D=(240,25), C=(190,120), B=(30,120), E=(110,120) -->
+  <polygon points="110,120 190,120 240,25" fill="#7dd3fc" stroke="none"/>
+  <polygon points="80,25 240,25 190,120 30,120" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <line x1="110" y1="120" x2="240" y2="25" stroke="#0284c7" stroke-width="2"/>
+  <text x="72" y="20">A</text><text x="244" y="20">D</text>
+  <text x="24" y="136">B</text><text x="106" y="136">E</text><text x="190" y="136">C</text>
+</svg>

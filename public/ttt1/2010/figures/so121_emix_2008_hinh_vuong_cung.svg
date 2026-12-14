@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 265">
+  <rect width="280" height="265" fill="#ffffff"/>
+  <!-- Shaded region 1: bounded by BG (arc C), BH (arc F), and GH (segment on EF) -->
+  <path d="M 40 230 A 200 200 0 0 1 140 56.8 L 140 130 A 100 100 0 0 0 40 230 Z" fill="#99ddff"/>
+  <!-- Shaded region 2: bounded by EG, DE, and arc DG -->
+  <path d="M 140 30 L 240 30 A 200 200 0 0 0 140 56.8 Z" fill="#99ddff"/>
+  <rect x="40" y="30" width="200" height="200" fill="none" stroke="#0088cc" stroke-width="1.8"/>
+  <line x1="140" y1="30" x2="140" y2="230" stroke="#0088cc" stroke-width="1.6"/>
+  <path d="M 40 230 A 200 200 0 0 1 240 30" fill="none" stroke="#0088cc" stroke-width="1.8"/>
+  <path d="M 40 230 A 100 100 0 0 1 140 130" fill="none" stroke="#0088cc" stroke-width="1.8"/>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#111111">
+    <text x="34" y="22">A</text>
+    <text x="135" y="22">E</text>
+    <text x="236" y="22">D</text>
+    <text x="122" y="64">G</text>
+    <text x="148" y="135">H</text>
+    <text x="34" y="248">B</text>
+    <text x="135" y="248">F</text>
+    <text x="236" y="248">C</text>
+  </g>
+</svg>

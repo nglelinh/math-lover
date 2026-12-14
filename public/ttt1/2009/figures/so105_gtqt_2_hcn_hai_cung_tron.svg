@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" width="220" height="165">
+  <style>text { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }</style>
+  <!-- Rectangle ABCD: A=(40,25), B=(180,25), C=(180,135), D=(40,135), height=110 (r=110), width=140 -->
+  <!-- Quarter circle centered at D(40,135), r=110: from A(40,25) to (150,135) -->
+  <!-- Quarter circle centered at C(180,135), r=110: from B(180,25) to (70,135) -->
+  <!-- Intersection point: x=110, y = 135 - sqrt(110^2 - 70^2) = 135 - sqrt(7200) = 135 - 84.85 = 50.15 -->
+  <!-- Region (1): lens between (70,135), (150,135) and intersection (110,50.15) -->
+  <path d="M 70,135 A 110,110 0 0,1 110,50.15 A 110,110 0 0,1 150,135 Z" fill="#fde047" stroke="#db2777" stroke-width="1.5"/>
+  <!-- Region (2): top curvilinear triangle between A(40,25), B(180,25), (110,50.15) -->
+  <path d="M 40,25 L 180,25 A 110,110 0 0,0 110,50.15 A 110,110 0 0,0 40,25 Z" fill="#fde047" stroke="#db2777" stroke-width="1.5"/>
+  <rect x="40" y="25" width="140" height="110" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="32" y="16">A</text><text x="188" y="16">B</text>
+  <text x="188" y="146">C</text><text x="32" y="146">D</text>
+  <text x="110" y="102">1</text><text x="110" y="36">2</text>
+</svg>

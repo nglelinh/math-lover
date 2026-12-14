@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 165">
+  <rect width="260" height="165" fill="#ffffff"/>
+  <!-- Right triangle: (35,25), (35,115), (235,115), split at x=101.7 (4/12 of 200 = 66.7) -->
+  <polygon points="35,25 35,115 101.7,115" fill="#bae6fd"/>
+  <polygon points="35,25 35,115 235,115" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="35" y1="25" x2="101.7" y2="115" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="22" y="74" text-anchor="middle" transform="rotate(-90 22 74)" font-family="sans-serif" font-size="12" fill="#1e293b">6 cm</text>
+  <line x1="101.7" y1="130" x2="235" y2="130" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="148" y="122" width="40" height="16" fill="#ffffff"/>
+  <text x="168" y="134" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">8 cm</text>
+  <line x1="35" y1="150" x2="235" y2="150" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="113" y="142" width="44" height="16" fill="#ffffff"/>
+  <text x="135" y="154" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">12 cm</text>
+</svg>

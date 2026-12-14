@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 230" width="230" height="230">
+  <rect width="230" height="230" fill="#ffffff"/>
+  <g stroke="#0284c7" stroke-width="1.2">
+    <!-- 7x7 checkerboard, corners shaded (r+c even) -->
+    <!-- r=0..6, c=0..6, cell=30 -->
+    <g fill="#bae6fd">
+      <rect x="10" y="10" width="30" height="30"/><rect x="70" y="10" width="30" height="30"/><rect x="130" y="10" width="30" height="30"/><rect x="190" y="10" width="30" height="30"/>
+      <rect x="40" y="40" width="30" height="30"/><rect x="100" y="40" width="30" height="30"/><rect x="160" y="40" width="30" height="30"/>
+      <rect x="10" y="70" width="30" height="30"/><rect x="70" y="70" width="30" height="30"/><rect x="130" y="70" width="30" height="30"/><rect x="190" y="70" width="30" height="30"/>
+      <rect x="40" y="100" width="30" height="30"/><rect x="100" y="100" width="30" height="30"/><rect x="160" y="100" width="30" height="30"/>
+      <rect x="10" y="130" width="30" height="30"/><rect x="70" y="130" width="30" height="30"/><rect x="130" y="130" width="30" height="30"/><rect x="190" y="130" width="30" height="30"/>
+      <rect x="40" y="160" width="30" height="30"/><rect x="100" y="160" width="30" height="30"/><rect x="160" y="160" width="30" height="30"/>
+      <rect x="10" y="190" width="30" height="30"/><rect x="70" y="190" width="30" height="30"/><rect x="130" y="190" width="30" height="30"/><rect x="190" y="190" width="30" height="30"/>
+    </g>
+    <rect x="10" y="10" width="210" height="210" fill="none" stroke-width="1.6"/>
+    <path d="M40,10v210 M70,10v210 M100,10v210 M130,10v210 M160,10v210 M190,10v210" fill="none"/>
+    <path d="M10,40h210 M10,70h210 M10,100h210 M10,130h210 M10,160h210 M10,190h210" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140">
+  <g fill="none" stroke="#0284c7" stroke-width="2">
+    <rect x="30" y="25" width="140" height="90"/>
+    <line x1="80" y1="25" x2="120" y2="115"/>
+    <line x1="100" y1="25" x2="70" y2="115"/>
+  </g>
+  <g font-family="sans-serif" font-size="13" fill="#0f172a">
+    <text x="22" y="20">A</text>
+    <text x="76" y="20">G</text>
+    <text x="100" y="20">E</text>
+    <text x="168" y="20">B</text>
+    <text x="22" y="132">D</text>
+    <text x="66" y="132">H</text>
+    <text x="118" y="132">F</text>
+    <text x="168" y="132">C</text>
+    <text x="90" y="84">P</text>
+  </g>
+</svg>

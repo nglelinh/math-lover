@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+  <rect width="220" height="200" fill="#ffffff"/>
+  <!-- Cup made of 4 matchsticks: left, right, middle-bottom, stem -->
+  <line x1="70" y1="30" x2="70" y2="105" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="70" cy="30" r="5" fill="#dc2626"/>
+  <line x1="150" y1="30" x2="150" y2="105" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="150" cy="30" r="5" fill="#dc2626"/>
+  <line x1="70" y1="108" x2="150" y2="108" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="150" cy="108" r="5" fill="#dc2626"/>
+  <line x1="110" y1="112" x2="110" y2="180" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="110" cy="180" r="5" fill="#dc2626"/>
+  <!-- Apple inside the cup -->
+  <circle cx="110" cy="76" r="18" fill="#ef4444" stroke="#991b1b" stroke-width="1.8"/>
+  <path d="M110,58 Q114,48 122,50" fill="none" stroke="#15803d" stroke-width="2.5"/>
+  <ellipse cx="118" cy="52" rx="6" ry="3" fill="#22c55e" transform="rotate(-20 118 52)"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+  <rect width="220" height="220" fill="#ffffff"/>
+  <!-- Square side 100 centered at (110,110): (60,60) to (160,160), circumradius = 70.7 -->
+  <!-- Small semicircle on left side: center (60,110), r=50 -->
+  <path d="M 60,60 A 50,50 0 0,0 60,160 A 70.7,70.7 0 0,1 60,60 Z" fill="#bae6fd" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="110" cy="110" r="70.7" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <rect x="60" y="60" width="100" height="100" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <path d="M 60,60 A 50,50 0 0,1 60,160" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+</svg>

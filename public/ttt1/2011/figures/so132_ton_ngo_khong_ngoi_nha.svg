@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <rect width="220" height="220" fill="#ffffff"/>
+  <!-- 8x8 grid at (10,10) cell=25 -> 200x200 -->
+  <g stroke="#db2777" stroke-width="1" fill="none">
+    <rect x="10" y="10" width="200" height="200"/>
+    <path d="M35,10v200 M60,10v200 M85,10v200 M110,10v200 M135,10v200 M160,10v200 M185,10v200"/>
+    <path d="M10,35h200 M10,60h200 M10,85h200 M10,110h200 M10,135h200 M10,160h200 M10,185h200"/>
+  </g>
+  <!-- House outline:
+       Base: x=35..210 (cols 1..7 -> 7 cells), y=110..185 (rows 4..6 -> 3 cells)
+       Roof: (35,110) -> (85,60) -> (135,60) -> (135,35) -> (160,35) -> (160,60) -> (210,110)
+       Window: x=110..135 (col 4), y=135..160 (row 5)
+  -->
+  <g stroke="#111827" stroke-width="2" fill="none" stroke-linejoin="round">
+    <rect x="35" y="110" width="175" height="75"/>
+    <polyline points="35,110 85,60 135,60 135,35 160,35 160,60 210,110"/>
+    <rect x="110" y="135" width="25" height="25"/>
+  </g>
+</svg>

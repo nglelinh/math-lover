@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260">
+  <rect width="420" height="260" fill="#ffffff"/>
+  <rect x="15" y="45" width="165" height="165" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="70" y1="45" x2="70" y2="210" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="15" y1="100" x2="180" y2="100" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="125" y1="45" x2="125" y2="210" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="15" y1="155" x2="180" y2="155" stroke="#0284c7" stroke-width="1.2"/>
+<path d="M52,72 L38,72 L38,68 L31,74 L38,80 L38,76 L52,76 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+<path d="M97,62 L97,76 L93,76 L99,83 L105,76 L101,76 L101,62 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+<path d="M142,72 L156,72 L156,68 L163,74 L156,80 L156,76 L142,76 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+<path d="M34,117 L34,131 L30,131 L36,138 L42,131 L38,131 L38,117 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/><path d="M48,117 L48,131 L44,131 L50,138 L56,131 L52,131 L52,117 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+<path d="M87,118 L101,118 L101,114 L108,120 L101,126 L101,122 L87,122 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/><path d="M107,134 L93,134 L93,130 L86,136 L93,142 L93,138 L107,138 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+<path d="M162,118 L148,118 L148,114 L141,120 L148,126 L148,122 L162,122 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/><path d="M142,134 L156,134 L156,130 L163,136 L156,142 L156,138 L142,138 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+<path d="M32,166 L46,166 L46,162 L53,168 L46,174 L46,170 L32,170 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/><path d="M32,182 L46,182 L46,178 L53,184 L46,190 L46,186 L32,186 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/><path d="M32,198 L46,198 L46,194 L53,200 L46,206 L46,202 L32,202 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+<path d="M107,166 L93,166 L93,162 L86,168 L93,174 L93,170 L107,170 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/><path d="M107,182 L93,182 L93,178 L86,184 L93,190 L93,186 L107,186 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/><path d="M107,198 L93,198 L93,194 L86,200 L93,206 L93,202 L107,202 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="152" y="188" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#111827">?</text>
+  <rect x="210" y="30" width="52" height="52" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <path d="M222,65 L222,51 L218,51 L224,44 L230,51 L226,51 L226,65 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <path d="M235,45 L235,59 L231,59 L237,66 L243,59 L239,59 L239,45 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <path d="M248,65 L248,51 L244,51 L250,44 L256,51 L252,51 L252,65 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="236" y="100" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">A</text>
+  <rect x="280" y="30" width="52" height="52" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <path d="M292,65 L292,51 L288,51 L294,44 L300,51 L296,51 L296,65 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <path d="M305,65 L305,51 L301,51 L307,44 L313,51 L309,51 L309,65 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <path d="M318,65 L318,51 L314,51 L320,44 L326,51 L322,51 L322,65 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="306" y="100" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">B</text>
+  <rect x="350" y="30" width="52" height="52" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <path d="M365,42 L379,42 L379,38 L386,44 L379,50 L379,46 L365,46 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <path d="M365,55 L379,55 L379,51 L386,57 L379,63 L379,59 L365,59 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <path d="M385,68 L371,68 L371,64 L364,70 L371,76 L371,72 L385,72 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="376" y="100" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">C</text>
+  <rect x="210" y="140" width="52" height="52" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <path d="M222,155 L222,169 L218,169 L224,176 L230,169 L226,169 L226,155 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <path d="M235,155 L235,169 L231,169 L237,176 L243,169 L239,169 L239,155 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <path d="M248,155 L248,169 L244,169 L250,176 L256,169 L252,169 L252,155 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="236" y="210" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">D</text>
+  <rect x="280" y="140" width="52" height="52" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <path d="M295,152 L309,152 L309,148 L316,154 L309,160 L309,156 L295,156 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <path d="M315,165 L301,165 L301,161 L294,167 L301,173 L301,169 L315,169 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <path d="M315,178 L301,178 L301,174 L294,180 L301,186 L301,182 L315,182 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="306" y="210" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">E</text>
+  <rect x="350" y="140" width="52" height="52" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <path d="M362,155 L362,169 L358,169 L364,176 L370,169 L366,169 L366,155 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <path d="M375,175 L375,161 L371,161 L377,154 L383,161 L379,161 L379,175 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <path d="M388,155 L388,169 L384,169 L390,176 L396,169 L392,169 L392,155 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="376" y="210" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">F</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 165" width="100%" height="100%">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #1e293b; }
+    .lbl { font-weight: bold; }
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .pink { stroke: #db2777; stroke-width: 1.8; fill: none; }
+    .fill-blue { fill: #7dd3fc; stroke: #0284c7; stroke-width: 1; }
+  </style>
+  <rect x="35" y="25" width="180" height="110" class="pink"/>
+  <line x1="35" y1="25" x2="215" y2="135" class="pink"/>
+  <line x1="145" y1="25" x2="145" y2="135" class="pink"/>
+  <line x1="35" y1="92" x2="215" y2="92" class="pink"/>
+  <text x="28" y="20" class="lbl">M</text>
+  <text x="140" y="20" class="lbl">R</text>
+  <text x="215" y="20" class="lbl">N</text>
+  <text x="19" y="96" class="lbl">S</text>
+  <text x="149" y="86" class="lbl">I</text>
+  <text x="220" y="96" class="lbl">K</text>
+  <text x="28" y="150" class="lbl">Q</text>
+  <text x="140" y="150" class="lbl">L</text>
+  <text x="215" y="150" class="lbl">P</text>
+</svg>

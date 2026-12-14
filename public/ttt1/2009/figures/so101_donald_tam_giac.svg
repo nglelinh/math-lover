@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" width="240" height="210">
+  <g fill="none" stroke="#1e293b" stroke-width="1.5">
+    <!-- Outer triangle: (120,20), (30,185), (210,185) -->
+    <polygon points="120,20 30,185 210,185"/>
+    <!-- Middle triangle: (120,58), (62,163), (178,163) -->
+    <polygon points="120,58 62,163 178,163"/>
+    <!-- Inner triangle: (120,96), (92,144), (148,144) -->
+    <polygon points="120,96 92,144 148,144"/>
+    <!-- Lines connecting corresponding vertices -->
+    <line x1="120" y1="20" x2="120" y2="96"/>
+    <line x1="30" y1="185" x2="92" y2="144"/>
+    <line x1="210" y1="185" x2="148" y2="144"/>
+  </g>
+  <g fill="#fde047" stroke="#1e293b" stroke-width="1.5">
+    <circle cx="120" cy="20" r="10"/><circle cx="30" cy="185" r="10"/><circle cx="210" cy="185" r="10"/>
+    <circle cx="120" cy="58" r="10"/><circle cx="62" cy="163" r="10"/><circle cx="178" cy="163" r="10"/>
+    <circle cx="120" cy="96" r="10"/><circle cx="92" cy="144" r="10"/><circle cx="148" cy="144" r="10"/>
+  </g>
+</svg>

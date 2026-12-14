@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 205" width="100%" height="100%">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #1e293b; }
+    .lbl { font-weight: bold; }
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .green { stroke: #16a34a; stroke-width: 1.6; fill: #ffffff; }
+    .fill-blue { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.8; }
+    .fill-cell { fill: #7dd3fc; stroke: #0284c7; stroke-width: 1.4; }
+    .empty-cell { fill: #ffffff; stroke: #0284c7; stroke-width: 1.4; }
+  </style>
+<circle cx="130.0" cy="20.0" r="10" class="green"/>
+  <circle cx="119.5" cy="38.2" r="10" class="green"/>
+  <circle cx="140.5" cy="38.2" r="10" class="green"/>
+  <circle cx="109.0" cy="56.4" r="10" class="green"/>
+  <circle cx="130.0" cy="56.4" r="10" class="green"/>
+  <circle cx="151.0" cy="56.4" r="10" class="green"/>
+  <circle cx="98.5" cy="74.6" r="10" class="green"/>
+  <circle cx="119.5" cy="74.6" r="10" class="green"/>
+  <circle cx="140.5" cy="74.6" r="10" class="green"/>
+  <circle cx="161.5" cy="74.6" r="10" class="green"/>
+  <circle cx="88.0" cy="92.8" r="10" class="green"/>
+  <circle cx="109.0" cy="92.8" r="10" class="green"/>
+  <circle cx="130.0" cy="92.8" r="10" class="green"/>
+  <circle cx="151.0" cy="92.8" r="10" class="green"/>
+  <circle cx="172.0" cy="92.8" r="10" class="green"/>
+  <circle cx="77.5" cy="111.0" r="10" class="green"/>
+  <circle cx="98.5" cy="111.0" r="10" class="green"/>
+  <circle cx="119.5" cy="111.0" r="10" class="green"/>
+  <circle cx="140.5" cy="111.0" r="10" class="green"/>
+  <circle cx="161.5" cy="111.0" r="10" class="green"/>
+  <circle cx="182.5" cy="111.0" r="10" class="green"/>
+  <circle cx="67.0" cy="129.2" r="10" class="green"/>
+  <circle cx="88.0" cy="129.2" r="10" class="green"/>
+  <circle cx="109.0" cy="129.2" r="10" class="green"/>
+  <circle cx="130.0" cy="129.2" r="10" class="green"/>
+  <circle cx="151.0" cy="129.2" r="10" class="green"/>
+  <circle cx="172.0" cy="129.2" r="10" class="green"/>
+  <circle cx="193.0" cy="129.2" r="10" class="green"/>
+  <circle cx="56.5" cy="147.4" r="10" class="green"/>
+  <circle cx="77.5" cy="147.4" r="10" class="green"/>
+  <circle cx="98.5" cy="147.4" r="10" class="green"/>
+  <circle cx="119.5" cy="147.4" r="10" class="green"/>
+  <circle cx="140.5" cy="147.4" r="10" class="green"/>
+  <circle cx="161.5" cy="147.4" r="10" class="green"/>
+  <circle cx="182.5" cy="147.4" r="10" class="green"/>
+  <circle cx="203.5" cy="147.4" r="10" class="green"/>
+  <circle cx="46.0" cy="165.6" r="10" class="green"/>
+  <circle cx="67.0" cy="165.6" r="10" class="green"/>
+  <circle cx="88.0" cy="165.6" r="10" class="green"/>
+  <circle cx="109.0" cy="165.6" r="10" class="green"/>
+  <circle cx="130.0" cy="165.6" r="10" class="green"/>
+  <circle cx="151.0" cy="165.6" r="10" class="green"/>
+  <circle cx="172.0" cy="165.6" r="10" class="green"/>
+  <circle cx="193.0" cy="165.6" r="10" class="green"/>
+  <circle cx="214.0" cy="165.6" r="10" class="green"/>
+  <circle cx="35.5" cy="183.8" r="10" class="green"/>
+  <circle cx="56.5" cy="183.8" r="10" class="green"/>
+  <circle cx="77.5" cy="183.8" r="10" class="green"/>
+  <circle cx="98.5" cy="183.8" r="10" class="green"/>
+  <circle cx="119.5" cy="183.8" r="10" class="green"/>
+  <circle cx="140.5" cy="183.8" r="10" class="green"/>
+  <circle cx="161.5" cy="183.8" r="10" class="green"/>
+  <circle cx="182.5" cy="183.8" r="10" class="green"/>
+  <circle cx="203.5" cy="183.8" r="10" class="green"/>
+  <circle cx="224.5" cy="183.8" r="10" class="green"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <rect width="260" height="260" fill="#ffffff"/>
+  <g stroke="#0284c7" stroke-width="1.5" fill="none">
+    <!-- 8x8 grid: origin (10,10), cell 30x30 -->
+    <rect x="10" y="10" width="240" height="240"/>
+    <path d="M40,10v240 M70,10v240 M100,10v240 M130,10v240 M160,10v240 M190,10v240 M220,10v240"/>
+    <path d="M10,40h240 M10,70h240 M10,100h240 M10,130h240 M10,160h240 M10,190h240 M10,220h240"/>
+  </g>
+  <!-- Circles: (row 0..7, col 0..7) -> cx = 25 + col*30, cy = 25 + row*30 -->
+  <!-- White circles -->
+  <g fill="#ffffff" stroke="#0284c7" stroke-width="1.8">
+    <circle cx="205" cy="55" r="8"/>
+    <circle cx="235" cy="55" r="8"/>
+    <circle cx="235" cy="115" r="8"/>
+    <circle cx="55" cy="145" r="8"/>
+    <circle cx="115" cy="145" r="8"/>
+    <circle cx="55" cy="175" r="8"/>
+    <circle cx="55" cy="205" r="8"/>
+    <circle cx="175" cy="205" r="8"/>
+    <circle cx="205" cy="205" r="8"/>
+    <circle cx="205" cy="235" r="8"/>
+  </g>
+  <!-- Black/blue filled circles -->
+  <g fill="#0284c7">
+    <circle cx="55" cy="85" r="8"/>
+    <circle cx="115" cy="85" r="8"/>
+    <circle cx="145" cy="85" r="8"/>
+    <circle cx="25" cy="115" r="8"/>
+    <circle cx="175" cy="115" r="8"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+  <rect width="260" height="190" fill="#ffffff"/>
+  <g stroke="#0284c7" stroke-width="1.8" fill="none" stroke-linejoin="round">
+    <!-- B(25,115), E(90,115), F(155,115), D(220,115); A(90,30), C(155,165) -->
+    <!-- G on AD: t=130/130? Wait: A(90,30) to D(220,115): x=155 -> t=(155-90)/130=0.5 -> y=30+0.5*85=72.5 -->
+    <polygon points="90,30 220,115 155,165 25,115"/>
+    <line x1="25" y1="115" x2="220" y2="115"/>
+    <line x1="90" y1="30" x2="90" y2="115"/>
+    <line x1="155" y1="72.5" x2="155" y2="165"/>
+    <!-- Right angle marks -->
+    <polyline points="90,107 98,107 98,115" stroke-width="1.2"/>
+    <polyline points="155,107 163,107 163,115" stroke-width="1.2"/>
+  </g>
+  <g font-family="sans-serif" font-size="13" fill="#111827" text-anchor="middle">
+    <text x="90" y="20">A</text>
+    <text x="16" y="119">B</text>
+    <text x="155" y="182">C</text>
+    <text x="230" y="119">D</text>
+    <text x="90" y="132">E</text>
+    <text x="148" y="132">F</text>
+    <text x="162" y="65">G</text>
+  </g>
+</svg>

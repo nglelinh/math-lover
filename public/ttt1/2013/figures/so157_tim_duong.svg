@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 170" width="100%" height="100%">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #1e293b; }
+    .lbl { font-weight: bold; }
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .blk { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+  </style>
+<rect x="20" y="15" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="31" y="36" class="lbl">5</text>
+  <rect x="52" y="15" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="63" y="36" class="lbl">4</text>
+  <rect x="84" y="15" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="95" y="36" class="lbl">5</text>
+  <rect x="20" y="47" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="31" y="68" class="lbl">6</text>
+  <rect x="52" y="47" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="63" y="68" class="lbl">4</text>
+  <rect x="84" y="47" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="95" y="68" class="lbl">4</text>
+  <rect x="20" y="79" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="31" y="100" class="lbl">5</text>
+  <rect x="52" y="79" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="63" y="100" class="lbl">4</text>
+  <rect x="84" y="79" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="95" y="100" class="lbl">2</text>
+  <rect x="84" y="111" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="90" y="132" class="lbl">16</text>
+  <text x="62" y="161" class="lbl">A</text>
+  <rect x="150" y="15" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="161" y="36" class="lbl">3</text>
+  <rect x="182" y="15" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="193" y="36" class="lbl">4</text>
+  <rect x="214" y="15" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="225" y="36" class="lbl">4</text>
+  <rect x="150" y="47" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="161" y="68" class="lbl">3</text>
+  <rect x="182" y="47" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="193" y="68" class="lbl">2</text>
+  <rect x="214" y="47" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="225" y="68" class="lbl">3</text>
+  <rect x="150" y="79" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="156" y="100" class="lbl">14</text>
+  <rect x="182" y="79" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="193" y="100" class="lbl">4</text>
+  <rect x="214" y="79" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="225" y="100" class="lbl">3</text>
+  <rect x="214" y="111" width="32" height="32" fill="#fef08a" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="225" y="132" class="lbl">2</text>
+  <text x="192" y="161" class="lbl">B</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 200" width="680" height="200">
+  <rect width="680" height="200" fill="#ffffff"/>
+  <defs>
+    <!-- Empty triangle -->
+    <polygon id="tri-empty" points="0,-13 13,11 -13,11" fill="none" stroke="#0099d8" stroke-width="2"/>
+    <!-- Filled triangle -->
+    <polygon id="tri-fill" points="0,-13 13,11 -13,11" fill="#0099d8" stroke="#0099d8" stroke-width="2"/>
+    <!-- Filled arch -->
+    <path id="arch-fill" d="M -11,12 L -11,-2 Q 0,-15 11,-2 L 11,12 Z" fill="#0099d8"/>
+    <!-- Empty circle -->
+    <circle id="circ-empty" cx="0" cy="0" r="12" fill="none" stroke="#0099d8" stroke-width="2"/>
+    <!-- Empty small circle -->
+    <circle id="scirc-empty" cx="0" cy="0" r="7" fill="none" stroke="#0099d8" stroke-width="2"/>
+    <!-- Filled small dot -->
+    <circle id="dot-fill" cx="0" cy="0" r="6" fill="#0099d8"/>
+    <!-- Empty vertical rect -->
+    <rect id="vrect-empty" x="-6" y="-12" width="12" height="24" fill="none" stroke="#0099d8" stroke-width="2"/>
+    <!-- Empty diamond -->
+    <polygon id="diam-empty" points="0,-11 13,0 0,11 -13,0" fill="none" stroke="#0099d8" stroke-width="2"/>
+    <!-- Empty flask -->
+    <path id="flask-empty" d="M -5,-11 L 5,-11 L 5,-3 L 12,11 L -12,11 L -5,-3 Z" fill="none" stroke="#0099d8" stroke-width="2"/>
+  </defs>
+
+  <!-- Grid A (x=20, y=15, cell=46) -->
+  <g transform="translate(20,15)">
+    <g fill="none" stroke="#0099d8" stroke-width="1.8">
+      <rect x="0" y="0" width="138" height="138"/>
+      <line x1="46" y1="0" x2="46" y2="138"/><line x1="92" y1="0" x2="92" y2="138"/>
+      <line x1="0" y1="46" x2="138" y2="46"/><line x1="0" y1="92" x2="138" y2="92"/>
+    </g>
+    <use href="#tri-empty" x="23" y="23"/><use href="#arch-fill" x="69" y="23"/><use href="#circ-empty" x="115" y="23"/>
+    <use href="#dot-fill" x="23" y="69"/><use href="#tri-fill" x="69" y="69"/><use href="#vrect-empty" x="115" y="69"/>
+    <use href="#flask-empty" x="23" y="115"/><use href="#diam-empty" x="69" y="115"/><use href="#scirc-empty" x="115" y="115"/>
+    <text x="69" y="165" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3e50">A</text>
+  </g>
+
+  <!-- Grid B (x=185, y=15) -->
+  <g transform="translate(185,15)">
+    <g fill="none" stroke="#0099d8" stroke-width="1.8">
+      <rect x="0" y="0" width="138" height="138"/>
+      <line x1="46" y1="0" x2="46" y2="138"/><line x1="92" y1="0" x2="92" y2="138"/>
+      <line x1="0" y1="46" x2="138" y2="46"/><line x1="0" y1="92" x2="138" y2="92"/>
+    </g>
+    <use href="#circ-empty" x="23" y="23"/><use href="#tri-empty" x="69" y="23"/><use href="#arch-fill" x="115" y="23"/>
+    <use href="#vrect-empty" x="23" y="69"/><use href="#dot-fill" x="69" y="69"/><use href="#tri-fill" x="115" y="69"/>
+    <use href="#scirc-empty" x="23" y="115"/><use href="#flask-empty" x="69" y="115"/><use href="#diam-empty" x="115" y="115"/>
+    <text x="69" y="165" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3e50">B</text>
+  </g>
+
+  <!-- Grid C (x=350, y=15) -->
+  <g transform="translate(350,15)">
+    <g fill="none" stroke="#0099d8" stroke-width="1.8">
+      <rect x="0" y="0" width="138" height="138"/>
+      <line x1="46" y1="0" x2="46" y2="138"/><line x1="92" y1="0" x2="92" y2="138"/>
+      <line x1="0" y1="46" x2="138" y2="46"/><line x1="0" y1="92" x2="138" y2="92"/>
+    </g>
+    <use href="#tri-empty" x="23" y="23"/><use href="#circ-empty" x="69" y="23"/><use href="#arch-fill" x="115" y="23"/>
+    <use href="#diam-empty" x="23" y="69"/><use href="#tri-fill" x="69" y="69"/><use href="#dot-fill" x="115" y="69"/>
+    <use href="#vrect-empty" x="23" y="115"/><use href="#scirc-empty" x="69" y="115"/><use href="#flask-empty" x="115" y="115"/>
+    <text x="69" y="165" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3e50">C</text>
+  </g>
+
+  <!-- Grid D (x=515, y=15) -->
+  <g transform="translate(515,15)">
+    <g fill="none" stroke="#0099d8" stroke-width="1.8">
+      <rect x="0" y="0" width="138" height="138"/>
+      <line x1="46" y1="0" x2="46" y2="138"/><line x1="92" y1="0" x2="92" y2="138"/>
+      <line x1="0" y1="46" x2="138" y2="46"/><line x1="0" y1="92" x2="138" y2="92"/>
+    </g>
+    <use href="#arch-fill" x="23" y="23"/><use href="#circ-empty" x="69" y="23"/><use href="#tri-empty" x="115" y="23"/>
+    <use href="#dot-fill" x="23" y="69"/><use href="#vrect-empty" x="69" y="69"/><use href="#tri-fill" x="115" y="69"/>
+    <use href="#scirc-empty" x="23" y="115"/><use href="#diam-empty" x="69" y="115"/><use href="#flask-empty" x="115" y="115"/>
+    <text x="69" y="165" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#2c3e50">D</text>
+  </g>
+</svg>

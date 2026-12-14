@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 195">
+  <rect width="260" height="195" fill="none"/>
+  <polygon points="105,30 35,165 230,165" fill="#8ad2f5" stroke="#111" stroke-width="1.8"/>
+  <polyline points="72,94 115,165 156,85" fill="none" stroke="#111" stroke-width="1.6"/>
+  <path d="M 96 47 A 18 18 0 0 0 119 45" fill="none" stroke="#111" stroke-width="1.4"/>
+  <text x="95" y="65" font-family="sans-serif" font-size="13" font-weight="600" fill="#222">70°</text>
+  <g font-family="sans-serif" font-size="14" font-weight="600" fill="#222">
+    <text x="100" y="22">C</text>
+    <text x="20" y="170">A</text>
+    <text x="110" y="182">Q</text>
+    <text x="235" y="170">B</text>
+    <text x="55" y="95">P</text>
+    <text x="162" y="83">R</text>
+  </g>
+</svg>

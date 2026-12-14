@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 230" width="100%" height="100%">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #1e293b; }
+    .lbl { font-weight: bold; }
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .green { stroke: #16a34a; stroke-width: 1.6; fill: #ffffff; }
+    .fill-blue { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.8; }
+    .fill-cell { fill: #7dd3fc; stroke: #0284c7; stroke-width: 1.4; }
+    .empty-cell { fill: #ffffff; stroke: #0284c7; stroke-width: 1.4; }
+  </style>
+<rect x="10" y="10" width="62" height="90" stroke="#38bdf8" stroke-width="1" fill="none"/>
+  <rect x="34" y="20" width="14" height="14" class="fill-cell"/>
+  <rect x="34" y="34" width="14" height="14" class="fill-cell"/>
+  <rect x="20" y="48" width="14" height="14" class="fill-cell"/>
+  <rect x="34" y="48" width="14" height="14" class="fill-cell"/>
+  <rect x="48" y="48" width="14" height="14" class="empty-cell"/>
+  <rect x="34" y="62" width="14" height="14" class="fill-cell"/>
+  <rect x="34" y="76" width="14" height="14" class="fill-cell"/>
+  <rect x="85" y="10" width="62" height="90" stroke="#38bdf8" stroke-width="1" fill="none"/>
+  <rect x="109" y="20" width="14" height="14" class="empty-cell"/>
+  <rect x="109" y="34" width="14" height="14" class="fill-cell"/>
+  <rect x="95" y="48" width="14" height="14" class="fill-cell"/>
+  <rect x="109" y="48" width="14" height="14" class="empty-cell"/>
+  <rect x="123" y="48" width="14" height="14" class="fill-cell"/>
+  <rect x="109" y="62" width="14" height="14" class="fill-cell"/>
+  <rect x="109" y="76" width="14" height="14" class="fill-cell"/>
+  <rect x="160" y="10" width="62" height="90" stroke="#38bdf8" stroke-width="1" fill="none"/>
+  <rect x="184" y="20" width="14" height="14" class="fill-cell"/>
+  <rect x="184" y="34" width="14" height="14" class="empty-cell"/>
+  <rect x="170" y="48" width="14" height="14" class="fill-cell"/>
+  <rect x="184" y="48" width="14" height="14" class="fill-cell"/>
+  <rect x="198" y="48" width="14" height="14" class="fill-cell"/>
+  <rect x="184" y="62" width="14" height="14" class="fill-cell"/>
+  <rect x="184" y="76" width="14" height="14" class="fill-cell"/>
+  <rect x="235" y="10" width="62" height="90" stroke="#38bdf8" stroke-width="1" fill="none"/>
+  <rect x="259" y="20" width="14" height="14" class="fill-cell"/>
+  <rect x="259" y="34" width="14" height="14" class="fill-cell"/>
+  <rect x="245" y="48" width="14" height="14" class="fill-cell"/>
+  <rect x="259" y="48" width="14" height="14" class="empty-cell"/>
+  <rect x="273" y="48" width="14" height="14" class="fill-cell"/>
+  <rect x="259" y="62" width="14" height="14" class="fill-cell"/>
+  <rect x="259" y="76" width="14" height="14" class="fill-cell"/>
+  <text x="315" y="65" font-size="36" class="lbl">?</text>
+  <rect x="10" y="115" width="62" height="90" stroke="#38bdf8" stroke-width="1" fill="none"/>
+  <rect x="34" y="125" width="14" height="14" class="fill-cell"/>
+  <rect x="34" y="139" width="14" height="14" class="fill-cell"/>
+  <rect x="20" y="153" width="14" height="14" class="fill-cell"/>
+  <rect x="34" y="153" width="14" height="14" class="empty-cell"/>
+  <rect x="48" y="153" width="14" height="14" class="empty-cell"/>
+  <rect x="34" y="167" width="14" height="14" class="fill-cell"/>
+  <rect x="34" y="181" width="14" height="14" class="fill-cell"/>
+  <text x="37" y="220" class="lbl">A</text>
+  <rect x="85" y="115" width="62" height="90" stroke="#38bdf8" stroke-width="1" fill="none"/>
+  <rect x="109" y="125" width="14" height="14" class="fill-cell"/>
+  <rect x="109" y="139" width="14" height="14" class="fill-cell"/>
+  <rect x="95" y="153" width="14" height="14" class="empty-cell"/>
+  <rect x="109" y="153" width="14" height="14" class="fill-cell"/>
+  <rect x="123" y="153" width="14" height="14" class="fill-cell"/>
+  <rect x="109" y="167" width="14" height="14" class="empty-cell"/>
+  <rect x="109" y="181" width="14" height="14" class="fill-cell"/>
+  <text x="112" y="220" class="lbl">B</text>
+  <rect x="160" y="115" width="62" height="90" stroke="#38bdf8" stroke-width="1" fill="none"/>
+  <rect x="184" y="125" width="14" height="14" class="fill-cell"/>
+  <rect x="184" y="139" width="14" height="14" class="fill-cell"/>
+  <rect x="170" y="153" width="14" height="14" class="fill-cell"/>
+  <rect x="184" y="153" width="14" height="14" class="fill-cell"/>
+  <rect x="198" y="153" width="14" height="14" class="empty-cell"/>
+  <rect x="184" y="167" width="14" height="14" class="empty-cell"/>
+  <rect x="184" y="181" width="14" height="14" class="fill-cell"/>
+  <text x="187" y="220" class="lbl">C</text>
+  <rect x="235" y="115" width="62" height="90" stroke="#38bdf8" stroke-width="1" fill="none"/>
+  <rect x="259" y="125" width="14" height="14" class="empty-cell"/>
+  <rect x="259" y="139" width="14" height="14" class="fill-cell"/>
+  <rect x="245" y="153" width="14" height="14" class="fill-cell"/>
+  <rect x="259" y="153" width="14" height="14" class="fill-cell"/>
+  <rect x="273" y="153" width="14" height="14" class="fill-cell"/>
+  <rect x="259" y="167" width="14" height="14" class="fill-cell"/>
+  <rect x="259" y="181" width="14" height="14" class="fill-cell"/>
+  <text x="262" y="220" class="lbl">D</text>
+  <rect x="310" y="115" width="62" height="90" stroke="#38bdf8" stroke-width="1" fill="none"/>
+  <rect x="334" y="125" width="14" height="14" class="fill-cell"/>
+  <rect x="334" y="139" width="14" height="14" class="fill-cell"/>
+  <rect x="320" y="153" width="14" height="14" class="fill-cell"/>
+  <rect x="334" y="153" width="14" height="14" class="empty-cell"/>
+  <rect x="348" y="153" width="14" height="14" class="fill-cell"/>
+  <rect x="334" y="167" width="14" height="14" class="fill-cell"/>
+  <rect x="334" y="181" width="14" height="14" class="empty-cell"/>
+  <text x="337" y="220" class="lbl">E</text>
+</svg>

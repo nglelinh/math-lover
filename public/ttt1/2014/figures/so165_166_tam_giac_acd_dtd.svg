@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180">
+  <rect width="200" height="180" fill="#ffffff"/>
+  <!-- A(130,25), B(35,125), C(130,155) -->
+  <!-- M(130,68.3), N(130,111.7), D(165,75) -->
+  <polygon points="130,25 35,125 130,155" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <polyline points="130,25 165,75 130,155" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="130" y1="68.3" x2="165" y2="75" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="130" y1="111.7" x2="165" y2="75" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="130" y="18" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">A</text>
+  <text x="27" y="130" text-anchor="end" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">B</text>
+  <text x="130" y="172" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">C</text>
+  <text x="173" y="79" text-anchor="start" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">D</text>
+  <text x="120" y="72" text-anchor="end" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">M</text>
+  <text x="120" y="116" text-anchor="end" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">N</text>
+</svg>

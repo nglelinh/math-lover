@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <rect width="260" height="220" fill="#ffffff"/>
+  <!-- A(130,25), B(30,195), C(230,195) -->
+  <!-- M = 1/3 from A to B: (96.7, 81.7) -->
+  <!-- N = 1/3 from B to C: (96.7, 195) -->
+  <!-- P = 1/3 from C to A: (196.7, 138.3) -->
+  <!-- Intersections of AN, BP, CM: -->
+  <!-- E = AN cap CM = (117.7, 94.3); F = AN cap BP = (106.2, 146.4); R = BP cap CM = (165.4, 156.0) -->
+  <polygon points="117.7,94.3 106.2,146.4 165.4,156.0" fill="#7dd3fc"/>
+  <g stroke="#0284c7" stroke-width="1.8" fill="none" stroke-linejoin="round">
+    <polygon points="130,25 30,195 230,195"/>
+    <line x1="130" y1="25" x2="96.7" y2="195"/>
+    <line x1="30" y1="195" x2="196.7" y2="138.3"/>
+    <line x1="230" y1="195" x2="96.7" y2="81.7"/>
+  </g>
+  <g font-family="sans-serif" font-size="12" fill="#111827" text-anchor="middle">
+    <text x="130" y="16">A</text><text x="20" y="205">B</text><text x="240" y="205">C</text>
+    <text x="84" y="80">M</text><text x="97" y="212">N</text><text x="208" y="138">P</text>
+    <text x="128" y="90">E</text><text x="96" y="142">F</text><text x="172" y="168">R</text>
+    <text x="114" y="78" font-size="10.5">S₁</text>
+    <text x="85" y="182" font-size="10.5">S₂</text>
+    <text x="184" y="156" font-size="10.5">S₃</text>
+    <text x="82" y="135" font-size="11">S₄</text>
+    <text x="150" y="178" font-size="11">S₅</text>
+    <text x="152" y="102" font-size="11">S₆</text>
+    <text x="130" y="138" font-size="11" font-weight="bold">S₇</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+  <rect width="220" height="220" fill="none"/>
+  <!-- Outer circle -->
+  <circle cx="110" cy="110" r="75" fill="#fff799" stroke="#2e3192" stroke-width="1.8"/>
+  <!-- 135-deg pink sector from (px,py) clockwise to A(185,110) -->
+  <path d="M 110 110 L 56.97 56.97 A 75 75 0 0 1 185 110 Z" fill="#e89cc4" stroke="#2e3192" stroke-width="1.6"/>
+  <!-- Square ABCO -->
+  <rect x="110" y="110" width="75" height="75" fill="#fff" stroke="#2e3192" stroke-width="1.6"/>
+  <!-- Lens between quarter-circle AC centered at O and quarter-circle AC centered at B -->
+  <path d="M 185 110 A 75 75 0 0 1 110 185 A 75 75 0 0 1 185 110 Z" fill="#e89cc4" stroke="#2e3192" stroke-width="1.6"/>
+  <!-- Diagonal OB extended -->
+  <line x1="56.97" y1="56.97" x2="185" y2="185" stroke="#2e3192" stroke-width="1.5"/>
+  <g font-family="sans-serif" font-size="14" font-weight="600" fill="#222">
+    <text x="95" y="110">O</text>
+    <text x="190" y="114">A</text>
+    <text x="190" y="195">B</text>
+    <text x="103" y="202">C</text>
+  </g>
+</svg>

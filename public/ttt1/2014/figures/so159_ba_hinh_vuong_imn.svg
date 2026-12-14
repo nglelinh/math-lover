@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 160">
+  <rect width="340" height="160" fill="#ffffff"/>
+  <!-- 3 squares of side 80, starting at (50, 35) -->
+  <!-- Top-left (50,35), M(130,35), N(210,35), Top-right(290,35) -->
+  <!-- Bottom A(50,115), (130,115), (210,115), B(290,115) -->
+  <!-- Line A(50,115) to N(210,35): at x=130, y=75 -> Q(130,75) -->
+  <!-- Line M(130,35) to B(290,115): at x=210, y=75 -> P(210,75) -->
+  <!-- Intersection I(170, 55) -->
+  <polygon points="130,35 210,35 170,55" fill="#bae6fd"/>
+  <rect x="50" y="35" width="240" height="80" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <line x1="130" y1="35" x2="130" y2="115" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="210" y1="35" x2="210" y2="115" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="50" y1="115" x2="210" y2="35" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="130" y1="35" x2="290" y2="115" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="50" y1="35" x2="290" y2="115" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="290" y1="35" x2="50" y2="115" stroke="#0284c7" stroke-width="1.2"/>
+  <!-- Labels -->
+  <text x="130" y="25" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">M</text>
+  <text x="210" y="25" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">N</text>
+  <text x="45" y="132" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">A</text>
+  <text x="295" y="132" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">B</text>
+  <text x="122" y="82" text-anchor="end" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">Q</text>
+  <text x="218" y="82" text-anchor="start" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">P</text>
+  <text x="170" y="73" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">I</text>
+  <text x="28" y="80" text-anchor="middle" transform="rotate(-90 28 80)" font-family="sans-serif" font-size="14" fill="#1e293b">4 cm</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" width="240" height="210">
+  <rect width="240" height="210" fill="#ffffff"/>
+  <!-- Shaded upward-pointing triangles -->
+  <g fill="#bae6fd" stroke="#0284c7" stroke-width="1.5" stroke-linejoin="round">
+    <polygon points="120,25 90,77 150,77"/>
+    <polygon points="90,77 60,129 120,129"/>
+    <polygon points="150,77 120,129 180,129"/>
+    <polygon points="60,129 30,181 90,181"/>
+    <polygon points="120,129 90,181 150,181"/>
+    <polygon points="180,129 150,181 210,181"/>
+  </g>
+  <!-- 10 circles at vertices -->
+  <g fill="#ffffff" stroke="#0284c7" stroke-width="1.8">
+    <circle cx="120" cy="25" r="12"/>
+    <circle cx="90" cy="77" r="12"/>
+    <circle cx="150" cy="77" r="12"/>
+    <circle cx="60" cy="129" r="12"/>
+    <circle cx="120" cy="129" r="12"/>
+    <circle cx="180" cy="129" r="12"/>
+    <circle cx="30" cy="181" r="12"/>
+    <circle cx="90" cy="181" r="12"/>
+    <circle cx="150" cy="181" r="12"/>
+    <circle cx="210" cy="181" r="12"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 155">
+  <rect width="360" height="155" fill="none"/>
+  <!-- Figure A: right triangle -->
+  <polygon points="20,25 180,25 20,105" fill="#fff200" stroke="#c81e78" stroke-width="1.8"/>
+  <line x1="65" y1="25" x2="88" y2="71" stroke="#c81e78" stroke-width="1.5"/>
+  <line x1="20" y1="68" x2="73" y2="41" stroke="#c81e78" stroke-width="1.5"/>
+  <line x1="40" y1="58" x2="56" y2="87" stroke="#c81e78" stroke-width="1.5"/>
+  <line x1="100" y1="25" x2="100" y2="65" stroke="#c81e78" stroke-width="1.5"/>
+  <text x="100" y="135" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#222">A</text>
+  <!-- Figure B: cross -->
+  <polygon points="255,20 290,20 290,55 325,55 325,90 290,90 290,125 255,125 255,90 220,90 220,55 255,55" fill="#fff200" stroke="#c81e78" stroke-width="1.8"/>
+  <line x1="220" y1="55" x2="307" y2="90" stroke="#c81e78" stroke-width="1.5"/>
+  <line x1="307" y1="55" x2="275" y2="125" stroke="#c81e78" stroke-width="1.5"/>
+  <line x1="255" y1="55" x2="290" y2="55" stroke="#c81e78" stroke-width="1.4"/>
+  <line x1="255" y1="90" x2="290" y2="90" stroke="#c81e78" stroke-width="1.4"/>
+  <text x="272" y="145" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#222">B</text>
+</svg>

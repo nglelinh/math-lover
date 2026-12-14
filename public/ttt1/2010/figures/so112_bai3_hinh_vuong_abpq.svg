@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 270" width="320" height="270">
+  <rect width="320" height="270" fill="#ffffff"/>
+  <rect x="115" y="105" width="120" height="120" fill="#bae6fd" stroke="none"/>
+  <rect x="40" y="165" width="75" height="60" fill="#bae6fd" stroke="none"/>
+  <g stroke="#0284c7" stroke-width="1.8" fill="none">
+    <rect x="40" y="30" width="195" height="195"/>
+    <rect x="40" y="30" width="245" height="75"/>
+    <line x1="115" y1="105" x2="115" y2="225"/>
+    <line x1="40" y1="165" x2="115" y2="165"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111827">
+    <text x="36" y="22">A</text><text x="232" y="22">B</text><text x="285" y="22">M</text>
+    <text x="25" y="109">D</text><text x="112" y="98">E</text><text x="240" y="118">C</text><text x="288" y="110">N</text>
+    <text x="25" y="169">H</text><text x="120" y="169">G</text>
+    <text x="36" y="244">Q</text><text x="112" y="244">K</text><text x="233" y="244">P</text>
+    <text x="260" y="22" text-anchor="middle">2 cm</text>
+    <text x="175" y="98" text-anchor="middle">4 cm</text>
+    <text x="242" y="170">4 cm</text>
+  </g>
+</svg>

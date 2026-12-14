@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" fill="#ffffff"/>
+  <g stroke="#db2777" stroke-width="1.5" fill="none">
+    <polygon points="120,25 40,175 200,175"/>
+    <polygon points="120,215 40,65 200,65"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">
+    <rect x="106" y="14" width="28" height="22" fill="#fde047" stroke="#db2777"/><text x="120" y="29" fill="#111827">a</text>
+    <rect x="26" y="54" width="32" height="22" fill="#fde047" stroke="#db2777"/><text x="42" y="69" fill="#111827">2,8</text>
+    <rect x="82" y="54" width="26" height="22" fill="#fde047" stroke="#db2777"/><text x="95" y="69" fill="#111827">b</text>
+    <rect x="132" y="54" width="26" height="22" fill="#fde047" stroke="#db2777"/><text x="145" y="69" fill="#111827">c</text>
+    <rect x="184" y="54" width="28" height="22" fill="#fde047" stroke="#db2777"/><text x="198" y="69" fill="#111827">d</text>
+    <rect x="52" y="109" width="32" height="22" fill="#fde047" stroke="#db2777"/><text x="68" y="124" fill="#111827">2,8</text>
+    <rect x="156" y="109" width="32" height="22" fill="#fde047" stroke="#db2777"/><text x="172" y="124" fill="#111827">2,3</text>
+    <rect x="26" y="164" width="32" height="22" fill="#fde047" stroke="#db2777"/><text x="42" y="179" fill="#111827">2,6</text>
+    <rect x="82" y="164" width="26" height="22" fill="#fde047" stroke="#db2777"/><text x="95" y="179" fill="#111827">e</text>
+    <rect x="132" y="164" width="26" height="22" fill="#fde047" stroke="#db2777"/><text x="145" y="179" fill="#111827">g</text>
+    <rect x="182" y="164" width="32" height="22" fill="#fde047" stroke="#db2777"/><text x="198" y="179" fill="#111827">2,5</text>
+    <rect x="104" y="204" width="32" height="22" fill="#fde047" stroke="#db2777"/><text x="120" y="219" fill="#111827">2,4</text>
+  </g>
+</svg>

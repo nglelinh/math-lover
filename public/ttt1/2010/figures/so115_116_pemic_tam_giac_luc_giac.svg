@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190">
+  <rect width="460" height="190" fill="#ffffff"/>
+  <!-- Left: Triangle ACD -->
+  <polygon points="110,95 200,30 200,155 110,155" fill="#bae6fd"/>
+  <polygon points="20,155 200,155 200,30" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="110" y1="95" x2="110" y2="155" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="110" y1="155" x2="200" y2="30" stroke="#0284c7" stroke-width="1.6"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827">
+    <text x="198" y="22">D</text><text x="105" y="88">E</text>
+    <text x="15" y="170">C</text><text x="106" y="170">B</text><text x="198" y="170">A</text>
+  </g>
+  <!-- Right: Hexagon ABCDEF -->
+  <polygon points="370,30 410,95 370,95" fill="#bae6fd"/>
+  <polygon points="250,95 370,95 370,160 290,160" fill="#bae6fd"/>
+  <g stroke="#0284c7" stroke-width="1.6" fill="none">
+    <polygon points="290,30 370,30 410,95 370,160 290,160 250,95"/>
+    <line x1="250" y1="95" x2="410" y2="95"/>
+    <line x1="370" y1="30" x2="370" y2="160"/>
+    <line x1="370" y1="30" x2="410" y2="95"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827">
+    <text x="286" y="22">A</text><text x="368" y="22">B</text>
+    <text x="236" y="99">F</text><text x="356" y="89">G</text><text x="415" y="99">C</text>
+    <text x="286" y="176">E</text><text x="368" y="176">D</text>
+  </g>
+</svg>

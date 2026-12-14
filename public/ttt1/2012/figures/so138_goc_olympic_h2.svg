@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200">
+  <g fill="#bae6fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round">
+    <!-- Outer 3x3x3 bounding wireframe hints + visible cubes -->
+    <!-- Bottom layer (y=130..160) -->
+    <polygon points="30,130 60,130 60,160 30,160"/>
+    <polygon points="60,130 90,130 90,160 60,160"/>
+    <polygon points="90,130 120,130 120,160 90,160"/>
+    <!-- Middle layer (y=100..130) -->
+    <polygon points="30,100 60,100 60,130 30,130"/>
+    <polygon points="60,100 90,100 90,130 60,130"/>
+    <polygon points="90,100 120,100 120,130 90,130"/>
+    <!-- Top layer (y=70..100) -->
+    <polygon points="30,70 60,70 60,100 30,100"/>
+    <!-- Top faces and right faces -->
+    <polygon points="30,70 48,56 78,56 60,70"/>
+    <polygon points="48,56 66,42 96,42 78,56"/>
+    <polygon points="78,56 96,42 126,42 108,56"/>
+    <polygon points="108,56 126,42 156,42 138,56"/>
+    <polygon points="60,100 78,86 108,86 90,100"/>
+    <polygon points="90,100 108,86 138,86 120,100"/>
+    <polygon points="120,100 138,86 138,116 120,130"/>
+    <polygon points="120,130 138,116 138,146 120,160"/>
+    <polygon points="138,86 156,72 156,102 138,116"/>
+    <polygon points="138,116 156,102 156,132 138,146"/>
+    <polygon points="138,56 156,42 156,72 138,86"/>
+  </g>
+</svg>

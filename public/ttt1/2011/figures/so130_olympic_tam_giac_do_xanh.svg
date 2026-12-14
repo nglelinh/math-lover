@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 130" width="300" height="130">
+  <rect width="300" height="130" fill="#ffffff"/>
+  <g stroke="#0284c7" stroke-width="1.8" fill="none" stroke-linejoin="round">
+    <polygon points="20,105 186,15 260,105"/>
+    <line x1="126" y1="47.5" x2="174" y2="105"/>
+    <line x1="215" y1="50.5" x2="174" y2="105"/>
+    <polyline points="180,22 189,29 195,21" stroke-width="1.2"/>
+  </g>
+  <g font-family="sans-serif" font-size="12" fill="#111827" text-anchor="middle">
+    <text x="115" y="84">đỏ</text>
+    <text x="172" y="58">vàng</text>
+    <text x="215" y="92">xanh</text>
+    <text x="95" y="122">10 cm</text>
+    <text x="220" y="122">6 cm</text>
+  </g>
+</svg>

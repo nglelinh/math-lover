@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 210">
+  <rect width="210" height="210" fill="#ffffff"/>
+  <!-- Square ABCD: A(35,165), B(175,165), C(175,25), D(35,25), side=140 -->
+  <rect x="35" y="25" width="140" height="140" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <!-- Quarter circle at A(35,165), r=140: from D(35,25) to B(175,165) -->
+  <path d="M 35,25 A 140,140 0 0,1 175,165" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <!-- Quarter circle at B(175,165), r=140: from A(35,165) to C(175,25) -->
+  <path d="M 35,165 A 140,140 0 0,1 175,25" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <!-- Semicircle on AB: center (105,165), r=70 -->
+  <path d="M 35,165 A 70,70 0 0,1 175,165" fill="#bae6fd" fill-opacity="0.6" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="30" y="20" text-anchor="end" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">D</text>
+  <text x="180" y="20" text-anchor="start" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">C</text>
+  <text x="30" y="182" text-anchor="end" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">A</text>
+  <text x="180" y="182" text-anchor="start" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">B</text>
+  <text x="105" y="184" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1e293b">28 cm</text>
+</svg>

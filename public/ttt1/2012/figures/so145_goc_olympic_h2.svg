@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120">
+  <g stroke="#0284c7" stroke-width="1.5" fill="none">
+    <!-- Triangle 1 -->
+    <polygon points="55,22 20,92 90,92"/>
+    <!-- Triangle 2 -->
+    <polygon points="170,22 135,92 205,92"/>
+    <!-- Triangle 3 -->
+    <polygon points="285,22 250,92 320,92"/>
+    <!-- Triangle 4 -->
+    <polygon points="400,22 365,92 435,92"/>
+  </g>
+  <g fill="#ffffff" stroke="#0284c7" stroke-width="1.5">
+    <circle cx="55" cy="22" r="13"/><circle cx="20" cy="92" r="13"/><circle cx="90" cy="92" r="13"/>
+    <circle cx="170" cy="22" r="13"/><circle cx="135" cy="92" r="13"/><circle cx="205" cy="92" r="13"/>
+    <circle cx="285" cy="22" r="13"/><circle cx="250" cy="92" r="13"/><circle cx="320" cy="92" r="13"/>
+    <circle cx="400" cy="22" r="13"/><circle cx="365" cy="92" r="13"/><circle cx="435" cy="92" r="13"/>
+  </g>
+  <g font-family="sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#0f172a">
+    <text x="55" y="22">11</text><text x="20" y="92">12</text><text x="90" y="92">10</text><text x="55" y="65" font-weight="bold">34</text>
+    <text x="170" y="22">8</text><text x="135" y="92">9</text><text x="205" y="92">7</text><text x="170" y="65" font-weight="bold">28</text>
+    <text x="285" y="22">5</text><text x="250" y="92">6</text><text x="320" y="92">4</text><text x="285" y="65" font-weight="bold">24</text>
+    <text x="400" y="22">2</text><text x="365" y="92">3</text><text x="435" y="92">1</text><text x="400" y="65" font-weight="bold">?</text>
+  </g>
+</svg>

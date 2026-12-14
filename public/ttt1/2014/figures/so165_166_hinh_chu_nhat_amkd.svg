@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170">
+  <rect width="240" height="170" fill="#ffffff"/>
+  <!-- A(35,30), B(205,30), C(205,140), D(35,140), M(120,30) -->
+  <!-- DB: (35,140)-(205,30); MC: (120,30)-(205,140) -->
+  <!-- K intersection: t_DB = 2/3 => (148.3, 66.7) -->
+  <polygon points="35,30 120,30 148.3,66.7 35,140" fill="#fef08a"/>
+  <rect x="35" y="30" width="170" height="110" fill="none" stroke="#db2777" stroke-width="2"/>
+  <line x1="35" y1="140" x2="205" y2="30" stroke="#db2777" stroke-width="1.6"/>
+  <line x1="120" y1="30" x2="205" y2="140" stroke="#db2777" stroke-width="1.6"/>
+  <text x="30" y="23" text-anchor="end" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">A</text>
+  <text x="120" y="23" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">M</text>
+  <text x="210" y="23" text-anchor="start" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">B</text>
+  <text x="210" y="156" text-anchor="start" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">C</text>
+  <text x="30" y="156" text-anchor="end" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">D</text>
+  <text x="148" y="84" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">K</text>
+  <text x="85" y="75" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1e293b">30 m²</text>
+</svg>

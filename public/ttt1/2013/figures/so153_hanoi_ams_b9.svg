@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="100%" height="100%">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #1e293b; }
+    .lbl { font-weight: bold; }
+    .line { stroke: #0284c7; stroke-width: 2; fill: none; }
+    .dash { stroke: #0284c7; stroke-width: 1.5; stroke-dasharray: 4,4; fill: none; }
+    .fill-blue { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.8; }
+    .fill-yellow { fill: #fde047; stroke: #dc2626; stroke-width: 1.8; }
+  </style>
+  <rect x="40" y="40" width="160" height="160" class="line"/>
+  <line x1="40" y1="40" x2="200" y2="200" class="line"/>
+  <line x1="40" y1="120" x2="200" y2="120" class="line"/>
+  <line x1="120" y1="40" x2="120" y2="200" class="line"/>
+  <polygon points="160,40 200,80 160,120 120,80" class="line"/>
+  <circle cx="160" cy="80" r="28.28" class="line"/>
+  <rect x="40" y="160" width="40" height="40" class="line"/>
+  <circle cx="60" cy="180" r="20" class="line"/>
+  <text x="24" y="38" class="lbl">M</text>
+  <text x="155" y="33" class="lbl">A</text>
+  <text x="202" y="38" class="lbl">N</text>
+  <text x="204" y="84" class="lbl">B</text>
+  <text x="156" y="135" class="lbl">C</text>
+  <text x="106" y="84" class="lbl">D</text>
+  <text x="82" y="158" class="lbl">E</text>
+  <text x="24" y="164" class="lbl">H</text>
+  <text x="24" y="212" class="lbl">G</text>
+  <text x="76" y="214" class="lbl">F</text>
+  <text x="202" y="214" class="lbl">P</text>
+</svg>

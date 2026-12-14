@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 110">
+  <rect width="320" height="110" fill="#ffffff"/>
+  <g fill="none" stroke="#0284c7" stroke-width="1.6">
+    <polygon points="45,25 295,25 270,85 20,85"/>
+    <line x1="107.5" y1="25" x2="82.5" y2="85"/>
+    <line x1="170" y1="25" x2="145" y2="85"/>
+    <line x1="232.5" y1="25" x2="207.5" y2="85"/>
+    <line x1="45" y1="25" x2="45" y2="85"/>
+    <polyline points="45,77 53,77 53,85"/>
+  </g>
+</svg>

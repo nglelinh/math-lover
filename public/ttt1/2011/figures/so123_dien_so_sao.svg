@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" width="600" height="210">
+  <rect width="600" height="210" fill="#ffffff"/>
+  <g font-family="sans-serif" text-anchor="middle" dominant-baseline="central">
+    <!-- Star 1 at cx=100, cy=105 -->
+    <g transform="translate(100,105)">
+      <polygon points="0,-78 67.5,39 -67.5,39" fill="#bae6fd" fill-opacity="0.45" stroke="#0284c7" stroke-width="2"/>
+      <polygon points="0,78 67.5,-39 -67.5,-39" fill="#bae6fd" fill-opacity="0.45" stroke="#0284c7" stroke-width="2"/>
+      <g font-size="14" fill="#111827">
+        <text x="0" y="-52">5</text>
+        <text x="-45" y="-24">7</text>
+        <text x="45" y="-24">4</text>
+        <text x="-45" y="25">17</text>
+        <text x="45" y="25">9</text>
+        <text x="0" y="53">3</text>
+        <text x="0" y="0" font-weight="bold" font-size="16">7</text>
+      </g>
+    </g>
+    <!-- Star 2 at cx=300, cy=105 -->
+    <g transform="translate(300,105)">
+      <polygon points="0,-78 67.5,39 -67.5,39" fill="#bae6fd" fill-opacity="0.45" stroke="#0284c7" stroke-width="2"/>
+      <polygon points="0,78 67.5,-39 -67.5,-39" fill="#bae6fd" fill-opacity="0.45" stroke="#0284c7" stroke-width="2"/>
+      <g font-size="12" fill="#111827">
+        <text x="0" y="-52">1/4</text>
+        <text x="-45" y="-24">1/2</text>
+        <text x="45" y="-24">1/5</text>
+        <text x="-45" y="25">1/10</text>
+        <text x="45" y="25">1/3</text>
+        <text x="0" y="53">1/6</text>
+        <text x="0" y="0" font-weight="bold" font-size="13">31/120</text>
+      </g>
+    </g>
+    <!-- Star 3 at cx=500, cy=105 -->
+    <g transform="translate(500,105)">
+      <polygon points="0,-78 67.5,39 -67.5,39" fill="#bae6fd" fill-opacity="0.45" stroke="#0284c7" stroke-width="2"/>
+      <polygon points="0,78 67.5,-39 -67.5,-39" fill="#bae6fd" fill-opacity="0.45" stroke="#0284c7" stroke-width="2"/>
+      <g font-size="13" fill="#111827">
+        <text x="0" y="-52">6,4</text>
+        <text x="-45" y="-24">4,5</text>
+        <text x="45" y="-24">3,9</text>
+        <text x="-45" y="25">5,6</text>
+        <text x="45" y="25">8,1</text>
+        <text x="0" y="53">1,5</text>
+        <text x="0" y="0" font-weight="bold" font-size="22">?</text>
+      </g>
+    </g>
+  </g>
+</svg>

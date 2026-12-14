@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 210">
+  <rect width="260" height="210" fill="#ffffff"/>
+  <!-- A(75,25), B(40,175), C(225,175) -->
+  <!-- BD = 1/4 AB => D = (48.75, 137.5) -->
+  <!-- CE = 1/5 AC => E = (195, 145) -->
+  <!-- BE: (40,175)-(195,145); CD: (225,175)-(48.75,137.5) -->
+  <!-- Intersection M approx (125, 159) -->
+  <polygon points="75,25 40,175 225,175" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <line x1="40" y1="175" x2="195" y2="145" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="225" y1="175" x2="48.75" y2="137.5" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="75" y1="25" x2="125" y2="159" stroke="#0284c7" stroke-width="1.5"/>
+  <circle cx="125" cy="159" r="2.5" fill="#dc2626"/>
+  <text x="75" y="17" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">A</text>
+  <text x="32" y="192" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">B</text>
+  <text x="232" y="192" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">C</text>
+  <text x="36" y="140" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">D</text>
+  <text x="204" y="145" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">E</text>
+  <text x="128" y="150" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">M</text>
+</svg>

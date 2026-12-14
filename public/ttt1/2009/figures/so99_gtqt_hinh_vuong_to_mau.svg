@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" width="260" height="200">
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#db2777" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <!-- Total square 150x150 at (20,20), side = 5 units -> 1 unit = 30px (actually top-left rect is 66x90, top-right sq 84x84? Let's make exact: let small yellow square = s=24px, left bottom two squares = 54px? Wait: 2a = b + s, 3a? Let's draw cleanly: side = 150px, left rect 64x96, center yellow 22x22, top-right sq 86x86, bottom-left two sq 54x54? Let's use exact proportions: if yellow=s, bottom-right sq = r, top-right sq = r+s, left-bottom 2 sq = b -> 2b = r + (r+s) -> 2b = 2r+s; total height = b + h_rect = (r+s) + r -> so rect height = r+s, rect width = b - s? Wait: width = 2b = 2r+s, top-right width = r+s, so rect width = r! Yes: if rect is r x (r+s), top-right is (r+s) x (r+s), yellow is s x s, bottom-right is r x r? No, 2r + s = r + (r+s), and height: (r+s) + ... let's just draw the visual proportions accurately!) -->
+  <!-- Let r=56, s=22, total width = 150, height = 150 -->
+  <!-- Top-left hatched rectangle: x=20, y=20, w=64, h=96 -->
+  <rect x="20" y="20" width="64" height="96" fill="url(#hatch)" stroke="#be185d" stroke-width="1.5"/>
+  <!-- Top-right large square: x=84, y=20, w=86, h=86 -->
+  <rect x="84" y="20" width="86" height="86" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+  <!-- Center small yellow square: x=84, y=96? Wait: 20+86=106, so yellow is from y=96 to y=116 (20x20), at x=84..104 -->
+  <rect x="84" y="96" width="20" height="20" fill="#fde047" stroke="#be185d" stroke-width="1.5"/>
+  <!-- Bottom-left two squares: total width 84 -> 42x42? height from 116 to 170 = 54 -->
+  <rect x="20" y="116" width="42" height="54" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+  <rect x="62" y="116" width="42" height="54" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+  <!-- Bottom-right square: x=104, y=106, w=66, h=64 -->
+  <rect x="104" y="106" width="66" height="64" fill="#ffffff" stroke="#be185d" stroke-width="1.5"/>
+  <!-- Outer border -->
+  <rect x="20" y="20" width="150" height="150" fill="none" stroke="#be185d" stroke-width="2"/>
+  <!-- Arrow to yellow square -->
+  <line x1="94" y1="106" x2="188" y2="106" stroke="#1e293b" stroke-width="1.5"/>
+  <polygon points="188,106 181,102 181,110" fill="#1e293b"/>
+  <text x="218" y="110" font-family="Arial, sans-serif" font-size="14" fill="#1e3a8a">4 cm²</text>
+</svg>

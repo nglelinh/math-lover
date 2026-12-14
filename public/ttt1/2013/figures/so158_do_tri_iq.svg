@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 205" width="100%" height="100%">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #1e293b; }
+    .lbl { font-weight: bold; }
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .pink { stroke: #db2777; stroke-width: 1.8; fill: none; }
+    .fill-blue { fill: #7dd3fc; stroke: #0284c7; stroke-width: 1; }
+  </style>
+<rect x="10" y="10" width="174" height="168" class="line"/>
+  <line x1="68" y1="10" x2="68" y2="178" class="line"/>
+  <line x1="10" y1="66" x2="184" y2="66" class="line"/>
+  <line x1="126" y1="10" x2="126" y2="178" class="line"/>
+  <line x1="10" y1="122" x2="184" y2="122" class="line"/>
+  <rect x="24.0" y="18.0" width="10" height="10" class="fill-blue"/>
+  <rect x="34.0" y="18.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="44.0" y="18.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="24.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="34.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="44.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="24.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="34.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="44.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="32.0" y="61.0">A1</text>
+  <rect x="82.0" y="18.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="92.0" y="18.0" width="10" height="10" class="fill-blue"/>
+  <rect x="102.0" y="18.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="82.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="92.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="102.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="82.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="92.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="102.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="90.0" y="61.0">A2</text>
+  <rect x="140.0" y="18.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="150.0" y="18.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="160.0" y="18.0" width="10" height="10" class="fill-blue"/>
+  <rect x="140.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="150.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="160.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="140.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="150.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="160.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="148.0" y="61.0">A3</text>
+  <rect x="24.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="34.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="44.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="24.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="34.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="44.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="24.0" y="94.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="34.0" y="94.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="44.0" y="94.0" width="10" height="10" class="fill-blue"/>
+  <text x="32.0" y="117.0">A4</text>
+  <rect x="82.0" y="74.0" width="10" height="10" class="fill-blue"/>
+  <rect x="92.0" y="74.0" width="10" height="10" class="fill-blue"/>
+  <rect x="102.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="82.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="92.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="102.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="82.0" y="94.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="92.0" y="94.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="102.0" y="94.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="90.0" y="117.0">A5</text>
+  <rect x="140.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="150.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="160.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="140.0" y="84.0" width="10" height="10" class="fill-blue"/>
+  <rect x="150.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="160.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="140.0" y="94.0" width="10" height="10" class="fill-blue"/>
+  <rect x="150.0" y="94.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="160.0" y="94.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="148.0" y="117.0">A6</text>
+  <rect x="24.0" y="130.0" width="10" height="10" class="fill-blue"/>
+  <rect x="34.0" y="130.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="44.0" y="130.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="24.0" y="140.0" width="10" height="10" class="fill-blue"/>
+  <rect x="34.0" y="140.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="44.0" y="140.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="24.0" y="150.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="34.0" y="150.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="44.0" y="150.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="32.0" y="173.0">A7</text>
+  <rect x="82.0" y="130.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="92.0" y="130.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="102.0" y="130.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="82.0" y="140.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="92.0" y="140.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="102.0" y="140.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="82.0" y="150.0" width="10" height="10" class="fill-blue"/>
+  <rect x="92.0" y="150.0" width="10" height="10" class="fill-blue"/>
+  <rect x="102.0" y="150.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="90.0" y="173.0">A8</text>
+  <rect x="140.0" y="130.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="150.0" y="130.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="160.0" y="130.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="140.0" y="140.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="150.0" y="140.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="160.0" y="140.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="140.0" y="150.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="150.0" y="150.0" width="10" height="10" class="fill-blue"/>
+  <rect x="160.0" y="150.0" width="10" height="10" class="fill-blue"/>
+  <text x="148.0" y="173.0">A9</text>
+  <text x="93.0" y="194" class="lbl">A</text>
+  <rect x="205" y="10" width="174" height="168" class="line"/>
+  <line x1="263" y1="10" x2="263" y2="178" class="line"/>
+  <line x1="205" y1="66" x2="379" y2="66" class="line"/>
+  <line x1="321" y1="10" x2="321" y2="178" class="line"/>
+  <line x1="205" y1="122" x2="379" y2="122" class="line"/>
+  <rect x="219.0" y="18.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="229.0" y="18.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="239.0" y="18.0" width="10" height="10" class="fill-blue"/>
+  <rect x="219.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="229.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="239.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="219.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="229.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="239.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="227.0" y="61.0">B1</text>
+  <rect x="277.0" y="18.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="287.0" y="18.0" width="10" height="10" class="fill-blue"/>
+  <rect x="297.0" y="18.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="277.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="287.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="297.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="277.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="287.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="297.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="285.0" y="61.0">B2</text>
+  <rect x="335.0" y="18.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="345.0" y="18.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="355.0" y="18.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="335.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="345.0" y="28.0" width="10" height="10" class="fill-blue"/>
+  <rect x="355.0" y="28.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="335.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="345.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="355.0" y="38.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="343.0" y="61.0">B3</text>
+  <rect x="219.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="229.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="239.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="219.0" y="84.0" width="10" height="10" class="fill-blue"/>
+  <rect x="229.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="239.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="219.0" y="94.0" width="10" height="10" class="fill-blue"/>
+  <rect x="229.0" y="94.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="239.0" y="94.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="227.0" y="117.0">B4</text>
+  <rect x="277.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="287.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="297.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="277.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="287.0" y="84.0" width="10" height="10" class="fill-blue"/>
+  <rect x="297.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="277.0" y="94.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="287.0" y="94.0" width="10" height="10" class="fill-blue"/>
+  <rect x="297.0" y="94.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="285.0" y="117.0">B5</text>
+  <rect x="335.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="345.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="355.0" y="74.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="335.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="345.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="355.0" y="84.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="335.0" y="94.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="345.0" y="94.0" width="10" height="10" class="fill-blue"/>
+  <rect x="355.0" y="94.0" width="10" height="10" class="fill-blue"/>
+  <text x="343.0" y="117.0">B6</text>
+  <rect x="219.0" y="130.0" width="10" height="10" class="fill-blue"/>
+  <rect x="229.0" y="130.0" width="10" height="10" class="fill-blue"/>
+  <rect x="239.0" y="130.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="219.0" y="140.0" width="10" height="10" class="fill-blue"/>
+  <rect x="229.0" y="140.0" width="10" height="10" class="fill-blue"/>
+  <rect x="239.0" y="140.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="219.0" y="150.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="229.0" y="150.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="239.0" y="150.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="227.0" y="173.0">B7</text>
+  <rect x="277.0" y="130.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="287.0" y="130.0" width="10" height="10" class="fill-blue"/>
+  <rect x="297.0" y="130.0" width="10" height="10" class="fill-blue"/>
+  <rect x="277.0" y="140.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="287.0" y="140.0" width="10" height="10" class="fill-blue"/>
+  <rect x="297.0" y="140.0" width="10" height="10" class="fill-blue"/>
+  <rect x="277.0" y="150.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="287.0" y="150.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="297.0" y="150.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <text x="285.0" y="173.0">B8</text>
+  <rect x="335.0" y="130.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="345.0" y="130.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="355.0" y="130.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="335.0" y="140.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="345.0" y="140.0" width="10" height="10" class="fill-blue"/>
+  <rect x="355.0" y="140.0" width="10" height="10" class="fill-blue"/>
+  <rect x="335.0" y="150.0" width="10" height="10" fill="none" stroke="#0284c7" stroke-width="0.9"/>
+  <rect x="345.0" y="150.0" width="10" height="10" class="fill-blue"/>
+  <rect x="355.0" y="150.0" width="10" height="10" class="fill-blue"/>
+  <text x="343.0" y="173.0">B9</text>
+  <text x="288.0" y="194" class="lbl">B</text>
+</svg>

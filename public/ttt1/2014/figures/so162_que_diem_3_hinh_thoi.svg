@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200">
+  <rect width="240" height="200" fill="#ffffff"/>
+  <!-- Large rhombus of 3 matchsticks per side (4*3 = 12) + 1 stem at bottom = 13 -->
+  <g stroke="#b45309" stroke-width="3" stroke-linecap="round">
+    <!-- Top-left to top: (30,85) -> (120,25) -->
+    <line x1="30" y1="85" x2="120" y2="25"/>
+    <!-- Top to right: (120,25) -> (210,85) -->
+    <line x1="120" y1="25" x2="210" y2="85"/>
+    <!-- Right to bottom: (210,85) -> (120,145) -->
+    <line x1="210" y1="85" x2="120" y2="145"/>
+    <!-- Bottom to left: (120,145) -> (30,85) -->
+    <line x1="120" y1="145" x2="30" y2="85"/>
+    <!-- Stem: (120,145) -> (120,185) -->
+    <line x1="120" y1="145" x2="120" y2="185"/>
+  </g>
+  <!-- matchstick division dots -->
+  <g fill="#dc2626">
+    <circle cx="60" cy="65" r="3"/><circle cx="90" cy="45" r="3"/>
+    <circle cx="150" cy="45" r="3"/><circle cx="180" cy="65" r="3"/>
+    <circle cx="180" cy="105" r="3"/><circle cx="150" cy="125" r="3"/>
+    <circle cx="90" cy="125" r="3"/><circle cx="60" cy="105" r="3"/>
+    <circle cx="120" cy="149" r="3"/>
+  </g>
+</svg>

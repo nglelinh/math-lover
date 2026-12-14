@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 175" width="460" height="175">
+  <rect width="460" height="175" fill="#ffffff"/>
+  <!-- Bai 1 -->
+  <g stroke="#0284c7" stroke-width="1.5" fill="none">
+    <rect x="25" y="30" width="170" height="110"/>
+    <line x1="25" y1="30" x2="195" y2="67"/>
+    <line x1="195" y1="30" x2="138" y2="140"/>
+    <line x1="25" y1="30" x2="138" y2="140"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827">
+    <text x="22" y="23">A</text><text x="192" y="23">B</text>
+    <text x="150" y="64">O</text><text x="200" y="70">E</text>
+    <text x="22" y="156">D</text><text x="135" y="156">G</text><text x="192" y="156">C</text>
+  </g>
+  <!-- Bai 2 -->
+  <path d="M295,30 L380,30 A65,65 0 0,0 338,75 A65,65 0 0,0 295,30 Z" fill="#bae6fd"/>
+  <path d="M338,75 A65,65 0 0,0 322,120 L353,120 A65,65 0 0,0 338,75 Z" fill="#bae6fd"/>
+  <g stroke="#0284c7" stroke-width="1.4" fill="none">
+    <rect x="295" y="30" width="85" height="90"/>
+    <circle cx="295" cy="120" r="65"/>
+    <circle cx="380" cy="120" r="65"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#111827">
+    <text x="291" y="23">A</text><text x="378" y="23">B</text>
+    <text x="334" y="44">1</text><text x="328" y="74">E</text><text x="334" y="106">2</text>
+    <text x="310" y="72">4</text><text x="362" y="72">3</text>
+    <text x="234" y="80">10 cm</text>
+    <text x="285" y="135">D</text><text x="318" y="135">M</text><text x="350" y="135">N</text><text x="382" y="135">C</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <defs>
+    <pattern id="hatch_blue" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#38bdf8" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <style>text { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }</style>
+  <!-- A=(30,25), B=(200,25), C=(200,135), D=(30,135); F=(200,80), E=(143,135) -->
+  <polygon points="30,25 200,25 200,80" fill="url(#hatch_blue)" stroke="none"/>
+  <polygon points="30,25 30,135 143,135" fill="url(#hatch_blue)" stroke="none"/>
+  <rect x="30" y="25" width="170" height="110" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="30" y1="25" x2="200" y2="80" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="30" y1="25" x2="143" y2="135" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="24" y="18">A</text><text x="198" y="18">B</text>
+  <text x="206" y="84">F</text><text x="198" y="152">C</text>
+  <text x="139" y="152">E</text><text x="24" y="152">D</text>
+</svg>

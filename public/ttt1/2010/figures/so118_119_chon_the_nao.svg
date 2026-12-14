@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260">
+  <rect width="420" height="260" fill="#ffffff"/>
+  <rect x="15" y="25" width="165" height="165" fill="none" stroke="#db2777" stroke-width="1.4"/>
+  <line x1="70" y1="25" x2="70" y2="190" stroke="#db2777" stroke-width="1.2"/>
+  <line x1="15" y1="80" x2="180" y2="80" stroke="#db2777" stroke-width="1.2"/>
+  <line x1="125" y1="25" x2="125" y2="190" stroke="#db2777" stroke-width="1.2"/>
+  <line x1="15" y1="135" x2="180" y2="135" stroke="#db2777" stroke-width="1.2"/>
+  <polygon points="42,37 26,65 58,65" fill="#fde047" stroke="#db2777" stroke-width="1.4"/>
+  <line x1="97" y1="26" x2="97" y2="38" stroke="#db2777" stroke-width="1.4"/><polygon points="81,39 113,39 97,67" fill="#fde047" stroke="#db2777" stroke-width="1.4"/>
+  <line x1="152" y1="26" x2="152" y2="38" stroke="#db2777" stroke-width="1.4"/><polygon points="152,37 136,65 168,65" fill="#fde047" stroke="#db2777" stroke-width="1.4"/><circle cx="152" cy="55" r="6" fill="#ffffff" stroke="#db2777" stroke-width="1.3"/>
+  <polygon points="26,94 58,94 42,122" fill="#fde047" stroke="#db2777" stroke-width="1.4"/><circle cx="42" cy="104" r="6" fill="#ffffff" stroke="#db2777" stroke-width="1.3"/>
+  <polygon points="97,92 81,120 113,120" fill="#fde047" stroke="#db2777" stroke-width="1.4"/>
+  <line x1="152" y1="121" x2="152" y2="133" stroke="#db2777" stroke-width="1.4"/><polygon points="152,92 136,120 168,120" fill="#fde047" stroke="#db2777" stroke-width="1.4"/>
+  <line x1="42" y1="176" x2="42" y2="188" stroke="#db2777" stroke-width="1.4"/><polygon points="42,147 26,175 58,175" fill="#fde047" stroke="#db2777" stroke-width="1.4"/>
+  <line x1="97" y1="136" x2="97" y2="148" stroke="#db2777" stroke-width="1.4"/><polygon points="97,147 81,175 113,175" fill="#fde047" stroke="#db2777" stroke-width="1.4"/><circle cx="97" cy="165" r="6" fill="#ffffff" stroke="#db2777" stroke-width="1.3"/>
+  <text x="152" y="170" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#111827">?</text>
+  <rect x="205" y="25" width="50" height="50" fill="none" stroke="#db2777" stroke-width="1.3"/>
+  <line x1="230" y1="64" x2="230" y2="76" stroke="#db2777" stroke-width="1.4"/><polygon points="214,37 246,37 230,65" fill="#fde047" stroke="#db2777" stroke-width="1.4"/>
+  <text x="230" y="89" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">A</text>
+  <rect x="270" y="25" width="50" height="50" fill="none" stroke="#db2777" stroke-width="1.3"/>
+  <line x1="295" y1="24" x2="295" y2="36" stroke="#db2777" stroke-width="1.4"/><polygon points="295,35 279,63 311,63" fill="#fde047" stroke="#db2777" stroke-width="1.4"/><circle cx="295" cy="53" r="6" fill="#ffffff" stroke="#db2777" stroke-width="1.3"/>
+  <text x="295" y="89" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">B</text>
+  <rect x="335" y="25" width="50" height="50" fill="none" stroke="#db2777" stroke-width="1.3"/>
+  <polygon points="360,35 344,63 376,63" fill="#fde047" stroke="#db2777" stroke-width="1.4"/>
+  <text x="360" y="89" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">C</text>
+  <rect x="205" y="100" width="50" height="50" fill="none" stroke="#db2777" stroke-width="1.3"/>
+  <polygon points="214,112 246,112 230,140" fill="#fde047" stroke="#db2777" stroke-width="1.4"/><circle cx="230" cy="122" r="6" fill="#ffffff" stroke="#db2777" stroke-width="1.3"/>
+  <text x="230" y="164" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">D</text>
+  <rect x="270" y="100" width="50" height="50" fill="none" stroke="#db2777" stroke-width="1.3"/>
+  <polygon points="295,110 279,138 311,138" fill="#fde047" stroke="#db2777" stroke-width="1.4"/><circle cx="295" cy="128" r="6" fill="#ffffff" stroke="#db2777" stroke-width="1.3"/>
+  <text x="295" y="164" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">E</text>
+  <rect x="335" y="100" width="50" height="50" fill="none" stroke="#db2777" stroke-width="1.3"/>
+  <polygon points="344,112 376,112 360,140" fill="#fde047" stroke="#db2777" stroke-width="1.4"/>
+  <text x="360" y="164" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">F</text>
+  <rect x="205" y="175" width="50" height="50" fill="none" stroke="#db2777" stroke-width="1.3"/>
+  <line x1="230" y1="174" x2="230" y2="186" stroke="#db2777" stroke-width="1.4"/><polygon points="214,187 246,187 230,215" fill="#fde047" stroke="#db2777" stroke-width="1.4"/><circle cx="230" cy="197" r="6" fill="#ffffff" stroke="#db2777" stroke-width="1.3"/>
+  <text x="230" y="239" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">G</text>
+  <rect x="270" y="175" width="50" height="50" fill="none" stroke="#db2777" stroke-width="1.3"/>
+  <line x1="295" y1="214" x2="295" y2="226" stroke="#db2777" stroke-width="1.4"/><polygon points="295,185 279,213 311,213" fill="#fde047" stroke="#db2777" stroke-width="1.4"/>
+  <text x="295" y="239" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">H</text>
+</svg>

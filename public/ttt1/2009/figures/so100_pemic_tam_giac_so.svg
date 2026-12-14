@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" width="360" height="210">
+  <defs>
+    <g id="triC">
+      <polygon points="0,-10 -9,8 9,8" fill="#38bdf8" stroke="#0f172a" stroke-width="1.5"/>
+    </g>
+    <g id="triB">
+      <polygon points="0,-10 -9,8 9,8" fill="#38bdf8" stroke="#0f172a" stroke-width="1.5"/>
+      <line x1="0" y1="-10" x2="0" y2="8" stroke="#0f172a" stroke-width="1.5"/>
+    </g>
+    <g id="triA">
+      <polygon points="0,-10 -9,8 9,8" fill="#38bdf8" stroke="#0f172a" stroke-width="1.5"/>
+      <line x1="-5" y1="-1" x2="5" y2="8" stroke="#0f172a" stroke-width="1.3"/>
+      <line x1="5" y1="-1" x2="-5" y2="8" stroke="#0f172a" stroke-width="1.3"/>
+    </g>
+  </defs>
+  <style>
+    text { font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; fill: #0f172a; text-anchor: middle; }
+  </style>
+  <!-- Left box: A B C x A B = C A B A B + C A A B = 3 2 8 3 2 -->
+  <rect x="8" y="10" width="166" height="190" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Row 1: A B C -->
+  <use href="#triA" x="98" y="30"/><use href="#triB" x="126" y="30"/><use href="#triC" x="154" y="30"/>
+  <!-- Row 2: x  A B (Wait: in image row 2 has A on tens, B on units? Let's check: top right is A B C; second row is A B -> wait: top-right of second row is B, left is A! Actually A and B: left is A, right is B) -->
+  <text x="34" y="58">×</text>
+  <use href="#triA" x="126" y="60"/><use href="#triB" x="154" y="60"/>
+  <line x1="18" y1="76" x2="166" y2="76" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Row 3: C A B B? Let's check image: C, A, B, C (4 symbols: C, A, B, C) -->
+  <use href="#triC" x="70" y="96"/><use href="#triA" x="98" y="96"/><use href="#triB" x="126" y="96"/><use href="#triC" x="154" y="96"/>
+  <!-- Row 4: C A A B -->
+  <use href="#triC" x="42" y="128"/><use href="#triA" x="70" y="128"/><use href="#triA" x="98" y="128"/><use href="#triB" x="126" y="128"/>
+  <line x1="18" y1="146" x2="166" y2="146" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="42" y="172">3</text><text x="70" y="172">2</text><text x="98" y="172">8</text><text x="126" y="172">3</text><text x="154" y="172">2</text>
+
+  <!-- Right box: A C B x ? ? -->
+  <rect x="186" y="10" width="166" height="190" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.5"/>
+  <use href="#triA" x="276" y="30"/><use href="#triC" x="304" y="30"/><use href="#triB" x="332" y="30"/>
+  <text x="212" y="58">×</text>
+  <text x="304" y="64">?</text><text x="332" y="64">?</text>
+  <line x1="196" y1="76" x2="344" y2="76" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Row 3: C A C B -->
+  <use href="#triC" x="248" y="96"/><use href="#triA" x="276" y="96"/><use href="#triC" x="304" y="96"/><use href="#triB" x="332" y="96"/>
+  <!-- Row 4: C B B A -->
+  <use href="#triC" x="220" y="128"/><use href="#triB" x="248" y="128"/><use href="#triB" x="276" y="128"/><use href="#triA" x="304" y="128"/>
+  <line x1="196" y1="146" x2="344" y2="146" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="220" y="172">3</text><text x="248" y="172">3</text><text x="276" y="172">1</text><text x="304" y="172">5</text><text x="332" y="172">6</text>
+</svg>

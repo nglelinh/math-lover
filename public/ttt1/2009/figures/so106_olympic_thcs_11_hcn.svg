@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="none"/>
+  <rect x="40" y="30" width="220" height="140" fill="none" stroke="#0088cc" stroke-width="2"/>
+  <line x1="40" y1="30" x2="120" y2="75" stroke="#0088cc" stroke-width="1.8"/>
+  <line x1="260" y1="30" x2="120" y2="75" stroke="#0088cc" stroke-width="1.8"/>
+  <line x1="40" y1="170" x2="120" y2="75" stroke="#0088cc" stroke-width="1.8"/>
+  <line x1="260" y1="170" x2="120" y2="75" stroke="#0088cc" stroke-width="1.8"/>
+  <g font-family="sans-serif" font-size="14" font-weight="600" fill="#222">
+    <text x="32" y="23">B</text>
+    <text x="262" y="23">C</text>
+    <text x="32" y="187">A</text>
+    <text x="262" y="187">D</text>
+    <text x="116" y="65">O</text>
+  </g>
+  <g font-family="sans-serif" font-size="12" fill="#222">
+    <text x="68" y="62" transform="rotate(28 68,62)">30 cm</text>
+    <text x="175" y="68" transform="rotate(-17 175,68)">50 cm</text>
+    <text x="72" y="145" transform="rotate(-48 72,145)">40 cm</text>
+    <text x="180" y="128" transform="rotate(34 180,128)">x cm</text>
+  </g>
+</svg>
