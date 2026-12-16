@@ -5,6 +5,36 @@ title: Home
 
 {% include mezon-community.html %}
 
+<style>
+.site-preface{max-width:46rem;margin:0 auto 2rem;line-height:1.7}
+.site-preface h2{margin-top:0}
+.site-preface .site-preface-sign{text-align:right;font-style:italic}
+.site-preface details{margin-top:1rem;font-size:.95em;color:#555}
+[data-theme="dark"] .site-preface details{color:#b8c2cc}
+</style>
+
+<section class="site-preface" id="loi-tua" lang="vi">
+<h2>Lời tựa</h2>
+
+<p>Trang này gồm các bài học toán cho các em từ 8 đến 12 tuổi tự học hoặc học cùng bố mẹ, thầy cô, có hình minh họa, minh họa tương tác và một chương ôn thi vào lớp 6 dùng đề tuyển sinh của một số trường. Bên cạnh đó, trang số hóa các số cũ của Tạp chí Toán Tuổi Thơ và Toán Tuổi Thơ 1 (Tiểu học): gõ lại văn bản và công thức, vẽ lại hình, để các em và bố mẹ tìm và đọc dễ hơn trên điện thoại hay máy tính.</p>
+
+<p>Đây là việc làm phi lợi nhuận. Trang không có quảng cáo, không thu phí và không có nội dung trả tiền. Mỗi số, mỗi bài số hóa đều ghi rõ tạp chí, số báo và tên tác giả như trong bản in. Bản quyền các bài báo thuộc về Tạp chí Toán Tuổi Thơ (Nhà xuất bản Giáo dục Việt Nam) và các tác giả; đề thi thuộc về các trường đã ra đề. Trang chỉ lưu giữ và giúp các bài viết đến với nhiều người đọc hơn, không nhận nội dung là của mình.</p>
+
+<p>Trang không lưu hành bản PDF hay bản quét của tạp chí. Các bài chỉ được gõ lại văn bản, công thức và vẽ lại hình để đọc trực tuyến. Bạn đọc muốn có bản in gốc xin tìm đến tòa soạn Tạp chí Toán Tuổi Thơ và đơn vị phát hành.</p>
+
+<p>Nếu tòa soạn, nhà trường hoặc tác giả muốn gỡ một số báo, một đề thi hay một bài viết nào, xin nhắn cho nhóm qua clan Mezon ở khung phía trên, nhóm sẽ gỡ ngay. Bạn đọc thấy lỗi gõ, lỗi công thức, hình vẽ chưa đúng hay chỗ sai trong bài học cũng xin báo qua đó để nhóm sửa.</p>
+
+<p>Xin cảm ơn những người đã sáng lập Tạp chí Toán Tuổi Thơ, các thầy cô trong tòa soạn và các tác giả đã bỏ nhiều công sức viết nên những bài toán, câu đố hay cho học trò nhỏ suốt nhiều năm qua. Mong rằng các bài viết ấy sẽ còn đến tay thêm nhiều bạn đọc.</p>
+
+<p class="site-preface-sign">Nhóm thực hiện math-lover</p>
+
+<details lang="en">
+<summary>Preface (English)</summary>
+<p>This site offers mathematics lessons for children aged 8 to 12, for self-study or for learning with parents and teachers, with figures, interactive explainers and a chapter on preparing for the grade 6 entrance exams that uses past papers from several schools. It also digitizes back issues of the magazines Toán Tuổi Thơ and Toán Tuổi Thơ 1 (primary school), with the text and formulas retyped and the figures redrawn for easy reading online. It is non-profit: free to read, with no ads, no fees and no paid content. Every digitized issue and article credits the magazine and its authors. The copyright stays with Toán Tuổi Thơ (Vietnam Education Publishing House) and the authors, and the exam papers belong to the schools that set them. The site only keeps and shares the content and does not claim it. It does not distribute PDF files or scans of the magazine; readers who want the original printed issues should get them from the magazine and its publisher. If the editorial office, a school or an author wants something removed, please send a message through the Mezon clan above and it will be taken down promptly. Our thanks go to the founders, editors and authors of Toán Tuổi Thơ for their years of work.</p>
+</details>
+</section>
+
+
 {% assign page_list = site.categories.home | sort: "order" %}
 {% for page in page_list %}
     {% if page.order %}
