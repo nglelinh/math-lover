@@ -28,6 +28,7 @@ exclude:
   - SETUP.md
   - CONTRIBUTING.md
   - DEPLOYMENT.md
+  - tools
 
 # _routes.json is read by Cloudflare Pages (which paths invoke Functions).
 include:
