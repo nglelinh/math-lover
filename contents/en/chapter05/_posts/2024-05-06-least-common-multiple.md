@@ -40,7 +40,6 @@ You already know how to list multiples and how to find a GCF.
 
 Today we flip the question. Instead of “largest number that divides both,” we ask “smallest number that both divide.”
 
-![A number line for lining up skip-counts]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle

@@ -25,7 +25,6 @@ Before starting this lesson, children should be comfortable with:
 - Understanding of equality (knowing that 5 + 3 = 8)
 - Simple patterns and sequences
 
-![Number line diagram]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Introduction

@@ -17,7 +17,6 @@ A juice bottle says 1.5 liters. A race time says 9.25 seconds. A test score says
 
 Those numbers are not “broken.” They are a new way to write parts of a whole — cousins of the fractions you already know.
 
-![A number line for placing decimals in order]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Objectives

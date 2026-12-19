@@ -28,7 +28,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết tìm ước số của một số. Hôm nay, chúng ta sẽ học cách tìm ước chung nhé!
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học

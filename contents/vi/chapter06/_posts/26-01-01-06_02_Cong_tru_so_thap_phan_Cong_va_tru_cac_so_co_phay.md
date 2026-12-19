@@ -12,7 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách cộng và trừ các số thập phân với nhau!
 ![Cong tru so thap phan]({{ site.baseurl }}/img/chapter_img/chapter06/02_add_subtract_decimals.svg)
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu

@@ -19,7 +19,6 @@ Many children pick $$7.01$$ because “01 looks longer.” That is a trap.
 
 The point is a fence. We compare from the *left*, place by place — just as we do with whole numbers.
 
-![A number line for comparing decimals]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Objectives

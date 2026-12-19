@@ -40,7 +40,6 @@ Họ chọn **360°** cho một vòng tròn vì:
 - 360 = 1 × 2 × 3 × 4 × 5 × 6 (rất nhiều ước!)
 - 360 gần bằng số ngày trong năm (365 ngày)
 
-![Hình tròn — tất cả điểm cách tâm bằng nhau]({{ site.baseurl }}/img/generated/circle-parts.svg)
 **Câu chuyện thú vị:** Người Babylon thích số 60 vì nó chia hết cho nhiều số. Vì thế:
 - 1 giờ = 60 phút
 - 1 phút = 60 giây

@@ -12,7 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ ôn lại những gì đã học trong chương 5: số thập phân, tỉ số, phần trăm, đo lường, thời gian và tiền.
 ![On tap chuong 6]({{ site.baseurl }}/img/chapter_img/chapter06/10_chapter6_review.svg)
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu
@@ -105,7 +104,6 @@ $$6.000 \times 5 = 30.000$$
 ### Hoạt động 1: Giải toán tổng hợp
 **Bài toán 1:** Tính
 
-![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 $$12{,}6 + 8{,}35$$
 
 **Bài toán 2:** Một món đồ được giảm giá 20% từ 50.000 đồng. Hỏi giá mới là bao nhiêu?

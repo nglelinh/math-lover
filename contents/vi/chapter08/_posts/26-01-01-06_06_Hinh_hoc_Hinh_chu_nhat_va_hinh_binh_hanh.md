@@ -12,7 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá hai hình học đặc biệt - hình chữ nhật và hình bình hành!
 ![Hinh chu nhat hinh binh hanh]({{ site.baseurl }}/img/chapter_img/chapter06/06_rectangle_parallelogram.svg)
 
-![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 ---
 
 ## Mục tiêu
@@ -29,7 +28,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết về hình vuông và hình tam giác. Hôm nay, chúng ta sẽ học thêm về các hình mới nhé!
 
-![Hình vuông — bốn cạnh bằng nhau]({{ site.baseurl }}/img/generated/square-symmetry.svg)
 ---
 
 ## Khám phá toán học
@@ -75,7 +73,6 @@ Em đã biết về hình vuông và hình tam giác. Hôm nay, chúng ta sẽ h
 ### Hoạt động 1: Nhận biết hình
 Trong các hình sau, hình nào là hình chữ nhật, hình nào là hình bình hành?
 
-![Hình tròn — tất cả điểm cách tâm bằng nhau]({{ site.baseurl }}/img/generated/circle-parts.svg)
 ### Hoạt động 2: Tính chu vi và diện tích
 
 Tính chu vi và diện tích hình chữ nhật:

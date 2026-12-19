@@ -146,7 +146,6 @@ Biết tự kiểm tra như vậy giúp em ít nhầm công thức hơn.
 ### Hoạt động A: Cắt đôi hình chữ nhật
 Chuẩn bị:
 
-![Hình tròn — tất cả điểm cách tâm bằng nhau]({{ site.baseurl }}/img/generated/circle-parts.svg)
 - giấy kẻ ô vuông
 - kéo
 - bút chì

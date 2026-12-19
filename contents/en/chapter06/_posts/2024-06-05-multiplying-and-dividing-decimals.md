@@ -39,7 +39,6 @@ You already know how to add and subtract decimals and how to multiply whole numb
 
 Today the new move is: compute with the digits, then place the point by *counting decimal places*.
 
-![A number line for scaling hops]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle

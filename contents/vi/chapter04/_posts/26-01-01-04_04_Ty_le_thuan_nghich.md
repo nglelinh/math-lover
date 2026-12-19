@@ -13,7 +13,6 @@ hidden: true
 Trong bài học này, chúng ta sẽ học về mối quan hệ giữa các đại lượng!
 ![Ty le thuan nghich]({{ site.baseurl }}/img/chapter_img/chapter04/04_04_ty_le_thuan_nghich.svg)
 
-![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Mục tiêu
@@ -30,7 +29,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết về tỷ lệ. Hôm nay, chúng ta sẽ học về hai loại tỷ lệ nhé!
 
-![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Khám phá toán học
@@ -65,7 +63,6 @@ Em đã biết về tỷ lệ. Hôm nay, chúng ta sẽ học về hai loại t�
 ### Hoạt động 1: Tỷ lệ thuận
 Mua 2 cái bút giá 10.000 đ. Hỏi mua 5 cái giá bao nhiêu?
 
-![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 Giải: 5 × 10.000 / 2 = 25.000 đ
 
 ### Hoạt động 2: Tỷ lệ nghịch

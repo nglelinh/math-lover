@@ -23,7 +23,7 @@ The Royal Puzzle Master has arrived in the Fair Share Kingdom! "I challenge the 
 
 In this lesson, children will apply everything they've learned about fractions through engaging puzzles, riddles, and creative challenges. They'll develop problem-solving strategies, recognize patterns, think flexibly about fractions, and build confidence in their mathematical reasoning. This is where all their fraction knowledge comes together!
 
-![Pie chart for percentages]({{ site.baseurl }}/img/generated/pie-chart.svg)
+![Fraction bars comparing 1/2, 1/3, 1/4, and 1/6]({{ site.baseurl }}/img/generated/comparing-fractions.svg)
 ---
 
 ## Prerequisites
@@ -34,7 +34,6 @@ Before starting this lesson, children should be comfortable with:
 - Recognizing equivalent fractions (like 1/2 = 2/4)
 - Basic fraction operations in context
 
-![Balance scale for equations]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Story Opening

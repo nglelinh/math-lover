@@ -12,7 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách xem giờ và lịch như một người thông thái!
 ![Thoi gian xem dong ho va lich]({{ site.baseurl }}/img/chapter_img/chapter04/04_08_thoi_gian_xem_dong_ho_va_lich.svg)
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu
@@ -29,7 +28,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết các buổi trong ngày (sáng, trưa, chiều, tối). Hôm nay, chúng ta sẽ học xem giờ chính xác nhé!
 
-![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ---
 
 ## Khám phá toán học
@@ -74,7 +72,6 @@ Em hãy nhìn đồng hồ và cho biết:
 - Kim ngắn chỉ số nào?
 - Kim dài chỉ số nào?
 
-![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 ### Hoạt động 2: Tính khoảng thời gian
 
 Bạn Minh bắt đầu học bài lúc 7 giờ tối, học xong lúc 8 giờ 30 phút. Hỏi Minh học bao lâu?

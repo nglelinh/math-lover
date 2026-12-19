@@ -12,7 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá cách biểu diễn những phân số lớn hơn 1 một cách thú vị!
 ![Hon so]({{ site.baseurl }}/img/chapter_img/chapter05/09_mixed_numbers.svg)
 
-![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Mục tiêu
@@ -29,7 +28,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết cộng trừ phân số. Hôm nay, chúng ta sẽ học về những phân số lớn hơn 1 nhé!
 
-![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Khám phá toán học

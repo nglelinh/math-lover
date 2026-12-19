@@ -103,7 +103,6 @@ Bốn bóng đèn có thể đếm từ 0 đến 15. Bóng sáng là 1, bóng t�
 a) 7 → 111
 b) 10 → 1010
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ### Hoạt động 2: Đổi ngược
 
 Đổi các số nhị phân sau sang thập phân:

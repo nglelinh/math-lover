@@ -19,7 +19,7 @@ You could say “there are 5 more boys.” That is comparing by *subtracting*.
 
 You could also say “3 boys for every 2 girls.” That is comparing by *dividing*. That second sentence is a **ratio**.
 
-![A pie chart for comparing parts]({{ site.baseurl }}/img/generated/pie-chart.svg)
+![Visual ratio 2 : 3 and equivalent ratio 4 : 6]({{ site.baseurl }}/img/generated/ratio-blocks.svg)
 ---
 
 ## Objectives
@@ -39,7 +39,6 @@ You already know how to divide and how to compare two numbers.
 
 Today we use division as a *comparison language*, not only as a sharing tool.
 
-![A balance scale for fair comparisons]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Discovery Puzzle

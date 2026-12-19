@@ -28,7 +28,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết về ước số. Hôm nay, chúng ta sẽ học về một loại số đặc biệt nhé!
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học
@@ -84,7 +83,6 @@ Kiểm tra xem các số sau có phải là số nguyên tố không?
 - 9: Có ước là 1, 3, 9 → Không nguyên tố
 - 11: Có ước là 1 và 11 → Nguyên tố
 
-![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ### Hoạt động 2: Phân tích thành thừa số
 
 Phân tích các số sau thành các thừa số nguyên tố:

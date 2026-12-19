@@ -29,7 +29,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết giải phương trình đơn giản. Hôm nay, chúng ta sẽ học các phương trình khó hơn nhé!
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học
@@ -77,7 +76,6 @@ a) 2x + 8 = 20
 b) 4x - 5 = 15
 c) 3x + 9 = 18
 
-![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ### Hoạt động 2: Giải toán có lời văn
 
 Một túi kẹo nặng hơn túi bánh 200g. Biết túi kẹo nặng 500g, hỏi túi bánh nặng bao nhiêu?

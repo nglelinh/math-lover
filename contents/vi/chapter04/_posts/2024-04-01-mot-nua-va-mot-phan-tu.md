@@ -14,7 +14,7 @@ story_arc: Vương Quốc Chia Sẻ Công Bằng
 
 Hãy tưởng tượng bạn có một thanh socola ngon và muốn chia đều cho người bạn thân nhất. Làm thế nào để cắt sao cho cả hai đều nhận được lượng bằng nhau? Còn nếu muốn chia cho 3 người bạn thì sao? Chào mừng đến với thế giới tuyệt vời của **phân số**!
 
-![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
+![Một nửa (1/2) và một phần tư (1/4) — chia đều thành các phần bằng nhau]({{ site.baseurl }}/img/generated/halves-and-quarters.svg)
 ---
 
 ## Mục Tiêu
@@ -132,7 +132,6 @@ Cắt một cái pizza thành 4 phần bằng nhau. Mỗi phần là một phầ
 
 ## Hoạt Động Khám Phá Có Hướng Dẫn
 
-![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 <!-- vi-interactive:start -->
 {% include vi-interactive-lesson.html %}
 <!-- vi-interactive:end -->

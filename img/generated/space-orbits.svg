@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220">
+  <rect width="600" height="220" rx="14" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="300" y="28" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#f8fafc" text-anchor="middle">Geometry &amp; Distance in Space Orbits</text>
+  <ellipse cx="300" cy="122" rx="190" ry="62" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6,5"/>
+  <circle cx="240" cy="122" r="22" fill="#f59e0b"/>
+  <text x="240" y="158" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fde047" text-anchor="middle">Sun</text>
+  <circle cx="465" cy="92" r="11" fill="#3b82f6" stroke="#93c5fd" stroke-width="2"/>
+  <text x="465" y="74" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#93c5fd" text-anchor="middle">Planet</text>
+  <line x1="262" y1="119" x2="454" y2="94" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="360" y="98" font-family="system-ui,sans-serif" font-size="12" fill="#cbd5e1" text-anchor="middle">r (distance)</text>
+</svg>

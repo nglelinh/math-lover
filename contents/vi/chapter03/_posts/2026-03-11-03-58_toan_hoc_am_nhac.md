@@ -23,13 +23,12 @@ Trong bài học này, các em sẽ khám phá toán học trong âm nhạc.
 Âm nhạc có nhịp điệu và giai điệu!
 Cùng tìm hiểu nhé!
 
-![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
+![Phân số trong nhịp điệu âm nhạc: nốt tròn (1), nốt trắng (1/2), nốt đen (1/4)]({{ site.baseurl }}/img/generated/music-rhythm-fractions.svg)
 ---
 
 ## 1. Nhịp
 ### Các loại nhịp
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 - 4/4
 - 3/4
 - 6/8

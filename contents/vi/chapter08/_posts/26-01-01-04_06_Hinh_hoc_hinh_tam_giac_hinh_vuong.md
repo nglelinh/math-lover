@@ -69,7 +69,6 @@ Chu vi = 6 × 4 = 24cm
 ### Hoạt động 1: Vẽ tam giác
 Em hãy vẽ một tam giác có các cạnh 3cm, 4cm, 5cm và tính chu vi nhé!
 
-![Hình tròn — tất cả điểm cách tâm bằng nhau]({{ site.baseurl }}/img/generated/circle-parts.svg)
 ### Hoạt động 2: Đo góc
 
 Dùng thước đo góc để tìm các góc trong tam giác em vẽ.

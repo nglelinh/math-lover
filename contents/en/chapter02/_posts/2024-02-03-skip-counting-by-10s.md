@@ -15,7 +15,7 @@ Welcome to **Skip Counting by 10s - The Magic of Zero**! In this discovery lesso
 
 In this lesson, children will discover the easiest and most magical skip counting pattern of all - counting by 10s! They'll learn that every number ending in 0 is part of this special pattern, and how this connects to place value. This is the foundation for understanding our decimal number system.
 
-![Number line showing even and odd numbers]({{ site.baseurl }}/img/generated/number-line.svg)
+![Number line skip counting by 10s]({{ site.baseurl }}/img/generated/number-line-10s.svg)
 ---
 
 ## Prerequisites

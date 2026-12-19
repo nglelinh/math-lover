@@ -21,7 +21,6 @@ Các em hãy tưởng tượng:
 **Nếu không có toán học...**
 Thế giới sẽ như thế nào?
 
-![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 Cùng tìm hiểu thế giới viễn tưởng này!
 
 ---

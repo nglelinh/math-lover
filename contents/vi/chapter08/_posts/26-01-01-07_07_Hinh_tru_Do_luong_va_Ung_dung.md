@@ -12,7 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá hình trụ và các ứng dụng của nó trong cuộc sống!
 ![Hinh tru]({{ site.baseurl }}/img/chapter_img/chapter07/07_cylinder.svg)
 
-![Hình lập phương — khối 3D]({{ site.baseurl }}/img/generated/cube-3d.svg)
 ---
 
 ## Mục tiêu

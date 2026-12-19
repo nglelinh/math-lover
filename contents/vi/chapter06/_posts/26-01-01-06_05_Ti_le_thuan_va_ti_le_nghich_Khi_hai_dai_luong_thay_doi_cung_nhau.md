@@ -12,7 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá mối quan hệ đặc biệt giữa hai đại lượng khi chúng thay đổi cùng nhau!
 ![Ti le thuan nghich]({{ site.baseurl }}/img/chapter_img/chapter06/05_direct_inverse_proportion.svg)
 
-![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Mục tiêu

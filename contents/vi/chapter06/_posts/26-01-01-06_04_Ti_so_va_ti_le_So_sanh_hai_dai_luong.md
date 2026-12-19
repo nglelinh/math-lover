@@ -12,7 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách so sánh hai đại lượng một cách đặc biệt - qua tỉ số và tỷ lệ!
 ![Ti so ti le]({{ site.baseurl }}/img/chapter_img/chapter06/04_ratios_proportions.svg)
 
-![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Mục tiêu

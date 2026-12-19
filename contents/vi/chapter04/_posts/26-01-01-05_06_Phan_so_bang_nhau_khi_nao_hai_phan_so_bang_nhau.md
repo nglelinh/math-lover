@@ -12,7 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá khi nào hai phân số có giá trị bằng nhau!
 ![Phan so bang nhau]({{ site.baseurl }}/img/chapter_img/chapter05/06_equivalent_fractions.svg)
 
-![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Mục tiêu
@@ -29,7 +28,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết đọc và viết phân số. Hôm nay, chúng ta sẽ học về tính chất đặc biệt của phân số nhé!
 
-![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Khám phá toán học

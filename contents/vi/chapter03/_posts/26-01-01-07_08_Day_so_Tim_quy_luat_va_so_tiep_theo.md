@@ -28,7 +28,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết về số tự nhiên và phép cộng, nhân. Hôm nay, chúng ta sẽ học về các dãy số thú vị nhé!
 
-![Trục số — số chẵn và số lẻ]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học

@@ -13,7 +13,6 @@ hidden: true
 Trong bài học này, chúng ta sẽ ôn tập tất cả những gì đã học trong chương 8!
 ![On tap chuong 7]({{ site.baseurl }}/img/chapter_img/chapter07/10_chapter7_review.svg)
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu
@@ -30,7 +29,6 @@ Trong bài học này, em sẽ:
 
 Chúng ta đã học rất nhiều điều thú vị trong chương 8. Hôm nay, hãy cùng ôn tập nhé!
 
-![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ---
 
 ## Khám phá toán học

@@ -12,7 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá mối quan hệ thú vị giữa các con số - ước số và bội số!
 ![Uoc so va Boi so]({{ site.baseurl }}/img/chapter_img/chapter05/02_factors_multiples.svg)
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu
@@ -73,7 +72,6 @@ Tìm tất cả ước số của:
 - 8: 1, 2, 4, 8
 - 10: 1, 2, 5, 10
 
-![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ### Hoạt động 2: Tìm bội số
 
 Viết 5 bội số đầu tiên của:

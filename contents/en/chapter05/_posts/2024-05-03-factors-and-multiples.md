@@ -41,7 +41,6 @@ You already know how to multiply and how to share equally (divide).
 
 Today we look at the *relationship* those two operations create between numbers.
 
-![A number line for placing multiples in order]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle

@@ -15,7 +15,7 @@ Welcome to **Skip Counting by 5s - The Handy Five Times Table**! In this discove
 
 In this lesson, children will discover skip counting by 5s - one of the most useful patterns in mathematics! They'll learn that counting by 5s helps us count money, tell time on analog clocks, and makes multiplication much easier. This lesson builds on skip counting by 2s and extends pattern recognition skills.
 
-![Number line showing even and odd numbers]({{ site.baseurl }}/img/generated/number-line.svg)
+![Number line skip counting by 5s]({{ site.baseurl }}/img/generated/number-line-5s.svg)
 ---
 
 ## Prerequisites

@@ -19,7 +19,6 @@ A shop scale might write the same idea as $$0.25$$ of a kilogram.
 
 Same amount. Two costumes.
 
-![A pie chart showing parts of a whole]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Objectives
@@ -86,7 +85,6 @@ $$0.75 = 75/100 = 3/4$$
 
 A balance scale is a good picture: both sides can look different and still weigh the same.
 
-![A balance scale for equal amounts]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Guided Discovery Activities

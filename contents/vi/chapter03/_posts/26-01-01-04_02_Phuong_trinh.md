@@ -29,7 +29,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết về biến số. Hôm nay, chúng ta sẽ học cách giải phương trình nhé!
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học
@@ -89,7 +88,6 @@ a) x + 8 = 20
 b) x - 6 = 14
 c) x × 3 = 21
 
-![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ### Hoạt động 2: Kiểm tra
 
 Kiểm tra xem x = 5 có là nghiệm của:

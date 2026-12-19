@@ -76,7 +76,6 @@ Em hãy tính:
 - 8² = ?
 - 10² = ?
 
-![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 ### Hoạt động 2: Vẽ hình vuông
 
 Vẽ các hình vuông với:

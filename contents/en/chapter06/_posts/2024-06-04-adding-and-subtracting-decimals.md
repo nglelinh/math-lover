@@ -39,7 +39,6 @@ You already know how to add and subtract whole numbers, and you know decimal pla
 
 Today we combine the two: same columns, then the point drops straight down.
 
-![A number line for hops of tenths]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle

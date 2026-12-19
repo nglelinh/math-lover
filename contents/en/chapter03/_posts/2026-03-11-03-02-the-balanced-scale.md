@@ -25,7 +25,6 @@ Before starting this lesson, children should be comfortable with:
 - Understanding the concept of a variable from Lesson 3-01
 - Simple number sense within 20
 
-![Number line diagram]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Introduction

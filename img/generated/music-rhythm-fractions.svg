@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210">
+  <rect width="600" height="210" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="300" y="28" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Fractions in Music Rhythm (4/4 Time)</text>
+  <rect x="60" y="50" width="480" height="34" rx="5" fill="#3b82f6"/>
+  <text x="300" y="72" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Whole Note = 1 (4 beats)</text>
+  <rect x="60" y="96" width="236" height="34" rx="5" fill="#10b981"/>
+  <rect x="304" y="96" width="236" height="34" rx="5" fill="#10b981"/>
+  <text x="178" y="118" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1/2 (2 beats)</text>
+  <text x="422" y="118" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1/2 (2 beats)</text>
+  <rect x="60" y="142" width="114" height="34" rx="5" fill="#f59e0b"/>
+  <rect x="182" y="142" width="114" height="34" rx="5" fill="#f59e0b"/>
+  <rect x="304" y="142" width="114" height="34" rx="5" fill="#f59e0b"/>
+  <rect x="426" y="142" width="114" height="34" rx="5" fill="#f59e0b"/>
+  <text x="117" y="164" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1/4</text>
+  <text x="239" y="164" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1/4</text>
+  <text x="361" y="164" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1/4</text>
+  <text x="483" y="164" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1/4</text>
+</svg>

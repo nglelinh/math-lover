@@ -12,7 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ học cách nhân và chia các số thập phân với nhau!
 ![Nhan chia so thap phan]({{ site.baseurl }}/img/chapter_img/chapter06/03_multiply_divide_decimals.svg)
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu

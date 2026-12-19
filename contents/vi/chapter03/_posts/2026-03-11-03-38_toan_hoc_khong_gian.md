@@ -21,7 +21,7 @@ Các em có nhìn lên bầu trời đêm không?
 Những ngôi sao, Mặt Trăng, các hành tinh...
 **Toán học giúp chúng ta khám phá vũ trụ!**
 
-![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
+![Hình học quỹ đạo và khoảng cách trong không gian]({{ site.baseurl }}/img/generated/space-orbits.svg)
 Cùng tìm hiểu nhé!
 
 ---
@@ -29,7 +29,6 @@ Cùng tìm hiểu nhé!
 ## 1. Đo Khoảng Cách Đến Các Vì Sao
 ### Năm ánh sáng
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 Khoảng cách trong vũ trụ đo bằng **năm ánh sáng**!
 
 1 năm ánh sáng = khoảng 9.460 tỷ km!

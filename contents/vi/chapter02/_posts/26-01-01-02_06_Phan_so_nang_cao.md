@@ -13,7 +13,6 @@ hidden: true
 Trong bài học này, chúng ta sẽ học cách so sánh và cộng trừ phân số nâng cao!
 ![Phan so nang cao]({{ site.baseurl }}/img/chapter_img/chapter02/02_06_phan_so_nang_cao.svg)
 
-![Biểu đồ tròn — phần trăm]({{ site.baseurl }}/img/generated/pie-chart.svg)
 ---
 
 ## Mục tiêu
@@ -31,7 +30,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết cộng trừ phân số cùng mẫu. Hôm nay, chúng ta sẽ học nâng cao hơn nhé!
 
-![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ---
 
 ## Toán học qua các thời đại

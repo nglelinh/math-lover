@@ -30,7 +30,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết cộng, trừ, nhân, chia. Hôm nay, chúng ta sẽ dùng chữ cái để đại diện cho số nhé!
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học
@@ -63,7 +62,6 @@ Tìm x:
 - x - 3 = 12
 - x × 6 = 30
 
-![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ### Hoạt động 2: Viết biểu thức
 
 Viết biểu thức:

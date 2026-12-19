@@ -29,7 +29,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết tính diện tích hình chữ nhật và hình vuông. Hôm nay, chúng ta sẽ học thêm về các hình mới nhé!
 
-![Hình vuông — bốn cạnh bằng nhau]({{ site.baseurl }}/img/generated/square-symmetry.svg)
 ---
 
 ## Khám phá toán học

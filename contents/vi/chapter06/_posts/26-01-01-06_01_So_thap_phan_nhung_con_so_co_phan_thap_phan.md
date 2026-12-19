@@ -12,7 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá những con số thú vị hơn số nguyên - số thập phân!
 ![So thap phan]({{ site.baseurl }}/img/chapter_img/chapter06/01_decimal_numbers.svg)
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Mục tiêu
@@ -78,7 +77,6 @@ Viết các phân số thành số thập phân:
 - 7/100 = 0,07
 - 25/100 = 0,25
 
-![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 ### Hoạt động 2: Đọc số thập phân
 
 Đọc các số thập phân:

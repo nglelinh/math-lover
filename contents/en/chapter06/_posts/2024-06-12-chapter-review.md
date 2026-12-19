@@ -43,7 +43,6 @@ You have walked three trails:
 
 Everyday clock, calendar, money-counting, and measurement-unit lessons will live in **Chapter 11**. Today we review the number language those later stories will borrow.
 
-![A number line for placing the chapter’s numbers]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle
@@ -98,7 +97,6 @@ Ask three questions:
 - Are two quantities keeping the same relationship? Use a ratio or a unit rate.
 - Is the story “out of 100”? Use percent.
 
-![An abacus for careful multi-step work]({{ site.baseurl }}/img/generated/abacus.svg)
 ---
 
 ## Guided Discovery Activities

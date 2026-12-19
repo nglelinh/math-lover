@@ -19,7 +19,7 @@ Is today warmer or colder? How many degrees did the temperature change?
 
 Numbers smaller than zero are not a trick. They are a new part of the number family.
 
-![A number line labeled from negative nine to positive nine]({{ site.baseurl }}/img/generated/number-line.svg)
+![Integers on the number line from -9 to +9]({{ site.baseurl }}/img/generated/integers-number-line.svg)
 ---
 
 ## Objectives

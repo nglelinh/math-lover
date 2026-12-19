@@ -28,7 +28,6 @@ Hãy học các kỹ năng quan trọng!
 ## 1. Đọc Kỹ Đề Bài
 ### Bước 1
 
-![Cân đĩa — hai vế bằng nhau]({{ site.baseurl }}/img/generated/balance-scale.svg)
 - Đọc chậm
 - Hiểu từng câu
 - Tìm thông tin quan trọng

@@ -40,7 +40,6 @@ You already know how to find factors.
 
 Today we hunt for numbers that have *as few factors as possible* — but still more than one.
 
-![A number line for placing candidates]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle

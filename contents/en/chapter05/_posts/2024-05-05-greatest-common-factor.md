@@ -40,7 +40,6 @@ You already know how to list factors of a number.
 
 Today we compare two lists and keep only what they share — then pick the champion.
 
-![A number line for comparing sizes]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Discovery Puzzle

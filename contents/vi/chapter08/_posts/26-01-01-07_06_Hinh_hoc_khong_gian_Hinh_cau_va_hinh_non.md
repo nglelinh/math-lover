@@ -12,7 +12,6 @@ lesson_type: required
 Trong bài học này, chúng ta sẽ khám phá hai hình không gian thú vị - hình cầu và hình nón!
 ![Hinh cau hinh non]({{ site.baseurl }}/img/chapter_img/chapter07/06_sphere_cone.svg)
 
-![Hình tam giác]({{ site.baseurl }}/img/generated/triangle-types.svg)
 ---
 
 ## Mục tiêu
@@ -29,7 +28,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết về hình hộp chữ nhật và hình lập phương. Hôm nay, chúng ta sẽ học thêm về các hình mới nhé!
 
-![Hình vuông — bốn cạnh bằng nhau]({{ site.baseurl }}/img/generated/square-symmetry.svg)
 ---
 
 ## Khám phá toán học
@@ -81,7 +79,6 @@ V = (1/3) × 3.14 × 2² × 6
 ### Hoạt động 1: Nhận biết hình
 Tìm các đồ vật có dạng hình cầu và hình nón trong nhà.
 
-![Hình tròn — tất cả điểm cách tâm bằng nhau]({{ site.baseurl }}/img/generated/circle-parts.svg)
 ### Hoạt động 2: Tính thể tích hình cầu
 
 Tính thể tích hình cầu có bán kính 6cm.

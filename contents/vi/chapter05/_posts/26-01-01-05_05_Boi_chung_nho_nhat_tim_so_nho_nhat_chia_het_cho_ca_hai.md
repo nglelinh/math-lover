@@ -28,7 +28,6 @@ Trong bài học này, em sẽ:
 
 Em đã biết tìm bội số và UCLN. Hôm nay, chúng ta sẽ học về BCNN nhé!
 
-![Trục số — thứ tự các số]({{ site.baseurl }}/img/generated/number-line.svg)
 ---
 
 ## Khám phá toán học
@@ -84,7 +83,6 @@ Tìm BCNN của:
 - 4 và 7 → BCNN = 28
 - 6 và 8 → BCNN = 24
 
-![Bàn tính — cộng trừ nhanh]({{ site.baseurl }}/img/generated/abacus.svg)
 ### Hoạt động 2: Ứng dụng
 
 Hai bạn đến thư viện cùng ngày. Bạn thứ nhất đến mỗi 4 ngày, bạn thứ hai đến mỗi 6 ngày. Hỏi sau bao nhiêu ngày thì họ gặp nhau ở thư viện?
