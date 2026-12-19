@@ -15,6 +15,11 @@ layout: default
 {% assign display_chapter = page.sequence | default: page.chapter %}
 
 <div class="page">
+    <nav class="seo-breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">{% if current_lang == 'vi' %}Trang chủ{% else %}Home{% endif %}</a>
+    <span aria-hidden="true">/</span>
+    <span>{{ page.title }}</span>
+  </nav>
   <h1>{{ display_chapter }}. {{ page.title }}</h1>
 
   <div class="chapter-overview">
