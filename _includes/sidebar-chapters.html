@@ -67,13 +67,6 @@
               </a>
             {% endfor %}
             {% if menu_posts.size == 0 %}
-              <span class="sidebar-nav-item sidebar-nav-subitem sidebar-nav-empty">
-                {% if current_lang == 'vi' %}
-                  Chương này chưa có bài học.
-                {% else %}
-                  This chapter has no lessons yet.
-                {% endif %}
-              </span>
             {% endif %}
           </div>
         </div>
@@ -127,14 +120,6 @@
     <!-- Nếu không có nội dung cho ngôn ngữ hiện tại, hiển thị thông báo -->
     {% assign visible_pages = pages_list | where_exp: "node", "node.hidden != true and node.layout == 'page'" %}
     {% if visible_pages.size == 0 %}
-      <div class="sidebar-nav-item" style="color: #999; font-style: italic;">
-        {% if current_lang == 'vi' %}
-          Nội dung tiếng Việt đang được cập nhật...
-        {% else %}
-          Content is being updated...
-        {% endif %}
-      </div>
-      
       <!-- Hiển thị link chuyển sang ngôn ngữ có nội dung -->
       {% assign other_lang = current_lang == 'en' ? 'vi' : 'en' %}
       {% assign other_pages = site.pages | where: "lang", other_lang | sort: "chapter" | sort: "sequence" %}
