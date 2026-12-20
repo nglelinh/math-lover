@@ -134,7 +134,7 @@ E. Exactly two obtuse triangles can be constructed.
 
 (1) $$AB = AC$$ &emsp; (2) $$\angle ABC = \angle ACB$$ &emsp; (3) $$AD \perp BC$$ &emsp; (4) $$\angle BAD = \angle CAD$$
 
-*(Còn tiếp trang 9 — phần tiếp theo câu 28–30 từ trang 6 đã được lưu sẵn tại `/tmp/ttt_work_196/cont_p06_itmc2019.md` để ghép sau khi số hóa trang 9.)*
+*(Còn tiếp trang 9.)*
 
 How many above statements are (is) true?
 
