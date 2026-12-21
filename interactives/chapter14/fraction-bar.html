@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Cộng hai phân số bằng thanh chia</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #ffffff; color: #111827; }
+  .wrap { padding: 16px; max-width: 720px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 14px; }
+  .ctrl { display: flex; align-items: center; gap: 6px; font-size: 0.95rem; }
+  select, button { padding: 4px 10px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; font-size: 0.95rem; cursor: pointer; }
+  button.active { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
+  .bar-row { margin: 12px 0; }
+  .bar-label { font-size: 0.9rem; color: #334155; margin-bottom: 4px; font-weight: 600; }
+  .bar { display: flex; height: 34px; border: 1.5px solid #334155; border-radius: 6px; overflow: hidden; background: #f1f5f9; }
+  .seg { border-right: 1px solid rgba(15,23,42,0.22); transition: background 0.2s; }
+  .seg:last-child { border-right: none; }
+  .fill-a { background: #3b82f6; }
+  .fill-b { background: #f59e0b; }
+  .out { margin-top: 14px; padding: 10px 14px; border-radius: 8px; background: #f8fafc; border: 1px solid #e2e8f0; font-size: 1rem; line-height: 1.5; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="controls">
+    <div class="ctrl">
+      <span>Phân số 1:</span>
+      <select id="a_num"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+      <span>/</span>
+      <select id="a_den"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+    </div>
+    <div class="ctrl">
+      <span>Phân số 2:</span>
+      <select id="b_num"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+      <span>/</span>
+      <select id="b_den"><option selected>3</option><option>2</option><option>4</option><option>5</option><option>6</option></select>
+    </div>
+    <button id="btn_common" type="button">Quy đồng mẫu chung</button>
+  </div>
+
+  <div class="bar-row">
+    <div class="bar-label" id="lbl_a"></div>
+    <div class="bar" id="bar_a"></div>
+  </div>
+  <div class="bar-row">
+    <div class="bar-label" id="lbl_b"></div>
+    <div class="bar" id="bar_b"></div>
+  </div>
+  <div class="bar-row">
+    <div class="bar-label" id="lbl_sum"></div>
+    <div class="bar" id="bar_sum"></div>
+  </div>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  var commonMode = false;
+  function gcd(x, y) { return y === 0 ? x : gcd(y, x % y); }
+  function lcm(x, y) { return (x * y) / gcd(x, y); }
+  function renderBar(el, total, countA, countB) {
+    el.innerHTML = "";
+    for (var i = 0; i < total; i++) {
+      var d = document.createElement("div");
+      d.className = "seg" + (i < countA ? " fill-a" : (i < countA + countB ? " fill-b" : ""));
+      d.style.flex = "1";
+      el.appendChild(d);
+    }
+  }
+  function update() {
+    var an = +document.getElementById("a_num").value;
+    var ad = +document.getElementById("a_den").value;
+    var bn = +document.getElementById("b_num").value;
+    var bd = +document.getElementById("b_den").value;
+    if (an >= ad) { an = ad - 1; document.getElementById("a_num").value = an; }
+    if (bn >= bd) { bn = bd - 1; document.getElementById("b_num").value = bn; }
+    var m = lcm(ad, bd);
+    var ka = an * (m / ad);
+    var kb = bn * (m / bd);
+    var sumN = ka + kb;
+    var g = gcd(sumN, m);
+    var simN = sumN / g, simD = m / g;
+
+    if (commonMode) {
+      document.getElementById("lbl_a").textContent = "Thanh 1 (quy đồng): " + an + "/" + ad + " = " + ka + "/" + m;
+      document.getElementById("lbl_b").textContent = "Thanh 2 (quy đồng): " + bn + "/" + bd + " = " + kb + "/" + m;
+      renderBar(document.getElementById("bar_a"), m, ka, 0);
+      renderBar(document.getElementById("bar_b"), m, 0, kb);
+    } else {
+      document.getElementById("lbl_a").textContent = "Thanh 1 (gốc): " + an + "/" + ad;
+      document.getElementById("lbl_b").textContent = "Thanh 2 (gốc): " + bn + "/" + bd;
+      renderBar(document.getElementById("bar_a"), ad, an, 0);
+      renderBar(document.getElementById("bar_b"), bd, 0, bn);
+    }
+
+    var wholeBars = Math.max(1, Math.ceil(sumN / m));
+    document.getElementById("lbl_sum").textContent = "Ghép lại trên lưới mẫu chung " + m + " (" + wholeBars + " thanh đơn vị):";
+    renderBar(document.getElementById("bar_sum"), wholeBars * m, ka, kb);
+
+    var txt = an + "/" + ad + " + " + bn + "/" + bd + " = " + ka + "/" + m + " + " + kb + "/" + m + " = " + sumN + "/" + m;
+    if (g > 1) txt += " = " + simN + "/" + simD;
+    if (simN > simD) txt += " (lớn hơn 1 đơn vị!)";
+    document.getElementById("out").innerHTML = "<b>Kết quả:</b> " + txt;
+  }
+  document.getElementById("btn_common").addEventListener("click", function() {
+    commonMode = !commonMode;
+    this.classList.toggle("active", commonMode);
+    this.textContent = commonMode ? "Xem lại thanh gốc" : "Quy đồng mẫu chung";
+    update();
+  });
+  ["a_num","a_den","b_num","b_den"].forEach(function(id) {
+    document.getElementById(id).addEventListener("change", update);
+  });
+  update();
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

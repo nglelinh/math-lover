@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Thước đo góc</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 600px; }
+  .bar { display: flex; gap: 12px; align-items: center; margin-bottom: 8px; font-size: 0.95rem; }
+  svg { width: 100%; max-width: 440px; height: auto; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; display: block; }
+  .out { margin-top: 8px; font-size: 0.98rem; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <label>Số đo góc: <b id="vd">60°</b> <input id="sd" type="range" min="0" max="180" step="1" value="60"></label>
+  </div>
+  <svg id="svg" viewBox="0 0 360 220"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  function draw() {
+    var deg = +document.getElementById("sd").value;
+    document.getElementById("vd").textContent = deg + "°";
+    var cx = 180, cy = 185, R = 140;
+    var rad = deg * Math.PI / 180;
+    var html = '<path d="M '+(cx-R)+' '+cy+' A '+R+' '+R+' 0 0 1 '+(cx+R)+' '+cy+' Z" fill="#fef3c7" fill-opacity="0.45" stroke="#94a3b8" stroke-width="1.5"/>';
+    for (var d = 0; d <= 180; d += 10) {
+      var r = d * Math.PI / 180;
+      var x1 = cx + (R - 10) * Math.cos(r), y1 = cy - (R - 10) * Math.sin(r);
+      var x2 = cx + R * Math.cos(r), y2 = cy - R * Math.sin(r);
+      html += '<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="#64748b" stroke-width="'+(d%30===0?2:1)+'"/>';
+      if (d % 30 === 0) {
+        var tx = cx + (R - 24) * Math.cos(r), ty = cy - (R - 24) * Math.sin(r);
+        html += '<text x="'+tx+'" y="'+(ty+4)+'" text-anchor="middle" font-size="11" fill="#334155">'+d+'°</text>';
+      }
+    }
+    html += '<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+R+15)+'" y2="'+cy+'" stroke="#1e293b" stroke-width="3"/>';
+    var px = cx + (R + 10) * Math.cos(rad), py = cy - (R + 10) * Math.sin(rad);
+    html += '<line x1="'+cx+'" y1="'+cy+'" x2="'+px+'" y2="'+py+'" stroke="#2563eb" stroke-width="3"/>';
+    html += '<circle cx="'+cx+'" cy="'+cy+'" r="4.5" fill="#dc2626"/>';
+    document.getElementById("svg").innerHTML = html;
+    var kind = deg === 0 ? "Góc không (0°)" : (deg < 90 ? "Góc nhọn (< 90°)" : (deg === 90 ? "Góc vuông (= 90°)" : (deg < 180 ? "Góc tù (90° < x < 180°)" : "Góc bẹt (= 180°)")));
+    document.getElementById("out").innerHTML = "<b>Phân loại:</b> " + kind;
+  }
+  document.getElementById("sd").addEventListener("input", draw);
+  draw();
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

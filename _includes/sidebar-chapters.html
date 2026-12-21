@@ -1,77 +1,66 @@
 {% comment %} Chapter rows of the sidebar (needs current_lang and page). Pre-rendered once per language by _plugins/site_indexes.rb
    for pages outside every chapter (most of them: the Toán Tuổi Thơ issues/articles), see sidebar.html. {% endcomment %}
+    {% assign pages_list = site.data.chapter_pages_by_lang[current_lang] %}
+    {% if pages_list == nil %}
+      {% assign unsorted_pages = site.pages | where: "lang", current_lang | where: "layout", "page" %}
+      {% assign sequenced_pages = unsorted_pages | where_exp: "node", "node.sequence" | sort: "sequence" %}
+      {% assign unsequenced_pages = unsorted_pages | where_exp: "node", "node.sequence == nil" | sort: "chapter" %}
+      {% assign pages_list = sequenced_pages | concat: unsequenced_pages %}
+    {% endif %}
     {% assign lang_posts = site.posts | where: "lang", current_lang %}
-    {% assign unsorted_pages = site.pages | where: "lang", current_lang | where: "layout", "page" %}
-    {% assign sequenced_pages = unsorted_pages | where_exp: "node", "node.sequence" | sort: "sequence" %}
-    {% assign unsequenced_pages = unsorted_pages | where_exp: "node", "node.sequence == nil" | sort: "chapter" %}
-    {% assign pages_list = sequenced_pages | concat: unsequenced_pages %}
     {% assign known_chapters = "|" %}
 
-    <!-- Mỗi chương là một mục menu; submenu lấy mọi bài của ngôn ngữ hiện tại, theo order. -->
-    {% for node in pages_list %}
-      {% if node.title != null and node.chapter %}
-        {% assign known_chapters = known_chapters | append: node.chapter | append: "|" %}
-        {% assign full_name = node.chapter | prepend: "chapter" %}
-        {% assign chapter_posts = lang_posts | where: "chapter", node.chapter %}
-        {% if chapter_posts == nil or chapter_posts.size == 0 %}
-          {% assign chapter_posts = site.categories[full_name] | where: "lang", current_lang %}
-        {% endif %}
-        {% if chapter_posts == nil %}
-          {% assign chapter_posts = "" | split: "" %}
-        {% endif %}
-        {% assign visible_posts = chapter_posts | where_exp: "post", "post.hidden != true" | sort: "title" | sort: "order" %}
-        {% assign archived_posts = chapter_posts | where_exp: "post", "post.hidden == true" | sort: "title" | sort: "order" %}
-        {% if visible_posts == nil %}
-          {% assign visible_posts = "" | split: "" %}
-        {% endif %}
-        {% if archived_posts == nil %}
-          {% assign archived_posts = "" | split: "" %}
-        {% endif %}
-        {% assign menu_posts = visible_posts | concat: archived_posts %}
-        {% assign submenu_id = "sidebar-submenu-" | append: current_lang | append: "-" | append: node.chapter %}
-        {% assign is_current_chapter = false %}
-        {% if page.chapter == node.chapter %}
-          {% assign is_current_chapter = true %}
-        {% endif %}
-        {% assign display_chapter = node.sequence | default: node.chapter %}
-
-        <div class="sidebar-nav-group{% if is_current_chapter %} is-open{% endif %}">
-          <div class="sidebar-nav-group-heading">
-            <a class="sidebar-nav-item sidebar-nav-chapter{% if page.url == node.url %} active{% endif %}" href="{{ node.url | absolute_url }}">
-              <span class="sidebar-nav-title-row">
-                <span class="sidebar-nav-chapter-label">{{ display_chapter }}. {{ node.title }}</span>
-              </span>
-            </a>
-            <button
-              class="sidebar-submenu-toggle"
-              type="button"
-              aria-controls="{{ submenu_id }}"
-              aria-expanded="{% if is_current_chapter %}true{% else %}false{% endif %}"
-              aria-label="{% if current_lang == 'vi' %}Ẩn hiện danh sách bài học chương {{ display_chapter }}{% else %}Toggle lessons for chapter {{ display_chapter }}{% endif %}">
-              <span class="sr-only">
-                {% if current_lang == 'vi' %}
-                  Ẩn hiện danh sách bài học chương {{ display_chapter }}
-                {% else %}
-                  Toggle lessons for chapter {{ display_chapter }}
-                {% endif %}
-              </span>
-            </button>
-          </div>
-
-          <div class="sidebar-submenu" id="{{ submenu_id }}"{% unless is_current_chapter %} hidden{% endunless %}>
-            {% for post in menu_posts %}
-              <a class="sidebar-nav-item sidebar-nav-subitem{% if post.hidden %} is-archived{% endif %}{% if page.url == post.url %} active{% endif %}" href="{{ post.url | absolute_url }}" title="{{ post.title | escape }}">
-                <span class="sidebar-nav-subitem-inner">
-                  <span class="sidebar-nav-subitem-title">{{ post.title }}</span>
-                </span>
-              </a>
-            {% endfor %}
-            {% if menu_posts.size == 0 %}
+    {% if site.data.course_parts.parts.size > 0 %}
+      {% for part in site.data.course_parts.parts %}
+        {% assign has_part_chapters = false %}
+        {% for num in part.chapters %}
+          {% assign want = num | plus: 0 | append: "" %}
+          {% for node in pages_list %}
+            {% if node.title != null and node.chapter %}
+              {% assign node_key = node.chapter | plus: 0 | append: "" %}
+              {% if node_key == want %}
+                {% assign has_part_chapters = true %}
+                {% break %}
+              {% endif %}
             {% endif %}
+          {% endfor %}
+          {% if has_part_chapters %}{% break %}{% endif %}
+        {% endfor %}
+        {% if has_part_chapters %}
+          <div class="sidebar-subsection">
+            <h5 class="sidebar-part-heading">{% if current_lang == "vi" %}{{ part.title_vi }}{% else %}{{ part.title_en | default: part.title_vi }}{% endif %}</h5>
+            {% for num in part.chapters %}
+              {% assign want = num | plus: 0 | append: "" %}
+              {% for node in pages_list %}
+                {% if node.title != null and node.chapter %}
+                  {% assign node_key = node.chapter | plus: 0 | append: "" %}
+                  {% if node_key == want %}
+                    {% assign known_chapters = known_chapters | append: node.chapter | append: "|" %}
+                    {% include sidebar-chapter-item.html node=node %}
+                  {% endif %}
+                {% endif %}
+              {% endfor %}
+            {% endfor %}
           </div>
-        </div>
-      {% endif %}
-    {% endfor %}
+        {% endif %}
+      {% endfor %}
+      {% for node in pages_list %}
+        {% if node.title != null and node.chapter %}
+          {% assign ch_marker = "|" | append: node.chapter | append: "|" %}
+          {% unless known_chapters contains ch_marker %}
+            {% assign known_chapters = known_chapters | append: node.chapter | append: "|" %}
+            {% include sidebar-chapter-item.html node=node %}
+          {% endunless %}
+        {% endif %}
+      {% endfor %}
+    {% else %}
+      {% for node in pages_list %}
+        {% if node.title != null and node.chapter %}
+          {% assign known_chapters = known_chapters | append: node.chapter | append: "|" %}
+          {% include sidebar-chapter-item.html node=node %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
 
     {% assign orphan_chapters = "" | split: "" %}
     {% for post in lang_posts %}
@@ -116,11 +105,9 @@
         </div>
       </div>
     {% endfor %}
-    
-    <!-- Nếu không có nội dung cho ngôn ngữ hiện tại, hiển thị thông báo -->
+
     {% assign visible_pages = pages_list | where_exp: "node", "node.hidden != true and node.layout == 'page'" %}
     {% if visible_pages.size == 0 %}
-      <!-- Hiển thị link chuyển sang ngôn ngữ có nội dung -->
       {% assign other_lang = current_lang == 'en' ? 'vi' : 'en' %}
       {% assign other_pages = site.pages | where: "lang", other_lang | sort: "chapter" | sort: "sequence" %}
       {% if other_pages.size > 0 %}
@@ -135,4 +122,3 @@
         </div>
       {% endif %}
     {% endif %}
-    

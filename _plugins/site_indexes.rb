@@ -1,21 +1,6 @@
 # frozen_string_literal: true
 
-# Sidebar chapter rows, computed ONCE per build.
-#
-# _includes/sidebar.html used to rebuild the whole chapter menu (every lesson of the language,
-# ~125 KB of HTML) by scanning site.pages / site.posts for every one of the ~2,500 pages, which is
-# O(N^2). Most pages (Toán Tuổi Thơ issues and articles, home, tools...) are outside every chapter,
-# so they all get exactly the same chapter rows. This generator runs after every other generator
-# (priority :lowest) and publishes in site.data:
-#
-#   sidebar_chapters_html[lang]   _includes/sidebar-chapters.html rendered for a page with no chapter
-#                                 and a URL that is not in the menu
-#   sidebar_menu_urls[lang]       "|url|url|...|" of every chapter page and lesson of that language
-#                                 (pages whose URL is in the menu render the rows themselves)
-#
-# The rows are rendered with the same include, so the output is identical to the inline rendering.
-# sidebar.html falls back to rendering the include when the cache is missing.
-
+# Sidebar chapter rows and chapter-post lookup, computed ONCE per build.
 module Jekyll
   class SiteIndexes < Generator
     safe true
@@ -27,11 +12,45 @@ module Jekyll
       langs |= site.posts.docs.map { |d| d.data["lang"] }.compact.map(&:to_s)
       langs.uniq!
 
+      # Precompute chapter_pages_by_lang and chapter_posts_by_lang_chapter once (O(N))
+      chapter_pages_by_lang = {}
+      chapter_posts_by_lang_chapter = {}
+      langs.each do |lang|
+        in_lang_pages = site.pages.select { |p| p.data["lang"].to_s == lang && p.data["layout"] == "page" }
+        sequenced = in_lang_pages.select { |p| !p.data["sequence"].nil? }.sort_by { |p| p.data["sequence"].to_i }
+        unsequenced = in_lang_pages.select { |p| p.data["sequence"].nil? }.sort_by { |p| p.data["chapter"].to_s }
+        chapter_pages_by_lang[lang] = sequenced + unsequenced
+
+        in_lang_posts = site.posts.docs.select { |d| d.data["lang"].to_s == lang }
+        groups = {}
+        in_lang_posts.each do |post|
+          ch = post.data["chapter"]
+          next if ch.nil?
+          key = ch.to_s
+          (groups[key] ||= []) << post
+          # Also index by normalized integer string ("04" and "4") if numeric
+          if key =~ /\A\d+\z/
+            nkey = key.to_i.to_s
+            (groups[nkey] ||= []) << post if nkey != key
+          end
+        end
+        groups.each do |k, list|
+          list.uniq!
+          vis = list.reject { |p| p.data["hidden"] == true }.sort_by { |p| [p.data["order"].to_i, p.data["title"].to_s] }
+          arc = list.select { |p| p.data["hidden"] == true }.sort_by { |p| [p.data["order"].to_i, p.data["title"].to_s] }
+          groups[k] = vis + arc
+        end
+        chapter_posts_by_lang_chapter[lang] = groups
+      end
+
+      site.data["chapter_pages_by_lang"] = chapter_pages_by_lang
+      site.data["chapter_posts_by_lang_chapter"] = chapter_posts_by_lang_chapter
+
       html = {}
       urls = {}
       template = Liquid::Template.parse("{% include sidebar-chapters.html %}")
       langs.each do |lang|
-        menu = site.pages.select { |p| p.data["lang"].to_s == lang }.map(&:url)
+        menu = site.pages.select { |p| p.data["lang"].to_s == lang && p.data["layout"] == "page" && !p.data["chapter"].nil? }.map(&:url)
         menu += site.posts.docs.select { |d| d.data["lang"].to_s == lang }.map(&:url)
         urls[lang] = "|" + menu.uniq.join("|") + "|"
         payload = site.site_payload

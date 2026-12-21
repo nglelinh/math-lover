@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Mặt phẳng toạ độ Oxy</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.92rem; }
+  svg { width: 100%; height: 260px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; cursor: crosshair; }
+  .out { margin-top: 8px; font-size: 0.95rem; font-weight: 600; color: #1e3a8a; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">Bấm vào lưới toạ độ để đặt điểm M(x₀; y₀) và xem góc phần tư tương ứng:</div>
+  <svg id="svg" viewBox="0 0 360 260"></svg>
+  <div class="out" id="out">M(3; 2) — Góc phần tư thứ I</div>
+</div>
+<script>
+  var mx = 3, my = 2;
+  var svg = document.getElementById("svg");
+  function render() {
+    var ox = 180, oy = 130, u = 22;
+    var h = '';
+    for (var i = -7; i <= 7; i++) {
+      h += '<line x1="'+(ox+i*u)+'" y1="10" x2="'+(ox+i*u)+'" y2="250" stroke="#e2e8f0"/>';
+      if (i !== 0 && i % 2 === 0) h += '<text x="'+(ox+i*u)+'" y="'+(oy+14)+'" text-anchor="middle" font-size="10" fill="#64748b">'+i+'</text>';
+    }
+    for (var j = -5; j <= 5; j++) {
+      h += '<line x1="15" y1="'+(oy-j*u)+'" x2="345" y2="'+(oy-j*u)+'" stroke="#e2e8f0"/>';
+      if (j !== 0 && j % 2 === 0) h += '<text x="'+(ox-10)+'" y="'+(oy-j*u+4)+'" text-anchor="end" font-size="10" fill="#64748b">'+j+'</text>';
+    }
+    h += '<line x1="15" y1="'+oy+'" x2="345" y2="'+oy+'" stroke="#334155" stroke-width="1.8"/>';
+    h += '<line x1="'+ox+'" y1="10" x2="'+ox+'" y2="250" stroke="#334155" stroke-width="1.8"/>';
+    h += '<text x="338" y="'+(oy-6)+'" font-size="11" font-weight="700">x</text>';
+    h += '<text x="'+(ox+8)+'" y="20" font-size="11" font-weight="700">y</text>';
+    h += '<text x="'+(ox-12)+'" y="'+(oy+13)+'" font-size="10">O</text>';
+
+    var px = ox + mx*u, py = oy - my*u;
+    h += '<line x1="'+px+'" y1="'+oy+'" x2="'+px+'" y2="'+py+'" stroke="#dc2626" stroke-dasharray="4"/>';
+    h += '<line x1="'+ox+'" y1="'+py+'" x2="'+px+'" y2="'+py+'" stroke="#dc2626" stroke-dasharray="4"/>';
+    h += '<circle cx="'+px+'" cy="'+py+'" r="5.5" fill="#dc2626"/>';
+    h += '<text x="'+(px+8)+'" y="'+(py-6)+'" font-size="12" font-weight="700" fill="#dc2626">M('+mx+'; '+my+')</text>';
+    svg.innerHTML = h;
+
+    var q = "";
+    if (mx === 0 && my === 0) q = "Gốc toạ độ O";
+    else if (mx === 0) q = "Nằm trên trục tung Oy";
+    else if (my === 0) q = "Nằm trên trục hoành Ox";
+    else if (mx > 0 && my > 0) q = "Góc phần tư thứ I";
+    else if (mx < 0 && my > 0) q = "Góc phần tư thứ II";
+    else if (mx < 0 && my < 0) q = "Góc phần tư thứ III";
+    else q = "Góc phần tư thứ IV";
+    document.getElementById("out").textContent = "M(" + mx + "; " + my + ") — Hoành độ x = " + mx + ", Tung độ y = " + my + " (" + q + ")";
+  }
+  svg.onclick = function (e) {
+    var rect = svg.getBoundingClientRect();
+    var sx = (e.clientX - rect.left) * 360 / rect.width;
+    var sy = (e.clientY - rect.top) * 260 / rect.height;
+    mx = Math.max(-7, Math.min(7, Math.round((sx - 180) / 22)));
+    my = Math.max(-5, Math.min(5, Math.round((130 - sy) / 22)));
+    render();
+  };
+  render();
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

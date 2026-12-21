@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Nhân đa thức bằng mô hình diện tích</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.94rem; }
+  input[type="number"] { width: 50px; padding: 4px 6px; border: 1px solid #cbd5e1; border-radius: 6px; }
+  svg { width: 100%; height: 220px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .eq { margin-top: 10px; font-size: 1rem; font-weight: 700; color: #1e3a8a; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <span>(</span>
+    <input type="number" id="a" value="2" min="1" max="4"><span>x +</span>
+    <input type="number" id="b" value="3" min="1" max="6"><span>) · (</span>
+    <input type="number" id="c" value="1" min="1" max="4"><span>x +</span>
+    <input type="number" id="d" value="2" min="1" max="6"><span>)</span>
+  </div>
+  <svg id="svg" viewBox="0 0 540 220"></svg>
+  <div class="eq" id="eq"></div>
+</div>
+<script>
+  function render() {
+    var a = Math.max(1, Math.min(4, parseInt(document.getElementById("a").value, 10) || 1));
+    var b = Math.max(1, Math.min(6, parseInt(document.getElementById("b").value, 10) || 1));
+    var c = Math.max(1, Math.min(4, parseInt(document.getElementById("c").value, 10) || 1));
+    var d = Math.max(1, Math.min(6, parseInt(document.getElementById("d").value, 10) || 1));
+
+    var xUnit = 46;
+    var cUnit = 16;
+    var w1 = a * xUnit, w2 = b * cUnit;
+    var h1 = c * xUnit, h2 = d * cUnit;
+    var ox = 70, oy = 32;
+
+    var html = '';
+    html += '<rect x="' + ox + '" y="' + oy + '" width="' + w1 + '" height="' + h1 + '" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>';
+    html += '<text x="' + (ox + w1/2) + '" y="' + (oy + h1/2 + 5) + '" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">' + (a*c) + 'x²</text>';
+
+    html += '<rect x="' + (ox + w1) + '" y="' + oy + '" width="' + w2 + '" height="' + h1 + '" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>';
+    html += '<text x="' + (ox + w1 + w2/2) + '" y="' + (oy + h1/2 + 5) + '" text-anchor="middle" font-size="13" font-weight="700" fill="#14532d">' + (b*c) + 'x</text>';
+
+    html += '<rect x="' + ox + '" y="' + (oy + h1) + '" width="' + w1 + '" height="' + h2 + '" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>';
+    html += '<text x="' + (ox + w1/2) + '" y="' + (oy + h1 + h2/2 + 5) + '" text-anchor="middle" font-size="13" font-weight="700" fill="#14532d">' + (a*d) + 'x</text>';
+
+    html += '<rect x="' + (ox + w1) + '" y="' + (oy + h1) + '" width="' + w2 + '" height="' + h2 + '" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5"/>';
+    html += '<text x="' + (ox + w1 + w2/2) + '" y="' + (oy + h1 + h2/2 + 5) + '" text-anchor="middle" font-size="13" font-weight="700" fill="#854d0e">' + (b*d) + '</text>';
+
+    html += '<text x="' + (ox + w1/2) + '" y="' + (oy - 8) + '" text-anchor="middle" font-size="12" fill="#334155">' + a + 'x</text>';
+    html += '<text x="' + (ox + w1 + w2/2) + '" y="' + (oy - 8) + '" text-anchor="middle" font-size="12" fill="#334155">' + b + '</text>';
+    html += '<text x="' + (ox - 10) + '" y="' + (oy + h1/2 + 4) + '" text-anchor="end" font-size="12" fill="#334155">' + c + 'x</text>';
+    html += '<text x="' + (ox - 10) + '" y="' + (oy + h1 + h2/2 + 4) + '" text-anchor="end" font-size="12" fill="#334155">' + d + '</text>';
+
+    document.getElementById("svg").innerHTML = html;
+    var ac = a * c, mid = b * c + a * d, bd = b * d;
+    document.getElementById("eq").textContent =
+      "(" + a + "x + " + b + ")(" + c + "x + " + d + ") = " + ac + "x² + (" + (b*c) + "x + " + (a*d) + "x) + " + bd + " = " + ac + "x² + " + mid + "x + " + bd;
+  }
+  ["a", "b", "c", "d"].forEach(function (id) { document.getElementById(id).oninput = render; });
+  render();
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

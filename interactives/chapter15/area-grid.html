@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Đếm ô vuông tính chu vi và diện tích</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 680px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 10px; font-size: 0.94rem; }
+  select { padding: 4px 8px; border: 1px solid #cbd5e1; border-radius: 6px; }
+  svg { width: 100%; max-width: 460px; height: auto; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; display: block; }
+  .out { margin-top: 10px; font-size: 0.96rem; line-height: 1.5; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="controls">
+    <label>Hình: <select id="shape"><option value="rect">Hình chữ nhật</option><option value="para">Hình bình hành</option><option value="trap">Hình thang cân</option></select></label>
+    <label>Đáy / Dài a = <b id="va">6</b> <input id="sa" type="range" min="3" max="10" value="6"></label>
+    <label>Cao / Rộng h = <b id="vh">4</b> <input id="sh" type="range" min="2" max="7" value="4"></label>
+  </div>
+  <svg id="svg" viewBox="0 0 420 260"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  function draw() {
+    var sh = document.getElementById("shape").value;
+    var a = +document.getElementById("sa").value;
+    var h = +document.getElementById("sh").value;
+    document.getElementById("va").textContent = a;
+    document.getElementById("vh").textContent = h;
+    var cell = 28, ox = 40, oy = 30;
+    var html = "";
+    for (var x = 0; x <= 12; x++) html += '<line x1="'+(ox+x*cell)+'" y1="'+oy+'" x2="'+(ox+x*cell)+'" y2="'+(oy+7*cell)+'" stroke="#e2e8f0"/>';
+    for (var y = 0; y <= 7; y++) html += '<line x1="'+ox+'" y1="'+(oy+y*cell)+'" x2="'+(ox+12*cell)+'" y2="'+(oy+y*cell)+'" stroke="#e2e8f0"/>';
+    var msg = "";
+    if (sh === "rect") {
+      html += '<rect x="'+ox+'" y="'+oy+'" width="'+(a*cell)+'" height="'+(h*cell)+'" fill="#93c5fd" fill-opacity="0.65" stroke="#1d4ed8" stroke-width="2.5"/>';
+      msg = "Hình chữ nhật (" + a + " × " + h + "): Chu vi = 2·(" + a + " + " + h + ") = <b>" + (2*(a+h)) + "</b>, Diện tích = " + a + " · " + h + " = <b>" + (a*h) + "</b> ô vuông.";
+    } else if (sh === "para") {
+      var shift = 2;
+      var pts = [ox+shift*cell,oy, ox+(shift+a)*cell,oy, ox+a*cell,oy+h*cell, ox,oy+h*cell];
+      html += '<polygon points="'+pts.join(" ")+'" fill="#86efac" fill-opacity="0.65" stroke="#15803d" stroke-width="2.5"/>';
+      html += '<line x1="'+(ox+shift*cell)+'" y1="'+oy+'" x2="'+(ox+shift*cell)+'" y2="'+(oy+h*cell)+'" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3"/>';
+      msg = "Hình bình hành đáy " + a + ", cao " + h + ": Cắt tam giác bên trái ghép sang phải được hình chữ nhật " + a + " × " + h + " ⇒ Diện tích = <b>" + (a*h) + "</b> ô vuông.";
+    } else {
+      var b = Math.max(2, a - 2), off = 1;
+      var pts = [ox+off*cell,oy, ox+(off+b)*cell,oy, ox+a*cell,oy+h*cell, ox,oy+h*cell];
+      html += '<polygon points="'+pts.join(" ")+'" fill="#fcd34d" fill-opacity="0.65" stroke="#b45309" stroke-width="2.5"/>';
+      html += '<line x1="'+(ox+off*cell)+'" y1="'+oy+'" x2="'+(ox+off*cell)+'" y2="'+(oy+h*cell)+'" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3"/>';
+      msg = "Hình thang đáy lớn " + a + ", đáy nhỏ " + b + ", cao " + h + ": Diện tích = (" + a + " + " + b + ") · " + h + " / 2 = <b>" + (((a+b)*h)/2) + "</b> ô vuông.";
+    }
+    document.getElementById("svg").innerHTML = html;
+    document.getElementById("out").innerHTML = msg;
+  }
+  ["shape","sa","sh"].forEach(function(id) { document.getElementById(id).addEventListener("input", draw); });
+  draw();
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

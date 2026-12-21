@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Hằng đẳng thức qua diện tích</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  button { padding: 5px 10px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; cursor: pointer; }
+  button.active { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
+  svg { width: 100%; height: 220px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .eq { margin-top: 8px; font-size: 0.98rem; font-weight: 700; color: #1e3a8a; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <button type="button" class="active" id="m1">(a + b)²</button>
+    <button type="button" id="m2">a² − b²</button>
+    <label>a = <b id="av">5</b> <input type="range" id="a" min="3" max="8" value="5"></label>
+    <label>b = <b id="bv">2</b> <input type="range" id="b" min="1" max="4" value="2"></label>
+  </div>
+  <svg id="svg" viewBox="0 0 540 220"></svg>
+  <div class="eq" id="eq"></div>
+</div>
+<script>
+  var mode = 1;
+  function render() {
+    var a = parseInt(document.getElementById("a").value, 10);
+    var b = parseInt(document.getElementById("b").value, 10);
+    if (mode === 2 && b >= a) b = a - 1;
+    document.getElementById("av").textContent = a;
+    document.getElementById("bv").textContent = b;
+    var s = 18;
+    var A = a * s, B = b * s;
+    var ox = 160, oy = 18;
+    var h = '';
+    if (mode === 1) {
+      h += '<rect x="'+ox+'" y="'+oy+'" width="'+A+'" height="'+A+'" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>';
+      h += '<text x="'+(ox+A/2)+'" y="'+(oy+A/2+5)+'" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">a² = '+(a*a)+'</text>';
+      h += '<rect x="'+(ox+A)+'" y="'+oy+'" width="'+B+'" height="'+A+'" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>';
+      h += '<text x="'+(ox+A+B/2)+'" y="'+(oy+A/2+5)+'" text-anchor="middle" font-size="11" font-weight="700" fill="#14532d">ab='+(a*b)+'</text>';
+      h += '<rect x="'+ox+'" y="'+(oy+A)+'" width="'+A+'" height="'+B+'" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>';
+      h += '<text x="'+(ox+A/2)+'" y="'+(oy+A+B/2+5)+'" text-anchor="middle" font-size="11" font-weight="700" fill="#14532d">ab='+(a*b)+'</text>';
+      h += '<rect x="'+(ox+A)+'" y="'+(oy+A)+'" width="'+B+'" height="'+B+'" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5"/>';
+      h += '<text x="'+(ox+A+B/2)+'" y="'+(oy+A+B/2+4)+'" text-anchor="middle" font-size="11" font-weight="700" fill="#854d0e">b²='+(b*b)+'</text>';
+      document.getElementById("eq").textContent = "("+a+" + "+b+")² = "+a+"² + 2·"+a+"·"+b+" + "+b+"² = "+(a*a)+" + "+(2*a*b)+" + "+(b*b)+" = "+((a+b)*(a+b));
+    } else {
+      var W = A - B;
+      h += '<rect x="'+ox+'" y="'+oy+'" width="'+W+'" height="'+A+'" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>';
+      h += '<text x="'+(ox+W/2)+'" y="'+(oy+A/2)+'" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a8a">a(a−b)</text>';
+      h += '<rect x="'+(ox+W)+'" y="'+oy+'" width="'+B+'" height="'+W+'" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>';
+      h += '<text x="'+(ox+W+B/2)+'" y="'+(oy+W/2)+'" text-anchor="middle" font-size="10" font-weight="700" fill="#14532d">b(a−b)</text>';
+      h += '<rect x="'+(ox+W)+'" y="'+(oy+W)+'" width="'+B+'" height="'+B+'" fill="#fee2e2" stroke="#dc2626" stroke-dasharray="4"/>';
+      h += '<text x="'+(ox+W+B/2)+'" y="'+(oy+W+B/2+4)+'" text-anchor="middle" font-size="10" fill="#991b1b">−b²</text>';
+      document.getElementById("eq").textContent = a+"² − "+b+"² = ("+a+" − "+b+")("+a+" + "+b+") = "+(a-b)+" · "+(a+b)+" = "+(a*a - b*b);
+    }
+    document.getElementById("svg").innerHTML = h;
+  }
+  document.getElementById("m1").onclick = function () { mode = 1; this.classList.add("active"); document.getElementById("m2").classList.remove("active"); render(); };
+  document.getElementById("m2").onclick = function () { mode = 2; this.classList.add("active"); document.getElementById("m1").classList.remove("active"); render(); };
+  document.getElementById("a").oninput = render;
+  document.getElementById("b").oninput = render;
+  render();
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

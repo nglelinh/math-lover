@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Hệ hai phương trình bậc nhất hai ẩn</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 660px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; font-size: 0.88rem; }
+  button { padding: 5px 10px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; cursor: pointer; }
+  button.active { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
+  svg { width: 100%; height: 240px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.94rem; font-weight: 600; color: #1e3a8a; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <span>Chế độ:</span>
+    <button type="button" class="active" data-c="1">Cắt nhau (1 nghiệm)</button>
+    <button type="button" data-c="2">Song song (Vô nghiệm)</button>
+    <button type="button" data-c="3">Trùng nhau (Vô số nghiệm)</button>
+    <label style="margin-left:auto;">Dịch đường (2): <input type="range" id="shift" min="-3" max="3" step="0.5" value="0"></label>
+  </div>
+  <svg id="svg" viewBox="0 0 380 240"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  var mode = 1, pulse = 0;
+  function render() {
+    var sh = parseFloat(document.getElementById("shift").value);
+    var ox = 190, oy = 120, u = 22;
+    var h = '';
+    for (var i = -8; i <= 8; i++) h += '<line x1="'+(ox+i*u)+'" y1="8" x2="'+(ox+i*u)+'" y2="232" stroke="#e2e8f0"/>';
+    for (var j = -5; j <= 5; j++) h += '<line x1="10" y1="'+(oy-j*u)+'" x2="370" y2="'+(oy-j*u)+'" stroke="#e2e8f0"/>';
+    h += '<line x1="10" y1="'+oy+'" x2="370" y2="'+oy+'" stroke="#475569" stroke-width="1.5"/>';
+    h += '<line x1="'+ox+'" y1="8" x2="'+ox+'" y2="232" stroke="#475569" stroke-width="1.5"/>';
+
+    // Line 1: y = x + 1
+    var a1 = 1, b1 = 1;
+    var a2, b2, info = "";
+    if (mode === 1) { a2 = -1; b2 = 3 + sh; }
+    else if (mode === 2) { a2 = 1; b2 = -1.5 + sh; if (Math.abs(b2 - b1) < 0.1) b2 = -1; }
+    else { a2 = 1; b2 = 1; }
+
+    var xL = -8, xR = 8;
+    h += '<line x1="'+(ox+xL*u)+'" y1="'+(oy-(a1*xL+b1)*u)+'" x2="'+(ox+xR*u)+'" y2="'+(oy-(a1*xR+b1)*u)+'" stroke="#2563eb" stroke-width="2.6"/>';
+    h += '<line x1="'+(ox+xL*u)+'" y1="'+(oy-(a2*xL+b2)*u)+'" x2="'+(ox+xR*u)+'" y2="'+(oy-(a2*xR+b2)*u)+'" stroke="#059669" stroke-width="2.6" '+(mode===3?'stroke-dasharray="6,4"':'')+'/>';
+
+    if (mode === 1) {
+      var xi = (b2 - b1) / (a1 - a2);
+      var yi = a1 * xi + b1;
+      var px = ox + xi * u, py = oy - yi * u;
+      var r = 6 + 4 * Math.sin(pulse);
+      h += '<circle cx="'+px+'" cy="'+py+'" r="'+r+'" fill="none" stroke="#dc2626" stroke-width="2" opacity="0.6"/>';
+      h += '<circle cx="'+px+'" cy="'+py+'" r="5" fill="#dc2626"/>';
+      h += '<text x="'+(px+10)+'" y="'+(py-8)+'" font-size="12" font-weight="700" fill="#dc2626">('+xi.toFixed(2).replace(/\.?0+$/,"")+'; '+yi.toFixed(2).replace(/\.?0+$/,"")+')</text>';
+      info = "Hai đường thẳng cắt nhau tại duy nhất một điểm (" + xi.toFixed(2).replace(/\.?0+$/,"") + "; " + yi.toFixed(2).replace(/\.?0+$/,"") + ") → Hệ có nghiệm duy nhất.";
+    } else if (mode === 2) {
+      info = "Hai đường thẳng song song (cùng hệ số góc a = 1, khác tung độ gốc) → Không có điểm chung → Hệ vô nghiệm.";
+    } else {
+      info = "Hai đường thẳng trùng khít lên nhau → Mọi điểm trên đường thẳng đều là nghiệm → Hệ có vô số nghiệm.";
+    }
+    document.getElementById("svg").innerHTML = h;
+    document.getElementById("out").textContent = info;
+  }
+  function tick() { pulse += 0.1; render(); requestAnimationFrame(tick); }
+  document.querySelectorAll("button[data-c]").forEach(function (b) {
+    b.onclick = function () {
+      document.querySelectorAll("button[data-c]").forEach(function (x) { x.classList.remove("active"); });
+      b.classList.add("active");
+      mode = parseInt(b.dataset.c, 10);
+      render();
+    };
+  });
+  tick();
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

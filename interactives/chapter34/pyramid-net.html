@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Trải phẳng hình chóp tứ giác đều</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  input[type="number"] { width: 50px; padding: 3px 6px; border: 1px solid #cbd5e1; border-radius: 5px; }
+  svg { width: 100%; height: 220px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.94rem; font-weight: 600; color: #1e3a8a; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <label>Cạnh đáy a: <input type="number" id="a" value="6" min="2" max="10"></label>
+    <label>Trung đoạn d: <input type="number" id="d" value="5" min="2" max="10"></label>
+    <label>Chiều cao h: <input type="number" id="h" value="4" min="1" max="10"></label>
+  </div>
+  <svg id="svg" viewBox="0 0 540 220"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  function render() {
+    var a = Math.max(2, parseFloat(document.getElementById("a").value) || 6);
+    var d = Math.max(2, parseFloat(document.getElementById("d").value) || 5);
+    var hh = Math.max(1, parseFloat(document.getElementById("h").value) || 4);
+    var cx = 270, cy = 110, s = 34;
+    var x0 = cx - s, y0 = cy - s, x1 = cx + s, y1 = cy + s;
+    var h = '';
+    h += '<rect x="'+x0+'" y="'+y0+'" width="'+(2*s)+'" height="'+(2*s)+'" fill="#fde68a" stroke="#b45309" stroke-width="2"/>';
+    h += '<text x="'+cx+'" y="'+(cy+4)+'" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">Đáy a×a</text>';
+    // 4 triangles
+    h += '<polygon points="'+x0+','+y0+' '+x1+','+y0+' '+cx+','+(y0-58)+'" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>';
+    h += '<polygon points="'+x0+','+y1+' '+x1+','+y1+' '+cx+','+(y1+58)+'" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>';
+    h += '<polygon points="'+x0+','+y0+' '+x0+','+y1+' '+(x0-58)+','+cy+'" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>';
+    h += '<polygon points="'+x1+','+y0+' '+x1+','+y1+' '+(x1+58)+','+cy+'" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>';
+    h += '<line x1="'+cx+'" y1="'+y0+'" x2="'+cx+'" y2="'+(y0-58)+'" stroke="#dc2626" stroke-dasharray="3" stroke-width="1.5"/>';
+    h += '<text x="'+(cx+6)+'" y="'+(y0-24)+'" font-size="11" font-weight="700" fill="#dc2626">d='+d+'</text>';
+    document.getElementById("svg").innerHTML = h;
+
+    var sxq = 2 * a * d; // 4 * (1/2 * a * d) = 2*a*d = p * d
+    var stp = sxq + a * a;
+    var v = (a * a * hh) / 3;
+    document.getElementById("out").textContent =
+      "Sxq = p·d = " + sxq.toFixed(1).replace(/\.0$/, "") +
+      "  |  Stp = Sxq + a² = " + stp.toFixed(1).replace(/\.0$/, "") +
+      "  |  Thể tích V = ⅓·a²·h = " + v.toFixed(2).replace(/\.?0+$/, "");
+  }
+  ["a", "d", "h"].forEach(function (id) { document.getElementById(id).oninput = render; });
+  render();
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

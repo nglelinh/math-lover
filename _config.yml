@@ -1,6 +1,6 @@
 # Setup
 title:               "Math Lover"
-description:         'A Discovery-Based Mathematics Course for Children Ages 8-12'
+description:         'Self-Learning Mathematics for Grades 1–9 (Primary and Lower Secondary School)'
 url:                 https://nglelinh.github.io
 baseurl:             '/math-lover'
 imgurl:              /math-lover/img
@@ -22,6 +22,7 @@ mezon_login:
   public_layouts: ["ttt_index", "ttt_issue", "ttt1_index", "ttt1_issue"]
 # Files that must not be published as site content.
 exclude:
+  - manim
   - functions
   - tests
   - MEZON_LOGIN.md
@@ -48,7 +49,7 @@ parallel_localization: true
 t:
   en:
     title: "Math Lover"
-    description: "A Discovery-Based Mathematics Course for Children Ages 8-12"
+    description: "Self-Learning Mathematics for Grades 1–9 (Primary and Lower Secondary School)"
     home: "Home"
     chapters: "Chapters"
     language: "Language"
@@ -59,8 +60,8 @@ t:
     puzzle: "Puzzle"
     story_arc: "Story Arc"
   vi:
-    title: "Người Yêu Toán"
-    description: "Khóa Học Toán Khám Phá cho Trẻ 8-12 Tuổi"
+    title: "Người Yêu Toán (Lớp 1–9)"
+    description: "Tự học Toán Tiểu học và THCS từ Lớp 1 đến Lớp 9: trực giác, minh họa tương tác và bài tập có lời giải."
     home: "Trang chủ"
     chapters: "Các chương"
     language: "Ngôn ngữ"

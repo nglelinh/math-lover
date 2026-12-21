@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phân thức đại số & Điều kiện xác định</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #0f172a; color: #f8fafc; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #1e293b; padding: 10px 12px; border-radius: 10px; border: 1px solid #334155; }
+  label { font-size: 13px; font-weight: 600; color: #cbd5e1; display: flex; align-items: center; gap: 6px; }
+  input[type=range] { width: 130px; accent-color: #38bdf8; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #020617; border-radius: 12px; border: 1px solid #1e293b; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #7dd3fc; text-align: center; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>Mẫu thức (x − a), a = <input id="aVal" type="range" min="-3" max="3" step="0.5" value="1"> <span id="aL">1</span></label>
+  <label>Điểm thử x = <input id="xVal" type="range" min="-4" max="4" step="0.2" value="2"> <span id="xL">2</span></label>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const aEl = document.getElementById('aVal'), xEl = document.getElementById('xVal');
+const statusEl = document.getElementById('status');
+
+let curA = 1;
+aEl.oninput = () => document.getElementById('aL').textContent = aEl.value;
+xEl.oninput = () => document.getElementById('xL').textContent = xEl.value;
+
+function draw() {
+  const a = parseFloat(aEl.value);
+  const xTest = parseFloat(xEl.value);
+  curA += (a - curA) * 0.15;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const cx = canvas.width / 2, cy = canvas.height / 2;
+  const sx = 65, sy = 32;
+  const toX = x => cx + x * sx;
+  const toY = y => cy - y * sy;
+
+  // Axes
+  ctx.strokeStyle = '#475569'; ctx.lineWidth = 1.5;
+  ctx.beginPath(); ctx.moveTo(20, cy); ctx.lineTo(740, cy); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(cx, 12); ctx.lineTo(cx, 233); ctx.stroke();
+
+  // Forbidden vertical asymptote x = a
+  const ax = toX(curA);
+  ctx.strokeStyle = '#ef4444'; ctx.setLineDash([6, 5]); ctx.lineWidth = 2.5;
+  ctx.beginPath(); ctx.moveTo(ax, 12); ctx.lineTo(ax, 233); ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.fillStyle = '#fca5a5'; ctx.font = 'bold 12px system-ui'; ctx.textAlign = 'left';
+  ctx.fillText(`x ≠ ${a}`, ax + 6, 26);
+
+  // Plot f(x) = 1 / (x - curA)
+  ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 3;
+  [[-5.5, curA - 0.12], [curA + 0.12, 5.5]].forEach(([x0, x1]) => {
+    ctx.beginPath();
+    let first = true;
+    for (let x = x0; x <= x1; x += 0.05) {
+      const y = 1 / (x - curA);
+      if (Math.abs(y) > 4.2) { first = true; continue; }
+      const px = toX(x), py = toY(y);
+      if (first) { ctx.moveTo(px, py); first = false; } else ctx.lineTo(px, py);
+    }
+    ctx.stroke();
+  });
+
+  // Test point
+  const denom = xTest - a;
+  if (Math.abs(denom) > 0.05) {
+    const yTest = 1 / denom;
+    if (Math.abs(yTest) <= 4.2) {
+      ctx.fillStyle = '#fbbf24';
+      ctx.beginPath(); ctx.arc(toX(xTest), toY(yTest), 6, 0, Math.PI * 2); ctx.fill();
+    }
+    statusEl.style.color = '#7dd3fc';
+    statusEl.textContent = `f(${xTest}) = 1 / (${xTest} − ${a}) = ${yTest.toFixed(2)}   |   ĐKXĐ: x ≠ ${a}`;
+  } else {
+    statusEl.style.color = '#fca5a5';
+    statusEl.textContent = `x = ${xTest} làm mẫu bằng 0 → Không xác định!`;
+  }
+
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 195" width="430" height="195" role="img" aria-label="Hình quạt tròn và hình vành khuyên">
+  <style>
+    .bg { fill: #ffffff; }
+    .card { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1.0; }
+    .axis { stroke: #334155; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+    .main { stroke: #0f766e; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .main-fill { stroke: #0f766e; stroke-width: 1.9; fill: rgba(15, 118, 110, 0.08); stroke-linejoin: round; }
+    .main-arc { stroke: #0f766e; stroke-width: 1.55; fill: none; }
+    .main-sector { fill: rgba(15, 118, 110, 0.12); stroke: none; }
+    .accent { stroke: #be123c; stroke-width: 2.0; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .accent-fill { stroke: #be123c; stroke-width: 1.8; fill: rgba(190, 18, 60, 0.08); stroke-linejoin: round; }
+    .accent-arc { stroke: #be123c; stroke-width: 1.55; fill: none; }
+    .accent-sector { fill: rgba(190, 18, 60, 0.11); stroke: none; }
+    .accent-dashed { stroke: #be123c; stroke-width: 1.7; stroke-dasharray: 6,4; fill: none; stroke-linecap: round; }
+    .blue { stroke: #1d4ed8; stroke-width: 1.9; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .blue-fill { stroke: #1d4ed8; stroke-width: 1.7; fill: rgba(29, 78, 216, 0.07); stroke-linejoin: round; }
+    .blue-arc { stroke: #1d4ed8; stroke-width: 1.55; fill: none; }
+    .blue-sector { fill: rgba(29, 78, 216, 0.10); stroke: none; }
+    .aux { stroke: #475569; stroke-width: 1.4; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.4; stroke-dasharray: 5,4; fill: none; stroke-linecap: round; }
+    .ra { stroke: #475569; stroke-width: 1.25; fill: none; }
+    .ra-red { stroke: #be123c; stroke-width: 1.3; fill: none; }
+    .ra-teal { stroke: #0f766e; stroke-width: 1.3; fill: none; }
+    .tick { stroke: #334155; stroke-width: 1.4; fill: none; stroke-linecap: round; }
+    .tick-teal { stroke: #0f766e; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+    .tick-blue { stroke: #1d4ed8; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+    .tick-red { stroke: #be123c; stroke-width: 1.5; fill: none; stroke-linecap: round; }
+    .pt { fill: #0f172a; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-red { fill: #be123c; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-teal { fill: #0f766e; stroke: #ffffff; stroke-width: 1.1; }
+    .pt-blue { fill: #1d4ed8; stroke: #ffffff; stroke-width: 1.1; }
+    .lbl { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15.5px; fill: #0f172a; font-style: italic; }
+    .lbl-up { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13.5px; fill: #0f172a; font-style: normal; }
+    .lbl-title { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 13.5px; fill: #0f172a; font-weight: 700; font-style: normal; }
+    .lbl-red { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #be123c; font-weight: 600; font-style: normal; }
+    .lbl-red-it { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #be123c; font-weight: 600; font-style: italic; }
+    .lbl-teal { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #0f766e; font-weight: 600; font-style: normal; }
+    .lbl-teal-it { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #0f766e; font-weight: 600; font-style: italic; }
+    .lbl-blue { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 14px; fill: #1d4ed8; font-weight: 600; font-style: normal; }
+    .lbl-blue-it { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 15px; fill: #1d4ed8; font-weight: 600; font-style: italic; }
+    .lbl-sm { font-family: "Times New Roman", "Liberation Serif", Georgia, serif; font-size: 12.5px; fill: #475569; font-style: normal; }
+  </style>
+  <rect class="bg" width="430" height="195" rx="8"/>
+  <rect class="card" x="12" y="12" width="196" height="148" rx="6"/>
+  <rect class="card" x="222" y="12" width="196" height="148" rx="6"/>
+  <circle class="aux" cx="108" cy="106" r="62"/>
+  <path class="main-sector" d="M 108.0,106.0 L 167.9,90.0 A 62.0,62.0 0 0 0 81.8,49.8 Z"/>
+  <path class="accent" d="M 167.9,90.0 A 62.0,62.0 0 0 0 81.8,49.8"/>
+  <line class="main" x1="108.0" y1="106.0" x2="167.9" y2="90.0"/>
+  <line class="main" x1="108.0" y1="106.0" x2="81.8" y2="49.8"/>
+  <circle class="pt" cx="108.0" cy="106.0" r="3.0"/>
+  <text class="lbl" x="112.0" y="121.0">O</text>
+  <text class="lbl-teal" x="114.0" y="80.0">n°</text>
+  <text class="lbl-red-it" x="126.0" y="42.0">l</text>
+  <circle class="main-fill" cx="318" cy="96" r="62"/>
+  <circle class="bg" cx="318" cy="96" r="34"/>
+  <circle class="accent" cx="318" cy="96" r="34"/>
+  <line class="main" x1="318.0" y1="96.0" x2="380.0" y2="96.0"/>
+  <line class="accent" x1="318.0" y1="96.0" x2="296.1" y2="70.0"/>
+  <circle class="pt" cx="318.0" cy="96.0" r="3.0"/>
+  <text class="lbl-teal-it" x="353.0" y="90.0">R</text>
+  <text class="lbl-red-it" x="306.0" y="82.0">r</text>
+  <text class="lbl-title" x="110.0" y="179.0" text-anchor="middle">Hình quạt: S = πR²n/360</text>
+  <text class="lbl-title" x="320.0" y="179.0" text-anchor="middle">Vành khuyên: S = π(R² − r²)</text>
+</svg>

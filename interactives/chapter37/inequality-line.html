@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biểu diễn nghiệm Bất phương trình ax + b > 0</title>
+<style>
+  * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+  body { margin: 0; padding: 12px; background: #f8fafc; color: #0f172a; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; background: #fff; padding: 10px 12px; border-radius: 10px; border: 1px solid #e2e8f0; }
+  label { font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 6px; }
+  input[type=range] { width: 95px; accent-color: #7c3aed; cursor: pointer; }
+  canvas { width: 100%; height: 245px; display: block; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; }
+  .status { margin-top: 8px; font-size: 14px; font-weight: 700; color: #5b21b6; text-align: center; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label>a = <input id="aVal" type="range" min="-4" max="4" step="1" value="2"> <span id="aL">2</span></label>
+  <label>b = <input id="bVal" type="range" min="-8" max="8" step="1" value="-4"> <span id="bL">-4</span></label>
+</div>
+<canvas id="c" width="760" height="245"></canvas>
+<div class="status" id="status"></div>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const aEl = document.getElementById('aVal'), bEl = document.getElementById('bVal');
+const statusEl = document.getElementById('status');
+
+let curRoot = 2;
+aEl.oninput = () => {
+  if (aEl.value === '0') aEl.value = '1';
+  document.getElementById('aL').textContent = aEl.value;
+};
+bEl.oninput = () => document.getElementById('bL').textContent = bEl.value;
+
+function draw() {
+  const a = parseInt(aEl.value, 10) || 1;
+  const b = parseInt(bEl.value, 10);
+  const root = -b / a;
+  curRoot += (root - curRoot) * 0.15;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const padX = 50, lineY = 140;
+  const minV = -6, maxV = 6;
+  const span = (canvas.width - 2 * padX) / (maxV - minV);
+  const xOf = v => padX + (v - minV) * span;
+
+  ctx.strokeStyle = '#94a3b8'; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(padX - 15, lineY); ctx.lineTo(canvas.width - padX + 15, lineY); ctx.stroke();
+
+  for (let v = minV; v <= maxV; v++) {
+    const x = xOf(v);
+    ctx.strokeStyle = v === 0 ? '#0f172a' : '#cbd5e1';
+    ctx.beginPath(); ctx.moveTo(x, lineY - 8); ctx.lineTo(x, lineY + 8); ctx.stroke();
+    ctx.fillStyle = '#334155'; ctx.font = '12px system-ui'; ctx.textAlign = 'center';
+    ctx.fillText(v, x, lineY + 26);
+  }
+
+  // Solution ray: ax + b > 0 => if a > 0: x > root (right); if a < 0: x < root (left)
+  const rx = xOf(Math.max(minV, Math.min(maxV, curRoot)));
+  const endX = a > 0 ? canvas.width - padX + 12 : padX - 12;
+
+  ctx.strokeStyle = '#7c3aed'; ctx.lineWidth = 6;
+  ctx.beginPath(); ctx.moveTo(rx, lineY); ctx.lineTo(endX, lineY); ctx.stroke();
+
+  // Open circle at root
+  ctx.fillStyle = '#fff';
+  ctx.strokeStyle = '#7c3aed'; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.arc(rx, lineY, 8, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+
+  ctx.fillStyle = '#4c1d95'; ctx.font = 'bold 20px system-ui'; ctx.textAlign = 'center';
+  ctx.fillText(`${a}x ${b >= 0 ? '+ ' + b : '− ' + Math.abs(b)} > 0   ⟺   x ${a > 0 ? '>' : '<'} ${root.toFixed(2)}`, canvas.width / 2, 58);
+
+  statusEl.textContent = a < 0 ? `Chia cho số âm (${a} < 0) → Đổi chiều thành x < ${root.toFixed(2)}!` : `Chia cho số dương (${a} > 0) → Giữ nguyên chiều x > ${root.toFixed(2)}`;
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>
