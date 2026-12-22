@@ -150,6 +150,8 @@ Viên gạch bông có **$$4$$ trục đối xứng** (giống hình vuông: $$2
 
 </details>
 
+![Minh họa Bậc 1: Gấp đôi tờ giấy 20×12 cm hai lần rồi cắt góc 2×1 cm]({{ site.baseurl }}/public/images/chapter16/ex_05_03_b1_fold_cut.svg)
+
 ### Bậc 2: Hiểu khái niệm
 
 **Bài 3.** Quan sát hai biển báo giao thông sau đây và cho biết mỗi biển báo có trục đối xứng hay tâm đối xứng không:
@@ -203,6 +205,8 @@ Các nan hoa bố trí đối xứng quanh tâm giúp khối lượng bánh xe p
 2. **Tiết kiệm chi phí chế tạo:** Hai nửa cầu giống hệt nhau nên các dầm thép, ván khuôn bê tông có thể dùng chung một bản thiết kế và kích thước, dễ sản xuất hàng loạt và lắp ghép nhanh hơn.
 
 </details>
+
+![Minh họa Bậc 2 & Bậc 3: Biển báo giao thông và cầu vòm đối xứng trục]({{ site.baseurl }}/public/images/chapter16/ex_05_03_b2_signs_arch.svg)
 
 ### Bậc 4: So sánh và Tư duy phản biện
 

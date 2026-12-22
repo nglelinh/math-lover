@@ -190,6 +190,8 @@ Góc kề bù với $$\widehat{A_1}$$ bằng $$180^\circ - 135^\circ = 45^\circ$
 
 </details>
 
+![Minh họa Bậc 1: Dấu hiệu so le trong 57° (chữ Z) và trong cùng phía 135° + 45° = 180° (chữ U)]({{ site.baseurl }}/public/images/chapter23/ex_12_02_b1_b2_z_f_u.svg)
+
 ### Bậc 2: Hiểu khái niệm
 
 **Bài 3.** Quan sát hình ảnh một chiếc thang chữ A hoặc một chữ **Z**. Trong chữ Z, hai nét ngang trên và dưới có quan hệ gì nếu hai góc nhọn ở hai góc chữ Z bằng nhau? Nếu hai góc ở hai đầu chữ Z bằng $$38^\circ$$ và $$40^\circ$$ thì hai nét ngang đó có song song không?
@@ -233,6 +235,8 @@ Nếu lấy tia đối $$BE$$ của $$BA$$, ta có $$\widehat{EBD} = 180^\circ -
 
 </details>
 
+![Minh họa Bậc 3: Chứng minh Ot // Az bằng tia phân giác và AB // CD qua so le trong 42°]({{ site.baseurl }}/public/images/chapter23/ex_12_02_b3_parallel_proofs.svg)
+
 ### Bậc 4: So sánh và Tư duy phản biện
 
 **Bài 7.** Một học sinh phát biểu: *"Nếu đường thẳng $$c$$ cắt hai đường thẳng $$a$$ và $$b$$ mà tồn tại một góc tại giao điểm này bằng một góc bất kỳ tại giao điểm kia thì $$a \parallel b$$."* Phát biểu này đúng hay sai? Nếu sai, hãy chỉ ra lỗ hổng và đưa ra ví dụ minh họa.
@@ -244,6 +248,8 @@ Phát biểu này **sai** vì thiếu điều kiện về **vị trí cặp góc
 **Ví dụ:** Giả sử $$\widehat{A_1} = 60^\circ$$ và góc *trong cùng phía* với nó là $$\widehat{B_2} = 60^\circ$$. Hai góc này bằng nhau nhưng không phải so le trong hay đồng vị; tổng của chúng là $$120^\circ \ne 180^\circ$$ nên $$a$$ và $$b$$ không song song (chúng sẽ cắt nhau về phía chứa hai góc đó).
 
 </details>
+
+![Minh họa Bậc 4 & Luyện tập thêm: Phản ví dụ trong cùng phía 60° cắt nhau và đồng vị 55° trong tam giác]({{ site.baseurl }}/public/images/chapter23/ex_12_02_b4_lt_counter_tri.svg)
 
 ### Bậc 5: Khám phá mở rộng
 

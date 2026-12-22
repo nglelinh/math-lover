@@ -235,6 +235,8 @@ Khẳng định đảo này **sai** (ví dụ hai góc $$40^\circ$$ đặt ở h
 
 </details>
 
+![Minh họa Bậc 3: Chứng minh a // b từ cùng vuông góc c và phân giác hai góc phụ nhau tạo 45°]({{ site.baseurl }}/public/images/chapter23/ex_12_04_b1_b3_perp_parallel.svg)
+
 ### Bậc 4: So sánh và Tư duy phản biện
 
 **Bài 7.** Một học sinh viết chứng minh ngắn gọn: *"Cho $$a \parallel b$$ và $$c$$ cắt $$a, b$$. Suy ra hai góc so le trong bằng nhau. Vậy $$a \parallel b$$."* Bài làm này mắc lỗi logic gì? Em hãy sửa lại cho hợp lý nếu đề bài cho biết $$a \parallel b$$ và yêu cầu chứng minh hai góc đồng vị bằng nhau từ tính chất góc so le trong.
@@ -249,6 +251,8 @@ Bài làm mắc lỗi **suy luận vòng tròn** (giả thiết đã cho $$a \pa
 - **Chứng minh:** Gọi $$\widehat{A_3}$$ là góc đối đỉnh với $$\widehat{A_1}$$ (và so le trong với $$\widehat{B_1}$$). Ta có $$\widehat{A_1} = \widehat{A_3}$$ (đối đỉnh) và $$\widehat{A_3} = \widehat{B_1}$$ (so le trong, vì $$a \parallel b$$). Suy ra $$\widehat{A_1} = \widehat{B_1}$$.
 
 </details>
+
+![Minh họa Bậc 4: Sơ đồ chứng minh hai góc đồng vị bằng nhau từ GT đến KL]({{ site.baseurl }}/public/images/chapter23/ex_12_04_b4_logic_proof.svg)
 
 ### Bậc 5: Khám phá mở rộng
 
@@ -292,6 +296,8 @@ Bài làm mắc lỗi **suy luận vòng tròn** (giả thiết đã cho $$a \pa
   Suy ra $$\widehat{A_1} = \widehat{B_1}$$. Vì đây là cặp góc đồng vị bằng nhau nên $$a \parallel b$$.
 
 </details>
+
+![Minh họa Luyện tập thêm: Hai đường thẳng cùng song song đường thứ ba qua cát tuyến d]({{ site.baseurl }}/public/images/chapter23/ex_12_04_lt_two_theorems.svg)
 
 ## Tóm tắt
 

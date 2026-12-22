@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300">
+  <title>Chu vi hình đối xứng trục và hình chữ nhật chia 4 — Bài 1 &amp; Bài 2</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="659" height="299" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="658" height="298" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="270.8" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <polygon points="162,74 230,108 248,184 162,232 76,184 94,108" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <rect x="345" y="14" width="308.8" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="325" y1="22" x2="325" y2="266" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+    <line x1="408" y1="224" x2="408" y2="241" stroke="#1d4ed8" stroke-width="1.0" stroke-linecap="round" opacity="0.7"/>
+    <line x1="592" y1="224" x2="592" y2="241" stroke="#1d4ed8" stroke-width="1.0" stroke-linecap="round" opacity="0.7"/>
+    <line x1="408" y1="236" x2="592" y2="236" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round" marker-end="url(#arr-muted)" marker-start="url(#arr-muted)"/>
+    <line x1="404" y1="92" x2="385" y2="92" stroke="#1d4ed8" stroke-width="1.0" stroke-linecap="round" opacity="0.7"/>
+    <line x1="404" y1="220" x2="385" y2="220" stroke="#1d4ed8" stroke-width="1.0" stroke-linecap="round" opacity="0.7"/>
+    <line x1="390" y1="92" x2="390" y2="220" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round" marker-end="url(#arr-muted)" marker-start="url(#arr-muted)"/>
+  </g>
+  <g id="main">
+    <line x1="162" y1="74" x2="230" y2="108" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="230" y1="108" x2="248" y2="184" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="248" y1="184" x2="162" y2="232" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="162" y1="74" x2="94" y2="108" stroke="#1d4ed8" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="5,3"/>
+    <line x1="94" y1="108" x2="76" y2="184" stroke="#1d4ed8" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="5,3"/>
+    <line x1="76" y1="184" x2="162" y2="232" stroke="#1d4ed8" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="5,3"/>
+    <rect x="408" y="92" width="184" height="128" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="2.4"/>
+  </g>
+  <g id="markers">
+    <line x1="162" y1="54" x2="162" y2="250" stroke="#be123c" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6,4"/>
+    <line x1="500" y1="76" x2="500" y2="236" stroke="#be123c" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="390" y1="156" x2="610" y2="156" stroke="#be123c" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="labels">
+    <text x="153.4" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bài 1: Nửa phải 5 + 7 + 4 = 16 cm</text>
+    <text x="174" y="60" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">d</text>
+    <text x="203.16" y="76.69" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">5 cm</text>
+    <text x="260.41" y="140.93" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">7 cm</text>
+    <text x="196.23" y="192.28" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4 cm</text>
+    <text x="118" y="156" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">16 cm</text>
+    <text x="499.4" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bài 2: 2 trục đối xứng chia 4 hình 4×3</text>
+    <text x="454" y="124" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4 × 3</text>
+    <text x="546" y="124" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4 × 3</text>
+    <text x="454" y="188" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4 × 3</text>
+    <text x="546" y="188" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4 × 3</text>
+    <text x="500" y="249" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">8 cm</text>
+    <text x="377" y="156" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">6 cm</text>
+    <text x="330" y="283" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Hình trái: Chu vi toàn hình = 2 × 16 = 32 cm  |  Hình phải: Chu vi 28 cm, diện tích 48 cm²</text>
+  </g>
+</svg>
