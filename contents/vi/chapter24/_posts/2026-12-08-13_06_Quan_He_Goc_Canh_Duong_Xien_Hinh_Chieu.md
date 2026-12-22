@@ -131,6 +131,8 @@ Từ hai bất đẳng thức trên, ta suy ra $$DE < DC < BC$$.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa quan hệ góc-cạnh đối diện và đường vuông góc-đường xiên]({{ site.baseurl }}/public/images/chapter24/ex_13_06_angle_side_oblique.svg)
+
 1. Cho $$\triangle ABC$$ có $$\widehat{A} = 62^\circ$$, $$\widehat{B} = 71^\circ$$. Tìm cạnh dài nhất và cạnh ngắn nhất của $$\triangle ABC$$.
 2. Cho $$\triangle DEF$$ có $$DE = 7\text{ cm}$$, $$EF = 11\text{ cm}$$, $$DF = 9\text{ cm}$$. Sắp xếp các góc $$\widehat{D}, \widehat{E}, \widehat{F}$$ theo thứ tự giảm dần.
 

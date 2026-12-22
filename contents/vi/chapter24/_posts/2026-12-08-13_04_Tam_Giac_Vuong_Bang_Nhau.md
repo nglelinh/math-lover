@@ -143,6 +143,8 @@ Từ đó suy ra $$BH = CK$$ và $$AH = AK$$ (các cặp cạnh tương ứng).
 
 ### Bậc 2: Hiểu khái niệm
 
+![Minh họa tam giác vuông bằng nhau cạnh huyền - cạnh góc vuông]({{ site.baseurl }}/public/images/chapter24/ex_13_04_right_congruent.svg)
+
 1. Cho $$\triangle ABC$$ vuông tại $$A$$ có $$AB = 5\text{ cm}, BC = 13\text{ cm}$$ và $$\triangle DEF$$ vuông tại $$D$$ có $$DE = 5\text{ cm}, DF = 13\text{ cm}$$. Hai tam giác vuông này có bằng nhau không? Giải thích.
 2. Tại sao nói trường hợp "hai cạnh góc vuông" thực chất là trường hợp "c.g.c", còn "cạnh huyền – góc nhọn" thực chất là trường hợp "g.c.g"?
 

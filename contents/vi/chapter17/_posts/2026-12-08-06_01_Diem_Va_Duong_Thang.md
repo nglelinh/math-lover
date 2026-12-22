@@ -148,6 +148,8 @@ Khái niệm điểm, đường thẳng và tính chất thẳng hàng xuất hi
 
 ### Bậc 2: Hiểu khái niệm
 
+![Minh họa 5 điểm không 3 điểm thẳng hàng tạo 10 đường thẳng]({{ site.baseurl }}/public/images/chapter17/ex_06_01_five_points.svg)
+
 Cho hình vẽ gồm đường thẳng $$d$$ đi qua hai điểm $$A, B$$ và điểm $$C \notin d$$.
 a) Đường thẳng $$AC$$ và đường thẳng $$d$$ có vị trí tương đối như thế nào?
 b) Điểm $$B$$ có thuộc đường thẳng $$AC$$ không? Vì sao?
@@ -161,6 +163,8 @@ b) Điểm $$B$$ **không thuộc** đường thẳng $$AC$$, vì nếu $$B \in 
 </details>
 
 ### Bậc 3: Phân tích và Chứng minh
+
+![Minh họa 3 đường thẳng đôi một cắt nhau: 1 vs 3 giao điểm]({{ site.baseurl }}/public/images/chapter17/ex_06_01_three_lines.svg)
 
 Cho $$6$$ điểm phân biệt trên mặt phẳng, trong đó có đúng $$3$$ điểm thẳng hàng, còn lại không có $$3$$ điểm nào khác thẳng hàng. Hỏi qua các cặp điểm trong $$6$$ điểm đó vẽ được tất cả bao nhiêu đường thẳng phân biệt?
 
@@ -186,6 +190,8 @@ Phát biểu chính xác phải là: *"Hai đường thẳng **phân biệt** tr
 </details>
 
 ### Bậc 5: Khám phá mở rộng
+
+![Minh họa thử thách trồng 9 cây thành 8 hàng mỗi hàng 3 cây]({{ site.baseurl }}/public/images/chapter17/ex_06_01_nine_trees.svg)
 
 1. Hãy tìm công thức tổng quát tính số giao điểm **nhiều nhất** của $$n$$ đường thẳng phân biệt trên mặt phẳng ($$n \ge 2$$). Thử kiểm tra công thức của em với $$n = 2, 3, 4, 5$$.
 2. **Thử thách trồng cây:** Làm thế nào để trồng $$9$$ cây thành $$8$$ hàng thẳng, sao cho mỗi hàng có đúng $$3$$ cây? *(Gợi ý: một cây có thể nằm tại giao điểm của nhiều hàng khác nhau.)*

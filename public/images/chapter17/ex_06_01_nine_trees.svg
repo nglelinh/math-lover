@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310">
+  <title>Trồng 9 cây thành 8 hàng, mỗi hàng 3 cây</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="309" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="308" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="339.2" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <rect x="424" y="82" width="188" height="146" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="main">
+    <line x1="135" y1="84" x2="375" y2="84" stroke="#0f766e" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/>
+    <line x1="135" y1="162" x2="375" y2="162" stroke="#0f766e" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/>
+    <line x1="135" y1="240" x2="375" y2="240" stroke="#0f766e" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/>
+    <line x1="165" y1="58" x2="165" y2="266" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/>
+    <line x1="255" y1="58" x2="255" y2="266" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/>
+    <line x1="345" y1="58" x2="345" y2="266" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/>
+    <line x1="142" y1="64" x2="368" y2="260" stroke="#be123c" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="6,4"/>
+    <line x1="368" y1="64" x2="142" y2="260" stroke="#be123c" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="6,4"/>
+  </g>
+  <g id="markers">
+    <circle cx="165" cy="84" r="8.5" fill="#ffffff" stroke="#0f766e" stroke-width="2.2"/>
+    <circle cx="165" cy="84" r="4.2" fill="#0f766e" stroke="none" stroke-width="0"/>
+    <circle cx="165" cy="162" r="8.5" fill="#ffffff" stroke="#0f766e" stroke-width="2.2"/>
+    <circle cx="165" cy="162" r="4.2" fill="#0f766e" stroke="none" stroke-width="0"/>
+    <circle cx="165" cy="240" r="8.5" fill="#ffffff" stroke="#0f766e" stroke-width="2.2"/>
+    <circle cx="165" cy="240" r="4.2" fill="#0f766e" stroke="none" stroke-width="0"/>
+    <circle cx="255" cy="84" r="8.5" fill="#ffffff" stroke="#0f766e" stroke-width="2.2"/>
+    <circle cx="255" cy="84" r="4.2" fill="#0f766e" stroke="none" stroke-width="0"/>
+    <circle cx="255" cy="162" r="8.5" fill="#ffffff" stroke="#0f766e" stroke-width="2.2"/>
+    <circle cx="255" cy="162" r="4.2" fill="#0f766e" stroke="none" stroke-width="0"/>
+    <circle cx="255" cy="240" r="8.5" fill="#ffffff" stroke="#0f766e" stroke-width="2.2"/>
+    <circle cx="255" cy="240" r="4.2" fill="#0f766e" stroke="none" stroke-width="0"/>
+    <circle cx="345" cy="84" r="8.5" fill="#ffffff" stroke="#0f766e" stroke-width="2.2"/>
+    <circle cx="345" cy="84" r="4.2" fill="#0f766e" stroke="none" stroke-width="0"/>
+    <circle cx="345" cy="162" r="8.5" fill="#ffffff" stroke="#0f766e" stroke-width="2.2"/>
+    <circle cx="345" cy="162" r="4.2" fill="#0f766e" stroke="none" stroke-width="0"/>
+    <circle cx="345" cy="240" r="8.5" fill="#ffffff" stroke="#0f766e" stroke-width="2.2"/>
+    <circle cx="345" cy="240" r="4.2" fill="#0f766e" stroke="none" stroke-width="0"/>
+  </g>
+  <g id="labels">
+    <text x="187.6" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Thử thách: 9 cây — 8 hàng (mỗi hàng 3 cây)</text>
+    <text x="518" y="106" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Lưới vuông 3 × 3:</text>
+    <text x="518" y="134" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• 3 hàng ngang</text>
+    <text x="518" y="160" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• 3 hàng dọc</text>
+    <text x="518" y="186" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• 2 đường chéo</text>
+    <text x="518" y="212" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Tổng: 3 + 3 + 2 = 8 hàng</text>
+    <text x="320" y="293" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Đặt cây tại giao điểm nhiều hàng (đặc biệt cây giữa thuộc 4 hàng) để tối ưu số hàng</text>
+  </g>
+</svg>

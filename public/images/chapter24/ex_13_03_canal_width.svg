@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310">
+  <title>Đo chiều rộng con kênh bằng g.c.g</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="309" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="308" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="384.8" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <rect x="40" y="68" width="560" height="86" fill="rgba(29,78,216,0.10)" stroke="none" stroke-width="0"/>
+    <polygon points="165,154 165,142 177,142 177,154" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <polygon points="415,154 415,166 403,166 403,154" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <path d="M 290 154 L 271.88 141.53 A 22 22 0 0 0 268 154 Z" fill="rgba(217,119,6,0.11)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 290 154 L 308.12 166.47 A 22 22 0 0 0 312 154 Z" fill="rgba(217,119,6,0.11)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+  </g>
+  <g id="main">
+    <line x1="40" y1="68" x2="600" y2="68" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="40" y1="154" x2="600" y2="154" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+    <polygon points="165,68 165,154 290,154" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.4" stroke-linejoin="round"/>
+    <polygon points="415,240 415,154 290,154" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="2.4" stroke-linejoin="round"/>
+  </g>
+  <g id="markers">
+    <path d="M 165 142 L 177 142 L 177 154" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="miter"/>
+    <path d="M 415 166 L 403 166 L 403 154" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="miter"/>
+    <line x1="227.5" y1="148.5" x2="227.5" y2="159.5" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="352.5" y1="148.5" x2="352.5" y2="159.5" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 271.88 141.53 A 22 22 0 0 0 268 154" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 308.12 166.47 A 22 22 0 0 0 312 154" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round"/>
+    <circle cx="165" cy="68" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="165" cy="154" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="290" cy="154" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="415" cy="154" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="415" cy="240" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="210.4" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Ứng dụng thực tế: Đo chiều rộng con kênh (g.c.g)</text>
+    <text x="520" y="110" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Con kênh</text>
+    <text x="219" y="58" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A (Cây bờ kia)</text>
+    <text x="151" y="168" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">B</text>
+    <text x="296" y="139" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O (Cọc giữa)</text>
+    <text x="429" y="142" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">C</text>
+    <text x="497" y="250" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">D (Ngắm thẳng A-O-D)</text>
+    <text x="143" y="111" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">AB = ?</text>
+    <text x="463" y="197" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">CD (đo trực tiếp)</text>
+    <text x="320" y="293" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">ΔABO = ΔDCO (g.c.g) ⇒ Chiều rộng con kênh AB bằng đúng đoạn CD đo được trên bờ</text>
+  </g>
+</svg>

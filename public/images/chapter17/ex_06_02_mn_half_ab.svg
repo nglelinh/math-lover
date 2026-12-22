@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260">
+  <title>Chứng minh MN = AB / 2</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="259" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="258" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="270.8" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="180" y1="146" x2="180" y2="171" stroke="#0f766e" stroke-width="1.0" stroke-linecap="round" opacity="0.7"/>
+    <line x1="280" y1="146" x2="280" y2="171" stroke="#0f766e" stroke-width="1.0" stroke-linecap="round" opacity="0.7"/>
+    <line x1="180" y1="166" x2="280" y2="166" stroke="#0f766e" stroke-width="1.3" stroke-linecap="round" marker-end="url(#arr-muted)" marker-start="url(#arr-muted)"/>
+    <line x1="280" y1="146" x2="280" y2="171" stroke="#1d4ed8" stroke-width="1.0" stroke-linecap="round" opacity="0.7"/>
+    <line x1="420" y1="146" x2="420" y2="171" stroke="#1d4ed8" stroke-width="1.0" stroke-linecap="round" opacity="0.7"/>
+    <line x1="280" y1="166" x2="420" y2="166" stroke="#1d4ed8" stroke-width="1.3" stroke-linecap="round" marker-end="url(#arr-muted)" marker-start="url(#arr-muted)"/>
+    <line x1="180" y1="138" x2="180" y2="97" stroke="#be123c" stroke-width="1.0" stroke-linecap="round" opacity="0.7"/>
+    <line x1="420" y1="138" x2="420" y2="97" stroke="#be123c" stroke-width="1.0" stroke-linecap="round" opacity="0.7"/>
+    <line x1="180" y1="102" x2="420" y2="102" stroke="#be123c" stroke-width="1.3" stroke-linecap="round" marker-end="url(#arr-muted)" marker-start="url(#arr-muted)"/>
+  </g>
+  <g id="main">
+    <line x1="80" y1="142" x2="560" y2="142" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="180" y1="142" x2="420" y2="142" stroke="#be123c" stroke-width="3.6" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <line x1="130" y1="136.5" x2="130" y2="147.5" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="230" y1="136.5" x2="230" y2="147.5" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="347.75" y1="136.5" x2="347.75" y2="147.5" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="352.25" y1="136.5" x2="352.25" y2="147.5" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="487.75" y1="136.5" x2="487.75" y2="147.5" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="492.25" y1="136.5" x2="492.25" y2="147.5" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+    <circle cx="80" cy="142" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="180" cy="142" r="3.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="280" cy="142" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="420" cy="142" r="3.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="560" cy="142" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="153.4" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Tính chất trung điểm: MN = AB / 2</text>
+    <text x="80" y="126" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A</text>
+    <text x="180" y="126" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">M</text>
+    <text x="280" y="126" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="420" y="126" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">N</text>
+    <text x="560" y="126" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">B</text>
+    <text x="230" y="179" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">OM = OA/2</text>
+    <text x="350" y="179" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">ON = OB/2</text>
+    <text x="300" y="89" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">MN = OM + ON = (OA + OB)/2 = AB/2</text>
+    <text x="320" y="243" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Bất kể O nằm đâu giữa A và B, khoảng cách hai trung điểm MN luôn bằng đúng nửa AB</text>
+  </g>
+</svg>

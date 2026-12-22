@@ -136,6 +136,8 @@ Hai tam giác $$\triangle ABC$$ và $$\triangle ABD$$ có chung $$AB$$, chung $$
 
 ### Bậc 2: Hiểu khái niệm
 
+![Minh họa hai trường hợp bằng nhau c.g.c và g.c.g]({{ site.baseurl }}/public/images/chapter24/ex_13_03_sas_asa.svg)
+
 1. Cho hai tam giác có ba góc lần lượt là $$40^\circ, 60^\circ, 80^\circ$$, nhưng một tam giác có cạnh lớn nhất dài $$5\text{ cm}$$ và tam giác kia có cạnh lớn nhất dài $$10\text{ cm}$$. Hai tam giác này có bằng nhau không? Vì sao?
 2. Khi viết điều kiện trường hợp g.c.g cho $$\triangle ABC$$ và $$\triangle DEF$$ với cạnh $$BC = EF$$, bạn Lan viết cặp góc $$\widehat{B} = \widehat{E}$$ và $$\widehat{A} = \widehat{D}$$. Bạn Lan có thể kết luận ngay g.c.g không, hay cần thêm bước nào?
 
@@ -164,6 +166,8 @@ Hai tam giác $$\triangle ABC$$ và $$\triangle ABD$$ có chung $$AB$$, chung $$
 
 ### Bậc 4: So sánh và Tư duy phản biện
 
+![Minh họa phản ví dụ vì sao không có c.c.g và g.g.g]({{ site.baseurl }}/public/images/chapter24/ex_13_03_ssa_counterex.svg)
+
 1. Bảng dưới đây tóm tắt các bộ $$3$$ yếu tố để xét hai tam giác bằng nhau. Hãy giải thích vì sao thiếu tính "xen giữa" ở **c.c.g** thì sai hẳn, còn nếu biết $$2$$ góc và $$1$$ cạnh không xen giữa (**g.g.c**) thì ta vẫn cứu được bằng định lí tổng ba góc?
 
 | Bộ điều kiện | Có chứng minh được bằng nhau không? | Lí do chính |
@@ -181,6 +185,8 @@ Khi biết $$2$$ góc bất kì của một tam giác, góc thứ ba được x�
 </details>
 
 ### Bậc 5: Khám phá mở rộng
+
+![Minh họa đo chiều rộng con kênh bằng tam giác bằng nhau g.c.g]({{ site.baseurl }}/public/images/chapter24/ex_13_03_canal_width.svg)
 
 1. Giả sử em đứng ở bờ bên này một con kênh thẳng và chỉ có một cây thước dây cùng vài chiếc cọc gỗ. Em hãy thiết kế một quy trình đo chiều rộng con kênh mà không cần lội qua nước, chỉ dùng trường hợp bằng nhau **g.c.g**.
 2. Trong trường hợp **c.c.g**, nếu cạnh đối diện với góc đã biết **lớn hơn hoặc bằng** cạnh kề còn lại ($$BC \ge AB$$ trong Ví dụ 4), liệu lúc đó hai tam giác có còn bị "hai đáp án" nữa không? Hãy thử vẽ bằng compa để kiểm chứng!
