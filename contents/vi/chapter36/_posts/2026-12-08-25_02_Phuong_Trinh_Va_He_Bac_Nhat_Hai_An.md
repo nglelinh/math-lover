@@ -144,6 +144,8 @@ Vậy buổi tối đó rạp đã bán đúng $$60$$ vé người lớn và $$5
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đường thẳng nghiệm của phương trình x + 3y = 7]({{ site.baseurl }}/public/images/chapter36/ex_25_02_line_solutions.svg)
+
 **Câu 1.** Viết công thức nghiệm tổng quát và tìm $$2$$ nghiệm nguyên cụ thể của phương trình $$x + 3y = 7$$.
 
 <details markdown="1">

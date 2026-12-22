@@ -130,6 +130,8 @@ Dữ liệu ghép nhóm là bước chuyển tiếp tất yếu khi làm việc 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa biểu đồ tần số ghép nhóm và quy ước chia khoảng nửa mở]({{ site.baseurl }}/public/images/chapter44/ex_33_02_grouped_freq.svg)
+
 **Bài 1.** Cho mẫu số liệu ghép nhóm gồm $$4$$ nhóm $$[0; 5)$$, $$[5; 10)$$, $$[10; 15)$$, $$[15; 20]$$ với tần số tương ứng là $$4, 12, 16, 8$$. Tính cỡ mẫu $$N$$ và tần số tương đối của nhóm $$[10; 15)$$.
 
 <details markdown="1">

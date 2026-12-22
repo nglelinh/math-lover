@@ -129,6 +129,8 @@ Bảng tần số và tần số tương đối là ngôn ngữ cơ bản của 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tần số, tần số tương đối và biểu đồ hình quạt tròn]({{ site.baseurl }}/public/images/chapter44/ex_33_01_coin_freq.svg)
+
 **Bài 1.** Tung một đồng xu $$40$$ lần, thấy mặt Ngửa xuất hiện $$22$$ lần. Tính tần số và tần số tương đối của mặt Sấp.
 
 <details markdown="1">

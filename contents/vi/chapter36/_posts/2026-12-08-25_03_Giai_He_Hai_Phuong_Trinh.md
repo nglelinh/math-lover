@@ -139,6 +139,8 @@ Trong vật lí và kĩ thuật đo lường, chúng ta thường cần tìm m�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa nghiệm hệ hai phương trình là giao điểm M(3; 1)]({{ site.baseurl }}/public/images/chapter36/ex_25_03_sys_intersect.svg)
+
 **Câu 1.** Giải hệ phương trình sau bằng phương pháp thế: $$\begin{cases} 2x - y = 5 \\ 3x + 2y = 11. \end{cases}$$
 
 <details markdown="1">

@@ -125,6 +125,8 @@ Việc mô tả chính xác không gian mẫu $$\Omega$$ là bước nền tản
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa không gian mẫu 7 ngày trong tuần và biến cố cuối tuần]({{ site.baseurl }}/public/images/chapter44/ex_33_03_week_sample.svg)
+
 **Bài 1.** Chọn ngẫu nhiên một ngày trong tuần (từ Thứ Hai đến Chủ Nhật). Viết không gian mẫu $$\Omega$$ và tập hợp các kết quả thuận lợi cho biến cố $$A$$: *"Ngày được chọn là ngày cuối tuần (Thứ Bảy hoặc Chủ Nhật)"*.
 
 <details markdown="1">

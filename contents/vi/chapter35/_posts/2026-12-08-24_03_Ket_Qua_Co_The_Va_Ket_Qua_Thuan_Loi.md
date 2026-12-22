@@ -134,6 +134,8 @@ Việc liệt kê kết quả có thể và đếm kết quả thuận lợi là
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa chọn chữ cái từ THONGKE và tính xác suất nguyên âm]({{ site.baseurl }}/public/images/chapter35/ex_24_03_thongke_cards.svg)
+
 Viết ngẫu nhiên một chữ cái trong từ `THONGKE` (gồm $$7$$ chữ cái khác nhau).
 a) Liệt kê tất cả các kết quả có thể.
 b) Tính xác suất của biến cố *"Chữ cái viết ra là nguyên âm"* (biết các nguyên âm tiếng Việt ở đây gồm $$\text{O}$$ và $$\text{E}$$).

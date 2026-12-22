@@ -118,6 +118,8 @@ Mô hình xác suất đồng khả năng tuy đơn giản nhưng là cơ sở c
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tìm 8 số nguyên tố trong 1 đến 20 để tính xác suất]({{ site.baseurl }}/public/images/chapter44/ex_33_04_primes_20.svg)
+
 **Bài 1.** Chọn ngẫu nhiên một số tự nhiên từ $$1$$ đến $$20$$. Tính xác suất để số được chọn là số nguyên tố.
 
 <details markdown="1">

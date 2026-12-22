@@ -128,6 +128,8 @@ Vậy phương trình có nghiệm duy nhất $$x = 1$$.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa điều kiện xác định căn thức và hằng đẳng thức căn A bình]({{ site.baseurl }}/public/images/chapter38/ex_27_01_sqrt_domain.svg)
+
 1. Tìm điều kiện xác định của các căn thức sau:
    a) $$\sqrt{5x + 15}$$; $$\qquad$$ b) $$\sqrt{-3x + 9}$$; $$\qquad$$ c) $$\dfrac{2}{\sqrt{x - 4}}$$.
 2. Tính giá trị các biểu thức:

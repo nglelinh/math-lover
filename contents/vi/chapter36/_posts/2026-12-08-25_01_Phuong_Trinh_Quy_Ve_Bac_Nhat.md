@@ -150,6 +150,8 @@ Trong thực tế quản lí tài chính nhóm hoặc chia sẻ chi phí, sự t
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa giải phương trình tích và phương trình chứa ẩn ở mẫu]({{ site.baseurl }}/public/images/chapter36/ex_25_01_product_eq.svg)
+
 **Câu 1.** Giải các phương trình tích sau:
 a) $$(2x + 5)(4 - x) = 0$$;
 b) $$x^2 - 7x = 0$$.
