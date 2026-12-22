@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 295" width="640" height="295">
+  <title>4 loại góc (nhọn, vuông, tù, bẹt) và hai góc bù nhau tổng 180°</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="294" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="293" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="445.6" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+    <path d="M 76 176 L 100 176 A 24 24 0 0 0 96.78 164 Z" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <polygon points="216,176 228,176 228,164 216,164" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <path d="M 376 176 L 400 176 A 24 24 0 0 0 364 155.22 Z" fill="rgba(190,18,60,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 536 176 L 560 176 A 24 24 0 0 0 512 176 Z" fill="rgba(217,119,6,0.11)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+  </g>
+  <g id="main">
+    <line x1="76" y1="176" x2="130" y2="176" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="76" y1="176" x2="122.77" y2="149" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="216" y1="176" x2="270" y2="176" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="216" y1="176" x2="216" y2="122" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="376" y1="176" x2="430" y2="176" stroke="#be123c" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="376" y1="176" x2="349" y2="129.23" stroke="#be123c" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="536" y1="176" x2="590" y2="176" stroke="#b45309" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="536" y1="176" x2="482" y2="176" stroke="#b45309" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <path d="M 100 176 A 24 24 0 0 0 96.78 164" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 228 176 L 228 164 L 216 164" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-linejoin="miter"/>
+    <path d="M 400 176 A 24 24 0 0 0 364 155.22" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 560 176 A 24 24 0 0 0 512 176" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g id="labels">
+    <text x="240.8" y="26" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Phân loại 4 loại góc &amp; Hai góc bù nhau có tổng bằng 180°</text>
+    <text x="76" y="206" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">30° (Nhọn)</text>
+    <text x="216" y="206" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">90° (Vuông)</text>
+    <text x="376" y="206" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">120° (Tù)</text>
+    <text x="536" y="206" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">180° (Bẹt)</text>
+    <text x="320" y="242" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Hai góc bù nhau: 20° + 160° = 180°  |  45° + 135° = 180°  |  70° + 110° = 180°</text>
+    <text x="320" y="278" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Góc nhọn &lt; 90° &lt; Góc tù &lt; 180° (góc bẹt); hai góc bù nhau ghép lại thành đúng góc bẹt 180°</text>
+  </g>
+</svg>

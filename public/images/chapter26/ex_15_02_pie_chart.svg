@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" width="640" height="305">
+  <title>Biểu đồ hình quạt tròn đội văn nghệ 50 bạn (1% = 3,6°)</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="304" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="303" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="460.8" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <rect x="322" y="74" width="294" height="156" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="main">
+    <polygon points="186,166 268,166 267.8,160.28 267.2,154.59 266.21,148.95 264.82,143.4 263.05,137.95 260.91,132.65 258.4,127.5 255.54,122.55 252.34,117.8 248.82,113.29 244.99,109.04 240.87,105.06 236.48,101.38 231.85,98.02 227,94.99 221.95,92.3 216.72,89.97 211.34,88.01 205.84,86.44 200.24,85.25 194.57,84.45 188.86,84.05 183.14,84.05 177.43,84.45 171.76,85.25 166.16,86.44 160.66,88.01 155.28,89.97 150.05,92.3 145,94.99 140.15,98.02 135.52,101.38 131.13,105.06 127.01,109.04 123.18,113.29 119.66,117.8" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="186,166 119.66,117.8 116.46,122.55 113.6,127.5 111.09,132.65 108.95,137.95 107.18,143.4 105.79,148.95 104.8,154.59 104.2,160.28 104,166 104.2,171.72 104.8,177.41 105.79,183.05 107.18,188.6 108.95,194.05 111.09,199.35 113.6,204.5 116.46,209.45 119.66,214.2 123.18,218.71 127.01,222.96 131.13,226.94 135.52,230.62 140.15,233.98 145,237.01 150.05,239.7 155.28,242.03 160.66,243.99" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="186,166 160.66,243.99 166.16,245.56 171.76,246.75 177.43,247.55 183.14,247.95 188.86,247.95 194.57,247.55 200.24,246.75 205.84,245.56 211.34,243.99 216.72,242.03 221.95,239.7 227,237.01 231.85,233.98 236.48,230.62 240.87,226.94 244.99,222.96 248.82,218.71 252.34,214.2" fill="rgba(217,119,6,0.11)" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="186,166 252.34,214.2 255.54,209.45 258.4,204.5 260.91,199.35 263.05,194.05 264.82,188.6 266.21,183.05 267.2,177.41 267.8,171.72 268,166" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <g id="labels">
+    <text x="248.4" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Biểu đồ hình quạt tròn (50 thành viên): cứ 1% ứng với 3,6°</text>
+    <text x="200.83" y="120.35" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Hát 40%</text>
+    <text x="140.35" y="180.83" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Múa 30%</text>
+    <text x="200.83" y="211.65" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Nhạc 20%</text>
+    <text x="231.65" y="180.83" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">MC</text>
+    <text x="469" y="98" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Đổi tỉ lệ % sang góc ở tâm:</text>
+    <text x="469" y="126" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Hát: 20/50 = 40% → 144°</text>
+    <text x="469" y="152" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Múa: 15/50 = 30% → 108°</text>
+    <text x="469" y="178" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Nhạc cụ: 10/50 = 20% → 72°</text>
+    <text x="469" y="204" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Dẫn CT: 5/50 = 10% → 36°</text>
+    <text x="320" y="288" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Tổng các phần trăm luôn bằng 100% và tổng số đo góc ở tâm luôn bằng 360°</text>
+  </g>
+</svg>

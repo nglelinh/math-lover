@@ -109,6 +109,8 @@ Tính diện tích xung quanh hình trụ có r = 5cm, h = 8cm.
 
 ## Bài tập luyện tập
 
+![Minh họa thể tích và diện tích xung quanh hình trụ]({{ site.baseurl }}/public/images/chapter08/ex_07_07_cyl_vol_lat.svg)
+
 ### Bài 1: Tính thể tích hình trụ
 
 a) r = 2cm, h = 10cm

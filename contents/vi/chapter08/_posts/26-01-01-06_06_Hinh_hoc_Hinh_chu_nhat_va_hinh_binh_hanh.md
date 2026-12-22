@@ -104,6 +104,8 @@ Vẽ hình bình hành có cạnh 5cm và 3cm, chiều cao 4cm. Tính diện tí
 
 ## Bài tập luyện tập
 
+![Minh họa diện tích hình chữ nhật và hình bình hành]({{ site.baseurl }}/public/images/chapter08/ex_06_06_rect_para_area.svg)
+
 ### Bài 1: Tính chu vi và diện tích hình chữ nhật
 
 a) 7cm × 4cm

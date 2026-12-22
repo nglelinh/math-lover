@@ -109,6 +109,8 @@ Tính chu vi hình tròn có đường kính 10cm.
 
 ## Bài tập luyện tập
 
+![Minh họa diện tích hình tam giác và hình tròn]({{ site.baseurl }}/public/images/chapter08/ex_06_08_tri_circle_area.svg)
+
 ### Bài 1: Tính diện tích tam giác
 
 a) Đáy 12cm, chiều cao 8cm

@@ -164,6 +164,8 @@ Xác suất thực nghiệm nối giữa toán học và thế giới thực b�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa xác suất thực nghiệm quay vòng tròn]({{ site.baseurl }}/public/images/chapter18/ex_07_04_exp_prob.svg)
+
 **Bài 1.** Quay một tấm bìa hình tròn có gắn mũi tên và chia thành các ô màu $$40$$ lần, thấy mũi tên dừng ở ô màu xanh $$14$$ lần. Tính xác suất thực nghiệm của sự kiện mũi tên dừng ở ô màu xanh.
 
 <details markdown="1">

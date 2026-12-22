@@ -145,6 +145,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa phân loại góc và hai góc bù nhau]({{ site.baseurl }}/public/images/chapter08/ex_02_09_angles_supp.svg)
+
 ### Bài 1: Phân loại góc
 
 a) 30°: ... (nhọn/vuông/tù)

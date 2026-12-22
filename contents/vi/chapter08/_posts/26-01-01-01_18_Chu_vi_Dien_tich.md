@@ -142,6 +142,8 @@ Em đã biết đo chiều dài và biết các hình cơ bản. Hôm nay, chún
 
 ## Bài tập luyện tập
 
+![Minh họa chu vi và diện tích hình vuông, hình chữ nhật]({{ site.baseurl }}/public/images/chapter08/ex_01_18_perim_area.svg)
+
 ### Bài 1: Tính chu vi
 
 a) Hình vuông cạnh 5 cm: P = ...

@@ -133,6 +133,8 @@ Biểu đồ hình quạt tròn xuất hiện dày đặc trong báo cáo dữ l
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa biểu đồ hình quạt tròn và quy đổi góc ở tâm]({{ site.baseurl }}/public/images/chapter26/ex_15_02_pie_chart.svg)
+
 **Bài 1.** Một đội văn nghệ có $$50$$ thành viên, gồm $$20$$ bạn hát, $$15$$ bạn múa, $$10$$ bạn chơi nhạc cụ và $$5$$ bạn dẫn chương trình. Hãy tính tỉ lệ phần trăm và số đo góc ở tâm của mỗi nhóm trên biểu đồ hình quạt tròn.
 
 <details markdown="1">

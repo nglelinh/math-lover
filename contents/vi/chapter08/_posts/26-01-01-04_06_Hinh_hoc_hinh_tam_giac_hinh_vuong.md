@@ -97,6 +97,8 @@ Giải: 50 × 4 = 200m
 
 ## Bài tập luyện tập
 
+![Minh họa tính chu vi hình tam giác và hình vuông]({{ site.baseurl }}/public/images/chapter08/ex_04_06_tri_sq_perim.svg)
+
 ### Bài 1: Tính chu vi tam giác
 
 a) Cạnh 5cm, 6cm, 7cm

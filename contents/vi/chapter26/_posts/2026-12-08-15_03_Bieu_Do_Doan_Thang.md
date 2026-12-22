@@ -126,6 +126,8 @@ Biểu đồ đoạn thẳng là công cụ không thể thiếu khi cần theo 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa biểu đồ đoạn thẳng theo dõi điểm Toán qua 4 học kì]({{ site.baseurl }}/public/images/chapter26/ex_15_03_line_graph.svg)
+
 **Bài 1.** Điểm trung bình môn Toán của bạn An trong $$4$$ học kỳ liên tiếp là: HK1 lớp 6 ($$7{,}5$$), HK2 lớp 6 ($$8{,}0$$), HK1 lớp 7 ($$7{,}8$$), HK2 lớp 7 ($$8{,}6$$).
 a) Trong khoảng nào điểm của An giảm, và giảm bao nhiêu điểm?
 b) Tính mức tăng điểm từ HK1 lớp 7 lên HK2 lớp 7.

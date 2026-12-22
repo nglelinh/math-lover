@@ -110,6 +110,8 @@ Tính thể tích hình lập phương có cạnh 8cm.
 
 ## Bài tập luyện tập
 
+![Minh họa thể tích hình hộp chữ nhật và hình lập phương]({{ site.baseurl }}/public/images/chapter08/ex_06_09_box_cube_vol.svg)
+
 ### Bài 1: Tính thể tích hình hộp chữ nhật
 
 a) 7cm × 5cm × 4cm

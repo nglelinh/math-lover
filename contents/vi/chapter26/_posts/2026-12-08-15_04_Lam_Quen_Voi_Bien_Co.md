@@ -120,6 +120,8 @@ Khái niệm biến cố giúp con người phân loại mức độ bất đị
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa rút thẻ chữ cái TOANHOC và phân loại biến cố]({{ site.baseurl }}/public/images/chapter26/ex_15_04_cards_toanhoc.svg)
+
 **Bài 1.** Viết các chữ cái của từ `TOANHOC` lên $$7$$ tấm thẻ giống nhau (`T`, `O`, `A`, `N`, `H`, `O`, `C`) rồi rút ngẫu nhiên $$1$$ thẻ.
 a) Biến cố *"Rút được thẻ ghi chữ cái `M`"* thuộc loại nào?
 b) Liệt kê các kết quả thuận lợi cho biến cố *"Rút được thẻ ghi nguyên âm"* (biết các nguyên âm tiếng Việt xuất hiện ở đây là `O` và `A`).
