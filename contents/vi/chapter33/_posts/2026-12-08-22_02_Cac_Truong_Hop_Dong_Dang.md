@@ -156,6 +156,8 @@ Ba trường hợp đồng dạng và tính chất tỉ số diện tích là c�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tỉ số diện tích bằng bình phương tỉ số đồng dạng]({{ site.baseurl }}/public/images/chapter33/ex_22_02_area_k2.svg)
+
 Cho $$\triangle ABC \backsim \triangle DEF$$ theo tỉ số đồng dạng $$k = \dfrac{3}{5}$$. Biết đường cao $$AH$$ của $$\triangle ABC$$ dài $$6\text{ cm}$$ và diện tích $$\triangle DEF$$ bằng $$50\text{ cm}^2$$.
 1. Tính độ dài đường cao tương ứng $$DK$$ của $$\triangle DEF$$.
 2. Tính diện tích $$\triangle ABC$$.
@@ -169,6 +171,8 @@ Cho $$\triangle ABC \backsim \triangle DEF$$ theo tỉ số đồng dạng $$k =
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa bẫy góc xen giữa trong trường hợp đồng dạng c-g-c]({{ site.baseurl }}/public/images/chapter33/ex_22_02_sas_sim_trap.svg)
 
 Xét hai tam giác $$\triangle ABC$$ và $$\triangle DEF$$ có $$\dfrac{AB}{DE} = \dfrac{BC}{EF} = \dfrac{1}{2}$$ và $$\widehat{A} = \widehat{D} = 50^\circ$$. Có thể kết luận $$\triangle ABC \backsim \triangle DEF$$ theo trường hợp c.g.c không? Vì sao?
 

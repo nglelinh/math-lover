@@ -183,6 +183,8 @@ Tỉ số lượng giác giúp quy chuẩn hóa độ dốc và góc chiếu sá
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tỉ số lượng giác sin, cos, tan, cot trong tam giác vuông]({{ site.baseurl }}/public/images/chapter39/ex_28_01_trig_ratios.svg)
+
 1. Cho $$\triangle ABC$$ vuông tại $$A$$ có $$AB = 5\text{ cm}, AC = 12\text{ cm}$$. Tính độ dài $$BC$$ và bốn tỉ số lượng giác của góc $$B$$.
 
 <details markdown="1">
@@ -204,6 +206,8 @@ $$Q = 2 \cdot \dfrac{1}{2} + \sqrt{2} \cdot \dfrac{\sqrt{2}}{2} - 1 = 1 + 1 - 1 
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa giới hạn giá trị sin và cos luôn nhỏ hơn 1]({{ site.baseurl }}/public/images/chapter39/ex_28_01_sin_bound_trap.svg)
 
 3. Bạn Nam nói rằng: *"Trong một tam giác vuông có thể xảy ra trường hợp $$\sin\alpha = 1{,}2$$ và $$\tan\alpha = 0{,}5$$."* Nhận xét của bạn Nam đúng hay sai? Giải thích ngắn gọn.
 

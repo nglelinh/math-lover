@@ -157,6 +157,8 @@ Nhờ cấu trúc $$4$$ mặt tam giác khép kín tạo thành khung cứng v�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa hình chóp tam giác đều: phân biệt đường cao và trung đoạn]({{ site.baseurl }}/public/images/chapter34/ex_23_01_tri_pyramid_reg.svg)
+
 **Bài 1.** Tính diện tích xung quanh của hình chóp tam giác đều có cạnh đáy $$a = 8\text{ cm}$$ và trung đoạn $$d = 11\text{ cm}$$.
 
 <details markdown="1">
