@@ -149,6 +149,8 @@ Vậy người thứ nhất làm riêng hết **$$10$$ giờ**, người thứ h
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa bài toán hình chữ nhật chu vi 34 cm và diện tích 60 cm²]({{ site.baseurl }}/public/images/chapter42/ex_31_04_rect_area60.svg)
+
 1. Tìm hai số tự nhiên liên tiếp có tổng các bình phương bằng $$85$$.
 
 <details markdown="1">
@@ -172,6 +174,8 @@ Vậy hai kích thước là $$5\text{ cm}$$ và $$12\text{ cm}$$.
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa đối chiếu điều kiện nguyên dương của nghiệm bài toán thực tế]({{ site.baseurl }}/public/images/chapter42/ex_31_04_root_filter.svg)
 
 1. Khi giải bài toán tìm *số xe ban đầu* của một đội vận tải, bạn Hùng giải phương trình và thu được hai nghiệm $$x_1 = 8$$ và $$x_2 = 5{,}5$$. Thấy cả hai số đều dương, bạn Hùng kết luận có $$2$$ đáp số. Bạn Hùng đã mắc lỗi gì?
 

@@ -28,6 +28,8 @@ Hãy quan sát điểm sáng vàng (**đầu tàu**) và điểm sáng xanh (**�
 
 ## Bài tập
 
+![Minh họa đoàn tàu dài 120 m đi qua cầu dài 280 m]({{ site.baseurl }}/public/images/chapter11/ex_11_05_train_bridge.svg)
+
 1. **Nhận biết:** Một đoàn tàu dài $$120\text{ m}$$ chạy qua một cây cầu dài $$280\text{ m}$$ với vận tốc $$20\text{ m/giây}$$. Hỏi tàu qua hết cầu trong bao nhiêu giây?
 <details><summary>Đáp án</summary>Tổng quãng đường = 280 + 120 = 400 m. Thời gian = 400 : 20 = 20 giây.</details>
 

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <title>Chuyển động trên dòng nước: xuôi dòng cộng v_nước, ngược dòng trừ v_nước</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="299" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="298" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="498.8" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <rect x="42" y="68" width="556" height="114" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.4" rx="8"/>
+    <rect x="42" y="198" width="556" height="54" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="7"/>
+  </g>
+  <g id="main">
+    <line x1="88" y1="102" x2="312" y2="102" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-teal)"/>
+    <line x1="360" y1="102" x2="436" y2="102" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+    <line x1="312" y1="152" x2="88" y2="152" stroke="#be123c" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-crimson)"/>
+    <line x1="360" y1="152" x2="436" y2="152" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+  </g>
+  <g id="labels">
+    <text x="267.4" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Chuyển động trên dòng nước (v_riêng = 22 km/h, v_nước = 3 km/h)</text>
+    <text x="200" y="86" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Xuôi dòng: 22 + 3 = 25 km/h</text>
+    <text x="510" y="102" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Dòng nước đẩy (3 km/h)</text>
+    <text x="200" y="136" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Ngược dòng: 22 − 3 = 19 km/h</text>
+    <text x="510" y="152" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Dòng nước cản (3 km/h)</text>
+    <text x="320" y="218" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Bài 2: v_xuôi = 60/3 = 20;  v_ngược = 60/5 = 12  ⇒  v_nước = (20 − 12)/2 = 4 km/h</text>
+    <text x="320" y="238" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Bài 3: Cụm bèo trôi theo đúng vận tốc dòng nước (v_riêng = 0) ⇒ t = 10/2 = 5 giờ</text>
+    <text x="320" y="283" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Ghi nhớ: v_nước = (v_xuôi − v_ngược) / 2 và v_riêng = (v_xuôi + v_ngược) / 2</text>
+  </g>
+</svg>

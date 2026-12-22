@@ -140,6 +140,8 @@ Vì $$16\text{ m} < 18\text{ m}$$ nên chiếc sà lan rộng $$18\text{ m}$$ **
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa giao điểm parabol y = x² và đường thẳng y = 2x + 3]({{ site.baseurl }}/public/images/chapter42/ex_31_01_parabola_line.svg)
+
 1. Cho hàm số $$y = 3x^2$$. Tính giá trị của $$y$$ khi $$x = -2$$, $$x = 0$$ và $$x = \dfrac{1}{3}$$.
 
 <details markdown="1">
@@ -163,6 +165,8 @@ Phương trình hoành độ giao điểm: $$x^2 = 2x + 3 \iff x^2 - 2x - 3 = 0 
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa bẫy tính đơn điệu của hàm y = 2x² khi x âm và x dương]({{ site.baseurl }}/public/images/chapter42/ex_31_01_parabola_mono_trap.svg)
 
 1. Một học sinh khẳng định: *"Hàm số $$y = 2x^2$$ luôn đồng biến vì hệ số $$a = 2 > 0$$."* Khẳng định đó đúng hay sai? Giải thích.
 

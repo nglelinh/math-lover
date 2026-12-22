@@ -159,6 +159,8 @@ Hệ trục toạ độ $$Oxy$$ và khái niệm đồ thị hàm số xuất hi
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa vị trí các điểm trên mặt phẳng tọa độ Oxy và 4 góc phần tư]({{ site.baseurl }}/public/images/chapter30/ex_19_02_quadrants_pts.svg)
+
 **Bài 1.** Xác định góc phần tư hoặc trục toạ độ chứa các điểm sau: $$E(-5; 2)$$, $$F(3; -4)$$, $$G(0; 7)$$, $$H(-1; -6)$$, $$K(-3; 0)$$.
 
 <details markdown="1">
@@ -186,6 +188,8 @@ Với $$B(-1; 1)$$: $$f(-1) = (-1)^2 - 2 = -1 \neq 1 \implies B$$ **không thu�
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa đối xứng điểm M(3;-4) qua trục Ox, Oy và gốc O]({{ site.baseurl }}/public/images/chapter30/ex_19_02_symmetry_oxy.svg)
 
 **Bài 3.** Trên mặt phẳng toạ độ $$Oxy$$, cho điểm $$M(3; -4)$$.
 a) Tìm toạ độ điểm $$M_1$$ đối xứng với $$M$$ qua trục hoành $$Ox$$.
