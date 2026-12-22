@@ -146,6 +146,8 @@ $$d = \sqrt{600^2 + 800^2} = \sqrt{360\,000 + 640\,000} = \sqrt{1\,000\,000} = 1
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa định lí Pythagore và các bộ ba Pythagore]({{ site.baseurl }}/public/images/chapter33/ex_22_03_pythagore_triples.svg)
+
 Tính độ dài $$x$$ trong mỗi tam giác vuông sau:
 1. Hai cạnh góc vuông dài $$8\text{ cm}$$ và $$15\text{ cm}$$, cạnh huyền dài $$x$$.
 2. Cạnh huyền dài $$25\text{ cm}$$, một cạnh góc vuông dài $$7\text{ cm}$$, cạnh góc vuông còn lại dài $$x$$.
@@ -159,6 +161,8 @@ Tính độ dài $$x$$ trong mỗi tam giác vuông sau:
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa định lí Pythagore đảo nhận diện tam giác vuông]({{ site.baseurl }}/public/images/chapter33/ex_22_03_pythagore_converse.svg)
 
 Một tam giác có độ dài ba cạnh lần lượt là $$10\text{ cm}$$, $$24\text{ cm}$$, $$26\text{ cm}$$.
 1. Tam giác này có vuông không? Nếu có, vuông tại đỉnh đối diện cạnh nào?

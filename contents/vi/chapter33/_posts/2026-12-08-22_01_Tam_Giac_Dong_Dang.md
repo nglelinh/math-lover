@@ -159,6 +159,8 @@ Khái niệm hai tam giác đồng dạng và đường thẳng song song xuất
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa hai tam giác đồng dạng và tỉ số đồng dạng k]({{ site.baseurl }}/public/images/chapter33/ex_22_01_similar_ratio.svg)
+
 Cho $$\triangle ABC \backsim \triangle DEF$$ với $$AB = 6\text{ cm}$$, $$BC = 9\text{ cm}$$, $$CA = 12\text{ cm}$$ và $$DE = 4\text{ cm}$$.
 1. Tìm tỉ số đồng dạng của $$\triangle ABC$$ đối với $$\triangle DEF$$ và tỉ số đồng dạng của $$\triangle DEF$$ đối với $$\triangle ABC$$.
 2. Tính độ dài các cạnh $$EF, DF$$ và chu vi $$\triangle DEF$$.
@@ -174,6 +176,8 @@ Cho $$\triangle ABC \backsim \triangle DEF$$ với $$AB = 6\text{ cm}$$, $$BC = 
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa quy tắc thứ tự đỉnh tương ứng khi viết đồng dạng]({{ site.baseurl }}/public/images/chapter33/ex_22_01_order_trap.svg)
 
 Cho $$\triangle ABC$$ có các cạnh $$AB = 5\text{ cm}$$, $$BC = 7\text{ cm}$$, $$AC = 8\text{ cm}$$. Tam giác $$PQR$$ đồng dạng với $$\triangle ABC$$ và có chu vi bằng $$60\text{ cm}$$. Một bạn học sinh viết rằng $$PQ = 15\text{ cm}$$, $$QR = 24\text{ cm}$$, $$PR = 21\text{ cm}$$. Bạn đó viết đúng hay sai? Nếu sai, hãy sửa lại cho đúng.
 

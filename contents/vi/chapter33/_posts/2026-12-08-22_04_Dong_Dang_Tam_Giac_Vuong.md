@@ -145,6 +145,8 @@ $$\dfrac{h}{1{,}6} = \dfrac{10}{2} = 5 \implies h = 1{,}6 \cdot 5 = 8\text{ m}.$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đường cao trong tam giác vuông tạo các tam giác đồng dạng]({{ site.baseurl }}/public/images/chapter33/ex_22_04_right_altitude.svg)
+
 Cho $$\triangle ABC$$ vuông tại $$A$$, đường cao $$AH$$. Biết $$AB = 12\text{ cm}$$ và $$BC = 20\text{ cm}$$. Tính độ dài các đoạn thẳng $$AC, AH, BH, CH$$.
 
 <details markdown="1">
@@ -158,6 +160,8 @@ Cho $$\triangle ABC$$ vuông tại $$A$$, đường cao $$AH$$. Biết $$AB = 12
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa trường hợp đồng dạng cạnh huyền - cạnh góc vuông]({{ site.baseurl }}/public/images/chapter33/ex_22_04_right_sim_hl.svg)
 
 Hai tam giác vuông $$\triangle ABC$$ ($$\widehat{A} = 90^\circ$$) và $$\triangle DEF$$ ($$\widehat{D} = 90^\circ$$) có $$AB = 5\text{ cm}$$, $$AC = 12\text{ cm}$$, $$DE = 10\text{ cm}$$, $$EF = 26\text{ cm}$$. Hai tam giác vuông này có đồng dạng không? Nếu có, hãy chỉ ra theo trường hợp nào và tính tỉ số đồng dạng của $$\triangle DEF$$ đối với $$\triangle ABC$$.
 

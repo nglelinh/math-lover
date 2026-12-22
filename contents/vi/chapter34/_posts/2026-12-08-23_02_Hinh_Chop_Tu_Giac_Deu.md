@@ -166,6 +166,8 @@ Hình chóp tứ giác đều là một trong những hình khối bền vững 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa hình chóp tứ giác đều và hiệu ứng tăng cạnh đáy]({{ site.baseurl }}/public/images/chapter34/ex_23_02_sq_pyramid_reg.svg)
+
 **Bài 1.** Một hình chóp tứ giác đều có cạnh đáy $$a = 14\text{ cm}$$ và trung đoạn $$d = 15\text{ cm}$$. Tính diện tích xung quanh và diện tích toàn phần của hình chóp đó.
 
 <details markdown="1">

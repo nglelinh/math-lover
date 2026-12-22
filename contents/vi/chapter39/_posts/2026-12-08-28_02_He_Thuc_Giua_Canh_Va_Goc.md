@@ -138,6 +138,8 @@ Hệ thức cạnh – góc là công cụ tính toán nhanh trong thiết kế 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa giải tam giác vuông bằng hệ thức cạnh và góc]({{ site.baseurl }}/public/images/chapter39/ex_28_02_solve_right_tri.svg)
+
 1. Cho $$\triangle ABC$$ vuông tại $$A$$ biết cạnh huyền $$BC = 12\text{ cm}$$ và $$\widehat{C} = 45^\circ$$. Tính $$AB$$, $$AC$$ và $$\widehat{B}$$.
 
 <details markdown="1">
@@ -160,6 +162,8 @@ $$AB = AC = 12 \cdot \sin 45^\circ = 12 \cdot \dfrac{\sqrt{2}}{2} = 6\sqrt{2}\te
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa phân biệt nhân hay chia với sin và cos khi tính cạnh huyền]({{ site.baseurl }}/public/images/chapter39/ex_28_02_divide_trap.svg)
 
 3. Trong $$\triangle ABC$$ vuông tại $$A$$ biết $$AC = 8\text{ cm}$$ và $$\widehat{B} = 40^\circ$$. Để tính cạnh huyền $$BC$$, một bạn viết $$BC = 8 \cdot \sin 40^\circ$$, bạn khác viết $$BC = \dfrac{8}{\sin 40^\circ}$$. Ai viết đúng? Giải thích ngắn gọn mà không cần bấm máy tính.
 
