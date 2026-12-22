@@ -149,6 +149,8 @@ Trong đời sống và khoa học dữ liệu, bước thu thập, phân loại
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa phân loại dữ liệu không là số, rời rạc và liên tục]({{ site.baseurl }}/public/images/chapter35/ex_24_01_data_classify.svg)
+
 Hãy phân loại từng dữ liệu sau thành **dữ liệu không là số**, **số liệu rời rạc**, hoặc **số liệu liên tục**:
 a) Số quyển sách có trong ba lô của mỗi bạn học sinh lớp 8.
 b) Lượng nước (tính bằng $$\text{ml}$$) trong bình nước cá nhân của mỗi bạn vào đầu giờ học.

@@ -144,6 +144,8 @@ $$R = \dfrac{2\sqrt{x}}{x - 1} \cdot \dfrac{x - 1}{2} = \sqrt{x}.$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa rút gọn căn thức và trục căn thức ở mẫu]({{ site.baseurl }}/public/images/chapter38/ex_27_02_sqrt_simplify.svg)
+
 1. Rút gọn các biểu thức sau:
    a) $$\sqrt{12} + \sqrt{27} - \sqrt{48}$$; $$\qquad$$ b) $$\sqrt{\dfrac{25}{16}} \cdot \sqrt{\dfrac{64}{9}}$$.
 2. Trục căn thức ở mẫu:

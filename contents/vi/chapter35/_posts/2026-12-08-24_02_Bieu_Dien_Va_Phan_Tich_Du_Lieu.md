@@ -131,6 +131,8 @@ Kĩ năng chọn biểu đồ và đọc biểu đồ phản biện được dù
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa biểu đồ hình quạt tròn khảo sát trái cây yêu thích]({{ site.baseurl }}/public/images/chapter35/ex_24_02_fruit_pie.svg)
+
 Kết quả khảo sát $$50$$ học sinh về loại trái cây yêu thích nhất thu được: Cam ($$15$$ bạn), Táo ($$20$$ bạn), Xoài ($$10$$ bạn), Dưa hấu ($$5$$ bạn). Hãy tính tỉ lệ phần trăm và số đo góc ở tâm của từng loại trái cây để vẽ biểu đồ hình quạt tròn.
 
 <details markdown="1">

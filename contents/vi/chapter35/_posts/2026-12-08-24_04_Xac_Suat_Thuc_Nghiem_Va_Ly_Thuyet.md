@@ -132,6 +132,8 @@ Mối liên hệ giữa xác suất thực nghiệm và xác suất lí thuyết
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa xác suất thực nghiệm quay vòng trúng thưởng]({{ site.baseurl }}/public/images/chapter35/ex_24_04_wheel_prob.svg)
+
 Tại một gian hàng hội chợ, trong $$300$$ lượt khách quay vòng quay trúng thưởng có $$75$$ lượt trúng quà.
 a) Tính xác suất thực nghiệm của biến cố *"Khách quay trúng quà"*.
 b) Nếu dự kiến cả ngày có $$1\,200$$ lượt khách tham gia, gian hàng nên chuẩn bị khoảng bao nhiêu phần quà?

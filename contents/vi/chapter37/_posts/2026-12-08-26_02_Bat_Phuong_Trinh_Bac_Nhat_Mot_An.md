@@ -161,6 +161,8 @@ Vậy nếu dùng nhiều hơn $$50\text{ GB}$$/tháng (tức tối thiểu $$51
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa biểu diễn tập nghiệm bất phương trình bậc nhất trên trục số]({{ site.baseurl }}/public/images/chapter37/ex_26_02_ineq_numberline.svg)
+
 **Bài 1.** Giải các bất phương trình sau:
 a) $$3x + 5 < 17$$; $$\quad$$ b) $$10 - 2x \ge 4$$.
 

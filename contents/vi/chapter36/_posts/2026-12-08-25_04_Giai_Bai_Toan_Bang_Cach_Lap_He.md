@@ -148,6 +148,8 @@ Nhân phương trình (1) với $$180$$ rồi trừ cho (2) ta được $$100y =
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa bài toán lập hệ phương trình mảnh vườn hình chữ nhật]({{ site.baseurl }}/public/images/chapter36/ex_25_04_garden_sys.svg)
+
 **Câu 1.** Một mảnh vườn hình chữ nhật có chu vi bằng $$64\text{ m}$$. Chiều dài hơn chiều rộng $$8\text{ m}$$. Tính chiều dài và chiều rộng của mảnh vườn.
 
 <details markdown="1">
