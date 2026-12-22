@@ -141,6 +141,8 @@ Trong thực tế, nguyên tắc thu thập và chọn mẫu đại diện đón
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa khảo sát môn thể thao yêu thích và tỉ lệ phần trăm]({{ site.baseurl }}/public/images/chapter26/ex_15_01_sport_survey.svg)
+
 **Bài 1.** Trong một cuộc khảo sát về môn thể thao yêu thích của $$120$$ học sinh khối 7, kết quả ghi nhận: Bóng đá ($$45$$ bạn), Cầu lông ($$30$$ bạn), Bơi lội ($$25$$ bạn), Bóng rổ ($$20$$ bạn).
 a) Dữ liệu về "tên môn thể thao yêu thích" thuộc loại nào? Dữ liệu về "số bạn lựa chọn" thuộc loại nào?
 b) Tính tỉ lệ phần trăm số học sinh thích môn Bóng đá và môn Bơi lội.

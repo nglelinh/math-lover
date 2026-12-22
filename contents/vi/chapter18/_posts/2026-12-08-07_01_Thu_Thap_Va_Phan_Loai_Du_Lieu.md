@@ -155,6 +155,8 @@ Việc thu thập, phân loại và làm sạch dữ liệu là bước khởi �
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa phân loại dữ liệu là số và không phải là số]({{ site.baseurl }}/public/images/chapter18/ex_07_01_data_types.svg)
+
 **Bài 1.** Phân loại các dữ liệu sau thành **dữ liệu là số (số liệu)** hoặc **dữ liệu không phải là số**:
 a) Nhiệt độ cao nhất trong ngày tại Hà Nội ($$\,^\circ\text{C}$$): `28; 30; 31; 27`.
 b) Tên các dòng sông lớn ở Việt Nam: `Sông Hồng, Sông Mê Kông, Sông Đồng Nai`.

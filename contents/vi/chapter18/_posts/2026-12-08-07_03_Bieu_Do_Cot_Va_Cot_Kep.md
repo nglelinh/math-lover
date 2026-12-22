@@ -158,6 +158,8 @@ Biểu đồ cột và biểu đồ cột kép là hai dạng biểu đồ xuấ
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đọc số liệu từ biểu đồ cột]({{ site.baseurl }}/public/images/chapter18/ex_07_03_bar_chart.svg)
+
 **Bài 1.** Trên một biểu đồ cột biểu diễn số học sinh tham gia ngoại khóa của $$4$$ lớp: 6A ($$32$$), 6B ($$28$$), 6C ($$35$$), 6D ($$25$$).
 a) Lớp nào có số học sinh tham gia nhiều nhất, ít nhất? Chênh lệch giữa hai lớp đó là bao nhiêu?
 b) Tính trung bình số học sinh tham gia ngoại khóa của mỗi lớp.

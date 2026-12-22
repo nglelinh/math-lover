@@ -128,6 +128,8 @@ Công thức xác suất đồng khả năng là nền tảng của nhiều ứn
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tính xác suất rút thẻ chia hết cho 3 từ 1 đến 20]({{ site.baseurl }}/public/images/chapter26/ex_15_05_prob_cards20.svg)
+
 **Bài 1.** Viết các số tự nhiên từ $$1$$ đến $$20$$ lên $$20$$ tấm thẻ giống nhau. Rút ngẫu nhiên $$1$$ thẻ. Tính xác suất của biến cố *"Số ghi trên thẻ là số chia hết cho $$3$$"*.
 
 <details markdown="1">

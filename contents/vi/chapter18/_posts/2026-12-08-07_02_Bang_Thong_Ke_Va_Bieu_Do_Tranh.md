@@ -174,6 +174,8 @@ Bảng thống kê và biểu đồ tranh xuất hiện hằng ngày quanh chún
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa bảng thống kê và quy ước biểu đồ tranh]({{ site.baseurl }}/public/images/chapter18/ex_07_02_pictogram_table.svg)
+
 **Bài 1.** Điểm kiểm tra môn Tin học của $$12$$ bạn tổ $$1$$ được ghi lại như sau: `8, 9, 7, 8, 10, 8, 9, 7, 8, 9, 10, 8`. Hãy lập bảng thống kê số lượng học sinh ứng với mỗi điểm số và kiểm tra tổng.
 
 <details markdown="1">

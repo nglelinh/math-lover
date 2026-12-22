@@ -107,6 +107,8 @@ Tính diện tích hình thang có đáy lớn 12cm, đáy nhỏ 8cm, chiều ca
 
 ## Bài tập luyện tập
 
+![Minh họa diện tích hình thoi và hình thang]({{ site.baseurl }}/public/images/chapter08/ex_06_07_rhomb_trap_area.svg)
+
 ### Bài 1: Tính diện tích hình thoi
 
 a) Đường chéo 8cm và 6cm

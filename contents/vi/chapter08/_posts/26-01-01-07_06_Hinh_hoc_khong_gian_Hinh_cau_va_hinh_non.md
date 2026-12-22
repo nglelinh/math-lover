@@ -111,6 +111,8 @@ Tính thể tích hình nón có bán kính 3cm, chiều cao 9cm.
 
 ## Bài tập luyện tập
 
+![Minh họa thể tích hình cầu và hình nón]({{ site.baseurl }}/public/images/chapter08/ex_07_06_sphere_cone_vol.svg)
+
 ### Bài 1: Tính thể tích hình cầu
 
 a) r = 2cm
