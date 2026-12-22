@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 295" width="640" height="295">
+  <title>Hình bình hành MNPQ cạnh 12 cm, 7 cm và góc 55 độ</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="294" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="293" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="164.4" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <path d="M 118 224 L 146 224 A 28 28 0 0 0 134.06 201.06 Z" fill="rgba(190,18,60,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 478.3 109.32 L 450.3 109.32 A 28 28 0 0 0 462.24 132.25 Z" fill="rgba(190,18,60,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 398 224 L 411.77 204.34 A 24 24 0 0 0 374 224 Z" fill="rgba(29,78,216,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 198.3 109.32 L 184.53 128.98 A 24 24 0 0 0 222.3 109.32 Z" fill="rgba(29,78,216,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+  </g>
+  <g id="main">
+    <polygon points="118,224 198.3,109.32 478.3,109.32 398,224" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <g id="markers">
+    <path d="M 254.7 227.85 L 261.3 224 L 254.7 220.15" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 335 113.17 L 341.6 109.32 L 335 105.47" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 157.83 173.82 L 158.47 166.21 L 151.53 169.41" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 160.99 169.32 L 161.62 161.7 L 154.68 164.9" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 437.83 173.82 L 438.47 166.21 L 431.53 169.41" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 440.99 169.32 L 441.62 161.7 L 434.68 164.9" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 146 224 A 28 28 0 0 0 134.06 201.06" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 450.3 109.32 A 28 28 0 0 0 462.24 132.25" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 411.77 204.34 A 24 24 0 0 0 374 224" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 184.53 128.98 A 24 24 0 0 0 222.3 109.32" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+    <circle cx="118" cy="224" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="198.3" cy="109.32" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="478.3" cy="109.32" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="398" cy="224" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="100.2" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Hình bình hành MNPQ</text>
+    <text x="158.8" y="202.76" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">55°</text>
+    <text x="437.5" y="130.56" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">55°</text>
+    <text x="377.68" y="184.97" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">125°</text>
+    <text x="218.62" y="148.35" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">125°</text>
+    <text x="258" y="242" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">MQ = NP = 7 cm</text>
+    <text x="140.13" y="154.04" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">MN = 12 cm</text>
+    <text x="104" y="234" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">M</text>
+    <text x="188.3" y="97.32" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">N</text>
+    <text x="492.3" y="99.32" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">P</text>
+    <text x="412" y="234" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Q</text>
+    <text x="320" y="278" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Hai góc đối bằng nhau (M̂ = P̂ = 55°), hai góc kề bù nhau (N̂ = Q̂ = 125°), chu vi 2(12 + 7) = 38 cm</text>
+  </g>
+</svg>

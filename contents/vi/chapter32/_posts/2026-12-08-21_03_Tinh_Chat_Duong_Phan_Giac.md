@@ -160,6 +160,8 @@ Mặt khác, vì $$DE \parallel AB$$ nên $$\widehat{EDA} = \widehat{DAB}$$ (so 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tính chất đường phân giác AD trong tam giác ABC]({{ site.baseurl }}/public/images/chapter32/ex_21_03_bisector_ratio.svg)
+
 1. Cho $$\triangle ABC$$ có $$AB = 9\text{ cm}$$, $$AC = 12\text{ cm}$$, $$BC = 14\text{ cm}$$, đường phân giác $$AD$$ ($$D \in BC$$). Tính độ dài $$DB$$ và $$DC$$.
 
 <details markdown="1">
@@ -181,6 +183,8 @@ Suy ra $$NP = KN + KP = 3 + 4{,}5 = 7{,}5\text{ cm}$$.
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa tránh nhầm cặp cạnh kề tỉ số đường phân giác]({{ site.baseurl }}/public/images/chapter32/ex_21_03_bisector_trap.svg)
 
 1. Bạn Minh viết: *"Trong $$\triangle ABC$$ có đường phân giác $$AD$$ ($$D \in BC$$) thì $$\dfrac{DB}{DC} = \dfrac{AC}{AB}$$."* Bạn Minh đã nhầm lẫn ở điểm nào? Nếu $$\triangle ABC$$ có $$AB = 5\text{ cm}, AC = 10\text{ cm}, BC = 9\text{ cm}$$ thì độ dài đúng của $$DB$$ là bao nhiêu?
 

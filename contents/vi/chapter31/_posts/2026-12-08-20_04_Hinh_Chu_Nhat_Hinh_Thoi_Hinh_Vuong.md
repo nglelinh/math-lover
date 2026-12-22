@@ -167,6 +167,8 @@ Ngược lại, nếu $$AM = \dfrac{1}{2}BC$$ thì dựng $$D$$ tương tự s�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa hình chữ nhật 9x12 cm và hai đường chéo bằng nhau]({{ site.baseurl }}/public/images/chapter31/ex_20_04_rect_diag.svg)
+
 Cho hình chữ nhật $$ABCD$$ có $$AB = 9\text{ cm}$$, $$BC = 12\text{ cm}$$, hai đường chéo cắt nhau tại $$O$$. Tính độ dài đường chéo $$AC$$ và khoảng cách từ $$O$$ đến bốn đỉnh của hình chữ nhật.
 
 <details markdown="1">
@@ -181,6 +183,8 @@ Cho hình chữ nhật $$ABCD$$ có $$AB = 9\text{ cm}$$, $$BC = 12\text{ cm}$$,
 
 ### Bậc 2: Hiểu khái niệm
 
+![Minh họa sơ đồ Venn quan hệ giữa hình bình hành, chữ nhật, thoi, vuông]({{ site.baseurl }}/public/images/chapter31/ex_20_04_quad_hierarchy.svg)
+
 Giải thích vì sao mọi **hình vuông** đều là hình thoi và đều là hình chữ nhật, nhưng một hình thoi chưa chắc là hình chữ nhật. Cần thêm điều kiện gì để một hình chữ nhật trở thành hình vuông?
 
 <details markdown="1">
@@ -193,6 +197,8 @@ Giải thích vì sao mọi **hình vuông** đều là hình thoi và đều l�
 </details>
 
 ### Bậc 3: Phân tích và Chứng minh
+
+![Minh họa trung điểm bốn cạnh hình chữ nhật tạo thành hình thoi]({{ site.baseurl }}/public/images/chapter31/ex_20_04_rect_mid_rhombus.svg)
 
 Cho hình chữ nhật $$ABCD$$. Gọi $$M, N, P, Q$$ lần lượt là trung điểm của các cạnh $$AB, BC, CD, DA$$. Chứng minh tứ giác $$MNPQ$$ là hình thoi.
 

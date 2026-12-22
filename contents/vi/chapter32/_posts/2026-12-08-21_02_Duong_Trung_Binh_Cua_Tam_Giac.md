@@ -146,6 +146,8 @@ $$EF = EI + IF = 2{,}5 + 5{,}5 = 8\text{ cm}.$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đường trung bình DE = BC/2 và 4 tam giác nhỏ bằng nhau]({{ site.baseurl }}/public/images/chapter32/ex_21_02_midsegment_basic.svg)
+
 1. Cho $$\triangle ABC$$ có $$BC = 14\text{ cm}$$. Gọi $$D$$ và $$E$$ lần lượt là trung điểm của $$AB$$ và $$AC$$. Tính độ dài đoạn thẳng $$DE$$.
 
 <details markdown="1">
@@ -165,6 +167,8 @@ Vì $$DE$$ là đường trung bình của $$\triangle ABC$$ nên $$DE = \dfrac{
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa bẫy nhận biết đường trung bình khi cung tròn cắt AC tại 2 điểm]({{ site.baseurl }}/public/images/chapter32/ex_21_02_midsegment_trap.svg)
 
 1. Trong $$\triangle ABC$$, gọi $$M$$ là trung điểm của $$AB$$. Lấy điểm $$N$$ trên cạnh $$AC$$ sao cho $$MN = \dfrac{1}{2}BC$$. Liệu $$N$$ có **chắc chắn** là trung điểm của $$AC$$ không? Giải thích.
 
