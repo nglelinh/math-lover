@@ -113,6 +113,8 @@ Nhà toán học **Al-Khwarizmi** (thế kỷ 9) đã viết cuốn sách đầu
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Giải phương trình 1 bước bằng phép toán ngược]({{ site.baseurl }}/public/images/chapter03/ex_04_02_eq_basic.svg)
+
 ### Bài 1: Giải phương trình
 
 a) x + 9 = 17

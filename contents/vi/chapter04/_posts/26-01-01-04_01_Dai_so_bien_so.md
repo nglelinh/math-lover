@@ -90,6 +90,8 @@ Viết biểu thức:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Đại số biến số: tìm biến x và viết biểu thức đại số]({{ site.baseurl }}/public/images/chapter04/ex_04_01_variables.svg)
+
 ### Bài 1: Tìm x
 
 a) x + 5 = 12

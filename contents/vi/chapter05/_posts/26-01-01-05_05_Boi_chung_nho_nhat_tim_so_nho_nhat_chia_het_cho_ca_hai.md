@@ -117,6 +117,8 @@ Tìm BCNN của 15 và 20:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Ứng dụng BCNN: hai xe buýt chu kì 8 phút và 12 phút gặp lại]({{ site.baseurl }}/public/images/chapter05/ex_05_05_lcm_bus.svg)
+
 ### Bài 1: Tìm BCNN
 
 a) BCNN(5, 7)

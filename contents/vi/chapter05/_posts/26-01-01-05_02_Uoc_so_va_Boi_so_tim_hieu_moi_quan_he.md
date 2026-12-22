@@ -107,6 +107,8 @@ Tìm các số vừa là ước của 12 vừa là ước của 18?
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Ước số và Bội số: tập ước số hữu hạn và 5 bội số đầu tiên]({{ site.baseurl }}/public/images/chapter05/ex_05_02_factors_mult.svg)
+
 ### Bài 1: Tìm ước số
 
 a) Ước số của 15

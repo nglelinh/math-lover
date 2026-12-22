@@ -27,6 +27,8 @@ Tại sao gạch lát sàn thường là **hình vuông**, **hình chữ nhật*
 
 ## Bài tập
 
+![Minh họa bài tập Toán học nghệ thuật: 4 trục đối xứng hình vuông và lát gạch tường]({{ site.baseurl }}/public/images/chapter03/ex_03_56_art.svg)
+
 1. **Nhận biết:** Hình nào sau đây có đúng $$4$$ trục đối xứng: hình chữ nhật, hình vuông, hay tam giác đều?
 <details><summary>Đáp án</summary>Hình vuông có đúng 4 trục đối xứng.</details>
 

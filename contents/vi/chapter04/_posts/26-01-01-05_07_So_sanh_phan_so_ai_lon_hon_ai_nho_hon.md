@@ -112,6 +112,8 @@ Sắp xếp các phân số theo thứ tự tăng dần: 1/2, 2/3, 3/5
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập So sánh phân số: cùng mẫu và quy đồng mẫu chung]({{ site.baseurl }}/public/images/chapter04/ex_05_07_cmp_frac.svg)
+
 ### Bài 1: So sánh
 
 So sánh các phân số:

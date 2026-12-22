@@ -26,6 +26,8 @@ $$150\,000\,000 : 300\,000 = 500\text{ giây} = 8\text{ phút } 20\text{ giây}!
 
 ## Bài tập
 
+![Minh họa bài tập Toán học thiên văn: quãng đường ánh sáng và hành trình tới Mặt Trăng]({{ site.baseurl }}/public/images/chapter03/ex_03_59_astronomy.svg)
+
 1. **Nhận biết:** Ánh sáng đi $$300\,000\text{ km}$$ mỗi giây. Trong $$3$$ giây ánh sáng đi được bao nhiêu ki-lô-mét?
 <details><summary>Đáp án</summary>300 000 × 3 = 900 000 km.</details>
 

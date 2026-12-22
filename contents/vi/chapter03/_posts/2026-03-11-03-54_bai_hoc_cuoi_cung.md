@@ -26,6 +26,8 @@ Chúc mừng em đã đi qua hàng loạt ứng dụng tuyệt vời của Toán
 
 ## Bài tập tổng hợp
 
+![Minh họa bài tập tổng hợp: dãy số bậc hai và bài toán Tổng–Hiệu]({{ site.baseurl }}/public/images/chapter03/ex_03_54_summary.svg)
+
 1. **Nhận biết:** Tìm số tiếp theo của dãy: $$2, 6, 12, 20, 30, \dots$$
 <details><summary>Đáp án</summary>Khoảng cách tăng dần +4, +6, +8, +10, nên tiếp theo +12 → 30 + 12 = 42.</details>
 

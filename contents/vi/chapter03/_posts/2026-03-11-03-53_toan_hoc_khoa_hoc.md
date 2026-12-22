@@ -28,6 +28,8 @@ Nếu hòa tan $$20\text{ g}$$ muối vào $$180\text{ g}$$ nước, tổng kh�
 
 ## Bài tập
 
+![Minh họa bài tập Toán học khoa học: đổi nhiệt độ độ C sang độ F và tính nồng độ phần trăm]({{ site.baseurl }}/public/images/chapter03/ex_03_53_science.svg)
+
 1. **Nhận biết:** Dùng công thức $$F = C \times 1{,}8 + 32$$, hãy đổi $$25^\circ\text{C}$$ sang độ F.
 <details><summary>Đáp án</summary>25 × 1,8 + 32 = 45 + 32 = 77°F.</details>
 

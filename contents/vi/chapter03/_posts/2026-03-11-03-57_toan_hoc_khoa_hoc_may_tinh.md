@@ -27,6 +27,8 @@ Nếu viết lệnh: *"Lặp lại $$5$$ lần: cộng thêm $$3$$ vào tổng"*
 
 ## Bài tập
 
+![Minh họa bài tập Toán học khoa học máy tính: vòng lặp và đổi số nhị phân 1011 sang thập phân]({{ site.baseurl }}/public/images/chapter03/ex_03_57_cs_binary.svg)
+
 1. **Nhận biết:** Một vòng lặp chạy $$8$$ lần, mỗi lần vẽ $$3$$ ngôi sao. Có tất cả bao nhiêu ngôi sao được vẽ?
 <details><summary>Đáp án</summary>8 × 3 = 24 ngôi sao.</details>
 

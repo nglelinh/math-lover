@@ -115,6 +115,8 @@ Tính:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Cộng và trừ phân số giữ nguyên mẫu số]({{ site.baseurl }}/public/images/chapter04/ex_05_08_addsub_frac.svg)
+
 ### Bài 1: Cộng phân số
 
 a) 1/5 + 2/5

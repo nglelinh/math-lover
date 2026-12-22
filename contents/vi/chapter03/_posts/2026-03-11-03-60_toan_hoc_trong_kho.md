@@ -31,6 +31,8 @@ Một thùng lớn dài $$60\text{ cm}$$, rộng $$40\text{ cm}$$, cao $$40\text
 
 ## Bài tập
 
+![Minh họa bài tập Toán học trong kho: nhập-xuất tồn kho và xếp kệ hàng]({{ site.baseurl }}/public/images/chapter03/ex_03_60_warehouse.svg)
+
 1. **Nhận biết:** Đầu ngày trong kho có $$250$$ thùng sữa. Nhập thêm $$120$$ thùng và bán đi $$180$$ thùng. Cuối ngày còn lại bao nhiêu thùng?
 <details><summary>Đáp án</summary>250 + 120 − 180 = 190 thùng.</details>
 

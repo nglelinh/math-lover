@@ -111,6 +111,8 @@ Kiểm tra xem 3/6 và 2/4 có bằng nhau không?
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Phân số bằng nhau: mở rộng và rút gọn phân số]({{ site.baseurl }}/public/images/chapter04/ex_05_06_equiv_frac.svg)
+
 ### Bài 1: Tìm phân số bằng
 
 Viết 2 phân số bằng với:

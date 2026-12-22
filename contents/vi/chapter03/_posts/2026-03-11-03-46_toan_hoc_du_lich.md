@@ -31,6 +31,8 @@ Nếu xe chạy đều với vận tốc $$60\text{ km/giờ}$$ trên quãng đ�
 
 ## Bài tập
 
+![Minh họa bài tập Toán học du lịch: tính tiền phòng khách sạn và chia đều chi phí nhóm 5 bạn]({{ site.baseurl }}/public/images/chapter03/ex_03_46_travel.svg)
+
 1. **Nhận biết:** Một phòng khách sạn giá $$550\,000\text{ đồng/đêm}$$. Ở $$3$$ đêm hết bao nhiêu tiền?
 <details><summary>Đáp án</summary>550 000 × 3 = 1 650 000 đồng.</details>
 
