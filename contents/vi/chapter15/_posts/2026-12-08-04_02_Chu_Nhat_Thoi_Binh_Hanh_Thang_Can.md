@@ -180,6 +180,8 @@ Nhờ tính chất hình học khác nhau, mỗi hình bốn cạnh được dù
 
    </details>
 
+![Minh họa Bậc 1: Khung ảnh chữ nhật và hình thang cân]({{ site.baseurl }}/public/images/chapter15/ex_04_02_b1_rect_trap.svg)
+
 ### Bậc 2: Hiểu khái niệm
 
 1. Trong các câu sau, câu nào **đúng**, câu nào **sai**?
@@ -204,6 +206,8 @@ Nhờ tính chất hình học khác nhau, mỗi hình bốn cạnh được dù
 
    </details>
 
+![Minh họa Bậc 2: Hình bình hành MNPQ với các cặp cạnh đối và góc đối bằng nhau]({{ site.baseurl }}/public/images/chapter15/ex_04_02_b2_parallelogram_mnpq.svg)
+
 ### Bậc 3: Phân tích và Chứng minh
 
 1. Bạn Hà dùng $$4$$ que tính dài bằng nhau xếp thành một hình khép kín, rồi đo hai đường chéo thấy chúng có độ dài bằng nhau. Hỏi hình bạn Hà xếp được là hình gì? Giải thích.
@@ -221,6 +225,8 @@ Nhờ tính chất hình học khác nhau, mỗi hình bốn cạnh được dù
    Vì hai đường chéo hình chữ nhật bằng nhau ($$AC = BD$$) và cắt nhau tại trung điểm $$O$$ của mỗi đường, nên $$OA = OB = OC = OD$$. Do đó mọi tam giác tạo bởi $$O$$ và một cạnh của hình chữ nhật đều có hai cạnh kề đỉnh $$O$$ bằng nhau.
 
    </details>
+
+![Minh họa Bậc 3: Hình thoi có 2 đường chéo bằng nhau là hình vuông và 4 tam giác cân trong hình chữ nhật]({{ site.baseurl }}/public/images/chapter15/ex_04_02_b3_rect_isosceles.svg)
 
 ### Bậc 4: So sánh và Tư duy phản biện
 
@@ -244,6 +250,8 @@ Nhờ tính chất hình học khác nhau, mỗi hình bốn cạnh được dù
 
    </details>
 
+![Minh họa Bậc 4: Hình vuông là giao điểm chữ nhật – thoi và phân biệt chữ nhật với thang cân]({{ site.baseurl }}/public/images/chapter15/ex_04_02_b4_venn_and_compare.svg)
+
 ### Bậc 5: Khám phá mở rộng
 
 1. Khi cắt một hình thang cân dọc theo đường cao hạ từ một đỉnh đáy nhỏ xuống đáy lớn, rồi ghép phần tam giác vừa cắt sang cạnh bên kia, ta sẽ thu được hình gì? (Gợi ý: thử vẽ trên giấy kẻ ô vuông và cắt ghép).
@@ -260,6 +268,8 @@ Nhờ tính chất hình học khác nhau, mỗi hình bốn cạnh được dù
 - Hai đường chéo luôn bằng nhau: **hình chữ nhật**, **hình thang cân** (và hình vuông).
 
 </details>
+
+![Minh họa Bậc 5 & Luyện tập thêm: Cắt ghép hình thang cân thành hình chữ nhật và hình thoi đường chéo 8, 6]({{ site.baseurl }}/public/images/chapter15/ex_04_02_b5_cut_and_rhombus.svg)
 
 **Bài tập 2 (Thông hiểu).** Hình thoi $$ABCD$$ có hai đường chéo $$AC = 8\text{ cm}$$ và $$BD = 6\text{ cm}$$ cắt nhau tại $$O$$. Tính độ dài $$OA$$ và $$OB$$, và cho biết góc $$\widehat{AOB}$$ bằng bao nhiêu độ.
 
