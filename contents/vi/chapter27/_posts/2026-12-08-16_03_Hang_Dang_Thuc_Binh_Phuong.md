@@ -139,6 +139,8 @@ Dấu bằng xảy ra khi $$x - 2 = 0 \iff x = 2$$. Vậy giá trị nhỏ nhấ
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa hình học hằng đẳng thức bình phương của một tổng]({{ site.baseurl }}/public/images/chapter27/ex_16_03_sq_identities.svg)
+
 **Bài 1.** Khai triển các biểu thức sau:
 a) $$(3x + 2y)^2$$; $$\quad$$ b) $$(x - 5y)^2$$; $$\quad$$ c) $$(4a - 3b)(4a + 3b)$$.
 

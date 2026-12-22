@@ -136,6 +136,8 @@ Vậy $$(x^3 - 1) : (x - 1) = x^2 + x + 1$$.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa chia đa thức cho đơn thức và chia đặt tính]({{ site.baseurl }}/public/images/chapter22/ex_11_05_poly_div.svg)
+
 **Bài 1.** Thực hiện phép chia: $$(12x^4 - 6x^3 + 9x^2) : (3x^2)$$.
 
 <details markdown="1">

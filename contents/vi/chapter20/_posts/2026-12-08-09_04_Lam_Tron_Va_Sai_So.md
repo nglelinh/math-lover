@@ -145,6 +145,8 @@ b) Làm tròn tử và mẫu đến hàng chục: $$151{,}4 \approx 150$$ và $$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa làm tròn số thực theo độ chính xác d]({{ site.baseurl }}/public/images/chapter20/ex_09_04_rounding_d.svg)
+
 **Bài 1.** Làm tròn các số sau với độ chính xác cho trước:
 a) $$3{,}4628$$ với $$d = 0{,}005$$;
 b) $$\sqrt{5} \approx 2{,}23606\ldots$$ với $$d = 0{,}05$$;

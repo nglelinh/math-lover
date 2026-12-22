@@ -149,6 +149,8 @@ Khái niệm số hữu tỉ xuất hiện dày đặc trong đời sống và k
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa biểu diễn số hữu tỉ dưới dạng phân số tối giản và số đối trên trục số]({{ site.baseurl }}/public/images/chapter19/ex_08_01_rational_frac.svg)
+
 1. Viết các số sau dưới dạng phân số tối giản có mẫu dương: $$0{,}125$$; $$\;-2{,}4$$; $$\;3\dfrac{1}{4}$$; $$\;-7$$.
 
 <details markdown="1">

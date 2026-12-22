@@ -188,6 +188,8 @@ Phương trình bậc nhất một ẩn là công cụ tính toán trực tiếp
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa các bước giải phương trình bậc nhất một ẩn]({{ site.baseurl }}/public/images/chapter29/ex_18_01_linear_eq.svg)
+
 1. Giải các phương trình sau:
    a) $$7x - 21 = 0$$
    b) $$4(2x - 3) + 5 = 3x - 2$$

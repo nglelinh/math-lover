@@ -142,6 +142,8 @@ $$C = (98 + 2)^3 = 100^3 = 1\,000\,000.$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa bốn hằng đẳng thức lập phương]({{ site.baseurl }}/public/images/chapter27/ex_16_04_cube_identities.svg)
+
 **Bài 1.** Khai triển các biểu thức sau:
 a) $$(x + 3)^3$$; $$\quad$$ b) $$(3x - 2)^3$$.
 

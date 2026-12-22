@@ -187,6 +187,8 @@ Vậy $$(x; y) \in \{(9; 15),\, (-9; -15)\}$$.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tính chất dãy tỉ số bằng nhau bằng sơ đồ đoạn thẳng]({{ site.baseurl }}/public/images/chapter21/ex_10_02_equal_ratios.svg)
+
 **Bài 1.** Tìm $$x, y$$ biết $$\dfrac{x}{7} = \dfrac{y}{4}$$ và $$x - y = 18$$.
 
 <details markdown="1">

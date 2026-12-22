@@ -156,6 +156,8 @@ Khái niệm đơn thức và đa thức nhiều biến là ngôn ngữ nền t�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa thu gọn đơn thức nhiều biến và xác định bậc]({{ site.baseurl }}/public/images/chapter27/ex_16_01_monomial.svg)
+
 **Bài 1.** Thu gọn đơn thức $$M = \left(-\dfrac{2}{3} x^3 y^2\right) \cdot \left(6 x y^4 z\right)$$, sau đó xác định hệ số, phần biến và bậc của $$M$$.
 
 <details markdown="1">

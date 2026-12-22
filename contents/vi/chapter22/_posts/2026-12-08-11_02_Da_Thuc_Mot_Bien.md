@@ -131,6 +131,8 @@ Hai hạng tử bậc $$4$$ và bậc $$1$$ đã triệt tiêu hoàn toàn. Vậ
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa bậc, hệ số cao nhất và hệ số tự do của đa thức một biến]({{ site.baseurl }}/public/images/chapter22/ex_11_02_poly_1var.svg)
+
 **Bài 1.** Thu gọn và sắp xếp đa thức $$A(x) = 3x^2 - 7x + 1 - 5x^2 + 7x + 4x^3 - 6$$ theo luỹ thừa giảm dần của $$x$$. Chỉ ra bậc, hệ số cao nhất và hệ số tự do.
 
 <details markdown="1">

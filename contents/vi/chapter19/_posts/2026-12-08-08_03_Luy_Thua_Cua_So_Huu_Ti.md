@@ -128,6 +128,8 @@ Luỹ thừa số hữu tỉ là công cụ mô tả mọi quá trình tăng tr�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa quy tắc dấu luỹ thừa số hữu tỉ]({{ site.baseurl }}/public/images/chapter19/ex_08_03_rational_pow.svg)
+
 1. Tính giá trị các luỹ thừa sau:
    a) $$\left(-\dfrac{3}{4}\right)^3$$; $$\quad$$ b) $$\left(-1{,}2\right)^2$$; $$\quad$$ c) $$\left(\dfrac{2026}{2027}\right)^0$$; $$\quad$$ d) $$\left(-1\dfrac{1}{2}\right)^4$$.
 

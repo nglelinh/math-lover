@@ -127,6 +127,8 @@ Vậy $$x \in \{-2; 2; 3\}$$.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa ba kĩ thuật phân tích đa thức thành nhân tử]({{ site.baseurl }}/public/images/chapter27/ex_16_05_factor_poly.svg)
+
 **Bài 1.** Phân tích các đa thức sau thành nhân tử:
 a) $$12x^3 y^2 - 18x^2 y^3$$; $$\quad$$ b) $$3x(x - 2) + 5(2 - x)$$.
 
