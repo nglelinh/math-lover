@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" width="640" height="305">
+  <title>3 vị trí tương đối giữa đường thẳng d và đường tròn (O; R = 8)</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="304" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="303" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="407.6" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <polygon points="114,164 114,155 123,155 123,164" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <polygon points="320,186 320,177 329,177 329,186" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <polygon points="526,202 526,193 535,193 535,202" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="114" y1="134" x2="114" y2="164" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="320" y1="134" x2="320" y2="186" stroke="#be123c" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="526" y1="134" x2="526" y2="202" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <circle cx="114" cy="134" r="52" fill="rgba(15,118,110,0.09)" stroke="#334155" stroke-width="2.0"/>
+    <line x1="32" y1="164" x2="196" y2="164" stroke="#0f766e" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="320" cy="134" r="52" fill="rgba(190,18,60,0.09)" stroke="#334155" stroke-width="2.0"/>
+    <line x1="238" y1="186" x2="402" y2="186" stroke="#be123c" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="526" cy="134" r="52" fill="rgba(29,78,216,0.09)" stroke="#334155" stroke-width="2.0"/>
+    <line x1="444" y1="202" x2="608" y2="202" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <path d="M 114 155 L 123 155 L 123 164" fill="none" stroke="#0f766e" stroke-width="1.6" stroke-linejoin="miter"/>
+    <circle cx="114" cy="134" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="114" cy="164" r="3.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+    <path d="M 320 177 L 329 177 L 329 186" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="miter"/>
+    <circle cx="320" cy="134" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="320" cy="186" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <path d="M 526 193 L 535 193 L 535 202" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-linejoin="miter"/>
+    <circle cx="526" cy="134" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="526" cy="202" r="3.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="221.8" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Vị trí tương đối của đường thẳng d và (O; R = 8 cm)</text>
+    <text x="102" y="126" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="128" y="154" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">H</text>
+    <text x="114" y="232" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Cắt nhau (2 điểm)</text>
+    <text x="114" y="250" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">OH = 5 &lt; R</text>
+    <text x="308" y="126" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="334" y="176" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">H</text>
+    <text x="320" y="232" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Tiếp xúc (1 điểm)</text>
+    <text x="320" y="250" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">OH = 8 = R</text>
+    <text x="514" y="126" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="540" y="192" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">H</text>
+    <text x="526" y="232" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Không giao (0 điểm)</text>
+    <text x="526" y="250" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">OH = 11 &gt; R</text>
+    <text x="320" y="288" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">So sánh khoảng cách OH từ tâm O đến đường thẳng d với bán kính R để phân loại 3 trường hợp</text>
+  </g>
+</svg>

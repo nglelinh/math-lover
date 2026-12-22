@@ -129,6 +129,8 @@ Tính chất đối xứng và định nghĩa đường tròn là nền tảng c
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa vị trí tương đối của điểm so với đường tròn (O; 10)]({{ site.baseurl }}/public/images/chapter40/ex_29_01_point_circle_pos.svg)
+
 **Bài 1.** Trên mặt phẳng toạ độ $$Oxy$$, cho đường tròn tâm $$O(0; 0)$$ bán kính $$R = 10$$. Hãy kiểm tra xem các điểm $$M(6; -8)$$, $$N(-5; 7)$$, $$P(9; 5)$$ nằm trong, nằm trên hay nằm ngoài đường tròn $$(O; 10)$$.
 
 <details markdown="1">
@@ -152,6 +154,8 @@ Vậy $$4$$ đỉnh cùng thuộc đường tròn tâm $$O$$, bán kính $$R = \
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa đường tròn ngoại tiếp hình vuông ABCD cạnh 4 cm]({{ site.baseurl }}/public/images/chapter40/ex_29_01_square_circumcircle.svg)
 
 **Bài 3.** Cho đường tròn $$(O; 4\text{ cm})$$ và đường thẳng $$d$$ là một trục đối xứng của đường tròn.
 a) Đường thẳng $$d$$ có đặc điểm gì đối với điểm $$O$$?

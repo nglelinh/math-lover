@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 315" width="640" height="315">
+  <title>Thang đo 5 vị trí tương đối của hai đường tròn (R=9, r=4)</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="314" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="313" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="407.6" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <rect x="50" y="138" width="150" height="32" fill="rgba(217,119,6,0.11)" stroke="none" stroke-width="0"/>
+    <rect x="200" y="138" width="220" height="32" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0"/>
+    <rect x="420" y="138" width="162" height="32" fill="rgba(29,78,216,0.09)" stroke="none" stroke-width="0"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="200" y1="102" x2="200" y2="130" stroke="#be123c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="420" y1="102" x2="420" y2="130" stroke="#be123c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <line x1="46" y1="154" x2="596" y2="154" stroke="#334155" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="50" y1="130" x2="50" y2="178" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="200" y1="130" x2="200" y2="178" stroke="#be123c" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="420" y1="130" x2="420" y2="178" stroke="#be123c" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="125" cy="232" r="20" fill="none" stroke="#b45309" stroke-width="1.8"/>
+    <circle cx="131" cy="232" r="9" fill="none" stroke="#b45309" stroke-width="1.6"/>
+    <circle cx="298" cy="232" r="20" fill="none" stroke="#0f766e" stroke-width="1.8"/>
+    <circle cx="322" cy="232" r="11" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+    <circle cx="484" cy="232" r="20" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+    <circle cx="528" cy="232" r="11" fill="none" stroke="#1d4ed8" stroke-width="1.6"/>
+  </g>
+  <g id="labels">
+    <text x="221.8" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Thang đo khoảng cách nối tâm d = OO&#x27; (R = 9, r = 4)</text>
+    <text x="50" y="194" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">0</text>
+    <text x="200" y="194" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">R − r = 5</text>
+    <text x="420" y="194" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">R + r = 13</text>
+    <text x="125" y="122" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Đựng nhau (d = 3)</text>
+    <text x="310" y="122" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Cắt nhau (d = 10)</text>
+    <text x="505" y="122" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Ngoài nhau (d = 15)</text>
+    <text x="200" y="92" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Tiếp xúc trong</text>
+    <text x="420" y="92" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Tiếp xúc ngoài</text>
+    <text x="320" y="298" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Chỉ cần nhớ hai mốc R − r và R + r để phân biệt ngay cả 5 vị trí tương đối của hai đường tròn</text>
+  </g>
+</svg>

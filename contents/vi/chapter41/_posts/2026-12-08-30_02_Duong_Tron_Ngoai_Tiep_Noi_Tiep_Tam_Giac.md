@@ -143,6 +143,8 @@ $$R = \frac{2}{3}h = \frac{2}{3}\cdot\frac{a\sqrt{3}}{2} = \frac{a\sqrt{3}}{3}, 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đường tròn ngoại tiếp và nội tiếp của tam giác vuông 5-12-13]({{ site.baseurl }}/public/images/chapter41/ex_30_02_right_tri_circles.svg)
+
 Cho $$\triangle MNP$$ vuông tại $$M$$ có hai cạnh góc vuông $$MN = 5\text{ cm}$$, $$MP = 12\text{ cm}$$. Tính bán kính đường tròn ngoại tiếp $$R$$ và bán kính đường tròn nội tiếp $$r$$ của $$\triangle MNP$$.
 
 <details markdown="1">
@@ -155,6 +157,8 @@ Cho $$\triangle MNP$$ vuông tại $$M$$ có hai cạnh góc vuông $$MN = 5\tex
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa vị trí tâm ngoại tiếp O và tâm nội tiếp I trong tam giác tù]({{ site.baseurl }}/public/images/chapter41/ex_30_02_obtuse_centers.svg)
 
 Một học sinh vẽ một tam giác $$ABC$$ có góc $$\widehat{A} = 110^\circ$$. Khi xác định tâm đường tròn ngoại tiếp $$O$$ và tâm đường tròn nội tiếp $$I$$ của $$\triangle ABC$$, em hãy cho biết hai điểm $$O$$ và $$I$$ nằm bên trong, trên cạnh hay bên ngoài $$\triangle ABC$$? Giải thích ngắn gọn.
 

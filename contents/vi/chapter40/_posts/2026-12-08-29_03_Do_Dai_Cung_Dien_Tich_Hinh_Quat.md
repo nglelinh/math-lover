@@ -159,6 +159,8 @@ Công thức độ dài cung, diện tích hình quạt và hình vành khuyên 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa hình quạt tròn và hình vành khuyên]({{ site.baseurl }}/public/images/chapter40/ex_29_03_sector_annulus.svg)
+
 **Bài 1.** Tính độ dài cung tròn và diện tích hình quạt tròn có bán kính $$R = 9\text{ cm}$$, số đo cung $$n = 80^\circ$$ (viết kết quả theo $$\pi$$).
 
 <details markdown="1">
@@ -179,6 +181,8 @@ $$S = \pi(7^2 - 3^2) = \pi(49 - 9) = 40\pi\text{ cm}^2$$.
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa bài toán ngược tìm độ dài cung và góc ở tâm từ diện tích hình quạt]({{ site.baseurl }}/public/images/chapter40/ex_29_03_sector_reverse.svg)
 
 **Bài 3.** Một hình quạt tròn có diện tích $$S_q = 24\pi\text{ cm}^2$$ và bán kính $$R = 8\text{ cm}$$.
 a) Tính độ dài cung tròn $$l$$ của hình quạt đó (theo $$\pi$$).

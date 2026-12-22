@@ -137,6 +137,8 @@ Vị trí tương đối của hai đường tròn là mô hình nền tảng tr
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa thang đo 5 vị trí tương đối của hai đường tròn]({{ site.baseurl }}/public/images/chapter40/ex_29_05_two_circles_5cases.svg)
+
 **Bài 1.** Cho hai đường tròn $$(O; 9\text{ cm})$$ và $$(O'; 4\text{ cm})$$. Xác định vị trí tương đối của hai đường tròn trong mỗi trường hợp sau:
 a) $$OO' = 13\text{ cm}$$; $$\quad$$ b) $$OO' = 5\text{ cm}$$; $$\quad$$ c) $$OO' = 3\text{ cm}$$; $$\quad$$ d) $$OO' = 10\text{ cm}$$; $$\quad$$ e) $$OO' = 15\text{ cm}$$.
 
@@ -163,6 +165,8 @@ Các số nguyên thoả mãn là $$5, 6, 7, \dots, 15$$: có $$15 - 5 + 1 = 11$
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa điều kiện hai đường tròn cắt nhau theo bất đẳng thức tam giác]({{ site.baseurl }}/public/images/chapter40/ex_29_05_intersect_range.svg)
 
 **Bài 3.** Cho đường tròn $$(O; 6\text{ cm})$$ và đường tròn $$(O'; r)$$ với $$OO' = 10\text{ cm}$$. Tìm bán kính $$r$$ để hai đường tròn:
 a) tiếp xúc ngoài; $$\qquad$$ b) tiếp xúc trong.

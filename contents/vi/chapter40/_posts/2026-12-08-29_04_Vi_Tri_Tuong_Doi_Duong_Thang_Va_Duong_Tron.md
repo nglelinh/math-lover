@@ -145,6 +145,8 @@ Tiếp tuyến và tính chất tiếp xúc xuất hiện rộng rãi trong cơ 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa ba vị trí tương đối của đường thẳng và đường tròn]({{ site.baseurl }}/public/images/chapter40/ex_29_04_line_circle_3cases.svg)
+
 **Bài 1.** Cho đường tròn $$(O; 8\text{ cm})$$ và đường thẳng $$d$$. Gọi $$OH$$ là khoảng cách từ $$O$$ đến $$d$$. Điền vị trí tương đối thích hợp vào mỗi trường hợp:
 a) $$OH = 5\text{ cm}$$; $$\qquad$$ b) $$OH = 8\text{ cm}$$; $$\qquad$$ c) $$OH = 11\text{ cm}$$.
 
@@ -168,6 +170,8 @@ Theo định lí Pythagore: $$OP = \sqrt{OT^2 + PT^2} = \sqrt{9^2 + 12^2} = \sqr
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa tiếp tuyến vuông góc với bán kính tại tiếp điểm]({{ site.baseurl }}/public/images/chapter40/ex_29_04_tangent_pythagore.svg)
 
 **Bài 3.** Cho đường tròn $$(O; R)$$ và dây $$AB$$ không qua tâm. Qua $$O$$ kẻ đường thẳng vuông góc với $$AB$$ tại $$H$$, cắt tiếp tuyến tại $$A$$ của $$(O)$$ ở điểm $$M$$. Chứng minh rằng $$MB$$ cũng là tiếp tuyến của $$(O)$$.
 
