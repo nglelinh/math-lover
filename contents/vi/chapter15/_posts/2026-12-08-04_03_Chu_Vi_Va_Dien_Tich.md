@@ -172,6 +172,8 @@ Khả năng tính chu vi và diện tích xuất hiện trong hầu hết các c
 
    </details>
 
+![Minh họa Bậc 1: Tính chu vi, diện tích hình bình hành và mảnh đất hình thang]({{ site.baseurl }}/public/images/chapter15/ex_04_03_b1_para_trap_area.svg)
+
 ### Bậc 2: Hiểu khái niệm
 
 1. Một hình vuông có chu vi là $$36\text{ cm}$$. Tính diện tích của hình vuông đó.
@@ -213,6 +215,8 @@ Khả năng tính chu vi và diện tích xuất hiện trong hầu hết các c
 
    </details>
 
+![Minh họa Bậc 3: Hai hình chữ nhật cùng chu vi 32 cm khác diện tích và công thức S = ½ d²]({{ site.baseurl }}/public/images/chapter15/ex_04_03_b3_rect_change_and_diag.svg)
+
 ### Bậc 4: So sánh và Tư duy phản biện
 
 1. Bạn Nam nói: *"Nếu gấp đôi tất cả các cạnh của một hình vuông thì cả chu vi và diện tích của nó đều tăng gấp đôi"*. Bạn Nam nói đúng hay sai? Hãy dùng một ví dụ số cụ thể để kiểm chứng.
@@ -233,6 +237,8 @@ Khả năng tính chu vi và diện tích xuất hiện trong hầu hết các c
 
    </details>
 
+![Minh họa Bậc 4: Gấp đôi cạnh diện tích gấp 4 và cắt góc 2×2 giữ nguyên chu vi]({{ site.baseurl }}/public/images/chapter15/ex_04_03_b4_scale_and_corner_cut.svg)
+
 ### Bậc 5: Khám phá mở rộng
 
 1. Trên công cụ tương tác đếm ô vuông ở trên, hãy thử xếp đúng $$6$$ ô vuông liền cạnh nhau theo nhiều hình dạng khác nhau (ví dụ: một hàng thẳng $$1 \times 6$$, hình chữ nhật $$2 \times 3$$, hình chữ L, hình chữ T). Diện tích luôn bằng $$6$$, nhưng chu vi nhỏ nhất và lớn nhất mà em tìm được là bao nhiêu?
@@ -249,6 +255,8 @@ Chu vi: $$C = 2 \cdot (12 + 5) = 34\text{ cm}$$.
 Diện tích: $$S = 12 \cdot 5 = 60\text{ cm}^2$$.
 
 </details>
+
+![Minh họa Luyện tập thêm: Hình thoi đường chéo 10, 24 và lát gạch căn phòng 6 m × 4 m]({{ site.baseurl }}/public/images/chapter15/ex_04_03_lt_rhombus_and_tiles.svg)
 
 **Bài tập 2 (Thông hiểu).** Một hình thoi có độ dài hai đường chéo là $$10\text{ cm}$$ và $$24\text{ cm}$$, cạnh dài $$13\text{ cm}$$. Tính chu vi và diện tích của hình thoi đó.
 

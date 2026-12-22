@@ -192,6 +192,8 @@ Ba hình đều cơ bản đóng vai trò trung tâm trong tự nhiên, xây d�
 
    </details>
 
+![Minh họa Bậc 1: Khung tranh hình vuông và mặt bàn lục giác đều]({{ site.baseurl }}/public/images/chapter15/ex_04_01_b1_square_hex.svg)
+
 ### Bậc 2: Hiểu khái niệm
 
 1. Bạn Minh vẽ một hình có bốn cạnh đều dài $$5\text{ cm}$$, nhưng khi đo bằng thước đo góc thì thấy có một góc bằng $$70^\circ$$. Hình Minh vẽ có phải là hình vuông không? Vì sao?
@@ -210,6 +212,8 @@ Ba hình đều cơ bản đóng vai trò trung tâm trong tự nhiên, xây d�
    Ta có $$\widehat{AOB} = 60^\circ$$ (góc của tam giác đều) và $$\widehat{ABC} = 120^\circ$$ (góc ở đỉnh của lục giác đều).
 
    </details>
+
+![Minh họa Bậc 2: Phân biệt hình thoi góc 70° với hình vuông và cấu trúc lục giác đều]({{ site.baseurl }}/public/images/chapter15/ex_04_01_b2_rhombus_vs_hex.svg)
 
 ### Bậc 3: Phân tích và Chứng minh
 
@@ -230,6 +234,8 @@ Ba hình đều cơ bản đóng vai trò trung tâm trong tự nhiên, xây d�
    Vẽ một tam giác đều $$ABC$$ cạnh bất kì bằng thước thẳng và compa. Khi đó góc $$\widehat{ABC} = 60^\circ$$. Kéo dài tia $$CB$$ về phía ngược lại thành tia $$Bx$$ sao cho $$C, B, x$$ thẳng hàng, khi đó góc kề bù $$\widehat{ABx} = 180^\circ - 60^\circ = 120^\circ$$.
 
    </details>
+
+![Minh họa Bậc 3: Ba góc 60° tạo đường thẳng A, O, D và dựng góc 60°–120° bằng compa]({{ site.baseurl }}/public/images/chapter15/ex_04_01_b3_compass_60_120.svg)
 
 ### Bậc 4: So sánh và Tư duy phản biện
 
@@ -253,10 +259,14 @@ Ba hình đều cơ bản đóng vai trò trung tâm trong tự nhiên, xây d�
 
    </details>
 
+![Minh họa Bậc 4: Sợi dây 120 cm uốn thành tam giác đều, hình vuông và lục giác đều]({{ site.baseurl }}/public/images/chapter15/ex_04_01_b4_wire_120cm.svg)
+
 ### Bậc 5: Khám phá mở rộng
 
 1. Vì sao ta có thể lát kín sàn nhà bằng các viên gạch tam giác đều, hình vuông hoặc lục giác đều cùng cỡ, nhưng lại không thể lát kín mặt phẳng chỉ bằng các viên gạch hình **ngũ giác đều** ($$5$$ cạnh bằng nhau, mỗi góc bằng $$108^\circ$$)?
 2. Nếu ghép hai lục giác đều cạnh $$a$$ dính sát vào nhau theo một cạnh chung, hình mới tạo thành có bao nhiêu cạnh bên ngoài và chu vi bằng bao nhiêu? Nếu ghép thành một hàng gồm $$n$$ lục giác đều nối tiếp nhau thì chu vi bằng bao nhiêu?
+
+![Minh họa Bậc 5: Ngũ giác đều không lát kín mặt phẳng (hở 36°) và chuỗi n lục giác đều]({{ site.baseurl }}/public/images/chapter15/ex_04_01_b5_tiling_and_chain.svg)
 
 **Luyện tập thêm.**
 
