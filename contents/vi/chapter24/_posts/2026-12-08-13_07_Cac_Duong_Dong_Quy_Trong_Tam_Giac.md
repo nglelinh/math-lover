@@ -150,6 +150,8 @@ Trong tam giác đều $$ABC$$, đường cao $$AH$$ đồng thời là đườn
 
 ### Bậc 2: Hiểu khái niệm
 
+![Minh họa trọng tâm G chia trung tuyến 2:1 và tâm nội tiếp I]({{ site.baseurl }}/public/images/chapter24/ex_13_07_centroid_wifi.svg)
+
 1. Hoàn thành bảng vị trí của $$4$$ điểm đặc biệt trong tam giác nhọn, tam giác vuông và tam giác tù:
 
 | Điểm đồng quy | Tam giác nhọn | Tam giác vuông | Tam giác tù |
@@ -199,6 +201,8 @@ Hai phương án trùng nhau khi và chỉ khi công viên $$ABC$$ có hình d�
 </details>
 
 ### Bậc 5: Khám phá mở rộng
+
+![Minh họa đường thẳng Euler đi qua trực tâm H, trọng tâm G, tâm ngoại tiếp O]({{ site.baseurl }}/public/images/chapter24/ex_13_07_euler_line.svg)
 
 1. Trong minh hoạ tương tác ở trên, khi em bật cả ba điểm $$G, H, O$$ rồi kéo đỉnh $$A$$ di chuyển tuỳ ý (miễn sao tam giác không đều), em có nhận xét gì về vị trí tương đối của ba điểm $$G, H, O$$? Chúng có luôn thẳng hàng (tạo thành **đường thẳng Euler**) và tỉ lệ độ dài $$GH : GO$$ có không đổi không?
 2. Làm thế nào để chứng minh trực tâm $$H$$ là giao điểm của ba đường cao bằng cách kẻ qua ba đỉnh của $$\triangle ABC$$ các đường thẳng song song với ba cạnh đối diện để tạo thành một tam giác lớn gấp đôi?

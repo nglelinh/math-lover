@@ -146,6 +146,8 @@ Vậy $$x = 3$$ và $$DF = AC = 5\text{ cm}$$.
 
 ### Bậc 2: Hiểu khái niệm
 
+![Minh họa chứng minh c.c.c trong tam giác cân]({{ site.baseurl }}/public/images/chapter24/ex_13_02_isosceles_sss.svg)
+
 1. Cho hình chữ nhật $$ABCD$$ có đường chéo $$AC$$. Bạn Minh viết $$\triangle ABC = \triangle ADC$$. Bạn Minh viết đúng hay sai? Nếu sai, hãy sửa lại cho đúng.
 2. Nêu sự khác nhau về "độ cứng" giữa một khung tam giác ghép bởi $$3$$ thanh gỗ và một khung tứ giác ghép bởi $$4$$ thanh gỗ có bản lề xoay được ở các đỉnh.
 
@@ -158,6 +160,8 @@ Vậy $$x = 3$$ và $$DF = AC = 5\text{ cm}$$.
 </details>
 
 ### Bậc 3: Phân tích và Chứng minh
+
+![Minh họa dựng tia phân giác bằng hai đường tròn cùng bán kính]({{ site.baseurl }}/public/images/chapter24/ex_13_02_two_circles.svg)
 
 1. Cho $$\triangle ABC$$ có $$AB = AC$$. Gọi $$M$$ là trung điểm của cạnh $$BC$$. Chứng minh $$\triangle ABM = \triangle ACM$$, từ đó suy ra $$AM \perp BC$$.
 2. Cho hai đường tròn tâm $$A$$ và tâm $$B$$ cùng bán kính cắt nhau tại hai điểm $$C$$ và $$D$$. Chứng minh $$AB$$ là tia phân giác của $$\widehat{CAD}$$.
@@ -192,6 +196,8 @@ Vậy $$x = 3$$ và $$DF = AC = 5\text{ cm}$$.
 </details>
 
 ### Bậc 5: Khám phá mở rộng
+
+![Minh họa độ cứng khung tam giác vs tứ giác và lục giác]({{ site.baseurl }}/public/images/chapter24/ex_13_02_truss_rigidity.svg)
 
 1. Nếu một hình tam giác giấy được cắt ra rồi lật úp mặt kia xuống bàn, nó vẫn trùng khít với bản gốc nếu ta biết xoay đúng hướng — trong hình học phẳng, ta vẫn gọi chúng bằng nhau. Thế trong không gian $$3$$ chiều, bàn tay trái và bàn tay phải của em có kích thước các ngón tay giống hệt nhau nhưng có đặt trùng khít lên nhau được không?
 2. Ngoài hình tam giác trong mặt phẳng, một khối chóp tam giác (tứ diện) ghép từ $$6$$ thanh gỗ ở các cạnh có bị xô nghiêng trong không gian $$3$$ chiều không?

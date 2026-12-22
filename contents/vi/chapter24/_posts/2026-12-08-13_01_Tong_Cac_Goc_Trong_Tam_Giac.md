@@ -156,6 +156,8 @@ Vì $$c$$ là số nguyên nên $$c \in \{5; 6; 7; 8; 9; 10; 11; 12; 13\}$$ (có
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tam giác vuông DEF và góc ngoài tại F]({{ site.baseurl }}/public/images/chapter24/ex_13_01_right_ext_angle.svg)
+
 1. Cho $$\triangle DEF$$ vuông tại $$D$$ có $$\widehat{E} = 37^\circ$$. Tính số đo $$\widehat{F}$$ và góc ngoài tại đỉnh $$F$$.
 2. Bộ ba độ dài nào sau đây có thể là ba cạnh của một tam giác: $$(6\text{ cm}, 8\text{ cm}, 13\text{ cm})$$ hay $$(4\text{ cm}, 5\text{ cm}, 9\text{ cm})$$?
 
@@ -182,6 +184,8 @@ Vì $$c$$ là số nguyên nên $$c \in \{5; 6; 7; 8; 9; 10; 11; 12; 13\}$$ (có
 
 ### Bậc 3: Phân tích và Chứng minh
 
+![Minh họa giao điểm I của hai tia phân giác góc B và C]({{ site.baseurl }}/public/images/chapter24/ex_13_01_bisector_bic.svg)
+
 1. Cho $$\triangle ABC$$ có tia phân giác góc $$\widehat{B}$$ và tia phân giác góc $$\widehat{C}$$ cắt nhau tại $$I$$. Chứng minh rằng $$\widehat{BIC} = 90^\circ + \dfrac{\widehat{A}}{2}$$.
 2. Lấy một điểm $$M$$ nằm bên trong $$\triangle ABC$$. Chứng minh rằng:
 
@@ -204,6 +208,8 @@ $$MA + MB + MC > \frac{AB + BC + CA}{2}.$$
 </details>
 
 ### Bậc 4: So sánh và Tư duy phản biện
+
+![Minh họa bất đẳng thức tam giác (3,4,9) vs (5,7,10)]({{ site.baseurl }}/public/images/chapter24/ex_13_01_triangle_ineq.svg)
 
 1. Bảng dưới đây ghi kết quả kiểm tra hai cách thử bộ ba số $$(a, b, c)$$ của bạn An và bạn Bình. Hãy chỉ ra lỗi lập luận của bạn An và giải thích vì sao cách của bạn Bình chỉ cần đúng $$1$$ phép thử.
 

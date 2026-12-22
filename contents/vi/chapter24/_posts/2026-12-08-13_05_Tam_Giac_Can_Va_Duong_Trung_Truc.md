@@ -153,6 +153,8 @@ Xét tam giác có $$\widehat{A} = \widehat{B} = 60^\circ$$ (cân tại $$C$$) n
 
 ### Bậc 3: Phân tích và Chứng minh
 
+![Minh họa đường trung trực đoạn thẳng và điểm cách đều 3 ngôi làng]({{ site.baseurl }}/public/images/chapter24/ex_13_05_perp_bisector.svg)
+
 1. Cho $$\triangle ABC$$ cân tại $$A$$. Trên tia đối của tia $$BC$$ lấy điểm $$D$$, trên tia đối của tia $$CB$$ lấy điểm $$E$$ sao cho $$BD = CE$$. Chứng minh $$\triangle ADE$$ là tam giác cân.
 2. Cho $$\triangle ABC$$ nhọn ($$AB < AC$$). Đường trung trực của cạnh $$BC$$ cắt $$AC$$ tại $$D$$ và cắt $$BC$$ tại $$M$$. Chứng minh $$AD + DB = AC$$.
 

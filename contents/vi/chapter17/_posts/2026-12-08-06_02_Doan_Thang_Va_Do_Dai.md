@@ -130,6 +130,8 @@ $$11{,}8 - 2{,}5 = 9{,}3\text{ (cm).}$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đoạn thẳng AB = 10 cm, điểm M và trung điểm I]({{ site.baseurl }}/public/images/chapter17/ex_06_02_segment_mid.svg)
+
 Cho điểm $$M$$ nằm giữa hai điểm $$A$$ và $$B$$, biết $$AM = 6{,}4\text{ cm}$$ và $$MB = 3{,}6\text{ cm}$$.
 a) Tính độ dài đoạn thẳng $$AB$$.
 b) Gọi $$I$$ là trung điểm của đoạn thẳng $$AB$$. Tính độ dài $$IA$$ và $$IB$$.
@@ -155,6 +157,8 @@ Ta thấy $$AB + BC = 5 + 3 = 8 = AC$$. Theo tính chất cộng đoạn thẳng
 
 ### Bậc 3: Phân tích và Chứng minh
 
+![Minh họa chứng minh khoảng cách hai trung điểm MN = AB/2]({{ site.baseurl }}/public/images/chapter17/ex_06_02_mn_half_ab.svg)
+
 Cho điểm $$O$$ nằm giữa hai điểm $$A$$ và $$B$$. Gọi $$M$$ là trung điểm của đoạn thẳng $$OA$$, $$N$$ là trung điểm của đoạn thẳng $$OB$$. Chứng minh rằng:
 $$MN = \dfrac{AB}{2}.$$
 
@@ -171,6 +175,8 @@ $$MN = \dfrac{AB}{2}.$$
 </details>
 
 ### Bậc 4: So sánh và Tư duy phản biện
+
+![Minh họa phản biện hai bẫy nhận biết trung điểm]({{ site.baseurl }}/public/images/chapter17/ex_06_02_midpoint_trap.svg)
 
 Hai bạn Bình và Chi tranh luận về khái niệm trung điểm của đoạn thẳng $$AB$$:
 - Bình nói: *"Chỉ cần $$IA = IB$$ là đủ kết luận $$I$$ là trung điểm của $$AB$$."*
