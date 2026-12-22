@@ -30,6 +30,8 @@ Nếu một vật đi trước $$t_0$$ giờ, ta trừ đi quãng đường vậ
 
 ## Bài tập
 
+![Minh họa hai xe đi ngược chiều gặp nhau trên quãng đường AB]({{ site.baseurl }}/public/images/chapter11/ex_11_02_meet_opposite.svg)
+
 1. **Nhận biết:** Quãng đường AB dài $$180\text{ km}$$. Hai xe xuất phát cùng lúc đi ngược chiều với vận tốc $$40\text{ km/giờ}$$ và $$50\text{ km/giờ}$$. Sau bao lâu hai xe gặp nhau?
 <details><summary>Đáp án</summary>Tổng vận tốc = 40 + 50 = 90 km/giờ. Thời gian gặp nhau: 180 : 90 = 2 giờ.</details>
 

@@ -152,6 +152,8 @@ $$x_1 = 6 + \sqrt{16} = 10, \qquad x_2 = 6 - \sqrt{16} = 2.$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa ý nghĩa hình học 3 trường hợp biệt thức Delta]({{ site.baseurl }}/public/images/chapter42/ex_31_02_quad_roots.svg)
+
 1. Giải phương trình $$x^2 - 7x + 10 = 0$$ bằng công thức nghiệm.
 
 <details markdown="1">
@@ -173,6 +175,8 @@ Phương trình có nghiệm kép $$x_1 = x_2 = -\dfrac{2}{4} = -\dfrac{1}{2}$$.
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa quy tắc a và c trái dấu luôn cho hai nghiệm phân biệt]({{ site.baseurl }}/public/images/chapter42/ex_31_02_ac_neg_rule.svg)
 
 1. Xác định các hệ số $$a, b, c$$ của phương trình $$5 - 3x^2 = 2x$$ khi đưa về dạng chuẩn $$ax^2 + bx + c = 0$$.
 

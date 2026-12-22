@@ -144,6 +144,8 @@ Hệ số góc và giao điểm của hai đường thẳng là công cụ phân
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa hệ số góc dương tạo góc nhọn và âm tạo góc tù]({{ site.baseurl }}/public/images/chapter30/ex_19_04_slope_angle.svg)
+
 **Bài 1.** Tìm hệ số góc của mỗi đường thẳng sau và xác định góc tạo bởi đường thẳng với trục $$Ox$$ là góc nhọn hay góc tù:
 a) $$y = 5x - 3$$; $$\qquad$$ b) $$y = 2 - \dfrac{3}{4}x$$; $$\qquad$$ c) $$y = \dfrac{6x + 1}{2}$$.
 
@@ -168,6 +170,8 @@ Vậy phương trình đường thẳng $$d$$ là $$y = -2x + 2$$.
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa ba vị trí tương đối giữa hai đường thẳng]({{ site.baseurl }}/public/images/chapter30/ex_19_04_two_lines_pos.svg)
 
 **Bài 3.** Cho hai đường thẳng $$d_1: y = (k - 2)x + 3$$ ($$k \neq 2$$) và $$d_2: y = 4x + k - 3$$. Tìm $$k$$ để:
 a) $$d_1 \parallel d_2$$; $$\qquad$$ b) $$d_1 \equiv d_2$$; $$\qquad$$ c) $$d_1$$ cắt $$d_2$$.

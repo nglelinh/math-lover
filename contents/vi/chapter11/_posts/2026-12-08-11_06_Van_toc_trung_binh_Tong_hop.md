@@ -24,6 +24,8 @@ $$v_{\text{TB}} = \frac{s_1 + s_2 + \dots}{t_1 + t_2 + \dots}$$
 
 ## Bài tập
 
+![Minh họa bẫy tính vận tốc trung bình khi đi 30 km/h và về 60 km/h]({{ site.baseurl }}/public/images/chapter11/ex_11_06_avg_speed_trap.svg)
+
 1. **Nhận biết:** Một ô tô đi $$60\text{ km}$$ đầu trong $$1\text{ giờ}$$, rồi đi $$90\text{ km}$$ sau trong $$2\text{ giờ}$$. Tính vận tốc trung bình cả chặng.
 <details><summary>Đáp án</summary>v_TB = (60 + 90) : (1 + 2) = 150 : 3 = 50 km/giờ.</details>
 

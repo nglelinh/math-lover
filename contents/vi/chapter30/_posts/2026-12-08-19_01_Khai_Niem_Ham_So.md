@@ -154,6 +154,8 @@ Khái niệm hàm số là ngôn ngữ chung của khoa học, kĩ thuật và �
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa cỗ máy hàm số biến đầu vào x thành đầu ra h(x)]({{ site.baseurl }}/public/images/chapter30/ex_19_01_func_machine.svg)
+
 **Bài 1.** Cho hàm số $$y = h(x) = -3x + 7$$. Tính $$h(0)$$, $$h(-2)$$ và $$h\left(\dfrac{4}{3}\right)$$.
 
 <details markdown="1">
@@ -182,6 +184,8 @@ b) $$x^2 - 4x + 1 = x^2 - 7 \implies -4x = -8 \implies x = 2$$.
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa tiêu chuẩn hàm số: mỗi x ứng duy nhất một y]({{ site.baseurl }}/public/images/chapter30/ex_19_01_func_test.svg)
 
 **Bài 3.** Trong các tương quan sau, tương quan nào xác định $$y$$ là hàm số của $$x$$? Giải thích ngắn gọn.
 a) $$x$$ là số báo danh của mỗi thí sinh trong phòng thi, $$y$$ là điểm bài thi Toán của thí sinh đó.

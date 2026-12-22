@@ -29,6 +29,8 @@ $$t_{\text{đuổi kịp}} = \frac{S_{\text{cách}}}{v_1 - v_2}.$$
 
 ## Bài tập
 
+![Minh họa hai xe đi cùng chiều đuổi kịp nhau]({{ site.baseurl }}/public/images/chapter11/ex_11_03_catchup_same.svg)
+
 1. **Nhận biết:** Hai ô tô cách nhau $$40\text{ km}$$ đi cùng chiều. Xe sau đi $$65\text{ km/giờ}$$, xe trước đi $$45\text{ km/giờ}$$. Sau bao lâu xe sau đuổi kịp?
 <details><summary>Đáp án</summary>Hiệu vận tốc = 65 − 45 = 20 km/giờ. Thời gian: 40 : 20 = 2 giờ.</details>
 

@@ -31,6 +31,8 @@ Hãy kéo thanh trượt vận tốc $$v$$ và thời gian $$t$$ để xem chấ
 
 ## Bài tập
 
+![Minh họa tam giác S-v-t và bài toán chạy bộ từ mốc 10 km]({{ site.baseurl }}/public/images/chapter11/ex_11_01_svt_triangle.svg)
+
 1. **Nhận biết:** Một ô tô đi với vận tốc $$50\text{ km/giờ}$$ trong $$2\text{ giờ } 30\text{ phút}$$. Tính quãng đường đi được.
 <details><summary>Đáp án</summary>2 giờ 30 phút = 2,5 giờ. Quãng đường: 50 × 2,5 = 125 km.</details>
 

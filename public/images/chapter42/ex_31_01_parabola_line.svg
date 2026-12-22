@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310">
+  <title>Giao điểm parabol (P): y = x² và đường thẳng (d): y = 2x + 3</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="309" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="308" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="491.2" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <rect x="394" y="78" width="226" height="146" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="62" y1="236" x2="368" y2="236" stroke="#334155" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="186" y1="250" x2="186" y2="60" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+  </g>
+  <g id="main">
+    <path d="M 68.2 82.24 L 72 92 L 75.8 101.44 L 79.6 110.56 L 83.4 119.36 L 87.2 127.84 L 91 136 L 94.8 143.84 L 98.6 151.36 L 102.4 158.56 L 106.2 165.44 L 110 172 L 113.8 178.24 L 117.6 184.16 L 121.4 189.76 L 125.2 195.04 L 129 200 L 132.8 204.64 L 136.6 208.96 L 140.4 212.96 L 144.2 216.64 L 148 220 L 151.8 223.04 L 155.6 225.76 L 159.4 228.16 L 163.2 230.24 L 167 232 L 170.8 233.44 L 174.6 234.56 L 178.4 235.36 L 182.2 235.84 L 186 236 L 189.8 235.84 L 193.6 235.36 L 197.4 234.56 L 201.2 233.44 L 205 232 L 208.8 230.24 L 212.6 228.16 L 216.4 225.76 L 220.2 223.04 L 224 220 L 227.8 216.64 L 231.6 212.96 L 235.4 208.96 L 239.2 204.64 L 243 200 L 246.8 195.04 L 250.6 189.76 L 254.4 184.16 L 258.2 178.24 L 262 172 L 265.8 165.44 L 269.6 158.56 L 273.4 151.36 L 277.2 143.84 L 281 136 L 284.8 127.84 L 288.6 119.36 L 292.4 110.56 L 296.2 101.44 L 300 92 L 303.8 82.24 L 307.6 72.16" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="117.6" y1="245.6" x2="315.2" y2="79.2" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <circle cx="148" cy="220" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="300" cy="92" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="263.6" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Giao điểm (P): y = x² và (d): y = 2x + 3 tại (−1; 1) và (3; 9)</text>
+    <text x="116" y="232" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A(−1; 1)</text>
+    <text x="268" y="84" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">B(3; 9)</text>
+    <text x="507" y="102" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">PT hoành độ giao điểm:</text>
+    <text x="507" y="130" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x² = 2x + 3 ⇔ x² − 2x − 3 = 0</text>
+    <text x="507" y="160" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• x = −1 ⇒ y = 1 → A(−1; 1)</text>
+    <text x="507" y="188" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• x = 3 ⇒ y = 9 → B(3; 9)</text>
+    <text x="320" y="293" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Nghiệm của phương trình hoành độ giao điểm x² = 2x + 3 là hoành độ các điểm chung A, B</text>
+  </g>
+</svg>

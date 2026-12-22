@@ -31,6 +31,8 @@ Thay đổi **v_boat** và **v_water** để xem chiếc thuyền xuôi dòng la
 
 ## Bài tập
 
+![Minh họa vận tốc xuôi dòng và ngược dòng của ca nô]({{ site.baseurl }}/public/images/chapter11/ex_11_04_river_flow.svg)
+
 1. **Nhận biết:** Một ca nô có vận tốc riêng $$22\text{ km/giờ}$$, dòng nước chảy $$3\text{ km/giờ}$$. Tính vận tốc xuôi dòng và ngược dòng.
 <details><summary>Đáp án</summary>Xuôi dòng: 22 + 3 = 25 km/giờ. Ngược dòng: 22 − 3 = 19 km/giờ.</details>
 
