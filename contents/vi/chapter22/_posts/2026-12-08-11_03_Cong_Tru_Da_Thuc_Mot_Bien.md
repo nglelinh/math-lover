@@ -156,6 +156,8 @@ Nếu tuần đó cửa hàng bán được $$x = 10$$ gói hàng thì lợi nhu
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa cộng và trừ đa thức một biến theo cột dọc]({{ site.baseurl }}/public/images/chapter22/ex_11_03_poly_add_sub.svg)
+
 **Bài 1.** Cho $$P(x) = 5x^2 - 3x + 2$$ và $$Q(x) = -2x^2 + 7x - 5$$. Tính $$P(x) + Q(x)$$ và $$P(x) - Q(x)$$.
 
 <details markdown="1">

@@ -163,6 +163,8 @@ Vậy $$x = 60$$, $$y = 40$$, $$z = 30$$. Kiểm tra: $$60 + 40 + 30 = 130$$ và
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đồ thị hypebol đại lượng tỉ lệ nghịch xy = -40]({{ site.baseurl }}/public/images/chapter21/ex_10_04_inverse_prop.svg)
+
 **Bài 1.** Cho biết $$x$$ và $$y$$ tỷ lệ nghịch với nhau. Khi $$x = 8$$ thì $$y = -5$$.
 a) Tìm hệ số tỷ lệ $$a$$.  
 b) Tính $$y$$ khi $$x = -4$$ và tính $$x$$ khi $$y = 20$$.

@@ -170,6 +170,8 @@ $$\dfrac{9 - x^2}{x^2 - 6x + 9} = \dfrac{-(x - 3)(x + 3)}{(x - 3)^2} = -\dfrac{x
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa điều kiện xác định và rút gọn phân thức đại số]({{ site.baseurl }}/public/images/chapter28/ex_17_01_rat_expr.svg)
+
 1. Tìm điều kiện xác định của mỗi phân thức sau:
    a) $$\dfrac{2x + 1}{x - 5}$$; $$\qquad$$ b) $$\dfrac{x - 3}{x^2 - 16}$$; $$\qquad$$ c) $$\dfrac{5}{x^2 + 4}$$.
 2. Rút gọn các phân thức sau (giả sử các mẫu thức đều khác $$0$$):

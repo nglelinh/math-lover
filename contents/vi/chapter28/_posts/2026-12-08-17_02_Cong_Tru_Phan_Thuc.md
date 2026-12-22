@@ -156,6 +156,8 @@ $$Q = \dfrac{(x + 1)(x - 1)}{x - 1} - \dfrac{x^2 + 1}{x - 1} = \dfrac{(x^2 - 1) 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa quy đồng mẫu thức chung để cộng trừ phân thức]({{ site.baseurl }}/public/images/chapter28/ex_17_02_rat_add_sub.svg)
+
 1. Thực hiện phép tính: $$\dfrac{2}{x + 3} + \dfrac{3}{x - 3} - \dfrac{5x + 3}{x^2 - 9}$$ ($$x \neq \pm 3$$).
 2. Thực hiện phép trừ: $$\dfrac{3x - 2}{2x - 1} - \dfrac{x - 1}{2x - 1}$$ ($$x \neq \dfrac{1}{2}$$).
 

@@ -138,6 +138,8 @@ Vậy chữ số thập phân thứ $$2026$$ sau dấu phẩy là **$$7$$**.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa nhận biết số thập phân hữu hạn và vô hạn tuần hoàn]({{ site.baseurl }}/public/images/chapter20/ex_09_01_recurring_dec.svg)
+
 **Bài 1.** Viết các phân số sau dưới dạng số thập phân (dùng dấu ngoặc đơn nếu vô hạn tuần hoàn):
 $$\frac{11}{16}; \qquad \frac{-5}{9}; \qquad \frac{7}{15}; \qquad \frac{13}{22}.$$
 

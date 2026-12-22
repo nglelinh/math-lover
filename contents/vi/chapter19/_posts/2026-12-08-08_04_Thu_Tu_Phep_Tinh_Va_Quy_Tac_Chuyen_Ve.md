@@ -137,6 +137,8 @@ Thứ tự phép tính và quy tắc chuyển vế là bộ công cụ chính tr
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa thứ tự thực hiện phép tính số hữu tỉ]({{ site.baseurl }}/public/images/chapter19/ex_08_04_order_ops.svg)
+
 1. Tính giá trị các biểu thức sau:
    a) $$\dfrac{1}{2} - \dfrac{3}{4} \cdot \left(-\dfrac{2}{3}\right)^2$$; $$\quad$$ b) $$\left(1{,}2 - \dfrac{1}{5}\right) : \dfrac{2}{3} + \dfrac{1}{2}$$.
 

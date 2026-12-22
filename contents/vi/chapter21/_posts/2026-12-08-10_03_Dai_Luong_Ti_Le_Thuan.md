@@ -159,6 +159,8 @@ Suy ra $$a = 3 \cdot 12 = 36$$, $$b = 5 \cdot 12 = 60$$, $$c = 7 \cdot 12 = 84$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đồ thị đại lượng tỉ lệ thuận y = -3/4 x]({{ site.baseurl }}/public/images/chapter21/ex_10_03_direct_prop.svg)
+
 **Bài 1.** Cho biết $$y$$ tỷ lệ thuận với $$x$$ theo công thức $$y = -\dfrac{3}{4}x$$.
 a) Tính $$y$$ khi $$x = -8$$.  
 b) Tìm hệ số tỷ lệ của $$x$$ đối với $$y$$.

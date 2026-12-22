@@ -139,6 +139,8 @@ $$\sqrt{26} + 1 > 5 + 1 = 6.$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa căn bậc hai số học và tính giá trị biểu thức chứa căn]({{ site.baseurl }}/public/images/chapter20/ex_09_02_arith_sqrt.svg)
+
 **Bài 1.** Tính giá trị các biểu thức sau:
 a) $$\sqrt{169} - \sqrt{100} + \sqrt{0{,}36}$$;
 b) $$\left(\sqrt{7}\right)^2 + \sqrt{\dfrac{16}{81}} \cdot 9$$.

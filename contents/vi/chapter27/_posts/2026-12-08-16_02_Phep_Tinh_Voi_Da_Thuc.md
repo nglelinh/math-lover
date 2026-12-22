@@ -153,6 +153,8 @@ $$K = (x^3 - 8y^3) + (-x^3 + xy^2) + 8y^3 = (x^3 - x^3) + (-8y^3 + 8y^3) + xy^2 
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa nhân đa thức nhiều biến và chia cho đơn thức]({{ site.baseurl }}/public/images/chapter27/ex_16_02_poly_multi_ops.svg)
+
 **Bài 1.** Thực hiện phép nhân: $$(3x + 2y)(x - 4y)$$.
 
 <details markdown="1">

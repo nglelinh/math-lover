@@ -145,6 +145,8 @@ Ta được $$5x - 2 = 8 \implies 5x = 10 \implies x = 2$$.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa bảng diện tích nhân đa thức một biến]({{ site.baseurl }}/public/images/chapter22/ex_11_04_poly_mul.svg)
+
 **Bài 1.** Thực hiện phép nhân:
 a) $$4x(2x^2 - 3x + 5)$$;
 b) $$(x - 4)(3x + 2)$$.

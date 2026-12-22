@@ -143,6 +143,8 @@ $$B = \left(\dfrac{x}{x - 2} + \dfrac{2}{x + 2}\right) : \dfrac{x^2 + 4x - 4}{x^
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa nhân và chia phân thức bằng phân tích nhân tử]({{ site.baseurl }}/public/images/chapter28/ex_17_03_rat_mul_div.svg)
+
 1. Thực hiện phép nhân: $$\dfrac{x^2 - 9}{2x + 4} \cdot \dfrac{x + 2}{x - 3}$$ ($$x \neq -2, x \neq 3$$).
 2. Thực hiện phép chia: $$\dfrac{5x - 10}{x^2 + 4x + 4} : \dfrac{x - 2}{x + 2}$$ ($$x \neq \pm 2$$).
 

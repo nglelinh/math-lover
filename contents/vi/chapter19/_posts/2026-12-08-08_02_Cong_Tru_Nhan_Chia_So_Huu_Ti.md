@@ -128,6 +128,8 @@ Bốn phép tính với số hữu tỉ là nền tảng cho hầu hết các t�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa bốn phép tính cộng, trừ, nhân, chia số hữu tỉ]({{ site.baseurl }}/public/images/chapter19/ex_08_02_rational_ops.svg)
+
 1. Tính:
    a) $$\dfrac{-5}{8} + \dfrac{7}{12}$$; $$\quad$$ b) $$1{,}25 - \dfrac{5}{6}$$; $$\quad$$ c) $$\left(-\dfrac{4}{9}\right) \cdot \left(-1{,}5\right)$$; $$\quad$$ d) $$\left(-\dfrac{7}{10}\right) : \dfrac{14}{15}$$.
 

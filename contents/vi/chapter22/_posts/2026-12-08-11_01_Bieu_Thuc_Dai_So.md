@@ -132,6 +132,8 @@ Biểu thức đại số là công cụ nền tảng giúp mô tả các quy lu
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa sơ đồ thay giá trị vào biểu thức đại số]({{ site.baseurl }}/public/images/chapter22/ex_11_01_alg_expr.svg)
+
 **Bài 1.** Tính giá trị của biểu thức $$K = 4x^2 - 5x + 3$$ tại $$x = -1$$ và tại $$x = \dfrac{1}{2}$$.
 
 <details markdown="1">

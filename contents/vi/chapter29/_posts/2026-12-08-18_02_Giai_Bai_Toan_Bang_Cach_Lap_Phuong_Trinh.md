@@ -180,6 +180,8 @@ Kỹ năng lập phương trình xuất hiện trực tiếp trong hóa học th
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa sơ đồ bài toán chuyển động lập phương trình]({{ site.baseurl }}/public/images/chapter29/ex_18_02_motion_eq.svg)
+
 1. Một người đi xe đạp từ A đến B với vận tốc $$12\text{ km/h}$$, rồi quay về A với vận tốc $$15\text{ km/h}$$. Thời gian lúc đi nhiều hơn thời gian lúc về là $$24$$ phút. Tính độ dài quãng đường AB.
 
 <details markdown="1">
