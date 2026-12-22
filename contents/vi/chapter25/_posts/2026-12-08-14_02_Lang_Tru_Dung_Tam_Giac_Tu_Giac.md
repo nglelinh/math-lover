@@ -212,6 +212,8 @@ Hình lăng trụ đứng tam giác và tứ giác hiện diện khắp nơi tro
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa lăng trụ đứng tam giác vuông 5-12-13 cao 8 cm]({{ site.baseurl }}/public/images/chapter25/ex_14_02_tri_prism.svg)
+
 **Bài 1.** Một hình lăng trụ đứng tam giác có đáy là tam giác vuông với hai cạnh góc vuông dài $$5\text{ cm}$$ và $$12\text{ cm}$$, cạnh huyền dài $$13\text{ cm}$$. Chiều cao lăng trụ là $$8\text{ cm}$$. Tính diện tích xung quanh, diện tích toàn phần và thể tích của hình lăng trụ đó.
 
 <details markdown="1">
@@ -237,6 +239,8 @@ Hình lăng trụ đứng tam giác và tứ giác hiện diện khắp nơi tro
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa cái nêm chặn cửa dạng lăng trụ đứng tam giác nằm ngang]({{ site.baseurl }}/public/images/chapter25/ex_14_02_door_wedge.svg)
 
 **Bài 3.** Một cái nêm chặn cửa bằng gỗ có dạng hình lăng trụ đứng tam giác đặt nằm trên sàn nhà. Hãy cho biết:
 a) Cái nêm có bao nhiêu mặt hình chữ nhật và bao nhiêu mặt hình tam giác?

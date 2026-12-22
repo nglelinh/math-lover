@@ -215,6 +215,8 @@ Công thức của hình hộp chữ nhật và hình lập phương xuất hi�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa hình hộp chữ nhật 12x8x5 cm và bể lập phương 0,4 m]({{ site.baseurl }}/public/images/chapter25/ex_14_01_box_cube.svg)
+
 **Bài 1.** Tính diện tích xung quanh, diện tích toàn phần và thể tích của hình hộp chữ nhật có chiều dài $$12\text{ cm}$$, chiều rộng $$8\text{ cm}$$ và chiều cao $$5\text{ cm}$$.
 
 <details markdown="1">
@@ -237,6 +239,8 @@ Công thức của hình hộp chữ nhật và hình lập phương xuất hi�
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa lưới trải phẳng 6 ô thẳng hàng vs lưới chữ thập hình lập phương]({{ site.baseurl }}/public/images/chapter25/ex_14_01_cube_net_trap.svg)
 
 **Bài 3.** Khi trải phẳng một hình lập phương, bạn An vẽ $$6$$ hình vuông cạnh $$3\text{ cm}$$ nối thành một hàng thẳng dài $$18\text{ cm}$$. Hình vẽ của An có gấp lại được thành một hình lập phương hoàn chỉnh không? Vì sao?
 
