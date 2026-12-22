@@ -216,6 +216,8 @@ Vì $$Ot$$ là tia phân giác của $$\widehat{xOy}$$ nên $$\widehat{xOt} = \w
 
 </details>
 
+![Minh họa Bậc 1: Hai góc kề bù 68°–112° và tia phân giác chia góc 84° thành hai góc 42°]({{ site.baseurl }}/public/images/chapter23/ex_12_01_b1_b2_angles.svg)
+
 ### Bậc 2: Hiểu khái niệm
 
 **Bài 3.** Hai đường thẳng $$AB$$ và $$CD$$ cắt nhau tại $$O$$. Hỏi trong bốn góc tạo thành tại $$O$$ (không kể góc bẹt) có bao nhiêu cặp góc đối đỉnh và bao nhiêu cặp góc kề bù?
@@ -263,6 +265,8 @@ Suy ra $$\widehat{mOx'} = 180^\circ - 36^\circ = 144^\circ$$.
 
 </details>
 
+![Minh họa Bậc 3: Tia phân giác hai góc đối đỉnh và bài toán góc kề bù tỉ lệ 3:2]({{ site.baseurl }}/public/images/chapter23/ex_12_01_b3_opposite_bisectors.svg)
+
 ### Bậc 4: So sánh và Tư duy phản biện
 
 **Bài 7.** Bạn An khẳng định: *"Nếu hai góc có tổng số đo bằng $$180^\circ$$ và chung đỉnh $$O$$ thì chúng là hai góc kề bù."* Nhận định của bạn An đúng hay sai? Nếu sai, hãy nêu một phản ví dụ.
@@ -280,6 +284,8 @@ Nhận định của bạn An là **sai**. Hai góc chung đỉnh $$O$$ và có 
 **Bài 8.** Khi quay lại bài toán mở đầu với hai thanh thép $$xx', yy'$$ cắt nhau tại $$O$$ và $$\widehat{xOy} = 52^\circ$$, nếu kỹ sư lắp thêm cả hai thanh giằng $$Oz$$ (phân giác $$\widehat{xOy}$$) và $$Oz'$$ (phân giác $$\widehat{xOy'}$$), góc giữa hai thanh giằng này luôn là bao nhiêu độ khi khung nâng mở ở bất kỳ góc nào? Điều gì xảy ra nếu ta vẽ cả $$4$$ tia phân giác của $$4$$ góc tạo thành tại $$O$$?
 
 **Bài 9.** Cho $$n$$ đường thẳng phân biệt cùng đi qua một điểm $$O$$ ($$n \ge 2$$). Hãy đếm xem có tất cả bao nhiêu cặp góc đối đỉnh (không kể góc bẹt) tạo thành tại $$O$$? Kiểm tra công thức của em với $$n = 2, 3, 4$$.
+
+![Minh họa Bậc 4 & Bậc 5: Phản ví dụ góc đối đỉnh 90° và hai tia phân giác góc kề bù vuông góc]({{ site.baseurl }}/public/images/chapter23/ex_12_01_b4_b5_counter_perp.svg)
 
 **Luyện tập thêm.**
 

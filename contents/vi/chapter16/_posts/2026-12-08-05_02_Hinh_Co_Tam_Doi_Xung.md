@@ -158,6 +158,8 @@ $$\dfrac{84}{2} = 42\text{ (cm}^2\text{)}.$$
 
 </details>
 
+![Minh họa Bậc 1: Điểm M đối xứng qua tâm O trong hình thoi và đường thẳng chia đôi hình bình hành]({{ site.baseurl }}/public/images/chapter16/ex_05_02_b1_rhombus_para_center.svg)
+
 ### Bậc 2: Hiểu khái niệm
 
 **Bài 3.** Hãy kể tên $$3$$ chữ số trong dãy `0, 1, 2, 3, 4, 5, 6, 7, 8, 9` (viết theo kiểu nét đơn đối xứng chuẩn) có tâm đối xứng khi quay $$180^\circ$$ quanh tâm của chữ số đó. Nếu ghép thành số có hai chữ số `69` và `96`, chúng có tâm đối xứng không?
@@ -179,6 +181,8 @@ $$\dfrac{84}{2} = 42\text{ (cm}^2\text{)}.$$
 - Bông hoa **$$5$$ cánh** **không** có tâm đối xứng: khi quay $$180^\circ$$, cánh ở đỉnh trên cùng quay xuống vị trí khe giữa hai cánh dưới cùng, không trùng khít với vị trí cánh nào.
 
 </details>
+
+![Minh họa Bậc 2: Số 69 quay 180° và so sánh hoa 6 cánh với hoa 5 cánh]({{ site.baseurl }}/public/images/chapter16/ex_05_02_b2_flowers_numbers.svg)
 
 ### Bậc 3: Phân tích và Chứng minh
 
@@ -227,6 +231,8 @@ Nhận định của bạn Bình **chỉ đúng một nửa**:
 ### Bậc 5: Khám phá mở rộng
 
 **Bài 8.** Trong hình chữ nhật lớn được ghép bởi $$2 \times 3 = 6$$ ô vuông đơn vị, người ta muốn tô màu một số ô vuông sao cho hình gồm các ô được tô màu **có tâm đối xứng nhưng không có trục đối xứng**. Em hãy tìm và vẽ ít nhất hai cách tô màu thỏa mãn yêu cầu đó (gợi ý: thử tô $$2$$ hoặc $$4$$ ô vuông nằm chéo nhau).
+
+![Minh họa Bậc 4 & Bậc 5: Chong chóng 4 cánh và lưới 2×3 chỉ có tâm đối xứng]({{ site.baseurl }}/public/images/chapter16/ex_05_02_b4_pinwheel_grid.svg)
 
 **Luyện tập thêm.**
 

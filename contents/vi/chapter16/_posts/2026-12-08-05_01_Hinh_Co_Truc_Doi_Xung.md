@@ -153,6 +153,8 @@ $$2 \times 16 = 32\text{ (cm)}.$$
 
 </details>
 
+![Minh họa Bậc 1: Chu vi hình đối xứng trục và hình chữ nhật chia 4 bởi 2 trục đối xứng]({{ site.baseurl }}/public/images/chapter16/ex_05_01_b1_axis_perimeter.svg)
+
 ### Bậc 2: Hiểu khái niệm
 
 **Bài 3.** Trong các hình sau đây, hình nào có đúng $$1$$ trục đối xứng, hình nào có nhiều hơn $$1$$ trục đối xứng, và hình nào không có trục đối xứng?
@@ -206,6 +208,8 @@ Nếu tồn tại một trục đối xứng song song với hai đáy, thì khi
 
 </details>
 
+![Minh họa Bậc 2 & Bậc 3: Số trục đối xứng của hình thang cân, bình hành, thoi, vuông và ngũ giác đều]({{ site.baseurl }}/public/images/chapter16/ex_05_01_b2_b3_shapes_axes.svg)
+
 ### Bậc 4: So sánh và Tư duy phản biện
 
 **Bài 7.** Bạn An nói: *"Hình nào có càng nhiều cạnh bằng nhau thì càng có nhiều trục đối xứng. Hình thoi có $$4$$ cạnh bằng nhau, hình chữ nhật chỉ có từng cặp cạnh đối bằng nhau, nên hình thoi phải có nhiều trục đối xứng hơn hình chữ nhật."* Nhận xét của bạn An đúng hay sai? Hãy giải thích.
@@ -238,6 +242,8 @@ Như vậy hai hình này có số trục đối xứng bằng nhau (đều bằ
 - `F` và `N`: **không** có trục đối xứng.
 
 </details>
+
+![Minh họa Luyện tập thêm: Chữ cái có trục đối xứng và 6 trục đối xứng của lục giác đều]({{ site.baseurl }}/public/images/chapter16/ex_05_01_lt_letters_hex.svg)
 
 **Bài tập 2 (Thông hiểu).** Hình thang cân có bao nhiêu trục đối xứng? Hình bình hành tổng quát có trục đối xứng không?
 
