@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" width="640" height="305">
+  <title>Tam giác tù A = 110°: tâm ngoại tiếp O nằm ngoài, tâm nội tiếp I nằm trong</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="304" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="303" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="430.4" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+    <rect x="356" y="78" width="262" height="146" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="main">
+    <circle cx="204" cy="178" r="82" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="5,4"/>
+    <polygon points="204,96 129.68,143.35 278.32,143.35" fill="rgba(255,255,255,0.92)" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+    <circle cx="204" cy="121.68" r="21.66" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.8"/>
+  </g>
+  <g id="markers">
+    <circle cx="204" cy="178" r="3.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="204" cy="121.68" r="2.5" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="204" cy="96" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="129.68" cy="143.35" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="278.32" cy="143.35" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="233.2" y="26" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Tam giác tù (∠A = 110°): O nằm NGOÀI, I luôn nằm TRONG</text>
+    <text x="204" y="194" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O (ngoài Δ)</text>
+    <text x="204" y="111.68" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">I</text>
+    <text x="204" y="82" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A (110°)</text>
+    <text x="115.68" y="147.35" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">B</text>
+    <text x="292.32" y="147.35" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">C</text>
+    <text x="487" y="102" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Vị trí hai tâm của ΔABC tù:</text>
+    <text x="487" y="134" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Tâm ngoại tiếp O: nằm NGOÀI Δ</text>
+    <text x="487" y="158" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.8px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">(khác phía với đỉnh tù A qua BC)</text>
+    <text x="487" y="190" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Tâm nội tiếp I: LUÔN nằm TRONG</text>
+    <text x="320" y="288" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Tâm nội tiếp I luôn nằm trong mọi tam giác; tâm ngoại tiếp O nằm ngoài khi tam giác tù</text>
+  </g>
+</svg>

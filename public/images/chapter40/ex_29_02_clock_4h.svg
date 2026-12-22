@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 295" width="640" height="295">
+  <title>Đồng hồ chỉ 4 giờ đúng tạo góc ở tâm 120°</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="294" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="293" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="392.4" height="24" fill="rgba(217,119,6,0.11)" stroke="#b45309" stroke-width="1.1" rx="6"/>
+    <polygon points="204,164 204,102 209.4,102.24 214.77,102.94 220.05,104.11 225.21,105.74 230.2,107.81 235,110.31 239.56,113.21 243.85,116.51 247.84,120.16 251.49,124.15 254.79,128.44 257.69,133 260.19,137.8 262.26,142.79 263.89,147.95 265.06,153.23 265.76,158.6 266,164 265.76,169.4 265.06,174.77 263.89,180.05 262.26,185.21 260.19,190.2 257.69,195" fill="rgba(217,119,6,0.11)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <rect x="352" y="82" width="260" height="136" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="main">
+    <circle cx="204" cy="164" r="84" fill="rgba(248,250,252,0.9)" stroke="#334155" stroke-width="2.2"/>
+    <line x1="242.5" y1="97.32" x2="246" y2="91.25" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="270.68" y1="125.5" x2="276.75" y2="122" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="281" y1="164" x2="288" y2="164" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="270.68" y1="202.5" x2="276.75" y2="206" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="242.5" y1="230.68" x2="246" y2="236.75" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="204" y1="241" x2="204" y2="248" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="165.5" y1="230.68" x2="162" y2="236.75" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="137.32" y1="202.5" x2="131.25" y2="206" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="127" y1="164" x2="120" y2="164" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="137.32" y1="125.5" x2="131.25" y2="122" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="165.5" y1="97.32" x2="162" y2="91.25" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="204" y1="87" x2="204" y2="80" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="204" y1="164" x2="204" y2="98" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+    <line x1="204" y1="164" x2="245.57" y2="188" stroke="#be123c" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-crimson)"/>
+  </g>
+  <g id="labels">
+    <text x="214.2" y="26" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Đồng hồ chỉ 4 giờ đúng: 4 khoảng giờ × 30° = 120°</text>
+    <text x="261.16" y="197" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4</text>
+    <text x="204" y="230" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">6</text>
+    <text x="138" y="164" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">9</text>
+    <text x="204" y="98" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">12</text>
+    <text x="244" y="148" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">120°</text>
+    <text x="482" y="106" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Mặt đồng hồ chia 12 khoảng đều:</text>
+    <text x="482" y="134" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Mỗi khoảng 1 giờ = 360°/12 = 30°</text>
+    <text x="482" y="162" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Lúc 4h00: kim phút ở 12, kim giờ ở 4</text>
+    <text x="482" y="192" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">⇒ Góc ở tâm = 4 × 30° = 120°</text>
+    <text x="320" y="278" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Số đo cung nhỏ bằng đúng số đo góc ở tâm chắn cung đó (120°)</text>
+  </g>
+</svg>

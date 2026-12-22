@@ -151,6 +151,8 @@ $$\alpha = k \cdot \frac{360^\circ}{n} \qquad (k \in \{1, 2, \ldots, n\}).$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa thập nhị giác đều có góc đỉnh 150° và góc quay nhỏ nhất 30°]({{ site.baseurl }}/public/images/chapter41/ex_30_04_dodecagon_rot.svg)
+
 Tính số đo mỗi góc ở đỉnh và góc quay nhỏ nhất giữ nguyên một **thập nhị giác đều** ($$12$$ cạnh).
 
 <details markdown="1">
@@ -162,6 +164,8 @@ Tính số đo mỗi góc ở đỉnh và góc quay nhỏ nhất giữ nguyên m
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa phân biệt hình thoi, hình chữ nhật và hình vuông về tính đều]({{ site.baseurl }}/public/images/chapter41/ex_30_04_rhombus_rect_trap.svg)
 
 Một hình thoi có bốn cạnh bằng nhau có phải là **đa giác đều** không? Một hình chữ nhật có bốn góc bằng nhau (đều bằng $$90^\circ$$) có phải là **đa giác đều** không? Giải thích.
 

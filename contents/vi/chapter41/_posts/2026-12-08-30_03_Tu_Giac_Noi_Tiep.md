@@ -140,6 +140,8 @@ Vì tổng bốn góc của tứ giác bằng $$360^\circ$$ nên $$\widehat{B} +
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tính chất góc đối và góc ngoài của tứ giác nội tiếp]({{ site.baseurl }}/public/images/chapter41/ex_30_03_cyclic_quad.svg)
+
 Cho tứ giác $$MNPQ$$ nội tiếp đường tròn $$(O)$$ có $$\widehat{M} = 82^\circ$$ và $$\widehat{N} = 115^\circ$$. Tính số đo các góc $$\widehat{P}, \widehat{Q}$$ và góc ngoài tại đỉnh $$P$$.
 
 <details markdown="1">
@@ -152,6 +154,8 @@ Cho tứ giác $$MNPQ$$ nội tiếp đường tròn $$(O)$$ có $$\widehat{M} =
 </details>
 
 ### Bậc 2: Hiểu khái niệm
+
+![Minh họa dấu hiệu nhận biết tứ giác nội tiếp có tổng hai góc đối bằng 180°]({{ site.baseurl }}/public/images/chapter41/ex_30_03_cyclic_check.svg)
 
 Một tứ giác $$ABCD$$ có $$\widehat{A} = 70^\circ, \widehat{B} = 100^\circ, \widehat{C} = 110^\circ$$. Tứ giác này có nội tiếp được đường tròn không? Nếu có, hãy tính $$\widehat{D}$$.
 
