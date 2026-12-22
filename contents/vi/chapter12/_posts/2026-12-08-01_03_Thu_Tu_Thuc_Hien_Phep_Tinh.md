@@ -127,6 +127,8 @@ $$x - 3 = 14 : 2 = 7 \implies x = 7 + 3 = 10.$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa thứ tự thực hiện phép tính số tự nhiên]({{ site.baseurl }}/public/images/chapter12/ex_01_03_order_nat.svg)
+
 Tính giá trị biểu thức: $$4 \cdot 5^2 - 32 : 2^3 + 7$$.
 
 <details markdown="1">

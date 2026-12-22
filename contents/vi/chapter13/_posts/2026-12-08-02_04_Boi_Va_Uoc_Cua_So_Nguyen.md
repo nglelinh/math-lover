@@ -143,6 +143,8 @@ Quan hệ bội và ước trong $$\mathbb{Z}$$ là nền tảng của số họ
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa ước và bội trong tập số nguyên Z]({{ site.baseurl }}/public/images/chapter13/ex_02_04_int_divisors.svg)
+
 **Bài 1.** Tìm tập hợp tất cả các ước nguyên của:
 a) $$10$$
 b) $$-15$$

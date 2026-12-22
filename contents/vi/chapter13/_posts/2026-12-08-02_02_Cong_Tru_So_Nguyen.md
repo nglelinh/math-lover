@@ -139,6 +139,8 @@ Phép cộng và phép trừ số nguyên là công cụ tính toán chênh lệ
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa quy tắc cộng trừ số nguyên]({{ site.baseurl }}/public/images/chapter13/ex_02_02_int_add_sub.svg)
+
 **Bài 1.** Thực hiện các phép tính sau:
 a) $$(-23) + (-17)$$
 b) $$14 + (-29)$$

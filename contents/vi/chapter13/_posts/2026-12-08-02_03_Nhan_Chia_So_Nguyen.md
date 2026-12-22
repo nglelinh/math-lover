@@ -158,6 +158,8 @@ Phép nhân và chia số nguyên giúp mô hình hóa các tốc độ thay đ�
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa quy tắc dấu nhân chia số nguyên]({{ site.baseurl }}/public/images/chapter13/ex_02_03_int_mul_div.svg)
+
 **Bài 1.** Thực hiện các phép tính:
 a) $$(-14) \cdot 5$$
 b) $$(-9) \cdot (-11)$$
