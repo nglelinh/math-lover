@@ -136,6 +136,8 @@ Vậy có hai số thoả mãn là $$2\,430$$ và $$2\,835$$.
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa dấu hiệu chia hết cho 3 và cho 9]({{ site.baseurl }}/public/images/chapter12/ex_01_04_divisibility.svg)
+
 Trong các số $$1\,230$$, $$4\,515$$, $$7\,083$$, $$9\,108$$, những số nào chia hết cho $$3$$? Những số nào chia hết cho $$9$$?
 
 <details markdown="1">

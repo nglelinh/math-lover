@@ -130,6 +130,8 @@ $$A = \dfrac{12 \cdot 7 - 12 \cdot 2}{30 \cdot 4}.$$
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đưa phân số về mẫu dương và rút gọn tối giản]({{ site.baseurl }}/public/images/chapter14/ex_03_01_fractions_reduce.svg)
+
 1. Viết các phép chia sau dưới dạng phân số có mẫu dương: $$(-9) : 14$$; $$\; 5 : (-12)$$; $$\; (-7) : (-10)$$.
 2. Rút gọn các phân số sau về phân số tối giản: $$\dfrac{-24}{36}$$; $$\; \dfrac{18}{-45}$$; $$\; \dfrac{-28}{-49}$$.
 

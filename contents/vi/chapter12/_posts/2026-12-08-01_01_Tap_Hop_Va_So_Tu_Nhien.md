@@ -136,6 +136,8 @@ Do đó $$a = (12 + 4) : 2 = 8$$ và $$b = 12 - 8 = 4$$. Số cần tìm là $$8
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa liệt kê tập hợp trên trục số và đọc số La Mã]({{ site.baseurl }}/public/images/chapter12/ex_01_01_sets_roman.svg)
+
 Viết tập hợp $$C = \{x \in \mathbb{N} \mid 12 < x \le 17\}$$ bằng cách liệt kê phần tử, đồng thời đọc các số La Mã $$\mathrm{XIII}$$ và $$\mathrm{XXIV}$$.
 
 <details markdown="1">

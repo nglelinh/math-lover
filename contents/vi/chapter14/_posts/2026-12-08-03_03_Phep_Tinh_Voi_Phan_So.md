@@ -126,6 +126,8 @@ $$M = \left(\dfrac{5}{4} - \dfrac{2}{4}\right) \cdot \dfrac{8}{-3} = \dfrac{3}{4
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa cộng, nhân, chia phân số]({{ site.baseurl }}/public/images/chapter14/ex_03_03_frac_ops.svg)
+
 Tính giá trị các biểu thức sau (rút gọn kết quả về phân số tối giản):
 
 1. $$\dfrac{-3}{8} + \dfrac{5}{12}$$

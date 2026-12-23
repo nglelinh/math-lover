@@ -107,6 +107,8 @@ $$320\,000 : \dfrac{80}{100} = 320\,000 \cdot \dfrac{100}{80} = 400\,000\text{ (
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa đổi cùng đơn vị khi tính tỉ số và tỉ số phần trăm]({{ site.baseurl }}/public/images/chapter14/ex_03_06_ratios_pct.svg)
+
 1. Tính tỉ số của hai đại lượng: $$25\text{ cm}$$ và $$1{,}5\text{ m}$$.
 2. Tính tỉ số phần trăm của: a) $$15$$ và $$60$$; $$\;$$ b) $$0{,}4\text{ kg}$$ và $$800\text{ g}$$.
 

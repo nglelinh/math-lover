@@ -107,6 +107,8 @@ Sau đó:
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa quy tắc làm tròn số nguyên và số thập phân âm]({{ site.baseurl }}/public/images/chapter14/ex_03_05_rounding_est.svg)
+
 1. Làm tròn số $$4\,738$$ đến: a) hàng chục; $$\;$$ b) hàng trăm; $$\;$$ c) hàng nghìn.
 2. Làm tròn số $$-15{,}374$$ đến: a) hàng phần mười; $$\;$$ b) hàng phần trăm; $$\;$$ c) hàng đơn vị.
 

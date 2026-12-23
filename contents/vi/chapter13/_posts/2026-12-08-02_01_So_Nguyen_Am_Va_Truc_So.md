@@ -142,6 +142,8 @@ Khái niệm số nguyên âm và trục số xuất hiện dày đặc quanh ta
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa tập số nguyên Z và vị trí trên trục số]({{ site.baseurl }}/public/images/chapter13/ex_02_01_integers_line.svg)
+
 **Bài 1.** Điền kí hiệu $$\in$$ hoặc $$\notin$$ thích hợp vào chỗ trống:
 a) $$-7 \;\ldots\; \mathbb{N}$$
 b) $$-7 \;\ldots\; \mathbb{Z}$$

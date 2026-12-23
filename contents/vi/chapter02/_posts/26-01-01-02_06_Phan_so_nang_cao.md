@@ -163,6 +163,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa so sánh, cộng trừ và nhân chia phân số nâng cao]({{ site.baseurl }}/public/images/chapter02/ex_02_06_frac_adv.svg)
+
 ### Bài 1: So sánh
 
 So sánh (>, <, =):

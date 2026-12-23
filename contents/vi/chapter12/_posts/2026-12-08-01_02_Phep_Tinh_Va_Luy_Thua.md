@@ -147,6 +147,8 @@ Như vậy $$4$$ xe chỉ chở được $$29 \cdot 4 = 116$$ học sinh, còn d
 
 ### Bậc 1: Tính toán cơ bản
 
+![Minh họa nhân và chia hai luỹ thừa cùng cơ số]({{ site.baseurl }}/public/images/chapter12/ex_01_02_powers_nat.svg)
+
 Tính giá trị và viết gọn dưới dạng luỹ thừa (nếu có): $$7^5 : 7^3$$ và $$10^2 \cdot 10^3$$.
 
 <details markdown="1">
