@@ -103,6 +103,8 @@ Trong hộp có 3 quả bóng đỏ và 2 quả bóng xanh. Lấy ngẫu nhiên 
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Khả năng xảy ra của sự kiện: xúc xắc, bộ bài 52 lá và hộp bi]({{ site.baseurl }}/public/images/chapter07/ex_07_01_prob_events.svg)
+
 ### Bài 1: Tính xác suất
 
 a) Gieo xúc xắc, xác suất ra mặt 5?

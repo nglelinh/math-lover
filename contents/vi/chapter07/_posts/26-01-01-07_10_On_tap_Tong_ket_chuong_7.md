@@ -120,6 +120,8 @@ Toán học giúp chúng ta:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Ôn tập Chương 7: xác suất, phương trình, thể tích hình cầu và dãy số]({{ site.baseurl }}/public/images/chapter07/ex_07_10_ch7_review.svg)
+
 ### Bài 1: Xác suất
 
 Trong hộp có 5 bóng đỏ, 3 bóng xanh. Rút 1 bóng. Xác suất rút được bóng đỏ?

@@ -105,6 +105,8 @@ Nếu 3 quả táo nặng 600g, hỏi 5 quả táo nặng bao nhiêu gram?
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Tỉ số tối giản và kiểm tra tỉ lệ thức bằng tích chéo]({{ site.baseurl }}/public/images/chapter06/ex_06_04_ratios_prop.svg)
+
 ### Bài 1: Viết tỉ số
 
 Viết tỉ số của:

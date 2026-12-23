@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="679" height="309" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="678" height="308" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="20" y="12" width="460.8" height="24" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="main">
+    <rect x="24" y="56" width="336" height="196" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.6" rx="10"/>
+    <circle cx="84" cy="152" r="38" fill="#ffffff" stroke="#0f766e" stroke-width="2.0"/>
+    <line x1="84" y1="119" x2="84" y2="115" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="101.5" y1="121.69" x2="102.5" y2="119.96" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="114.31" y1="134.5" x2="116.04" y2="133.5" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="117" y1="152" x2="121" y2="152" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="114.31" y1="169.5" x2="116.04" y2="170.5" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="101.5" y1="182.31" x2="102.5" y2="184.04" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="84" y1="185" x2="84" y2="189" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="66.5" y1="182.31" x2="65.5" y2="184.04" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="53.69" y1="169.5" x2="51.96" y2="170.5" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="51" y1="152" x2="47" y2="152" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="53.69" y1="134.5" x2="51.96" y2="133.5" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="66.5" y1="121.69" x2="65.5" y2="119.96" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="84" y1="152" x2="103.76" y2="152" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="84" y1="152" x2="84" y2="122.36" stroke="#0f766e" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="84" cy="152" r="2.8" fill="#0f766e" stroke="#0f766e" stroke-width="1.0"/>
+    <circle cx="192" cy="152" r="38" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.0"/>
+    <line x1="192" y1="119" x2="192" y2="115" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="209.5" y1="121.69" x2="210.5" y2="119.96" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="222.31" y1="134.5" x2="224.04" y2="133.5" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="225" y1="152" x2="229" y2="152" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="222.31" y1="169.5" x2="224.04" y2="170.5" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="209.5" y1="182.31" x2="210.5" y2="184.04" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="192" y1="185" x2="192" y2="189" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="174.5" y1="182.31" x2="173.5" y2="184.04" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="161.69" y1="169.5" x2="159.96" y2="170.5" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="159" y1="152" x2="155" y2="152" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="161.69" y1="134.5" x2="159.96" y2="133.5" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="174.5" y1="121.69" x2="173.5" y2="119.96" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="192" y1="152" x2="189.42" y2="171.59" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="192" y1="152" x2="221.64" y2="152" stroke="#1d4ed8" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="192" cy="152" r="2.8" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.0"/>
+    <circle cx="300" cy="152" r="38" fill="#ffffff" stroke="#b45309" stroke-width="2.0"/>
+    <line x1="300" y1="119" x2="300" y2="115" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="317.5" y1="121.69" x2="318.5" y2="119.96" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="330.31" y1="134.5" x2="332.04" y2="133.5" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="333" y1="152" x2="337" y2="152" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="330.31" y1="169.5" x2="332.04" y2="170.5" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="317.5" y1="182.31" x2="318.5" y2="184.04" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="300" y1="185" x2="300" y2="189" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="282.5" y1="182.31" x2="281.5" y2="184.04" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="269.69" y1="169.5" x2="267.96" y2="170.5" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="267" y1="152" x2="263" y2="152" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="269.69" y1="134.5" x2="267.96" y2="133.5" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="282.5" y1="121.69" x2="281.5" y2="119.96" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+    <line x1="300" y1="152" x2="280.91" y2="146.89" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="300" y1="152" x2="300" y2="181.64" stroke="#b45309" stroke-width="1.9" stroke-linecap="round"/>
+    <circle cx="300" cy="152" r="2.8" fill="#b45309" stroke="#b45309" stroke-width="1.0"/>
+    <rect x="374" y="56" width="282" height="196" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.6" rx="10"/>
+  </g>
+  <g id="labels">
+    <text x="250.4" y="24" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Vẽ đồng hồ (3:00, 6:15, 9:30) &amp; Tính khoảng giờ sáng–chiều</text>
+    <text x="192" y="80" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Bài 1: Vẽ kim đồng hồ chính xác</text>
+    <text x="84" y="206" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">3:00</text>
+    <text x="192" y="206" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">6:15</text>
+    <text x="300" y="206" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">9:30</text>
+    <text x="192" y="236" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Kim ngắn chỉ giờ — Kim dài chỉ phút</text>
+    <text x="515" y="84" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Bài 2 &amp; 3: Tính giờ sáng–chiều</text>
+    <text x="515" y="120" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">a) 2 giờ → 5 giờ : 5 − 2 = 3 giờ</text>
+    <text x="515" y="158" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">b) 8h sáng → 2h chiều (14h):</text>
+    <text x="515" y="184" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:14px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">14 − 8 = 6 giờ</text>
+    <text x="515" y="224" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Bài 3: 1 ngày = 24 giờ (Đáp án B)</text>
+    <text x="340" y="293" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Đổi giờ chiều sang hệ 24 giờ (cộng thêm 12, ví dụ 2h chiều = 14h) rồi trừ để tính thời gian trôi qua</text>
+  </g>
+</svg>

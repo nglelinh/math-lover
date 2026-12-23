@@ -106,6 +106,8 @@ Liệt kê: MP, PM → **2 từ** (không tính MM hay PP vì mỗi thẻ chỉ 
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Đếm có hệ thống: lập bảng ghép cặp và liệt kê kết quả tung đồng xu]({{ site.baseurl }}/public/images/chapter09/ex_09_01_sys_count.svg)
+
 ### Bài 1
 Có 3 màu bút: đỏ, xanh, vàng. Em chọn 1 màu. Có bao nhiêu cách?
 

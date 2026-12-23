@@ -104,6 +104,8 @@ Năm **1582**, Giáo hoàng Gregory XIII công bố **lịch Gregorian** - lịc
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Vẽ kim đồng hồ (3:00, 6:15, 9:30) và tính khoảng giờ sáng-chiều]({{ site.baseurl }}/public/images/chapter06/ex_04_08_clocks_cal.svg)
+
 ### Bài 1: Xem giờ
 
 Vẽ đồng hồ chỉ:

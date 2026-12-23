@@ -106,6 +106,8 @@ Trong **Thế chiến II**, thống kê giúp các nước:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Thu thập và biểu diễn dữ liệu bằng biểu đồ cột]({{ site.baseurl }}/public/images/chapter07/ex_04_09_data_bars.svg)
+
 ### Bài 1: Đọc biểu đồ
 
 Biểu đồ số học sinh các lớp:

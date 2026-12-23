@@ -112,6 +112,8 @@ So sánh:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Hàng số thập phân và so sánh số thập phân]({{ site.baseurl }}/public/images/chapter06/ex_06_01_dec_place_cmp.svg)
+
 ### Bài 1: Viết số thập phân
 
 a) 3/10 = ?
