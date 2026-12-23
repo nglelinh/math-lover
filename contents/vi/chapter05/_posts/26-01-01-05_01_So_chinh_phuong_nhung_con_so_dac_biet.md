@@ -110,6 +110,8 @@ Trong tự nhiên, nhiều thứ có dạng hình vuông:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Số chính phương xếp hình vuông n×n và kiểm tra số chính phương]({{ site.baseurl }}/public/images/chapter05/ex_05_01_squares.svg)
+
 ### Bài 1: Tính bình phương
 
 a) 11² = ?

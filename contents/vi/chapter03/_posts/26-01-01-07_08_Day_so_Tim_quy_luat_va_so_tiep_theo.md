@@ -102,6 +102,8 @@ Tạo dãy số bắt đầu từ 5, quy luật nhân 2:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Tìm quy luật dãy số: cấp số cộng và cấp số nhân]({{ site.baseurl }}/public/images/chapter03/ex_07_08_sequences.svg)
+
 ### Bài 1: Tìm số tiếp theo
 
 a) 4, 9, 14, 19, ... 

@@ -105,6 +105,8 @@ x = 500 - 200 = 300g
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Giải phương trình 2 bước và giải toán có ẩn số]({{ site.baseurl }}/public/images/chapter03/ex_07_04_eq_2step.svg)
+
 ### Bài 1: Giải phương trình
 
 a) 5x + 10 = 35

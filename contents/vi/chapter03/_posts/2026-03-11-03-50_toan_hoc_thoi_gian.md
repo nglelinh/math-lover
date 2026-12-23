@@ -30,6 +30,8 @@ Việt Nam ở múi giờ **UTC+7**, còn Nhật Bản ở **UTC+9** (nhanh hơn
 
 ## Bài tập
 
+![Minh họa bài tập Toán học thời gian: đổi giờ sang phút và mượn 1 giờ bằng 60 phút]({{ site.baseurl }}/public/images/chapter03/ex_03_50_time.svg)
+
 1. **Nhận biết:** $$2\text{ giờ } 40\text{ phút}$$ bằng bao nhiêu phút?
 <details><summary>Đáp án</summary>2 × 60 + 40 = 160 phút.</details>
 

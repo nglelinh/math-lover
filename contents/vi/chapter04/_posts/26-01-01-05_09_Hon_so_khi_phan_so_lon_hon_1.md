@@ -112,6 +112,8 @@ Tính: 1⅔ + 2⅙
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Hỗn số: đổi phân số lớn hơn 1 sang hỗn số và ngược lại]({{ site.baseurl }}/public/images/chapter04/ex_05_09_mixed_num.svg)
+
 ### Bài 1: Phân số thành hỗn số
 
 Chuyển các phân số thành hỗn số:

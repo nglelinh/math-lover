@@ -109,6 +109,8 @@ c) 2 × 60 = 120 phút
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Ôn tập Chương 4: phần trăm, chu vi, đổi đơn vị và giảm giá]({{ site.baseurl }}/public/images/chapter04/ex_04_10_review.svg)
+
 ### Bài 1: Tính phần trăm
 
 a) 200 × 25%

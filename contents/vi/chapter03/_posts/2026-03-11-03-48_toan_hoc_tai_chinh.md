@@ -33,6 +33,8 @@ Vậy chọn cửa hàng A rẻ hơn $$10\,000\text{ đồng}$$!
 
 ## Bài tập
 
+![Minh họa bài tập Toán học tài chính: tiết kiệm đều đặn và tính giá sau khi giảm 15%]({{ site.baseurl }}/public/images/chapter03/ex_03_48_finance.svg)
+
 1. **Nhận biết:** Mỗi tuần em tiết kiệm $$15\,000\text{ đồng}$$. Sau $$8$$ tuần em có bao nhiêu tiền?
 <details><summary>Đáp án</summary>15 000 × 8 = 120 000 đồng.</details>
 

@@ -93,6 +93,8 @@ Người **Ai Cập cổ đại** dùng tỷ lệ để xây kim tự tháp!
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Rút về đơn vị: tỷ lệ thuận và tỷ lệ nghịch]({{ site.baseurl }}/public/images/chapter04/ex_04_04_proportions.svg)
+
 ### Bài 1: Tỷ lệ thuận
 
 a) 3 quyển vở giá 15.000 đ. Hỏi 5 quyển giá bao nhiêu?

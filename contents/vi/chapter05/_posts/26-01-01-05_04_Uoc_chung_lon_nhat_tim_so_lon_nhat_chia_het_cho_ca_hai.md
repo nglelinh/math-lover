@@ -117,6 +117,8 @@ Tìm UCLN của 24 và 36 bằng cách phân tích:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Ứng dụng ƯCLN: chia đều kẹo và bánh vào nhiều túi quà nhất]({{ site.baseurl }}/public/images/chapter05/ex_05_04_gcd_app.svg)
+
 ### Bài 1: Tìm UCLN
 
 a) UCLN(8, 12)

@@ -116,6 +116,8 @@ Trong các số từ 20 đến 30, số nào là nguyên tố?
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Số nguyên tố: phân tích hợp số thành tích các thừa số nguyên tố]({{ site.baseurl }}/public/images/chapter05/ex_05_03_prime_bricks.svg)
+
 ### Bài 1: Đúng hay sai?
 
 a) 13 là số nguyên tố

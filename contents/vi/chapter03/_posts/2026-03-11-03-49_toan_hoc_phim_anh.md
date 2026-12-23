@@ -29,6 +29,8 @@ Màn hình TV hiện đại có tỷ lệ chiều rộng : chiều cao là $$16 
 
 ## Bài tập
 
+![Minh họa bài tập Toán học phim ảnh: tốc độ khung hình 30 fps và cộng giờ chiếu phim]({{ site.baseurl }}/public/images/chapter03/ex_03_49_cinema.svg)
+
 1. **Nhận biết:** Một đoạn video dài $$5\text{ giây}$$ chạy ở tốc độ $$30\text{ khung hình/giây}$$ có tất cả bao nhiêu khung hình?
 <details><summary>Đáp án</summary>30 × 5 = 150 khung hình.</details>
 

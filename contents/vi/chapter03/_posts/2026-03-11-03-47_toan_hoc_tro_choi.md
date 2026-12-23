@@ -29,6 +29,8 @@ Trên bàn có $$10$$ viên sỏi. Hai bạn lần lượt bốc $$1$$ hoặc $$
 
 ## Bài tập
 
+![Minh họa bài tập Toán học trò chơi: xác suất tung đồng xu và rút thẻ trong hộp]({{ site.baseurl }}/public/images/chapter03/ex_03_47_games.svg)
+
 1. **Nhận biết:** Tung $$1$$ đồng xu $$1$$ lần. Khả năng ra mặt ngửa là bao nhiêu?
 <details><summary>Đáp án</summary>1/2 (50%).</details>
 
