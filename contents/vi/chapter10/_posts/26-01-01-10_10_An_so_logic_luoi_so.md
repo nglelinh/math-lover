@@ -83,6 +83,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Tìm ẩn số, đặt 3 hạt trên lưới 3×3 và tách phân số Ai Cập]({{ site.baseurl }}/public/images/chapter10/ex_10_10_logic_grid.svg)
+
 ### Bài 1
 $$\dfrac{x}{4}\times 36 - \dfrac{x}{7}\times 28 + \dfrac{x}{4}\times 20 = 180$$. Tìm $$x$$.
 

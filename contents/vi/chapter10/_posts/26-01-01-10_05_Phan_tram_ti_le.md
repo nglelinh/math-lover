@@ -83,6 +83,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Phần trăm kép và tỉ số diện tích tam giác chung chiều cao]({{ site.baseurl }}/public/images/chapter10/ex_10_05_pct_ratio_clc.svg)
+
 ### Bài 1
 Tăng 20% của 150.
 

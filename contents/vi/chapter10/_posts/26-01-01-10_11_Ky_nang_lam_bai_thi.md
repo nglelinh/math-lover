@@ -94,6 +94,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa Kỹ năng làm bài thi CLC 45 phút: chiến thuật 3 vòng và checklist trước giờ thi]({{ site.baseurl }}/public/images/chapter10/ex_10_11_exam_skills.svg)
+
 ### Bài 1
 Lập lịch 1 tuần: 3 buổi chuyên đề + 1 buổi đề timed.
 

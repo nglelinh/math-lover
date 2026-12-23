@@ -85,6 +85,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Chia hết và nguyên lý Bù–Trừ trên tập 1 đến 100]({{ site.baseurl }}/public/images/chapter10/ex_10_04_divisibility.svg)
+
 ### Bài 1
 $$\overline{ab}$$ chia hết cho 7 và $$a+b=6$$. Tìm số.
 

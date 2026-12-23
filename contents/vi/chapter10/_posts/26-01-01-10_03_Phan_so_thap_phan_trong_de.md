@@ -84,6 +84,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Phân số CLC: so sánh phần bù 1, tổng khử liên tiếp và sơ đồ phần]({{ site.baseurl }}/public/images/chapter10/ex_10_03_frac_clc.svg)
+
 ### Bài 1
 So sánh $$\dfrac{5}{6}$$ và $$\dfrac{7}{8}$$.
 

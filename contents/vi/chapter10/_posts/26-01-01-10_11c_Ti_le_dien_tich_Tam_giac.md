@@ -27,6 +27,8 @@ Thử kéo thanh trượt **Base Split (BM : MC)** và trượt đỉnh **A** sa
 
 ## Bài tập luyện thi
 
+![Minh họa bài tập Tỷ lệ diện tích tam giác và tính chất hai cánh bướm trong hình thang]({{ site.baseurl }}/public/images/chapter10/ex_10_11c_tri_area_ratio.svg)
+
 1. **Nhận biết:** Cho tam giác $$ABC$$ có diện tích $$60\text{ cm}^2$$. Điểm $$M$$ trên $$BC$$ sao cho $$BM = \frac{1}{3} BC$$. Tính diện tích tam giác $$ABM$$.
 <details><summary>Đáp án</summary>Hai tam giác ABM và ABC chung chiều cao từ A, đáy BM = 1/3 BC nên S(ABM) = 1/3 × 60 = 20 cm².</details>
 

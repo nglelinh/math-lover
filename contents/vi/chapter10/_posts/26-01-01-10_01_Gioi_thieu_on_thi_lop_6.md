@@ -119,6 +119,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa Bản đồ ôn thi vào lớp 6 CLC: 5 chuyên đề trụ cột và sổ lỗi 3 cột]({{ site.baseurl }}/public/images/chapter10/ex_10_01_roadmap.svg)
+
 ### Bài 1
 Liệt kê 5 chuyên đề em đã gặp trong đề mẫu (nếu chưa thi, xem mục lục chương 10).
 
