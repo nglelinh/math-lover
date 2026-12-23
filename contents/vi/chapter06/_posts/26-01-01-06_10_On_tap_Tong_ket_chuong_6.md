@@ -120,6 +120,8 @@ $$12{,}6 + 8{,}35$$
 ---
 
 ## Bài tập luyện tập
+
+![Minh họa bài tập Ôn tập Chương 6: số thập phân, đo lường, thời gian và phần trăm]({{ site.baseurl }}/public/images/chapter06/ex_06_10_ch6_review.svg)
 ### Bài 1: Số thập phân
 a) 12,5 + 7,8
 b) 9,5 - 4,25

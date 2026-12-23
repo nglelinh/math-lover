@@ -165,6 +165,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Tỷ lệ phần trăm: tính a%, giảm giá và tìm số gốc]({{ site.baseurl }}/public/images/chapter06/ex_02_08_percent_disc.svg)
+
 ### Bài 1: Tính phần trăm
 
 a) 10% của 150 = ...

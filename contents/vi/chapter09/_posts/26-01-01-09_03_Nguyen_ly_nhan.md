@@ -109,6 +109,8 @@ $$2 \times 3 = 6 \text{ lộ trình}$$
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Nguyên lý nhân: chọn bước 1 VÀ bước 2 liên tiếp]({{ site.baseurl }}/public/images/chapter09/ex_09_03_mul_rule.svg)
+
 ### Bài 1
 5 loại bánh × 2 loại nước = ? bộ bánh–nước.
 

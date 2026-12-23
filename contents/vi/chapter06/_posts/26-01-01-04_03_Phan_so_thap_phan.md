@@ -90,6 +90,8 @@ Người **Trung Quốc** dùng số thập phân từ thế kỷ 1, viết như
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Đổi phân số sang số thập phân và ngược lại]({{ site.baseurl }}/public/images/chapter06/ex_04_03_frac_dec_conv.svg)
+
 ### Bài 1: Đổi phân số ra số thập phân
 
 a) 1/5 = ?

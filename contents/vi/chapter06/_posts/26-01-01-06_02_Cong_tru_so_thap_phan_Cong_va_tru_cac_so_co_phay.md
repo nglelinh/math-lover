@@ -113,6 +113,8 @@ Lan mua vở hết 12.500 đồng và bút hết 7.500 đồng. Hỏi Lan mua h�
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Cộng và trừ số thập phân đặt dấu phẩy thẳng cột]({{ site.baseurl }}/public/images/chapter06/ex_06_02_dec_add_sub.svg)
+
 ### Bài 1: Cộng số thập phân
 
 a) 4,5 + 3,2

@@ -83,6 +83,8 @@ Giải: 2.000.000 × 7% = 140.000 đ
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Phần trăm ứng dụng: tính giảm giá và tiền lãi tiết kiệm]({{ site.baseurl }}/public/images/chapter06/ex_04_05_pct_interest.svg)
+
 ### Bài 1: Tính giảm giá
 
 a) Giá 100.000 đ, giảm 10%

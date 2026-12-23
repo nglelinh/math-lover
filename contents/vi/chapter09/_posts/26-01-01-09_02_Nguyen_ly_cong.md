@@ -99,6 +99,8 @@ $$6 + 5 = 11 \text{ cách}$$
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Nguyên lý cộng: chọn cái này HOẶC cái kia]({{ site.baseurl }}/public/images/chapter09/ex_09_02_add_rule.svg)
+
 ### Bài 1
 Menu: 3 món mặn, 2 món chay. Chọn 1 món chính. Có bao nhiêu cách?
 

@@ -97,6 +97,8 @@ Gửi tiết kiệm 5.000.000 đ, lãi suất 8%/năm. Sau 2 năm được bao n
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Phần trăm nâng cao: tăng giảm giá và lãi suất đơn 3 năm]({{ site.baseurl }}/public/images/chapter06/ex_07_05_pct_adv.svg)
+
 ### Bài 1: Tính giá mới
 
 a) Giá 1.200.000 đ, giảm 15%

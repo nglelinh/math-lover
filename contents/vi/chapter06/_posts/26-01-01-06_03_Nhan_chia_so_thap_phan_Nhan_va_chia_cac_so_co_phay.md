@@ -119,6 +119,8 @@ Tính:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Nhân và chia số thập phân]({{ site.baseurl }}/public/images/chapter06/ex_06_03_dec_mul_div.svg)
+
 ### Bài 1: Nhân số thập phân
 
 a) 3,5 × 4

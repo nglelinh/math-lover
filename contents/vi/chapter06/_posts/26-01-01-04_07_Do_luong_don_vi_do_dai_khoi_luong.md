@@ -105,6 +105,8 @@ Năm **1790**, sau Cách mạng Pháp, người ta tạo ra **hệ mét** dựa 
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Đổi đơn vị độ dài và khối lượng]({{ site.baseurl }}/public/images/chapter06/ex_04_07_len_mass_conv.svg)
+
 ### Bài 1: Đổi đơn vị độ dài
 
 a) 2km = ? m

@@ -104,6 +104,8 @@ Chiều cao đã sắp xếp: 142, 145, 146, 147, 148, 149, 150, 151, 153, 155
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Thống kê: tính trung bình cộng và tìm trung vị]({{ site.baseurl }}/public/images/chapter07/ex_07_02_mean_median.svg)
+
 ### Bài 1: Tính trung bình
 
 Điểm số: 8, 7, 9, 6, 8, 7

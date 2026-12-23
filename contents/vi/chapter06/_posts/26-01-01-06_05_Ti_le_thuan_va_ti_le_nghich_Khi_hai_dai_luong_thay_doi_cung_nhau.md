@@ -112,6 +112,8 @@ Xác định loại tỷ lệ:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Phân biệt tỷ lệ thuận và tỷ lệ nghịch]({{ site.baseurl }}/public/images/chapter06/ex_06_05_direct_inv.svg)
+
 ### Bài 1: Nhận biết tỷ lệ
 
 Xác định tỷ lệ thuận hay nghịch:

@@ -105,6 +105,8 @@ Vẽ biểu đồ cột về số sách đã đọc của 4 bạn:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Biểu đồ cột doanh số xe và điểm thi của 5 bạn]({{ site.baseurl }}/public/images/chapter07/ex_07_03_sales_scores.svg)
+
 ### Bài 1: Đọc biểu đồ
 
 Biểu đồ cho thấy số xe bán ra trong 4 tháng:

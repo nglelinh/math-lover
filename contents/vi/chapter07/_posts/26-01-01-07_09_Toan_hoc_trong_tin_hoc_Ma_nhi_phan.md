@@ -135,6 +135,8 @@ Máy tính dùng **bit** (viết tắt của binary digit)
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Mã nhị phân: đổi giữa hệ thập phân và hệ cơ số 2]({{ site.baseurl }}/public/images/chapter07/ex_07_09_binary_code.svg)
+
 ### Bài 1: Đổi sang nhị phân
 
 a) 5 = ?
