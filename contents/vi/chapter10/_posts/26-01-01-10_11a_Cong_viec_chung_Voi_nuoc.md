@@ -27,6 +27,8 @@ Thay đổi thời gian chảy riêng của Vòi A và Vòi B để xem khi mở
 
 ## Bài tập luyện thi
 
+![Minh họa bài tập Công việc chung và vòi nước chảy vào bể quy về năng suất 1 giờ]({{ site.baseurl }}/public/images/chapter10/ex_10_11a_work_pipes.svg)
+
 1. **Nhận biết:** Vòi thứ nhất chảy đầy bể trong $$4$$ giờ, vòi thứ hai chảy đầy bể trong $$12$$ giờ. Mở cả hai vòi cùng lúc thì sau bao lâu đầy bể?
 <details><summary>Đáp án</summary>1 giờ cả hai vòi chảy được 1/4 + 1/12 = 4/12 = 1/3 bể. Vậy sau 3 giờ bể đầy.</details>
 

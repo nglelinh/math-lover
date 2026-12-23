@@ -24,6 +24,8 @@ Nhân hai vế để làm **bằng nhau một đại lượng**, rồi trừ hai
 
 ## Bài tập luyện thi
 
+![Minh họa bài tập Phương pháp Giả thiết tạm (Gà–Chó, Điểm thi) và Khử–Thế]({{ site.baseurl }}/public/images/chapter10/ex_10_11b_assumption.svg)
+
 1. **Nhận biết:** Vừa gà vừa chó bó lại cho tròn $$36$$ con, $$100$$ chân chẵn. Hỏi có bao nhiêu con gà, bao nhiêu con chó?
 <details><summary>Đáp án</summary>Giả sử 36 con đều là gà → có 36 × 2 = 72 chân. Hụt đi: 100 − 72 = 28 chân. Số chó = 28 : (4 − 2) = 14 con; số gà = 36 − 14 = 22 con.</details>
 

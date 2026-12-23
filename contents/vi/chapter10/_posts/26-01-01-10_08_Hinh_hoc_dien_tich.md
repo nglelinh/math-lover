@@ -89,6 +89,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Hình học CLC: hình thang, xếp khối lập phương bằng ƯCLN và diện tích tam giác]({{ site.baseurl }}/public/images/chapter10/ex_10_08_geom_area_vol.svg)
+
 ### Bài 1
 Chọn công thức diện tích hình thang đúng.
 

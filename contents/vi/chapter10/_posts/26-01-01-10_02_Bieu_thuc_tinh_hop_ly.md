@@ -91,6 +91,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Tính hợp lý: đặt thừa số chung và đổi nhân chia thập phân quen thuộc]({{ site.baseurl }}/public/images/chapter10/ex_10_02_expr_smart.svg)
+
 ### Bài 1
 Tính: $$15 \times 4 + 15 \times 6$$
 

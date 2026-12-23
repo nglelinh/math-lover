@@ -96,6 +96,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa Lộ trình 4 tuần nước rút và chu trình luyện đề sẵn sàng vào lớp 6]({{ site.baseurl }}/public/images/chapter10/ex_10_18_final_prep.svg)
+
 ### Bài 1
 Mock đề trường mục tiêu (full time).
 

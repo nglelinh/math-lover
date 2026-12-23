@@ -81,6 +81,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Bài toán tuổi: hiệu số tuổi không đổi theo thời gian]({{ site.baseurl }}/public/images/chapter10/ex_10_06_age_problems.svg)
+
 ### Bài 1
 Mẹ hơn con 36; mẹ gấp 4 lần con. Tuổi con?
 

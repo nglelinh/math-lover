@@ -88,6 +88,8 @@ Xem thêm trên YouTube để củng cố bài học:
 
 ## Bài tập luyện tập
 
+![Minh họa bài tập Dãy số bậc hai, hộp lon lục giác và đếm chữ số dãy lẻ]({{ site.baseurl }}/public/images/chapter10/ex_10_09_sequences_clc.svg)
+
 ### Bài 1
 Số hạng thứ 20 của $$3;4;6;9;13;\ldots$$
 
