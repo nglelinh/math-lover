@@ -16,6 +16,12 @@ layout: default
 {% if page.chapter %}
   {% assign chapter_path = page.lang | default: site.default_lang | append: "/chapter" | append: page.chapter | append: "/" %}
   {% assign chapter_url = "/contents/" | append: chapter_path %}
+  {% comment %} Posts outside /contents/<lang>/chapterNN/ (home posts, reference) link back to their own section. {% endcomment %}
+  {% if page.chapter == "home" %}
+    {% assign chapter_url = "/" %}
+  {% elsif page.chapter == "26" or page.chapter == 26 %}
+    {% unless page.url contains "/contents/" %}{% assign chapter_url = "/reference/" %}{% endunless %}
+  {% endif %}
   <div style="margin-top: 20px; padding: 10px; background-color: #f8f9fa; border-left: 4px solid #007bff;">
     <a href="{{ site.baseurl }}{{ chapter_url }}" style="text-decoration: none; color: #007bff; font-weight: bold;">
       ← {% if page.lang == 'vi' %}Quay lại đầu chương{% else %}Back to Chapter Home{% endif %}
@@ -93,6 +99,11 @@ layout: default
     {% else %}
       {% assign chapter_path = page.lang | default: site.default_lang | append: "/chapter" | append: page.chapter | append: "/" %}
       {% assign chapter_url = "/contents/" | append: chapter_path %}
+      {% if page.chapter == "home" %}
+        {% assign chapter_url = "/" %}
+      {% elsif page.chapter == "26" or page.chapter == 26 %}
+        {% unless page.url contains "/contents/" %}{% assign chapter_url = "/reference/" %}{% endunless %}
+      {% endif %}
       <a class="lesson-action-btn lesson-action-btn--primary" href="{{ site.baseurl }}{{ chapter_url }}">
         {% if page.lang == 'vi' %}📚 Về trang chương{% else %}📚 Back to chapter{% endif %}
       </a>
