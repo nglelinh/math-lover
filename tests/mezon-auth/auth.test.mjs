@@ -128,9 +128,13 @@ test('unconfigured site: /auth/me says so (the login page then keeps the site op
   assert.equal(data.user, null);
 });
 
-test('_routes.json runs Functions only for /auth/* and /public/videos/*; no page middleware', () => {
+test('_routes.json runs Functions only for /auth/*, /public/videos/* and legacy /contents redirects; no page middleware', () => {
   const routes = JSON.parse(readFileSync(new URL('_routes.json', ROOT), 'utf8'));
-  assert.deepEqual(routes, { version: 1, include: ['/auth/*', '/public/videos/*'], exclude: [] });
+  // /contents/chapter* (and /contents/vi/* on sites with moved VI lessons) only run the legacy 301 function.
+  const legacyRoutes = ['/contents/chapter*', '/contents/vi/*'];
+  const baseInclude = routes.include.filter((r) => !legacyRoutes.includes(r));
+  assert.deepEqual({ ...routes, include: baseInclude }, { version: 1, include: ['/auth/*', '/public/videos/*'], exclude: [] });
+  assert.ok(routes.include.includes('/contents/chapter*'), 'legacy chapter URLs are redirected with 301 by functions/contents');
   assert.ok(!routes.include.includes('/*'), 'must not run Functions on HTML pages');
   assert.ok(!existsSync(new URL('functions/_middleware.js', ROOT)), 'functions/_middleware.js would run for every request');
 });
@@ -237,4 +241,25 @@ test('login page + gate: logged-in visitors are redirected before the screen sho
   assert.match(js, /params\.get\('next'\)/);
   assert.match(js, /\/auth\/login\?next=/);
   assert.match(js, /onLoginPage && loggedIn/);
+});
+
+test('legacy redirect function: 301 for old URLs, pass-through for real pages', async () => {
+  const { onRequest } = await import('../../functions/contents/[[path]].js');
+  const map = (await import('../../functions/_lib/legacy-redirects.js')).default;
+  const entries = Object.entries(map);
+  assert.ok(entries.length > 0);
+  let nextCalls = 0;
+  const next = async () => { nextCalls += 1; return new Response('PAGE', { status: 200 }); };
+  for (const [from, to] of entries) {
+    const res = await onRequest({ request: new Request('https://example.com' + from), next });
+    assert.equal(res.status, 301, from);
+    assert.equal(res.headers.get('Location'), to, from);
+  }
+  const before = nextCalls;
+  for (const p of ['/contents/en/chapter01/', '/contents/vi/chapter01/', '/contents/']) {
+    if (map[p]) continue;
+    const res = await onRequest({ request: new Request('https://example.com' + p), next });
+    assert.equal(res.status, 200, p);
+  }
+  assert.ok(nextCalls > before);
 });
