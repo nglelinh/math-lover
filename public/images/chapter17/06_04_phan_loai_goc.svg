@@ -60,7 +60,7 @@
   <path class="accent-arc" d="M 476.0,108.0 A 24.0,24.0 0 0 0 428.0,108.0"/>
   <line class="accent" x1="404.0" y1="108.0" x2="500.0" y2="108.0"/>
   <circle class="pt-red" cx="452.0" cy="108.0" r="2.8"/>
-  <text class="lbl-title" x="68.0" y="156.0" text-anchor="middle">Góc nhọn (< 90°)</text>
+  <text class="lbl-title" x="68.0" y="156.0" text-anchor="middle">Góc nhọn (&lt; 90°)</text>
   <text class="lbl-title" x="196.0" y="156.0" text-anchor="middle">Góc vuông (90°)</text>
   <text class="lbl-title" x="324.0" y="156.0" text-anchor="middle">Góc tù (90°–180°)</text>
   <text class="lbl-title" x="452.0" y="156.0" text-anchor="middle">Góc bẹt (180°)</text>

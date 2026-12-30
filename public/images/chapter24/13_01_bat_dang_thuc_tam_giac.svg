@@ -51,5 +51,5 @@
   <text class="lbl-teal-it" x="115.0" y="108.0">c</text>
   <text class="lbl-teal-it" x="258.0" y="108.0">b</text>
   <text class="lbl-red-it" x="200.0" y="186.0" text-anchor="middle">a</text>
-  <text class="lbl-sm" x="200.0" y="203.0" text-anchor="middle">Với mọi tam giác: |b − c| < a < b + c</text>
+  <text class="lbl-sm" x="200.0" y="203.0" text-anchor="middle">Với mọi tam giác: |b − c| &lt; a &lt; b + c</text>
 </svg>

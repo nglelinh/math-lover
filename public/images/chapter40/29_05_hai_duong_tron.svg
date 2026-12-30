@@ -60,6 +60,6 @@
   <text class="lbl" x="280.0" y="91.0">O</text>
   <text class="lbl" x="378.0" y="91.0">O′</text>
   <text class="lbl-red-it" x="335.0" y="76.0">T</text>
-  <text class="lbl-title" x="115.0" y="179.0" text-anchor="middle">Cắt nhau: |R − r| < OO′ < R + r</text>
+  <text class="lbl-title" x="115.0" y="179.0" text-anchor="middle">Cắt nhau: |R − r| &lt; OO′ &lt; R + r</text>
   <text class="lbl-title" x="335.0" y="179.0" text-anchor="middle">Tiếp xúc ngoài: OO′ = R + r</text>
 </svg>

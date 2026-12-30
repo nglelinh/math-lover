@@ -49,7 +49,7 @@
   <circle class="pt-red" cx="288.0" cy="126.0" r="3.2"/>
   <text class="lbl" x="165.0" y="118.0">O</text>
   <text class="lbl-red-it" x="203.7" y="75.0">R</text>
-  <text class="lbl-blue" x="138.0" y="86.0">A (OA < R)</text>
+  <text class="lbl-blue" x="138.0" y="86.0">A (OA &lt; R)</text>
   <text class="lbl-teal" x="242.7" y="63.0">B (OB = R)</text>
   <text class="lbl-red" x="295.0" y="130.0">C (OC > R)</text>
   <text class="lbl-sm" x="200.0" y="198.0" text-anchor="middle">Vị trí tương đối của điểm đối với đường tròn (O; R)</text>
