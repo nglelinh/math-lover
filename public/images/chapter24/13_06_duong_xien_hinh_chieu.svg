@@ -56,5 +56,5 @@
   <text class="lbl" x="314.0" y="171.0">C</text>
   <text class="lbl" x="364.0" y="157.0">d</text>
   <text class="lbl-red-it" x="84.0" y="102.0">AH</text>
-  <text class="lbl-sm" x="200.0" y="193.0" text-anchor="middle">AH < AB < AC  (do HB < HC)</text>
+  <text class="lbl-sm" x="200.0" y="193.0" text-anchor="middle">AH &lt; AB &lt; AC  (do HB &lt; HC)</text>
 </svg>
