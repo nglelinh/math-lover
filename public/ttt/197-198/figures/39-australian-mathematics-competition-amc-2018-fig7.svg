@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 180" width="210" height="180">
+  <style>
+    .line { stroke: #0288d1; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 13px; fill: #111; font-style: italic; }
+    .ang { font-family: "Times New Roman", serif; font-size: 12px; fill: #111; }
+  </style>
+  <circle class="line" cx="105.0" cy="90.0" r="74.0"/>
+  <polygon class="line" points="33.5,109.2 115.3,16.7 176.5,109.2 62.6,150.6"/>
+  <line class="line" x1="105.0" y1="90.0" x2="33.5" y2="109.2"/>
+  <line class="line" x1="105.0" y1="90.0" x2="115.3" y2="16.7"/>
+  <line class="line" x1="105.0" y1="90.0" x2="62.6" y2="150.6"/>
+  <path d="M 106.7,78.1 A 12,12 0 1 1 98.1,99.8" fill="none" stroke="#111" stroke-width="1"/>
+  <text class="lbl" x="19.5" y="111.2">A</text>
+  <text class="lbl" x="113.3" y="9.7">B</text>
+  <text class="lbl" x="119.0" y="86.0">C</text>
+  <text class="lbl" x="50.6" y="163.6">D</text>
+  <text class="lbl" x="183.5" y="117.2">E</text>
+  <text class="ang" x="83.0" y="74.0">3x°</text>
+  <text class="ang" x="79.0" y="102.0">x°</text>
+  <text class="ang" x="109.0" y="113.0">200°</text>
+</svg>

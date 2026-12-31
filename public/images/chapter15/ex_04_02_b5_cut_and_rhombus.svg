@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 305" width="660" height="305">
+  <title>Cắt ghép hình thang cân thành hình chữ nhật &amp; hình thoi đường chéo 8, 6 — Bậc 5 &amp; Luyện tập thêm</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="659" height="304" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="658" height="303" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="248" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <polygon points="96,240 106,240 106,230 96,230" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <rect x="355" y="14" width="286" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <polygon points="502,162 514,162 514,150 502,150" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="335" y1="22" x2="335" y2="272" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+    <line x1="96" y1="134" x2="96" y2="240" stroke="#be123c" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="4,3"/>
+  </g>
+  <g id="main">
+    <polygon points="96,134 204,134 252,240 96,240" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/>
+    <polygon points="96,134 96,240 48,240" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="2.2" stroke-linejoin="round"/>
+    <polygon points="204,134 252,134 252,240" fill="rgba(190,18,60,0.16)" stroke="#be123c" stroke-width="2.0" stroke-linejoin="round" stroke-dasharray="5,4"/>
+    <polygon points="398,162 502,90 606,162 502,234" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="2.4" stroke-linejoin="round"/>
+    <line x1="398" y1="162" x2="606" y2="162" stroke="#be123c" stroke-width="2.0" stroke-linecap="round"/>
+    <line x1="502" y1="90" x2="502" y2="234" stroke="#0f766e" stroke-width="2.0" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <path d="M 106 240 L 106 230 L 96 230" fill="none" stroke="#0f766e" stroke-width="1.6" stroke-linejoin="miter"/>
+    <path d="M 217.43 96 A 64 64 0 0 0 106.57 96" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4,3"/>
+    <path d="M 514 162 L 514 150 L 502 150" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="miter"/>
+    <circle cx="398" cy="162" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="502" cy="90" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="606" cy="162" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="502" cy="234" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="502" cy="162" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="142" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bậc 5: Cắt ghép hình thang cân</text>
+    <text x="162" y="54" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Chuyển sang phải ⇒ Hình chữ nhật!</text>
+    <text x="76" y="190" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Cắt</text>
+    <text x="234" y="148" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Ghép</text>
+    <text x="498" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bài tập 2: Hình thoi AC = 8, BD = 6</text>
+    <text x="384" y="162" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A</text>
+    <text x="502" y="76" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">B</text>
+    <text x="620" y="162" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">C</text>
+    <text x="502" y="249" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">D</text>
+    <text x="489" y="175" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="450" y="150" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">OA = 4</text>
+    <text x="530" y="126" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">OB = 3</text>
+    <text x="330" y="288" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Hình trái: Cắt tam giác vuông bên trái ghép sang phải  |  Hình phải: AC ⊥ BD tại trung điểm O</text>
+  </g>
+</svg>

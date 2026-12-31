@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 325" width="295" height="325">
+  <rect width="295" height="325" fill="#ffffff"/>
+  <polygon points="160.8,30.2 246.6,116.0 160.8,294.2 114.6,248.0" fill="#fef2f2" fill-opacity="0.45" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="75.0" y1="116.0" x2="75.0" y2="248.0" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="75.0" y1="248.0" x2="207.0" y2="248.0" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="207.0" y1="248.0" x2="207.0" y2="116.0" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="75.0" y1="116.0" x2="246.6" y2="116.0" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="75.0" y1="116.0" x2="160.8" y2="30.2" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="75.0" y1="116.0" x2="207.0" y2="248.0" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="246.6" y1="116.0" x2="114.6" y2="248.0" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="207.0" y1="248.0" x2="160.8" y2="294.2" stroke="#1e293b" stroke-width="1.7"/>
+  <circle cx="160.8" cy="30.2" r="2.5" fill="#1e293b"/>
+  <text x="160.8" y="18.2" font-family="DejaVu Serif, Georgia, serif" font-size="16" font-style="italic" fill="#0f172a" text-anchor="middle">M</text>
+  <circle cx="75.0" cy="116.0" r="2.5" fill="#1e293b"/>
+  <text x="61.0" y="120.0" font-family="DejaVu Serif, Georgia, serif" font-size="16" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+  <circle cx="207.0" cy="116.0" r="2.5" fill="#1e293b"/>
+  <text x="207.0" y="106.0" font-family="DejaVu Serif, Georgia, serif" font-size="16" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+  <circle cx="246.6" cy="116.0" r="2.5" fill="#1e293b"/>
+  <text x="260.6" y="120.0" font-family="DejaVu Serif, Georgia, serif" font-size="16" font-style="italic" fill="#0f172a" text-anchor="middle">N</text>
+  <circle cx="160.8" cy="201.8" r="2.5" fill="#1e293b"/>
+  <text x="149.8" y="194.8" font-family="DejaVu Serif, Georgia, serif" font-size="16" font-style="italic" fill="#0f172a" text-anchor="middle">K</text>
+  <circle cx="75.0" cy="248.0" r="2.5" fill="#1e293b"/>
+  <text x="61.0" y="252.0" font-family="DejaVu Serif, Georgia, serif" font-size="16" font-style="italic" fill="#0f172a" text-anchor="middle">D</text>
+  <circle cx="114.6" cy="248.0" r="2.5" fill="#1e293b"/>
+  <text x="108.6" y="265.0" font-family="DejaVu Serif, Georgia, serif" font-size="16" font-style="italic" fill="#0f172a" text-anchor="middle">Q</text>
+  <circle cx="207.0" cy="248.0" r="2.5" fill="#1e293b"/>
+  <text x="221.0" y="252.0" font-family="DejaVu Serif, Georgia, serif" font-size="16" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+  <circle cx="160.8" cy="294.2" r="2.5" fill="#1e293b"/>
+  <text x="160.8" y="313.2" font-family="DejaVu Serif, Georgia, serif" font-size="16" font-style="italic" fill="#0f172a" text-anchor="middle">P</text>
+  <text x="41.0" y="187.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1e293b" text-anchor="middle">45 cm</text>
+</svg>

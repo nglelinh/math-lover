@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 245" width="320" height="245">
+<rect x="0" y="0" width="320" height="245" fill="#ffffff"/>
+<text x="52.8" y="71.8" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">1</text><text x="85.2" y="177.8" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">2</text><text x="215.2" y="177.8" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">3</text><text x="267.2" y="71.8" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">4</text><text x="169.8" y="71.8" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">5</text>
+<line x1="30.00" y1="25.00" x2="290.00" y2="25.00" stroke="#0284c7" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="290.00" y1="25.00" x2="290.00" y2="220.00" stroke="#0284c7" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="290.00" y1="220.00" x2="30.00" y2="220.00" stroke="#0284c7" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="30.00" y1="220.00" x2="30.00" y2="25.00" stroke="#0284c7" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="95.00" y1="25.00" x2="95.00" y2="220.00" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="160.00" y1="25.00" x2="160.00" y2="220.00" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="225.00" y1="25.00" x2="225.00" y2="220.00" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="30.00" y1="90.00" x2="290.00" y2="90.00" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="30.00" y1="155.00" x2="290.00" y2="155.00" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="95.00" y1="25.00" x2="95.00" y2="90.00" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="95.00" y1="90.00" x2="30.00" y2="155.00" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="225.00" y1="25.00" x2="225.00" y2="90.00" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="225.00" y1="90.00" x2="290.00" y2="155.00" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="95.00" y1="90.00" x2="160.00" y2="155.00" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="160.00" y1="155.00" x2="225.00" y2="90.00" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="160.00" y1="155.00" x2="160.00" y2="220.00" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

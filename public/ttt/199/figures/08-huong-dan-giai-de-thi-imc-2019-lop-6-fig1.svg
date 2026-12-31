@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 195" width="240" height="195">
+  <style>
+    .ln { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linejoin: round; }
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect width="240" height="195" fill="#ffffff" rx="6"/>
+  <!-- Squares on AC, BC, AD, BD -->
+  <polygon points="86,120 110,82 72,58 48,96" class="ln"/>
+  <polygon points="110,82 164,120 202,66 148,28" class="ln"/>
+  <rect x="86" y="120" width="24" height="24" class="ln"/>
+  <rect x="110" y="120" width="54" height="54" class="ln"/>
+  <!-- Altitude CD and right-angle mark -->
+  <line x1="110" y1="82" x2="110" y2="120" class="ln"/>
+  <polyline points="110,113 117,113 117,120" class="ln"/>
+  <!-- Labels -->
+  <text x="72" y="132" class="lbl">A</text>
+  <text x="169" y="132" class="lbl">B</text>
+  <text x="103" y="75" class="lbl">C</text>
+  <text x="114" y="134" class="lbl">D</text>
+  <text x="79" y="89" class="num">15</text>
+  <text x="156" y="74" class="num">39</text>
+  <text x="137" y="147" class="num">30</text>
+</svg>

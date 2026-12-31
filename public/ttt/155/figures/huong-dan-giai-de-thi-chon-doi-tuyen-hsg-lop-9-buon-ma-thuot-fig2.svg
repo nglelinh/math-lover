@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230" width="300" height="230">
+  <style>
+    .line { stroke: #1a5276; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #2980b9; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #111; }
+  </style>
+  <polygon points="108.0,26.0 46.0,200.0 264.0,200.0" class="line"/>
+  <line x1="108.0" y1="26.0" x2="165.0" y2="200.0" class="aux"/>
+  <line x1="46.0" y1="200.0" x2="189.4" y2="116.8" class="aux"/>
+  <line x1="264.0" y1="200.0" x2="78.5" y2="108.8" class="aux"/>
+  <line x1="108.0" y1="26.0" x2="108.0" y2="200.0" class="aux"/>
+  <line x1="146.0" y1="142.0" x2="146.0" y2="200.0" class="aux"/>
+  <polyline points="108.0,192.0 116.0,192.0 116.0,200.0" class="aux"/>
+  <polyline points="146.0,192.0 154.0,192.0 154.0,200.0" class="aux"/>
+  <text x="103.0" y="19.0" class="lbl">A</text>
+  <text x="32.0" y="216.0" class="lbl">B</text>
+  <text x="268.0" y="216.0" class="lbl">C</text>
+  <text x="103.0" y="216.0" class="lbl">H</text>
+  <text x="141.0" y="216.0" class="lbl">K</text>
+  <text x="160.0" y="216.0" class="lbl">M</text>
+  <text x="63.5" y="110.8" class="lbl">P</text>
+  <text x="195.4" y="113.8" class="lbl">N</text>
+  <text x="151.0" y="137.0" class="lbl">O</text>
+</svg>

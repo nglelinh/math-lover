@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 250" width="275" height="250">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect x="16" y="14" width="204" height="204" fill="#d8e8c8" stroke="#111" stroke-width="1.4"/>
+  <line x1="50" y1="14" x2="50" y2="218" stroke="#111" stroke-width="1"/>
+  <line x1="16" y1="48" x2="220" y2="48" stroke="#111" stroke-width="1"/>
+  <line x1="84" y1="14" x2="84" y2="218" stroke="#111" stroke-width="1"/>
+  <line x1="16" y1="82" x2="220" y2="82" stroke="#111" stroke-width="1"/>
+  <line x1="118" y1="14" x2="118" y2="218" stroke="#111" stroke-width="1"/>
+  <line x1="16" y1="116" x2="220" y2="116" stroke="#111" stroke-width="1"/>
+  <line x1="152" y1="14" x2="152" y2="218" stroke="#111" stroke-width="1"/>
+  <line x1="16" y1="150" x2="220" y2="150" stroke="#111" stroke-width="1"/>
+  <line x1="186" y1="14" x2="186" y2="218" stroke="#111" stroke-width="1"/>
+  <line x1="16" y1="184" x2="220" y2="184" stroke="#111" stroke-width="1"/>
+  <text x="67.0" y="36.0" text-anchor="middle" font-weight="bold">2</text>
+  <text x="33.0" y="70.0" text-anchor="middle" font-weight="bold">1</text>
+  <text x="135.0" y="70.0" text-anchor="middle" font-weight="bold">6</text>
+  <text x="101.0" y="104.0" text-anchor="middle" font-weight="bold">1</text>
+  <text x="101.0" y="138.0" text-anchor="middle" font-weight="bold">6</text>
+  <text x="135.0" y="172.0" text-anchor="middle" font-weight="bold">0</text>
+  <text x="203.0" y="172.0" text-anchor="middle" font-weight="bold">1</text>
+  <text x="33.0" y="206.0" text-anchor="middle" font-weight="bold">6</text>
+  <text x="169.0" y="206.0" text-anchor="middle" font-weight="bold">2</text>
+  <text x="230" y="36.0">2016</text>
+  <text x="230" y="70.0">603</text>
+  <text x="230" y="104.0">207</text>
+  <text x="230" y="138.0">621</text>
+  <text x="230" y="172.0">621</text>
+  <text x="230" y="206.0">81</text>
+  <text x="33.0" y="238" text-anchor="middle">126</text>
+  <text x="67.0" y="238" text-anchor="middle">63</text>
+  <text x="101.0" y="238" text-anchor="middle">162</text>
+  <text x="135.0" y="238" text-anchor="middle">36</text>
+  <text x="169.0" y="238" text-anchor="middle">63</text>
+  <text x="203.0" y="238" text-anchor="middle">36</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" width="220" height="170">
+  <rect width="220" height="170" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.5" stroke-linejoin="round" fill="#f8fafc">
+    <!-- Front face -->
+    <rect x="25" y="45" width="120" height="105"/>
+    <!-- Top face -->
+    <polygon points="25,45 75,15 195,15 145,45" fill="#eef2f7"/>
+    <!-- Right face -->
+    <polygon points="145,45 195,15 195,120 145,150" fill="#e2e8f0"/>
+    <!-- Bottom slab #4 -->
+    <line x1="25" y1="124" x2="145" y2="124"/>
+    <line x1="145" y1="124" x2="195" y2="94"/>
+    <!-- 3 vertical slabs #1, #2, #3 -->
+    <line x1="161.6" y1="35" x2="161.6" y2="114"/>
+    <line x1="178.3" y1="25" x2="178.3" y2="104"/>
+    <line x1="41.6" y1="35" x2="161.6" y2="35"/>
+    <line x1="58.3" y1="25" x2="178.3" y2="25"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#111827" text-anchor="middle">
+    <text x="153" y="84">①</text>
+    <text x="170" y="74">②</text>
+    <text x="187" y="64">③</text>
+    <text x="170" y="124">④</text>
+  </g>
+</svg>

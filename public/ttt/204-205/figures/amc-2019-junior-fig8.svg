@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" width="320" height="160">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #111; }
+  </style>
+
+  <rect x="50" y="20" width="220" height="110" fill="#fff" stroke="#111" stroke-width="1.4"/>
+  <!-- Shaded 2x3 bottom-right -->
+  <rect x="226" y="64" width="44" height="66" fill="#9cd9f8" stroke="#111" stroke-width="1.4"/>
+  <!-- Left column (width 2): top 2x1, bottom 2x4 -->
+  <line x1="94" y1="20" x2="94" y2="130" stroke="#111" stroke-width="1.3"/>
+  <line x1="50" y1="42" x2="94" y2="42" stroke="#111" stroke-width="1.3"/>
+  <!-- Right 8x5 split at y=2 into two 4x2 on top and 6x3 + 2x3 on bottom -->
+  <line x1="94" y1="64" x2="270" y2="64" stroke="#111" stroke-width="1.3"/>
+  <line x1="182" y1="20" x2="182" y2="64" stroke="#111" stroke-width="1.3"/>
+  <text x="44" y="35.4" text-anchor="end" font-size="13">1 cm</text>
+  <text x="278" y="101.4" font-size="13">3 cm</text>
+  <text x="248" y="148" text-anchor="middle" font-size="13">2 cm</text>
+
+</svg>

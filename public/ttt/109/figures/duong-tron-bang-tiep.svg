@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250">
+
+  <rect width="360" height="250" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <!-- Triangle ABC -->
+    <polygon points="60,130 155,95 160,165" fill="#eff6ff"/>
+    <!-- Rays AB and AC extended -->
+    <line x1="60" y1="130" x2="310" y2="38"/>
+    <line x1="60" y1="130" x2="310" y2="222"/>
+    <!-- Excircle centered at I_a(220, 130), r = 55 -->
+    <circle cx="220" cy="130" r="54" stroke="#2563eb" stroke-width="1.8"/>
+    <!-- Angle bisector -->
+    <line x1="60" y1="130" x2="240" y2="130" stroke="#dc2626" stroke-dasharray="4,3"/>
+  </g>
+  <g fill="#1e293b" font-family="serif" font-size="13">
+    <text x="45" y="135">A</text>
+    <text x="148" y="87">B</text>
+    <text x="150" y="182">C</text>
+    <text x="224" y="125" fill="#2563eb">Iₐ</text>
+    <text x="200" y="70">C'</text>
+    <text x="200" y="198">B'</text>
+    <text x="169" y="142">A'</text>
+  </g>
+
+</svg>

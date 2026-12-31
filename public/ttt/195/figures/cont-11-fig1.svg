@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 255" width="270" height="255">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .dot { fill: #0284c7; }
+  </style>
+  <rect width="270" height="255" fill="#ffffff" rx="4"/>
+  <circle cx="135.0" cy="128.0" r="98.0" class="ln"/>
+  <circle cx="146.6" cy="177.0" r="48.3" class="dash"/>
+  <line x1="101.5" y1="35.9" x2="50.1" y2="177.0" class="ln"/>
+  <line x1="101.5" y1="35.9" x2="219.9" y2="177.0" class="ln"/>
+  <line x1="50.1" y1="177.0" x2="219.9" y2="177.0" class="ln"/>
+  <line x1="101.5" y1="35.9" x2="101.5" y2="220.1" class="ln"/>
+  <line x1="101.5" y1="35.9" x2="168.5" y2="220.1" class="ln"/>
+  <line x1="101.5" y1="35.9" x2="146.5" y2="225.3" class="ln"/>
+  <line x1="50.1" y1="177.0" x2="101.5" y2="220.1" class="ln"/>
+  <line x1="219.9" y1="177.0" x2="168.5" y2="220.1" class="ln"/>
+  <line x1="50.1" y1="177.0" x2="168.5" y2="220.1" class="ln-thin"/>
+  <line x1="219.9" y1="177.0" x2="101.5" y2="220.1" class="ln-thin"/>
+  <line x1="50.1" y1="177.0" x2="168.5" y2="133.9" class="ln"/>
+  <line x1="219.9" y1="177.0" x2="168.5" y2="133.9" class="ln"/>
+  <line x1="101.5" y1="220.1" x2="168.5" y2="133.9" class="ln"/>
+  <line x1="50.1" y1="177.0" x2="146.5" y2="128.7" class="ln"/>
+  <line x1="219.9" y1="177.0" x2="146.5" y2="128.7" class="ln"/>
+  <line x1="146.5" y1="128.7" x2="146.5" y2="225.3" class="ln"/>
+  <line x1="146.5" y1="128.7" x2="168.5" y2="133.9" class="ln-thin"/>
+  <circle cx="135.0" cy="128.0" r="2.2" class="dot"/>
+  <circle cx="101.5" cy="35.9" r="2.2" class="dot"/>
+  <circle cx="50.1" cy="177.0" r="2.2" class="dot"/>
+  <circle cx="219.9" cy="177.0" r="2.2" class="dot"/>
+  <circle cx="101.5" cy="220.1" r="2.2" class="dot"/>
+  <circle cx="168.5" cy="220.1" r="2.2" class="dot"/>
+  <circle cx="135.0" cy="177.0" r="2.2" class="dot"/>
+  <circle cx="146.5" cy="225.3" r="2.2" class="dot"/>
+  <circle cx="146.5" cy="128.7" r="2.2" class="dot"/>
+  <circle cx="168.5" cy="133.9" r="2.2" class="dot"/>
+  <text x="97.5" y="27.9" text-anchor="middle" class="lbl">A</text>
+  <text x="36.1" y="183.0" text-anchor="start" class="lbl">B</text>
+  <text x="225.9" y="183.0" text-anchor="start" class="lbl">C</text>
+  <text x="91.5" y="234.1" text-anchor="start" class="lbl">D</text>
+  <text x="174.5" y="234.1" text-anchor="start" class="lbl">E</text>
+  <text x="149.5" y="240.3" text-anchor="start" class="lbl">X'</text>
+  <text x="119.0" y="173.0" text-anchor="start" class="lbl">M</text>
+  <text x="121.0" y="126.0" text-anchor="start" class="lbl">O</text>
+  <text x="150.5" y="122.7" text-anchor="start" class="lbl">Q</text>
+  <text x="174.5" y="129.9" text-anchor="start" class="lbl">T</text>
+</svg>

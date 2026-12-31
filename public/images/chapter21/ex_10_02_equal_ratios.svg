@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="679" height="309" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="678" height="308" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="20" y="12" width="483.6" height="24" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="main">
+    <rect x="128" y="62" width="26" height="26" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.4" rx="3"/>
+    <rect x="156" y="62" width="26" height="26" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.4" rx="3"/>
+    <rect x="184" y="62" width="26" height="26" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.4" rx="3"/>
+    <rect x="212" y="62" width="26" height="26" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.4" rx="3"/>
+    <rect x="240" y="62" width="26" height="26" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.4" rx="3"/>
+    <rect x="268" y="62" width="26" height="26" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.4" rx="3"/>
+    <rect x="296" y="62" width="26" height="26" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.4" rx="3"/>
+    <rect x="128" y="104" width="26" height="26" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.4" rx="3"/>
+    <rect x="156" y="104" width="26" height="26" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.4" rx="3"/>
+    <rect x="184" y="104" width="26" height="26" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.4" rx="3"/>
+    <rect x="212" y="104" width="26" height="26" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.4" rx="3"/>
+    <line x1="240" y1="144" x2="324" y2="144" stroke="#be123c" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="24" y="184" width="316" height="68" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4" rx="9"/>
+    <rect x="356" y="58" width="300" height="194" fill="rgba(217,119,6,0.11)" stroke="#b45309" stroke-width="1.6" rx="10"/>
+    <line x1="376" y1="158" x2="636" y2="158" stroke="#b45309" stroke-width="1.0" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="labels">
+    <text x="261.8" y="24" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Dãy tỉ số bằng nhau: x/7 = y/4 và x − y = 18 ⇒ x = 42, y = 24</text>
+    <text x="44" y="78" fill="#0f766e" text-anchor="start" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x (7 phần):</text>
+    <text x="44" y="120" fill="#1d4ed8" text-anchor="start" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y (4 phần):</text>
+    <text x="282" y="162" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">3 phần = 18 ⇒ 1 phần = 6</text>
+    <text x="182" y="210" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x/7 = y/4 = (x − y)/(7 − 4) = 18/3 = 6</text>
+    <text x="182" y="236" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">⇒ x = 7·6 = 42   |   y = 4·6 = 24</text>
+    <text x="506" y="84" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Bài 2: 120 ngôi sao tỉ lệ 3 : 4 : 5</text>
+    <text x="506" y="114" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Tổng số phần: 3 + 4 + 5 = 12 phần</text>
+    <text x="506" y="140" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">1 phần = 120 / 12 = 10 ngôi sao</text>
+    <text x="506" y="184" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Lan (3 phần): 30 ngôi sao</text>
+    <text x="506" y="208" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Hoa (4 phần): 40 ngôi sao</text>
+    <text x="506" y="232" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Mai (5 phần): 50 ngôi sao</text>
+    <text x="340" y="293" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Tính chất dãy tỉ số bằng nhau biến bài toán tỉ lệ thành tìm giá trị của 1 phần bằng nhau</text>
+  </g>
+</svg>

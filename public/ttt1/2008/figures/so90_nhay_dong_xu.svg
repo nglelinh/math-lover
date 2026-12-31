@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 75" width="360" height="75">
+  <rect width="360" height="75" fill="#ffffff"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827" text-anchor="middle">
+    <text x="26" y="18">1</text><text x="54" y="18">2</text><text x="82" y="18">3</text><text x="110" y="18">4</text><text x="138" y="18">5</text>
+    <text x="222" y="18">1</text><text x="250" y="18">2</text><text x="278" y="18">3</text><text x="306" y="18">4</text><text x="334" y="18">5</text>
+  </g>
+  <g stroke="#111827" stroke-width="1.6" fill="none">
+    <rect x="12" y="26" width="140" height="28"/>
+    <line x1="40" y1="26" x2="40" y2="54"/><line x1="68" y1="26" x2="68" y2="54"/><line x1="96" y1="26" x2="96" y2="54"/><line x1="124" y1="26" x2="124" y2="54"/>
+    <circle cx="26" cy="40" r="8" fill="#ffffff"/><circle cx="54" cy="40" r="8" fill="#ffffff"/><circle cx="82" cy="40" r="8" fill="#ffffff"/><circle cx="138" cy="40" r="8" fill="#111827"/>
+
+    <line x1="162" y1="40" x2="196" y2="40" stroke-width="1.8"/>
+    <polyline points="190,35 198,40 190,45" stroke-width="1.8"/>
+
+    <rect x="208" y="26" width="140" height="28"/>
+    <line x1="236" y1="26" x2="236" y2="54"/><line x1="264" y1="26" x2="264" y2="54"/><line x1="292" y1="26" x2="292" y2="54"/><line x1="320" y1="26" x2="320" y2="54"/>
+    <circle cx="222" cy="40" r="8" fill="#ffffff"/><circle cx="250" cy="40" r="8" fill="#ffffff"/><circle cx="278" cy="40" r="8" fill="#ffffff"/><circle cx="306" cy="40" r="8" fill="#ffffff"/>
+  </g>
+</svg>

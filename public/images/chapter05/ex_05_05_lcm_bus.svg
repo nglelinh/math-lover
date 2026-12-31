@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="679" height="309" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="678" height="308" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="20" y="12" width="552" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="main">
+    <line x1="110" y1="104" x2="620" y2="104" stroke="#0f766e" stroke-width="2.0" stroke-linecap="round"/>
+    <line x1="110" y1="156" x2="620" y2="156" stroke="#1d4ed8" stroke-width="2.0" stroke-linecap="round"/>
+    <line x1="588" y1="80" x2="588" y2="182" stroke="#be123c" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="4,3"/>
+    <rect x="48" y="196" width="584" height="56" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.5" rx="9"/>
+  </g>
+  <g id="markers">
+    <circle cx="120" cy="104" r="5.2" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="276" cy="104" r="5.2" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="432" cy="104" r="5.2" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="588" cy="104" r="5.2" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="120" cy="156" r="5.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="354" cy="156" r="5.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="588" cy="156" r="5.2" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="296" y="24" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Ứng dụng BCNN: Hai xe buýt chu kì 8 phút &amp; 12 phút gặp lại sau 24 phút</text>
+    <text x="28" y="108" fill="#0f766e" text-anchor="start" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Xe 1 (8p):</text>
+    <text x="28" y="160" fill="#1d4ed8" text-anchor="start" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Xe 2 (12p):</text>
+    <text x="120" y="92" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">0p</text>
+    <text x="276" y="92" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">8p</text>
+    <text x="432" y="92" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">16p</text>
+    <text x="588" y="92" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">24p</text>
+    <text x="120" y="174" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">0p</text>
+    <text x="354" y="174" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">12p</text>
+    <text x="588" y="174" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">24p</text>
+    <text x="340" y="220" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">BCNN(8, 12) = 24 phút  ⇒  Sau 24 phút hai xe lại gặp nhau tại bến!</text>
+    <text x="340" y="242" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Bài 1: BCNN(5, 7) = 35   |   BCNN(8, 12) = 24   |   BCNN(10, 15) = 30</text>
+    <text x="340" y="293" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Gặp bài toán &#x27;cùng xuất phát và hỏi bao lâu lặp lại cùng lúc&#x27;, ta luôn đi tìm BCNN của các chu kì</text>
+  </g>
+</svg>

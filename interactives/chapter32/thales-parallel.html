@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Định lí Thalès trong tam giác</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 10px; font-size: 0.92rem; }
+  svg { width: 100%; height: 220px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.96rem; font-weight: 600; color: #1e3a8a; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <label>Kéo vị trí đường thẳng MN // BC (tỷ lệ t): <b id="tv">0.50</b>
+      <input type="range" id="t" min="0.2" max="0.85" step="0.05" value="0.5">
+    </label>
+  </div>
+  <svg id="svg" viewBox="0 0 540 220"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  function render() {
+    var t = parseFloat(document.getElementById("t").value);
+    document.getElementById("tv").textContent = t.toFixed(2);
+    var A = {x: 240, y: 25}, B = {x: 110, y: 195}, C = {x: 430, y: 195};
+    var M = {x: A.x + t*(B.x-A.x), y: A.y + t*(B.y-A.y)};
+    var N = {x: A.x + t*(C.x-A.x), y: A.y + t*(C.y-A.y)};
+    var h = '';
+    h += '<polygon points="'+A.x+','+A.y+' '+B.x+','+B.y+' '+C.x+','+C.y+'" fill="#e0f2fe" fill-opacity="0.5" stroke="#1e293b" stroke-width="2"/>';
+    h += '<line x1="'+M.x+'" y1="'+M.y+'" x2="'+N.x+'" y2="'+N.y+'" stroke="#dc2626" stroke-width="2.5"/>';
+    h += '<text x="'+(A.x-5)+'" y="'+(A.y-6)+'" font-size="13" font-weight="700">A</text>';
+    h += '<text x="'+(B.x-16)+'" y="'+(B.y+4)+'" font-size="13" font-weight="700">B</text>';
+    h += '<text x="'+(C.x+6)+'" y="'+(C.y+4)+'" font-size="13" font-weight="700">C</text>';
+    h += '<text x="'+(M.x-18)+'" y="'+(M.y+4)+'" font-size="13" font-weight="700" fill="#dc2626">M</text>';
+    h += '<text x="'+(N.x+6)+'" y="'+(N.y+4)+'" font-size="13" font-weight="700" fill="#dc2626">N</text>';
+    document.getElementById("svg").innerHTML = h;
+    document.getElementById("out").textContent =
+      "AM / AB = " + t.toFixed(2) + "   |   AN / AC = " + t.toFixed(2) + "   |   MN / BC = " + t.toFixed(2) +
+      (Math.abs(t - 0.5) < 0.01 ? "  (MN là đường trung bình!)" : "");
+  }
+  document.getElementById("t").oninput = render;
+  render();
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

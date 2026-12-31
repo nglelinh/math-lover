@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 265" width="280" height="265">
+  <style>
+    .line { fill: none; stroke: #0099d8; stroke-width: 1.8; stroke-linejoin: round; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+    .deg { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #111; }
+  </style>
+  <polygon points="103.0,92.0 177.0,92.0 193.5,120.6 147.0,201.2 105.0,201.2 72.5,144.9" fill="#8ad8f8" stroke="none"/>
+  <polygon points="140.0,28.0 40.0,201.2 240.0,201.2" class="line"/>
+  <polygon points="42.0,92.0 210.0,92.0 126.0,237.5" class="line"/>
+  <text x="140.0" y="20.0" text-anchor="middle" class="lbl">A</text>
+  <text x="30.0" y="215.2" text-anchor="middle" class="lbl">B</text>
+  <text x="250.0" y="215.2" text-anchor="middle" class="lbl">C</text>
+  <text x="30.0" y="96.0" text-anchor="end" class="lbl">D</text>
+  <text x="222.0" y="96.0" text-anchor="start" class="lbl">F</text>
+  <text x="126.0" y="253.5" text-anchor="middle" class="lbl">E</text>
+  <!-- side labels inside hexagon -->
+  <text x="140.0" y="106.0" text-anchor="middle" class="lbl">a</text>
+  <text x="98.8" y="122.4" text-anchor="middle" class="lbl">b</text>
+  <text x="99.8" y="171.0" text-anchor="middle" class="lbl">c</text>
+  <text x="126.0" y="195.2" text-anchor="middle" class="lbl">d</text>
+  <text x="158.2" y="158.9" text-anchor="middle" class="lbl">e</text>
+  <text x="173.2" y="112.3" text-anchor="middle" class="lbl">f</text>
+  <!-- 60 deg markers -->
+  <text x="140.0" y="54.0" text-anchor="middle" class="deg">60°</text>
+  <text x="121.0" y="86.0" text-anchor="middle" class="deg">60°</text>
+  <text x="159.0" y="86.0" text-anchor="middle" class="deg">60°</text>
+  <text x="64.0" y="106.0" text-anchor="middle" class="deg">60°</text>
+  <text x="85.0" y="106.0" text-anchor="middle" class="deg">60°</text>
+  <text x="62.0" y="196.2" text-anchor="middle" class="deg">60°</text>
+  <text x="89.0" y="196.2" text-anchor="middle" class="deg">60°</text>
+  <text x="126.0" y="223.5" text-anchor="middle" class="deg">60°</text>
+  <text x="165.0" y="196.2" text-anchor="middle" class="deg">60°</text>
+  <text x="218.0" y="196.2" text-anchor="middle" class="deg">60°</text>
+</svg>

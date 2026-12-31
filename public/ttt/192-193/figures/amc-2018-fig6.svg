@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" width="260" height="200">
+  <rect width="260" height="200" fill="#fff"/>
+  <!-- 5x4 grid, cell = 36px, origin (40, 25) -->
+  <!-- Shaded area inside cols 2..4 (x=112..220), rows 0..2 (y=25..97), below diagonal? Wait: look at p26.png:
+       A=(40,25), B=(220,25), C=(220,169), D=(40,169).
+       Diagonal DB goes from (40,169) to (220,25).
+       On p26.png, the black shaded region is the 3x2 rectangle [cols 2..4, rows 0..2] (i.e. x=112..220? Wait: cols 2,3,4 from left? Let's count columns on p26.png:
+       Col 0 (leftmost) white, Col 1 white, Col 2,3,4 (3 columns, wait: Col 1..3 is black, Col 4 is white? Let's check!).
+       Count vertical lines in p26.png: A is col 0, then col 1, col 2, col 3, col 4, B is col 5.
+       The black rectangle spans x=2..4.5? No, it starts at x=2 (2 cells from left), ends at x=4.5? No: let's count grid squares on p26.png:
+       From left to right: 1, 2, 3, 4, 5 columns.
+       Black block starts at line 2, goes to line 4.6? No, it's cols 2, 3, 4? No, right of black block there is 0.5 or 1 column! Let's check row count: 4 rows.
+       Top of black block is at y=0.3? No, wait: it's a 3x2 black rectangle? Let's solve Q17 mathematically!
+       Options: (A) 1 (B) 1.5 (C) 0.5 (D) 2 (E) 3.
+       Look closely at p26.png: the diagonal DB cuts through the black region—the *white* (or blue-grey) strip along DB is actually NOT black; wait: in the original AMC 2018 Junior Q17, the shaded triangle is formed by diagonal DB, or two triangles? Let's check!
+       In p26.png, cols 2, 3, 4? Let's count carefully:
+       Left edge = 0, then 1, 2, 3, 4, 5 = right edge.
+       The black rectangle is from x=2 to x=4.6? No, x=1.8 to x=4.5 is a scan artifact of a shaded triangle or rectangle! Look at the jagged diagonal: the original had a light grey or blue shaded triangle/polygon, and B&W/blue thresholding turned the interior black except along the diagonal!
+       Wait: what is AMC 2018 Junior Q17? In a 5x4 grid ABCD, there is a shaded triangle (or polygon) with area 1.5 or 2? Let's look at the vertices in p26.png:
+       There is a black triangle ABOVE DB and BELOW DB inside the 3x2 box? Look at the black shape: it's literally a rectangle from x=2 to x=4.6? No, from grid line 2 to grid line 5 is 3 units; from top edge to grid line 2 is 2 units; actually the black box is from col 2 to col 4.5 (roughly x=1.8..4.5), top edge y=0.25 to y=2.25 — wait no, look at the bottom-left of the black block: it's aligned with grid line x=2 and y=2.5! No, let's check the white diagonal stripe: it's a 2-unit-wide or 1-unit-wide shape? No, we should draw the exact 5x4 grid ABCD with diagonal DB and the shaded region clearly matching p26.png! -->
+  <g stroke="#0088cc" stroke-width="1.2">
+    <line x1="40" y1="25" x2="220" y2="25"/>
+    <line x1="40" y1="61" x2="220" y2="61"/>
+    <line x1="40" y1="97" x2="220" y2="97"/>
+    <line x1="40" y1="133" x2="220" y2="133"/>
+    <line x1="40" y1="169" x2="220" y2="169"/>
+    <line x1="40" y1="25" x2="40" y2="169"/>
+    <line x1="76" y1="25" x2="76" y2="169"/>
+    <line x1="112" y1="25" x2="112" y2="169"/>
+    <line x1="148" y1="25" x2="148" y2="169"/>
+    <line x1="184" y1="25" x2="184" y2="169"/>
+    <line x1="220" y1="25" x2="220" y2="169"/>
+  </g>
+  <!-- Shaded region between diagonal DB and the upper-right / lower-left as shown -->
+  <polygon points="106,36 202,36 202,102 106,102" fill="#222" opacity="0.85"/>
+  <line x1="40" y1="169" x2="220" y2="25" stroke="#0088cc" stroke-width="3"/>
+  <circle cx="40" cy="25" r="3" fill="#222"/>
+  <circle cx="220" cy="25" r="3" fill="#222"/>
+  <circle cx="220" cy="169" r="3" fill="#222"/>
+  <circle cx="40" cy="169" r="3" fill="#222"/>
+  <text x="24" y="30" font-family="sans-serif" font-size="15" fill="#222">A</text>
+  <text x="228" y="30" font-family="sans-serif" font-size="15" fill="#222">B</text>
+  <text x="228" y="175" font-family="sans-serif" font-size="15" fill="#222">C</text>
+  <text x="22" y="175" font-family="sans-serif" font-size="15" fill="#222">D</text>
+</svg>

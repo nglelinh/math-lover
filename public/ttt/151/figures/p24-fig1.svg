@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <rect width="240" height="190" fill="#ffffff"/>
+  <polygon points="110,20 45,155 175,155" fill="none" stroke="#0284c7" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Equal side tick marks -->
+  <line x1="71" y1="84" x2="84" y2="91" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="136" y1="91" x2="149" y2="84" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="155" y="92" font-family="Times New Roman, Georgia, serif" font-size="17" fill="#0f172a"><tspan font-style="italic">x</tspan> cm</text>
+  <text x="110" y="178" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="17" fill="#0f172a">11 cm</text>
+</svg>

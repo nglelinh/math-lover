@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310">
+  <title>Vị trí các điểm E(-5;2), F(3;-4), G(0;7), H(-1;-6), K(-3;0) trên Oxy</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="309" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="308" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="301.2" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <rect x="400" y="76" width="222" height="152" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="62" y1="168" x2="370" y2="168" stroke="#334155" stroke-width="1.6" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="216" y1="260" x2="216" y2="58" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+  </g>
+  <g id="markers">
+    <circle cx="96" cy="142" r="3.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="288" cy="220" r="3.8" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="216" cy="77" r="3.8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="192" cy="246" r="3.8" fill="#b45309" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="144" cy="168" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="168.6" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Mặt phẳng tọa độ Oxy và 4 góc phần tư</text>
+    <text x="378" y="168" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="228" y="62" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y</text>
+    <text x="292" y="112" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">I (+; +)</text>
+    <text x="140" y="112" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">II (−; +)</text>
+    <text x="140" y="224" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">III (−; −)</text>
+    <text x="310" y="192" fill="#64748b" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">IV (+; −)</text>
+    <text x="88" y="128" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">E(−5; 2)</text>
+    <text x="314" y="230" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">F(3; −4)</text>
+    <text x="250" y="77" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">G(0; 7)</text>
+    <text x="154" y="252" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">H(−1; −6)</text>
+    <text x="140" y="184" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">K(−3; 0)</text>
+    <text x="511" y="100" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Phân loại vị trí điểm:</text>
+    <text x="511" y="128" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• E ∈ II;  H ∈ III;  F ∈ IV</text>
+    <text x="511" y="158" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• G(0; 7): x = 0 ⇒ trên trục Oy</text>
+    <text x="511" y="186" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• K(−3; 0): y = 0 ⇒ trên trục Ox</text>
+    <text x="511" y="212" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.2px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">(Điểm trên trục không thuộc góc PT)</text>
+    <text x="320" y="293" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Góc phần tư đếm ngược chiều kim đồng hồ: I (+,+), II (−,+), III (−,−), IV (+,−)</text>
+  </g>
+</svg>

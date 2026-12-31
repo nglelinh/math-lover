@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 230" width="275" height="230">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+    .fill-l { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 17px; fill: #0f172a; }
+    .lbl-i { font-family: 'Times New Roman', serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 17px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <polygon points="50,140 182,26 190,200 48,86 232,66 88,200 118,36 228,152 72,168" class="line"/>
+  <text x="112" y="26" class="lbl">G</text>
+  <text x="186" y="16" class="lbl">B</text>
+  <text x="240" y="70" class="lbl">E</text>
+  <text x="236" y="158" class="lbl">H</text>
+  <text x="192" y="218" class="lbl">C</text>
+  <text x="82" y="218" class="lbl">F</text>
+  <text x="60" y="182" class="lbl">I</text>
+  <text x="34" y="144" class="lbl">A</text>
+  <text x="30" y="90" class="lbl">D</text>
+
+</svg>

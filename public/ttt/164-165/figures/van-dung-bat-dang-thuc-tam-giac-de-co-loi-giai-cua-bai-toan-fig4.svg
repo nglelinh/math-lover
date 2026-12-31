@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 205" width="285" height="205">
+  <rect width="285" height="205" rx="4" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 13px; }
+    .lbl-it { font-size: 13px; font-style: italic; }
+    .lbl-sm { font-size: 11px; }
+  </style>
+  <line x1="25.0" y1="120.0" x2="265.0" y2="120.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="60.0" y1="62.0" x2="60.0" y2="178.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="60.0" y1="178.0" x2="185.0" y2="28.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="60.0" y1="62.0" x2="108.3" y2="120.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="60.0" y1="62.0" x2="185.0" y2="120.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="185.0" y1="28.0" x2="185.0" y2="120.0" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="60.0" y1="178.0" x2="185.0" y2="120.0" stroke="#0284c7" stroke-width="1.5"/>
+  <polyline points="60.0,112.0 68.0,112.0 68.0,120.0" fill="none" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="65.0" y1="91.0" x2="55.0" y2="91.0" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="65.0" y1="149.0" x2="55.0" y2="149.0" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="56.0" y="55.0" class="lbl">A</text>
+  <text x="181.0" y="21.0" class="lbl">B</text>
+  <text x="56.0" y="194.0" class="lbl">C</text>
+  <text x="46.0" y="135.0" class="lbl">H</text>
+  <text x="112.3" y="135.0" class="lbl">N</text>
+  <text x="181.0" y="135.0" class="lbl">M</text>
+  <text x="255" y="135.0" class="lbl">d</text>
+</svg>

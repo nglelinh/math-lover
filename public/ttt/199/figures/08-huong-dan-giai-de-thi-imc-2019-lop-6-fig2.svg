@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <style>
+    .thin { stroke: #94a3b8; stroke-width: 1; }
+    .bold { stroke: #0f172a; stroke-width: 2.5; stroke-linecap: square; }
+    .num { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 15px; fill: #1e293b; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect width="200" height="200" fill="#ffffff" rx="4"/>
+  <line x1="15" y1="49" x2="185" y2="49" class="thin"/>
+  <line x1="49" y1="15" x2="49" y2="185" class="thin"/>
+  <line x1="15" y1="83" x2="185" y2="83" class="thin"/>
+  <line x1="83" y1="15" x2="83" y2="185" class="thin"/>
+  <line x1="15" y1="117" x2="185" y2="117" class="thin"/>
+  <line x1="117" y1="15" x2="117" y2="185" class="thin"/>
+  <line x1="15" y1="151" x2="185" y2="151" class="thin"/>
+  <line x1="151" y1="15" x2="151" y2="185" class="thin"/>
+  <rect x="15" y="15" width="170" height="170" fill="none" class="bold"/>
+  <text x="32.0" y="32.0" class="num">2</text>
+  <line x1="83" y1="15" x2="83" y2="49" class="bold"/>
+  <text x="66.0" y="32.0" class="num">1</text>
+  <text x="100.0" y="32.0" class="num">3</text>
+  <text x="134.0" y="32.0" class="num">4</text>
+  <line x1="151" y1="49" x2="185" y2="49" class="bold"/>
+  <text x="168.0" y="32.0" class="num">5</text>
+  <text x="32.0" y="66.0" class="num">3</text>
+  <line x1="83" y1="49" x2="83" y2="83" class="bold"/>
+  <line x1="49" y1="83" x2="83" y2="83" class="bold"/>
+  <text x="66.0" y="66.0" class="num">4</text>
+  <line x1="83" y1="83" x2="117" y2="83" class="bold"/>
+  <text x="100.0" y="66.0" class="num">2</text>
+  <line x1="151" y1="49" x2="151" y2="83" class="bold"/>
+  <line x1="117" y1="83" x2="151" y2="83" class="bold"/>
+  <text x="134.0" y="66.0" class="num">5</text>
+  <text x="168.0" y="66.0" class="num">1</text>
+  <line x1="49" y1="83" x2="49" y2="117" class="bold"/>
+  <line x1="15" y1="117" x2="49" y2="117" class="bold"/>
+  <text x="32.0" y="100.0" class="num">4</text>
+  <text x="66.0" y="100.0" class="num">3</text>
+  <line x1="117" y1="83" x2="117" y2="117" class="bold"/>
+  <line x1="83" y1="117" x2="117" y2="117" class="bold"/>
+  <text x="100.0" y="100.0" class="num">5</text>
+  <text x="134.0" y="100.0" class="num">1</text>
+  <text x="168.0" y="100.0" class="num">2</text>
+  <text x="32.0" y="134.0" class="num">5</text>
+  <line x1="83" y1="117" x2="83" y2="151" class="bold"/>
+  <line x1="49" y1="151" x2="83" y2="151" class="bold"/>
+  <text x="66.0" y="134.0" class="num">2</text>
+  <line x1="117" y1="117" x2="117" y2="151" class="bold"/>
+  <text x="100.0" y="134.0" class="num">1</text>
+  <line x1="117" y1="151" x2="151" y2="151" class="bold"/>
+  <text x="134.0" y="134.0" class="num">3</text>
+  <line x1="151" y1="151" x2="185" y2="151" class="bold"/>
+  <text x="168.0" y="134.0" class="num">4</text>
+  <line x1="49" y1="151" x2="49" y2="185" class="bold"/>
+  <text x="32.0" y="168.0" class="num">1</text>
+  <text x="66.0" y="168.0" class="num">5</text>
+  <text x="100.0" y="168.0" class="num">4</text>
+  <text x="134.0" y="168.0" class="num">2</text>
+  <text x="168.0" y="168.0" class="num">3</text>
+</svg>

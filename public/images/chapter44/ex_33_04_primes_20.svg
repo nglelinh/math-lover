@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="679" height="309" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="678" height="308" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="20" y="12" width="498.8" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="main">
+    <rect x="56" y="68" width="46" height="42" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="7"/>
+    <rect x="114" y="68" width="46" height="42" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8" rx="7"/>
+    <rect x="172" y="68" width="46" height="42" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8" rx="7"/>
+    <rect x="230" y="68" width="46" height="42" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="7"/>
+    <rect x="288" y="68" width="46" height="42" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8" rx="7"/>
+    <rect x="346" y="68" width="46" height="42" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="7"/>
+    <rect x="404" y="68" width="46" height="42" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8" rx="7"/>
+    <rect x="462" y="68" width="46" height="42" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="7"/>
+    <rect x="520" y="68" width="46" height="42" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="7"/>
+    <rect x="578" y="68" width="46" height="42" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="7"/>
+    <rect x="56" y="122" width="46" height="42" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8" rx="7"/>
+    <rect x="114" y="122" width="46" height="42" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="7"/>
+    <rect x="172" y="122" width="46" height="42" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8" rx="7"/>
+    <rect x="230" y="122" width="46" height="42" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="7"/>
+    <rect x="288" y="122" width="46" height="42" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="7"/>
+    <rect x="346" y="122" width="46" height="42" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="7"/>
+    <rect x="404" y="122" width="46" height="42" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8" rx="7"/>
+    <rect x="462" y="122" width="46" height="42" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="7"/>
+    <rect x="520" y="122" width="46" height="42" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8" rx="7"/>
+    <rect x="578" y="122" width="46" height="42" fill="#ffffff" stroke="#334155" stroke-width="1.2" rx="7"/>
+    <rect x="56" y="186" width="568" height="70" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4" rx="10"/>
+  </g>
+  <g id="labels">
+    <text x="269.4" y="24" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Chọn 1 số từ 1..20: có 8 số nguyên tố ⇒ P(A) = 8/20 = 2/5 = 0,4</text>
+    <text x="79" y="94" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">1</text>
+    <text x="137" y="94" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2</text>
+    <text x="195" y="94" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">3</text>
+    <text x="253" y="94" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4</text>
+    <text x="311" y="94" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">5</text>
+    <text x="369" y="94" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">6</text>
+    <text x="427" y="94" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">7</text>
+    <text x="485" y="94" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">8</text>
+    <text x="543" y="94" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">9</text>
+    <text x="601" y="94" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">10</text>
+    <text x="79" y="148" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">11</text>
+    <text x="137" y="148" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">12</text>
+    <text x="195" y="148" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">13</text>
+    <text x="253" y="148" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">14</text>
+    <text x="311" y="148" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">15</text>
+    <text x="369" y="148" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">16</text>
+    <text x="427" y="148" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">17</text>
+    <text x="485" y="148" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">18</text>
+    <text x="543" y="148" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">19</text>
+    <text x="601" y="148" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">20</text>
+    <text x="340" y="212" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">8 số nguyên tố: {2; 3; 5; 7; 11; 13; 17; 19}  (Lưu ý: số 1 KHÔNG phải số nguyên tố!)</text>
+    <text x="340" y="238" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">⇒ Xác suất P(A) = 8 / 20 = 2 / 5 = 0,4 (40%)</text>
+    <text x="340" y="293" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Số nguyên tố phải lớn hơn 1 và chỉ có đúng hai ước là 1 và chính nó (số 2 là số nguyên tố chẵn duy nhất)</text>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 285" width="305" height="285">
+  <rect width="305" height="285" fill="#ffffff" rx="4"/>
+  <line x1="35" y1="25" x2="35" y2="259" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="35" y1="25" x2="269" y2="25" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="61" y1="25" x2="61" y2="259" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="35" y1="51" x2="269" y2="51" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="87" y1="25" x2="87" y2="259" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="35" y1="77" x2="269" y2="77" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="113" y1="25" x2="113" y2="259" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="35" y1="103" x2="269" y2="103" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="139" y1="25" x2="139" y2="259" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="35" y1="129" x2="269" y2="129" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="165" y1="25" x2="165" y2="259" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="35" y1="155" x2="269" y2="155" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="191" y1="25" x2="191" y2="259" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="35" y1="181" x2="269" y2="181" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="217" y1="25" x2="217" y2="259" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="35" y1="207" x2="269" y2="207" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="243" y1="25" x2="243" y2="259" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="35" y1="233" x2="269" y2="233" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="269" y1="25" x2="269" y2="259" stroke="#7dd3fc" stroke-width="0.9"/>
+  <line x1="35" y1="259" x2="269" y2="259" stroke="#7dd3fc" stroke-width="0.9"/>
+  <rect x="74.0" y="64.0" width="78.0" height="78.0" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="74.0" y="142.0" width="78.0" height="78.0" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="152.0" y="64.0" width="78.0" height="78.0" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="152.0" y="142.0" width="78.0" height="78.0" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="152.0,142.0 96.8,86.8 152.0,31.7 207.2,86.8" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="152.0,142.0 96.8,197.2 152.0,252.3 207.2,197.2" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="152.0,142.0 96.8,86.8 41.7,142.0 96.8,197.2" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="152.0,142.0 207.2,86.8 262.3,142.0 207.2,197.2" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 202" width="340" height="202">
+  <style>.lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #0f172a; } .line { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linejoin: round; }</style>
+  <rect x="0" y="0" width="340" height="202" rx="8" fill="#ffffff"/>
+  <path d="M 28.0 170.0 A 112.0 112.0 0 0 1 252.0 170.0" class="line"/>
+  <circle cx="189.1" cy="119.7" r="50.3" class="line"/>
+  <line x1="28.0" y1="170.0" x2="292.3" y2="170.0" class="line"/>
+  <line x1="189.1" y1="69.3" x2="28.0" y2="170.0" class="line"/>
+  <line x1="189.1" y1="69.3" x2="252.0" y2="170.0" class="line"/>
+  <line x1="189.1" y1="69.3" x2="189.1" y2="170.0" class="line"/>
+  <line x1="189.1" y1="69.3" x2="292.3" y2="170.0" class="line"/>
+  <line x1="143.9" y1="97.6" x2="292.3" y2="170.0" class="line"/>
+  <text x="22.0" y="186.0" class="lbl">A</text>
+  <text x="135.0" y="186.0" class="lbl">O</text>
+  <text x="184.1" y="186.0" class="lbl">H</text>
+  <text x="248.0" y="186.0" class="lbl">B</text>
+  <text x="289.3" y="186.0" class="lbl">I</text>
+  <text x="184.1" y="61.3" class="lbl">M</text>
+  <text x="129.9" y="93.6" class="lbl">E</text>
+  <text x="220.3" y="153.7" class="lbl">F</text>
+  <text x="245.4" y="114.4" class="lbl">C</text>
+  <text x="173.1" y="123.7" class="lbl">O'</text>
+</svg>

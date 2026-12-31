@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 270" width="285" height="270">
+  <style>
+    .ln { stroke: #0082c8; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+    .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 16px; fill: #1a1a1a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <line class="ln" x1="110.0" y1="28.0" x2="42.0" y2="152.0" />
+  <line class="ln" x1="42.0" y1="152.0" x2="260.0" y2="152.0" />
+  <line class="ln" x1="260.0" y1="152.0" x2="110.0" y2="28.0" />
+  <line class="ln" x1="110.0" y1="28.0" x2="151.0" y2="242.1" />
+  <line class="ln" x1="42.0" y1="152.0" x2="151.0" y2="242.1" />
+  <text class="lbl" x="105.0" y="20.0">A</text>
+  <text class="lbl" x="32.0" y="168.0">B</text>
+  <text class="lbl" x="262.0" y="168.0">C</text>
+  <text class="lbl" x="138.7" y="167.0">D</text>
+  <text class="lbl" x="146.0" y="259.1">E</text>
+</svg>

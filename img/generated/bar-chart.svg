@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 180">
+  <rect width="420" height="180" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="60" y1="140" x2="370" y2="140" stroke="#475569" stroke-width="2.5"/>
+  <line x1="60" y1="25" x2="60" y2="140" stroke="#475569" stroke-width="2.5"/>
+  <rect x="90" y="75" width="42" height="65" rx="4" fill="#3b82f6"/>
+  <rect x="160" y="45" width="42" height="95" rx="4" fill="#10b981"/>
+  <rect x="230" y="90" width="42" height="50" rx="4" fill="#f59e0b"/>
+  <rect x="300" y="60" width="42" height="80" rx="4" fill="#8b5cf6"/>
+  <text x="111" y="158" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">A</text>
+  <text x="181" y="158" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">B</text>
+  <text x="251" y="158" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">C</text>
+  <text x="321" y="158" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">D</text>
+</svg>

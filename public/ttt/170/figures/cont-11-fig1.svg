@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 152" width="260" height="152">
+  <style>
+    .box { stroke: #008cc8; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #008cc8; stroke-width: 1; stroke-dasharray: 3,2; fill: none; }
+  </style>
+  <rect x="37" y="52" width="22" height="22" fill="#00a0e3"/>
+  <rect x="37" y="74" width="22" height="22" fill="#00a0e3"/>
+  <rect x="37" y="96" width="22" height="22" fill="#00a0e3"/>
+  <rect x="59" y="52" width="22" height="22" fill="#00a0e3"/>
+  <rect x="59" y="74" width="22" height="22" fill="#00a0e3"/>
+  <line x1="37" y1="30" x2="37" y2="140" class="dash"/>
+  <line x1="15" y1="52" x2="125" y2="52" class="dash"/>
+  <line x1="59" y1="30" x2="59" y2="140" class="dash"/>
+  <line x1="15" y1="74" x2="125" y2="74" class="dash"/>
+  <line x1="81" y1="30" x2="81" y2="140" class="dash"/>
+  <line x1="15" y1="96" x2="125" y2="96" class="dash"/>
+  <line x1="103" y1="30" x2="103" y2="140" class="dash"/>
+  <line x1="15" y1="118" x2="125" y2="118" class="dash"/>
+  <rect x="15" y="30" width="110" height="110" class="box"/>
+  <rect x="155" y="8" width="22" height="22" class="dash"/>
+  <rect x="177" y="8" width="22" height="22" class="dash"/>
+  <rect x="199" y="8" width="22" height="22" class="dash"/>
+  <rect x="221" y="8" width="22" height="22" class="dash"/>
+  <rect x="155" y="30" width="22" height="22" class="dash"/>
+  <rect x="177" y="30" width="22" height="22" class="dash"/>
+  <rect x="199" y="30" width="22" height="22" class="dash"/>
+  <rect x="221" y="30" width="22" height="22" class="dash"/>
+  <rect x="155" y="52" width="22" height="22" class="dash"/>
+  <rect x="177" y="52" width="22" height="22" class="dash"/>
+  <rect x="199" y="52" width="22" height="22" class="dash"/>
+  <rect x="221" y="52" width="22" height="22" class="dash"/>
+  <rect x="155" y="74" width="22" height="22" class="dash"/>
+  <rect x="177" y="74" width="22" height="22" class="dash"/>
+  <rect x="199" y="74" width="22" height="22" class="dash"/>
+  <rect x="221" y="74" width="22" height="22" class="dash"/>
+  <rect x="155" y="96" width="22" height="22" class="dash"/>
+  <rect x="177" y="96" width="22" height="22" class="dash"/>
+  <rect x="155" y="118" width="22" height="22" class="dash"/>
+  <rect x="177" y="118" width="22" height="22" class="dash"/>
+  <polygon points="155,8 243,8 243,96 199,96 199,140 155,140" class="box"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <style>
+    .line { fill: none; stroke: #0099d8; stroke-width: 1.5; stroke-linejoin: round; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  </style>
+  <path d="M 30.0 195.0 A 100.0 100.0 0 0 1 230.0 195.0" class="line"/>
+  <line x1="30.0" y1="195.0" x2="230.0" y2="195.0" class="line"/>
+  <line x1="80.0" y1="45.0" x2="80.0" y2="195.0" class="line"/>
+  <line x1="80.0" y1="45.0" x2="30.0" y2="195.0" class="line"/>
+  <line x1="80.0" y1="45.0" x2="230.0" y2="195.0" class="line"/>
+  <line x1="30.0" y1="195.0" x2="130.0" y2="95.0" class="line"/>
+  <line x1="230.0" y1="195.0" x2="50.0" y2="135.0" class="line"/>
+  <line x1="80.0" y1="45.0" x2="130.0" y2="95.0" class="line"/>
+  <line x1="80.0" y1="45.0" x2="50.0" y2="135.0" class="line"/>
+  <line x1="230.0" y1="195.0" x2="130.0" y2="95.0" class="line"/>
+  <line x1="30.0" y1="195.0" x2="50.0" y2="135.0" class="line"/>
+  <line x1="80.0" y1="108.4" x2="30.0" y2="195.0" class="line"/>
+  <line x1="80.0" y1="108.4" x2="230.0" y2="195.0" class="line"/>
+  <text x="80.0" y="37.0" text-anchor="middle" class="lbl">K</text>
+  <text x="70.0" y="104.4" text-anchor="end" class="lbl">A</text>
+  <text x="40.0" y="133.0" text-anchor="end" class="lbl">D</text>
+  <text x="136.0" y="89.0" text-anchor="start" class="lbl">E</text>
+  <text x="88.0" y="155.0" text-anchor="start" class="lbl">M</text>
+  <text x="124.0" y="109.0" text-anchor="middle" class="lbl">P</text>
+  <text x="56.0" y="129.0" text-anchor="start" class="lbl">Q</text>
+  <text x="86.0" y="57.0" text-anchor="start" class="lbl">I</text>
+  <text x="30.0" y="211.0" text-anchor="middle" class="lbl">B</text>
+  <text x="80.0" y="211.0" text-anchor="middle" class="lbl">H</text>
+  <text x="130.0" y="211.0" text-anchor="middle" class="lbl">O</text>
+  <text x="230.0" y="211.0" text-anchor="middle" class="lbl">C</text>
+</svg>

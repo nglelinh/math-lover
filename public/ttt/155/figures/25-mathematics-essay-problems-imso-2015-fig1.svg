@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 210" width="210" height="210">
+  <rect width="210" height="210" fill="#ffffff"/>
+  <circle cx="21" cy="21" r="3.6" fill="#0b77b7"/>
+  <circle cx="63" cy="21" r="3.6" fill="#0b77b7"/>
+  <circle cx="105" cy="21" r="3.6" fill="#0b77b7"/>
+  <circle cx="147" cy="21" r="3.6" fill="#0b77b7"/>
+  <circle cx="189" cy="21" r="3.6" fill="#0b77b7"/>
+  <circle cx="21" cy="63" r="3.6" fill="#0b77b7"/>
+  <circle cx="189" cy="63" r="3.6" fill="#0b77b7"/>
+  <circle cx="21" cy="105" r="3.6" fill="#0b77b7"/>
+  <circle cx="189" cy="105" r="3.6" fill="#0b77b7"/>
+  <circle cx="21" cy="147" r="3.6" fill="#0b77b7"/>
+  <circle cx="189" cy="147" r="3.6" fill="#0b77b7"/>
+  <circle cx="21" cy="189" r="3.6" fill="#0b77b7"/>
+  <circle cx="63" cy="189" r="3.6" fill="#0b77b7"/>
+  <circle cx="105" cy="189" r="3.6" fill="#0b77b7"/>
+  <circle cx="147" cy="189" r="3.6" fill="#0b77b7"/>
+  <circle cx="189" cy="189" r="3.6" fill="#0b77b7"/>
+</svg>

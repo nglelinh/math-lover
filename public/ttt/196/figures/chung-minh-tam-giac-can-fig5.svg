@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 225" width="315" height="225">
+  <style>
+    .ln { stroke: #0082c8; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+    .dot { fill: #1a1a1a; }
+  </style>
+  <line class="ln" x1="175.0" y1="28.0" x2="129.5" y2="187.2" />
+  <line class="ln" x1="175.0" y1="28.0" x2="285.0" y2="168.0" />
+  <line class="ln" x1="135.0" y1="168.0" x2="285.0" y2="168.0" />
+  <line class="ln" x1="129.5" y1="187.2" x2="220.5" y2="85.9" />
+  <line class="ln" x1="210.0" y1="168.0" x2="129.5" y2="187.2" />
+  <line class="ln" x1="210.0" y1="168.0" x2="220.5" y2="85.9" />
+  <line class="ln" x1="175.0" y1="136.6" x2="210.0" y2="168.0" />
+  <line class="ln" x1="65.0" y1="105.1" x2="285.0" y2="168.0" />
+  <line class="ln" x1="65.0" y1="105.1" x2="135.0" y2="168.0" />
+  <line class="ln" x1="65.0" y1="105.1" x2="129.5" y2="187.2" />
+  <line class="ln" x1="175.0" y1="136.6" x2="122.3" y2="178.0" />
+  <text class="lbl" x="171.0" y="20.0">A</text>
+  <text class="lbl" x="122.0" y="160.0">B</text>
+  <text class="lbl" x="290.0" y="182.0">C</text>
+  <text class="lbl" x="161.0" y="129.6">H</text>
+  <text class="lbl" x="206.0" y="185.0">M</text>
+  <text class="lbl" x="124.5" y="204.2">E</text>
+  <text class="lbl" x="226.5" y="82.9">F</text>
+  <text class="lbl" x="50.0" y="108.1">D</text>
+  <text class="lbl" x="109.3" y="190.0">I</text>
+</svg>

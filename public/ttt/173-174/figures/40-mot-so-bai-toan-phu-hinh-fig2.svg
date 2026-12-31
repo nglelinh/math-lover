@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 305" width="300" height="305">
+  <style>
+    .rot { stroke: #1a5276; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 13px; fill: #111; font-style: italic; }
+  </style>
+  <rect x="50.0" y="45.0" width="81.2" height="81.2" fill="#34aadc" stroke="#1a5276" stroke-width="1.2"/><rect x="164.8" y="45.0" width="81.2" height="81.2" fill="#34aadc" stroke="#1a5276" stroke-width="1.2"/><rect x="50.0" y="159.8" width="81.2" height="81.2" fill="#cccccc" stroke="#1a5276" stroke-width="1.2"/><rect x="164.8" y="159.8" width="81.2" height="81.2" fill="#34aadc" stroke="#1a5276" stroke-width="1.2"/>
+  <rect x="50.0" y="45.0" width="196.0" height="196.0" fill="none" stroke="#1a5276" stroke-width="1.4"/>
+  <polygon class="rot" points="148.0,28.2 262.8,143.0 148.0,257.8 33.2,143.0"/>
+  <line class="rot" x1="50.0" y1="241.0" x2="148.0" y2="143.0"/>
+  <line class="rot" x1="50.0" y1="159.8" x2="131.2" y2="241.0"/>
+  <text class="lbl" x="19.2" y="147.0">F</text>
+  <text class="lbl" x="36.0" y="169.8">A</text>
+  <text class="lbl" x="86.6" y="215.4">E</text>
+  <text class="lbl" x="125.2" y="256.0">B</text>
+  <text class="lbl" x="166.8" y="256.0">C</text>
+  <text class="lbl" x="144.0" y="272.8">D</text>
+  <text class="lbl" x="137.2" y="171.8">G</text>
+  <text class="lbl" x="154.0" y="146.0">Q</text>
+  <text class="lbl" x="87.6" y="256.0">x</text>
+  <text class="lbl" x="202.4" y="256.0">x</text>
+  <text class="lbl" x="254.0" y="204.4">x</text>
+</svg>

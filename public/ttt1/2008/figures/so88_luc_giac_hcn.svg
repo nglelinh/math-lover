@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200">
+  <rect width="220" height="200" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="2" fill="none" stroke-linejoin="round">
+    <!-- Regular hexagon centered at (110,100), radius 80 -->
+    <polygon points="70,31 150,31 190,100 150,169 70,169 30,100" fill="#f8fafc"/>
+    <!-- Midpoints of top-left (50,65.5), top-right (170,65.5), bottom-right (170,134.5), bottom-left (50,134.5) -->
+    <polygon points="50,65.5 170,65.5 170,134.5 50,134.5" fill="#e2e8f0"/>
+  </g>
+</svg>

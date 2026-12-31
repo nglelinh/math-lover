@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+  <style>
+    .tank { stroke: #111; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #111; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .water { fill: #9bd6f2; stroke: #111; stroke-width: 1.3; }
+    .dim { stroke: #0088cc; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: 'Arial', sans-serif; font-size: 13px; fill: #111; }
+    .sub { font-size: 9px; }
+  </style>
+  <!-- Water body -->
+  <path d="M 35,72 L 35,158 A 60,14 0 0,0 155,158 L 155,72 Z" class="water"/>
+  <ellipse cx="95" cy="72" rx="60" ry="13" class="water"/>
+  <!-- Outer cylinder -->
+  <line x1="35" y1="36" x2="35" y2="158" class="tank"/>
+  <line x1="155" y1="36" x2="155" y2="158" class="tank"/>
+  <ellipse cx="95" cy="36" rx="60" ry="13" class="tank"/>
+  <path d="M 35,158 A 60,14 0 0,1 155,158" class="dash"/>
+  <!-- Radius and axis -->
+  <line x1="95" y1="36" x2="155" y2="36" class="dash"/>
+  <line x1="95" y1="36" x2="95" y2="158" class="dash"/>
+  <!-- Height dimension arrow -->
+  <line x1="175" y1="36" x2="195" y2="36" class="dim"/>
+  <line x1="175" y1="158" x2="195" y2="158" class="dim"/>
+  <line x1="185" y1="38" x2="185" y2="156" class="dim"/>
+  <polygon points="185,36 181,44 189,44" fill="#0088cc"/>
+  <polygon points="185,158 181,150 189,150" fill="#0088cc"/>
+  <!-- Labels -->
+  <text x="102" y="18" class="lbl">r<tspan dy="3" class="sub">1</tspan><tspan dy="-3"> = 1,4 m</tspan></text>
+  <text x="194" y="102" class="lbl">h = 4,2 m</text>
+</svg>

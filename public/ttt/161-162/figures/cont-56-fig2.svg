@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 175" width="240" height="175">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #111; }
+  </style>
+
+  <circle cx="110" cy="95" r="56" fill="#5ec2f2" stroke="#111" stroke-width="1.4"/>
+  <circle cx="110" cy="95" r="44" fill="#fff" stroke="#111" stroke-width="1.4"/>
+  <!-- Saw blade tangent to inner circle top (y=51) -->
+  <polygon points="34,34 185,26 185,51 34,51" fill="#e5e5e5" stroke="#111" stroke-width="1.2"/>
+  <rect x="185" y="22" width="32" height="36" rx="5" fill="#0095da" stroke="#111" stroke-width="1.2"/>
+  <rect x="195" y="29" width="12" height="22" rx="3" fill="#fff" stroke="#111" stroke-width="1"/>
+  <!-- Cut chord = 10 cm -->
+  <line x1="75" y1="88" x2="145" y2="88" stroke="#111" stroke-width="1"/>
+  <text x="110" y="104" text-anchor="middle">10 cm</text>
+  <!-- Outside diameter = 20 cm -->
+  <line x1="54" y1="160" x2="166" y2="160" stroke="#111" stroke-width="1"/>
+  <text x="110" y="173" text-anchor="middle">20 cm</text>
+
+</svg>

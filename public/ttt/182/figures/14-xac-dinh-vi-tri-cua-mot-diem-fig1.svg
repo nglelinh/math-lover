@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 235" width="280" height="235">
+  <style>
+    .axis { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .curve { stroke: #0284c7; stroke-width: 1.7; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.0; stroke-dasharray: 4 3; fill: none; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 13px; font-style: italic; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 12px; fill: #0f172a; }
+  </style>
+  <!-- Axes -->
+  <line x1="15" y1="195.0" x2="265" y2="195.0" class="axis"/>
+  <polyline points="258,191.0 265,195.0 258,199.0" class="axis"/>
+  <line x1="125.0" y1="220" x2="125.0" y2="15" class="axis"/>
+  <polyline points="121.0,22 125.0,15 129.0,22" class="axis"/>
+  <!-- Parabola y = x^2 -->
+  <polyline points="32.6,40.1 36.8,53.9 41.0,67.0 45.2,79.5 49.4,91.3 53.6,102.5 57.8,113.1 62.0,123.0 66.2,132.3 70.4,140.9 74.6,148.9 78.8,156.3 83.0,163.0 87.2,169.1 91.4,174.5 95.6,179.3 99.8,183.5 104.0,187.0 108.2,189.9 112.4,192.1 116.6,193.7 120.8,194.7 125.0,195.0 129.2,194.7 133.4,193.7 137.6,192.1 141.8,189.9 146.0,187.0 150.2,183.5 154.4,179.3 158.6,174.5 162.8,169.1 167.0,163.0 171.2,156.3 175.4,148.9 179.6,140.9 183.8,132.3 188.0,123.0 192.2,113.1 196.4,102.5 200.6,91.3 204.8,79.5 209.0,67.0 213.2,53.9 217.4,40.1" class="curve"/>
+  <!-- Line y = x + 2 -->
+  <line x1="15.8" y1="214.2" x2="242.6" y2="41.4" class="curve"/>
+  <!-- Dashed projections -->
+  <line x1="83.0" y1="195.0" x2="83.0" y2="163.0" class="dash"/>
+  <line x1="167.0" y1="195.0" x2="167.0" y2="163.0" class="dash"/>
+  <line x1="83.0" y1="163.0" x2="167.0" y2="163.0" class="dash"/>
+  <line x1="41.0" y1="195.0" x2="41.0" y2="67.0" class="dash"/>
+  <line x1="209.0" y1="195.0" x2="209.0" y2="67.0" class="dash"/>
+  <line x1="41.0" y1="67.0" x2="209.0" y2="67.0" class="dash"/>
+  <!-- Points A(-1,1) and B(2,4) -->
+  <circle cx="83.0" cy="163.0" r="2.6" fill="#0f172a"/>
+  <circle cx="209.0" cy="67.0" r="2.6" fill="#0f172a"/>
+  <!-- Labels -->
+  <text x="256" y="211.0" class="lbl">x</text>
+  <text x="111.0" y="24" class="lbl">y</text>
+  <text x="113.0" y="210.0" class="num">0</text>
+  <text x="33.0" y="210.0" class="num">-2</text>
+  <text x="75.0" y="210.0" class="num">-1</text>
+  <text x="164.0" y="210.0" class="num">1</text>
+  <text x="206.0" y="210.0" class="num">2</text>
+  <text x="113.0" y="159.0" class="num">1</text>
+  <text x="113.0" y="63.0" class="num">4</text>
+  <text x="68.0" y="159.0" class="lbl">A</text>
+  <text x="194.0" y="61.0" class="lbl">B</text>
+  <text x="18" y="42" class="lbl">y = x²</text>
+  <text x="200" y="75" class="lbl" transform="rotate(-37 200 75)">y = x + 2</text>
+</svg>

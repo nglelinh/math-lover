@@ -1,0 +1,25 @@
+---
+layout: ttt_article
+title: "Hướng tới 50 năm RECSAM"
+slug: "60-huong-toi-50-nam-recsam"
+section: "Trường Olympic"
+author: "Bính Nam Hà"
+issue: "159-160"
+month: "05+06"
+year: 2016
+magazine_pages: "60–61"
+lang: vi
+permalink: /ttt/159-160/60-huong-toi-50-nam-recsam/
+---
+
+Năm 1999, chúng tôi là ba người Việt Nam đến dự một khóa học ở thành phố Penang, Malaysia, thành phố lớn thứ hai của nước bạn, nằm trên đảo, có cầu Penang dài 13 km nối với đất liền. Tất cả có 37 người đến từ 10 nước ASEAN gồm các giáo viên dạy từ đại học đến tiểu học, một số biên tập viên và cán bộ quản lí Giáo dục. Tên khóa học là *Creative and Critical Thinking in Mathematics For Gifted Learners*. Đây là một trung tâm bồi dưỡng về phương pháp giảng dạy các môn Khoa học và Toán học cho cả Đông Nam Á, được lập ra từ năm 1967. SEAMEO tên đầy đủ là Southeast Asian Ministers of Education Organisation tức là Tổ chức Bộ trưởng Giáo dục các nước Đông Nam Á. Còn SEAMEO RECSAM là Southeast Asian Ministers of Education Organisation Regional Centre for Education in Science and Mathematics nghĩa là Trung tâm vùng về Giáo dục Khoa học và Toán các quốc gia Đông Nam Á (trong khuôn khổ SEAMEO). Trụ sở SEAMEO RECSAM (từ đây gọi tắt là RECSAM) đặt tại Jalan Sultan Azlan Shah, 11700 Galugor, Penang, Malaysia. Penang là một đảo nằm ở Tây Bắc phần phía Tây (tức phần bán đảo) của Malaysia, có hơn 2 triệu dân. Riêng Georgetown City tức phần trung tâm của cả Penang có 300 000 dân (xấp xỉ thành phố Nam Định 300 000 dân trong tỉnh Nam Định 2 000 000 dân). Đây là trung tâm lớn thứ hai của Malaysia. Thành phố có sân bay Quốc tế, cũng trải thảm như sân bay Changi ở Singapore và Kuala Lumpur ở thủ đô Malaysia. Cây cầu dài 13 km không thẳng mà uốn lượn nổi tiếng thế giới. Đường sá rất hiện đại và ngay từ bấy giờ đã có nhà cao 70 tầng. Thành phố là nơi cư ngụ của các dân cư gốc Malay, Ấn Độ và người Hoa, đông nhất là người Hoa. RECSAM nằm trên con đường từ sân bay về trung tâm thành phố, giữa một vùng vốn toàn đồi núi. Tại đó, có hơn một chục tòa nhà xây dựa vào thế đồi cao, thấp, quấn quít lối đi lại rất thuận tiện.
+
+Nhìn bề ngoài, khu nhà cũng không có vẻ hiện đại. Ở đây bao gồm cả lớp học, kí túc xá, nhà ăn, hội trường lớn, nhỏ, thư viện, nhà trẻ, ... chỉ thiếu các sân thể thao. Mỗi năm RECSAM mở từ 3 đến 4 khóa đào tạo chính. Mỗi nước trong vùng cử trung bình 3 học viên đến 3 lớp khác nhau theo các chuyên đề của từng năm. Đây vốn là một trung tâm được người Mỹ giúp xây dựng. Lúc đầu ở đây còn có các giáo viên phương Tây đến giảng dạy. Nay chủ yếu chỉ gồm các giáo viên tuyển trong vùng. Việt Nam có một giảng viên là phó tiến sĩ Trần Vui của Đại học Huế đến dạy từ 1996. Kinh phí đào tạo do các nước thành viên đóng góp. Tuy vậy số tiền đó chưa đủ để duy trì sự tồn tại của trung tâm. Chính vì thế, bên cạnh các khóa học chính cho người của 10 nước trong vùng, trung tâm còn mở các lớp bồi dưỡng cho giáo viên người Malaysia. Các bang và trường gửi giáo viên đến học phải đóng tiền cho trung tâm.
+
+Các phòng học còn được huy động hết công suất với các lớp ôn thi vào đại học. Ngôn ngữ sử dụng ở đây là Tiếng Anh nhưng cách phát âm đã bị "Đông Nam Á hóa". Philippin dạy bằng Tiếng Anh ngay từ lúc học sinh mới đi học nên các học viên nước này nói Tiếng Anh tốt hơn cả. Nhiều nước khác dạy từ lớp 3, 4 và giảng bài bằng Tiếng Anh với các mức độ khác nhau từ toàn bộ như Malaysia, đến một phần như Myanma, Thái Lan. Học viên Singapore, Brunây, Malaysia sử dụng Tiếng Anh thành thạo như tiếng mẹ đẻ. Học viên Việt Nam, Lào, Campuchia và Indonesia lúc đó còn gặp khó khăn hơn trong việc sử dụng Tiếng Anh.
+
+Các phòng học đều được trang bị máy điều hòa nhiệt độ, đèn chiếu. Nhiều nhà còn có đầu video, tivi, máy tính, máy in, ... Nhiều đồ dùng dạy học tiện dụng để ngay trong phòng. Khi học sử dụng các chương trình của máy tính hay máy tính cầm tay đều có máy để chiếu màn hình lên bảng cho học viên theo dõi từng bước làm của giảng viên. Các học viên học rất nghiêm túc, luôn mang theo bút, bút chì, thước, tẩy, ê ke, ... như học sinh tiểu học. Bài thực hành gấp máy bay giấy thả bay và tính giờ được các học viên nghiêm túc làm theo cẩn thận.
+
+Người Việt Nam khi đến trung tâm này đều có nhận xét chung rằng điều kiện học tập ở đây rất tốt, sách về Toán và các môn Khoa học Tự nhiên nhiều và hầu hết là bằng Tiếng Anh. Tuy vậy, những điều mà Trung tâm đang theo đuổi và dạy cho các học viên cũng không xa lạ và mới lắm đối với chúng ta. Điều chủ yếu vẫn là ngoại ngữ; Tiếng Anh được dùng như tiếng bản địa ở Trung tâm này. Học viên Việt Nam hồi đó đánh vật với Tiếng Anh trên lớp khi nghe giảng, khi đọc tài liệu, đặc biệt là khi phải viết các tiểu luận và tự trình bày vấn đề. Rút ngắn khoảng cách về trình độ ngoại ngữ chúng ta hoàn toàn có thể trao đổi bình đẳng với bạn bè về mọi vấn đề mà Trung tâm này đang làm. Cũng đã đến lúc cần có những trung tâm như thế của ASEAN đặt ở Việt Nam.
+
+Điều ấn tượng nhất để lại trong tôi là Phòng Toán (Maths Lab) với rất nhiều đồ chơi, học cụ, mô hình bảng biểu cho việc học toán. Điều thú vị là có mô hình bài toán Tháp Hà Nội. Điều ấn tượng nữa là Thư viện với rất nhiều sách từ các nước nói tiếng Anh.

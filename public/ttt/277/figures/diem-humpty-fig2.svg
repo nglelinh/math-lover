@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-81.1 -84.8 577.5 358.8" width="360" height="224">
+<rect x="-81.1" y="-84.8" width="577.5" height="358.8" fill="#ffffff"/>
+<circle cx="70.00" cy="114.93" r="115.07" fill="none" stroke="#b91c1c" stroke-width="1.4"/>
+<circle cx="310.00" cy="81.60" r="148.40" fill="none" stroke="#b91c1c" stroke-width="1.4"/>
+<line x1="165.00" y1="50.00" x2="70.00" y2="230.00" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="70.00" y1="230.00" x2="310.00" y2="230.00" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="310.00" y1="230.00" x2="165.00" y2="50.00" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="165.00" y1="50.00" x2="190.00" y2="230.00" stroke="#1d4ed8" stroke-width="1.4"/>
+<circle cx="165.00" cy="50.00" r="2.6" fill="#0f172a"/>
+<circle cx="70.00" cy="230.00" r="2.6" fill="#0f172a"/>
+<circle cx="310.00" cy="230.00" r="2.6" fill="#0f172a"/>
+<circle cx="179.10" cy="151.51" r="2.6" fill="#0f172a"/>
+<circle cx="190.00" cy="230.00" r="2.6" fill="#0f172a"/>
+<text x="165.00" y="40.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+<text x="60.00" y="244.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+<text x="320.00" y="244.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+<text x="191.10" y="155.51" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">K</text>
+<text x="190.00" y="246.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">M</text>
+<text x="-53.07" y="104.93" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#b91c1c" text-anchor="middle">w₁</text>
+<text x="468.40" y="71.60" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#b91c1c" text-anchor="middle">w₂</text>
+</svg>

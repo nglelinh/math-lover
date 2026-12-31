@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" width="340" height="260">
+  <style>
+    .blk { stroke: #1a1a1a; stroke-width: 1.5; fill: none; stroke-linejoin: round; }
+    .blu { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+  </style>
+  <polygon points="128.3,107.2 205.0,112.8 210.0,168.9 126.7,166.1" fill="#bae6fd" stroke="none"/>
+  <polygon points="60,40 270,65 305,225 35,225" class="blk"/>
+  <line x1="51.7" y1="101.7" x2="281.7" y2="118.3" class="blk"/>
+  <line x1="43.3" y1="163.3" x2="293.3" y2="171.7" class="blk"/>
+  <line x1="130.0" y1="48.3" x2="125.0" y2="225.0" class="blk"/>
+  <line x1="200.0" y1="56.7" x2="215.0" y2="225.0" class="blk"/>
+  <line x1="43.3" y1="163.3" x2="200.0" y2="56.7" class="blk"/>
+  <line x1="35.0" y1="225.0" x2="270.0" y2="65.0" class="blk"/>
+  <line x1="130.0" y1="48.3" x2="205.0" y2="112.8" class="blu"/>
+  <line x1="130.0" y1="48.3" x2="215.0" y2="225.0" class="blu"/>
+  <line x1="126.7" y1="166.1" x2="215.0" y2="225.0" class="blu"/>
+  <line x1="215.0" y1="225.0" x2="293.3" y2="171.7" class="blu"/>
+  <text x="50" y="32" class="lbl">A</text>
+  <text x="124.0" y="40.3" class="lbl">M</text>
+  <text x="196.0" y="48.7" class="lbl">N</text>
+  <text x="276" y="61" class="lbl">B</text>
+  <text x="289.7" y="122.3" class="lbl">P</text>
+  <text x="301.3" y="175.7" class="lbl">Q</text>
+  <text x="311" y="239" class="lbl">C</text>
+  <text x="210.0" y="243.0" class="lbl">R</text>
+  <text x="120.0" y="243.0" class="lbl">S</text>
+  <text x="23" y="241" class="lbl">D</text>
+  <text x="27.3" y="167.3" class="lbl">K</text>
+  <text x="35.7" y="105.7" class="lbl">T</text>
+  <text x="114.3" y="102.2" class="lbl">E</text>
+  <text x="211.0" y="107.8" class="lbl">F</text>
+  <text x="216.0" y="182.9" class="lbl">G</text>
+  <text x="112.7" y="180.1" class="lbl">H</text>
+</svg>

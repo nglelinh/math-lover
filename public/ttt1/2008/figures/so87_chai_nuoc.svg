@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 150" width="460" height="150">
+  <rect width="460" height="150" fill="#ffffff"/>
+  <!-- Hinh A -->
+  <g stroke="#111827" stroke-width="1.8" fill="none">
+    <ellipse cx="65" cy="24" rx="16" ry="5" fill="#e2e8f0"/>
+    <path d="M49,24 L49,42 A16,5 0 0,0 81,42 L81,24" fill="#cbd5e1"/>
+    <ellipse cx="65" cy="46" rx="34" ry="9" fill="#e2e8f0"/>
+    <path d="M31,46 L31,106 A34,9 0 0,0 99,106 L99,46" fill="#94a3b8"/>
+    <ellipse cx="65" cy="46" rx="16" ry="4.5" fill="#cbd5e1"/>
+  </g>
+  <text x="65" y="136" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-style="italic" text-anchor="middle" fill="#111827">Hình A</text>
+
+  <!-- Hinh B -->
+  <g stroke="#111827" stroke-width="1.8" fill="none">
+    <path d="M188,20 L216,20 L216,42 L236,42 L236,112 L168,112 L168,42 L188,42 Z" fill="#ffffff"/>
+    <path d="M188,36 L216,36 L216,42 L236,42 L236,112 L168,112 L168,42 L188,42 Z" fill="#94a3b8"/>
+    <line x1="252" y1="36" x2="252" y2="112" stroke="#111827" stroke-width="1.4"/>
+    <polyline points="248,43 252,36 256,43"/>
+    <polyline points="248,105 252,112 256,105"/>
+  </g>
+  <text x="260" y="79" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111827">20 cm</text>
+  <text x="202" y="136" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-style="italic" text-anchor="middle" fill="#111827">Hình B</text>
+
+  <!-- Hinh C -->
+  <g stroke="#111827" stroke-width="1.8" fill="none">
+    <path d="M326,20 L394,20 L394,90 L374,90 L374,112 L346,112 L346,90 L326,90 Z" fill="#ffffff"/>
+    <path d="M326,36 L394,36 L394,90 L374,90 L374,112 L346,112 L346,90 L326,90 Z" fill="#94a3b8"/>
+    <line x1="410" y1="36" x2="410" y2="112" stroke="#111827" stroke-width="1.4"/>
+    <polyline points="406,43 410,36 414,43"/>
+    <polyline points="406,105 410,112 414,105"/>
+  </g>
+  <text x="418" y="79" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111827">28 cm</text>
+  <text x="360" y="136" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-style="italic" text-anchor="middle" fill="#111827">Hình C</text>
+</svg>

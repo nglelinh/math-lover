@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 190" width="315" height="190">
+  <rect width="315" height="190" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0095DA; stroke-width: 1.5; fill: none; stroke-dasharray: 4,3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; text-anchor: middle; }
+    .sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1A1A1A; text-anchor: middle; }
+    .sub { font-size: 11px; }
+  </style>
+  <circle class="seg" cx="45.0" cy="48.0" r="10"/>
+  <circle class="seg" cx="45.0" cy="155.0" r="16"/>
+  <circle class="seg" cx="265.0" cy="48.0" r="26"/>
+  <line class="seg" x1="45.00" y1="48.00" x2="45.00" y2="155.00"/>
+  <line class="seg" x1="45.00" y1="48.00" x2="265.00" y2="48.00"/>
+  <line class="seg" x1="45.00" y1="155.00" x2="265.00" y2="48.00"/>
+  <path class="seg" d="M 45.0 129.0 A 26 26 0 0 1 68.30 143.60"/>
+  <text class="lbl" x="45.00" y="32.00">M</text>
+  <text class="lbl" x="39.00" y="160.00">E</text>
+  <text class="lbl" x="265.00" y="42.00">S</text>
+  <text class="lbl" x="67.00" y="131.00">α</text>
+</svg>

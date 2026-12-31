@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" width="220" height="210">
+  <style>
+    .ln { stroke: #0082c8; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+    .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 16px; fill: #1a1a1a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <polygon class="ln" points="110.0,23.0 181.0,146.0 39.0,146.0" />
+  <polygon class="ln" points="110.0,187.0 39.0,64.0 181.0,64.0" />
+</svg>

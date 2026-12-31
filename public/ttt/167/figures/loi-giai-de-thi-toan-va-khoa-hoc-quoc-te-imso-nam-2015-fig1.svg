@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 185" width="360" height="185">
+  <style>
+    .cell { fill: #ffffff; stroke: #0284c7; stroke-width: 1.4; }
+    .cut { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+  </style>
+  <rect x="20" y="111" width="44" height="44" class="cell"/>
+  <rect x="64" y="111" width="44" height="44" class="cell"/>
+  <rect x="108" y="111" width="44" height="44" class="cell"/>
+  <rect x="152" y="111" width="44" height="44" class="cell"/>
+  <rect x="196" y="111" width="44" height="44" class="cell"/>
+  <rect x="240" y="111" width="44" height="44" class="cell"/>
+  <rect x="284" y="111" width="44" height="44" class="cell"/>
+  <rect x="64" y="67" width="44" height="44" class="cell"/>
+  <rect x="108" y="67" width="44" height="44" class="cell"/>
+  <rect x="152" y="67" width="44" height="44" class="cell"/>
+  <rect x="196" y="67" width="44" height="44" class="cell"/>
+  <rect x="64" y="23" width="44" height="44" class="cell"/>
+  <rect x="108" y="23" width="44" height="44" class="cell"/>
+  <rect x="152" y="23" width="44" height="44" class="cell"/>
+  <rect x="196" y="23" width="44" height="44" class="cell"/>
+  <line x1="64.0" y1="155.0" x2="240.0" y2="34.0" class="cut"/>
+  <text x="59.0" y="173.0" class="lbl">C</text>
+  <text x="246.0" y="27.0" class="lbl">M</text>
+  <text x="246.0" y="41.0" class="lbl">B</text>
+  <text x="246.0" y="72.0" class="lbl">N</text>
+</svg>

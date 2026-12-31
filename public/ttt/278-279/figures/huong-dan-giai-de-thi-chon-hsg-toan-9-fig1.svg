@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 290" width="290" height="290">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.6; fill: none; }
+    .circ { stroke: #2563eb; stroke-width: 1.6; fill: none; }
+    .seg { stroke: #0f766e; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 12px; fill: #1e293b; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- Line d -->
+  <line x1="20" y1="150" x2="270" y2="150" class="line"/>
+  <!-- Verticals AH, CH, BK and horizontal AB -->
+  <line x1="80" y1="70" x2="80" y2="230" class="line"/>
+  <line x1="200" y1="150" x2="200" y2="230" class="line"/>
+  <line x1="80" y1="230" x2="200" y2="230" class="line"/>
+  <!-- Circles (A), (C), (B) -->
+  <circle cx="80" cy="230" r="24" class="circ"/>
+  <circle cx="80" cy="70" r="24" class="circ"/>
+  <circle cx="200" cy="230" r="36" class="circ"/>
+  <!-- Segment BC -->
+  <line x1="80" y1="70" x2="200" y2="230" class="line"/>
+  <!-- Segments MN, MN', MP, CN', BP -->
+  <line x1="140" y1="150" x2="101.8" y2="219.9" class="seg"/>
+  <line x1="140" y1="150" x2="101.8" y2="80.1" class="seg"/>
+  <line x1="140" y1="150" x2="165.2" y2="220.7" class="seg"/>
+  <line x1="80" y1="70" x2="101.8" y2="80.1" class="seg"/>
+  <line x1="200" y1="230" x2="165.2" y2="220.7" class="seg"/>
+  <!-- Points -->
+  <circle cx="80" cy="70" r="2.6" class="pt"/>
+  <circle cx="80" cy="150" r="2.6" class="pt"/>
+  <circle cx="80" cy="230" r="2.6" class="pt"/>
+  <circle cx="200" cy="150" r="2.6" class="pt"/>
+  <circle cx="200" cy="230" r="2.6" class="pt"/>
+  <circle cx="140" cy="150" r="2.6" class="pt"/>
+  <circle cx="94.4" cy="89.2" r="2.6" class="pt"/>
+  <circle cx="178.4" cy="201.2" r="2.6" class="pt"/>
+  <circle cx="101.8" cy="219.9" r="2.6" class="pt"/>
+  <circle cx="101.8" cy="80.1" r="2.6" class="pt"/>
+  <circle cx="165.2" cy="220.7" r="2.6" class="pt"/>
+  <!-- Labels -->
+  <text x="64" y="74" class="lbl">C</text>
+  <text x="108" y="80" class="lbl">N'</text>
+  <text x="100" y="102" class="lbl">F</text>
+  <text x="65" y="144" class="lbl">H</text>
+  <text x="122" y="167" class="lbl">M</text>
+  <text x="197" y="143" class="lbl">K</text>
+  <text x="242" y="144" class="lbl">d</text>
+  <text x="180" y="196" class="lbl">E</text>
+  <text x="90" y="220" class="lbl">N</text>
+  <text x="150" y="226" class="lbl">P</text>
+  <text x="72" y="250" class="lbl">A</text>
+  <text x="196" y="250" class="lbl">B</text>
+  <text x="44" y="195" class="num">40m</text>
+  <text x="126" y="246" class="num">60m</text>
+</svg>

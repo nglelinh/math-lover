@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 110" width="380" height="110">
+  <rect width="380" height="110" fill="#ffffff"/>
+  <line x1="25" y1="45" x2="345" y2="45" stroke="#111827" stroke-width="2"/>
+  <g stroke="#111827" stroke-width="1.8">
+    <line x1="25" y1="38" x2="25" y2="52"/>
+    <line x1="105" y1="38" x2="105" y2="52"/>
+    <line x1="185" y1="38" x2="185" y2="52"/>
+    <line x1="265" y1="38" x2="265" y2="52"/>
+    <line x1="285" y1="38" x2="285" y2="52"/>
+    <line x1="345" y1="38" x2="345" y2="52"/>
+  </g>
+  <path d="M25,38 Q155,10 285,38" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="155" y="18" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">140 000 đồng</text>
+  <path d="M25,52 Q65,68 105,52" fill="none" stroke="#475569" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="65" y="78" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827" text-anchor="middle">Số tiền</text>
+  <text x="65" y="94" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827" text-anchor="middle">mỗi bạn</text>
+  <line x1="275" y1="50" x2="275" y2="75" stroke="#dc2626" stroke-width="1.5"/>
+  <polygon points="275,78 272,71 278,71" fill="#dc2626"/>
+  <text x="275" y="92" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#dc2626" text-anchor="middle">5000 đồng</text>
+  <text x="315" y="78" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827" text-anchor="middle">Số tiền</text>
+  <text x="315" y="94" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827" text-anchor="middle">còn lại</text>
+</svg>

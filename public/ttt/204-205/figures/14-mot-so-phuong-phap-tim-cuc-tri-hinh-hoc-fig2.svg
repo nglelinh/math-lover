@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 240" width="230" height="240" style="background:#ffffff;font-family:'Times New Roman',serif;">
+  <line x1="55.00" y1="175.00" x2="55.00" y2="45.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="175.00" y1="45.00" x2="175.00" y2="211.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="55.00" y1="175.00" x2="175.00" y2="175.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="55.00" y1="139.00" x2="175.00" y2="75.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="55.00" y1="139.00" x2="175.00" y2="211.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="115.00" y1="175.00" x2="175.00" y2="75.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="115.00" y1="175.00" x2="86.76" y2="122.06" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="55.00" cy="175.00" r="2.2" fill="#1a202c"/>
+  <circle cx="175.00" cy="175.00" r="2.2" fill="#1a202c"/>
+  <circle cx="115.00" cy="175.00" r="2.2" fill="#1a202c"/>
+  <circle cx="55.00" cy="139.00" r="2.2" fill="#1a202c"/>
+  <circle cx="175.00" cy="75.00" r="2.2" fill="#1a202c"/>
+  <circle cx="175.00" cy="211.00" r="2.2" fill="#1a202c"/>
+  <circle cx="86.76" cy="122.06" r="2.2" fill="#1a202c"/>
+  <text x="45.00" y="58.00" font-size="15" text-anchor="middle" fill="#1a202c" style="font-style:italic;">x</text>
+  <text x="165.00" y="58.00" font-size="15" text-anchor="middle" fill="#1a202c" style="font-style:italic;">y</text>
+  <text x="51.00" y="192.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">A</text>
+  <text x="187.00" y="180.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">B</text>
+  <text x="115.00" y="192.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">M</text>
+  <text x="85.00" y="191.00" font-size="14" text-anchor="middle" fill="#1a202c" style="font-style:italic;">a</text>
+  <text x="145.00" y="191.00" font-size="14" text-anchor="middle" fill="#1a202c" style="font-style:italic;">a</text>
+  <text x="43.00" y="143.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">C</text>
+  <text x="187.00" y="79.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">D</text>
+  <text x="175.00" y="228.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">K</text>
+  <text x="82.76" y="112.06" font-size="15" text-anchor="middle" fill="#1a202c" style="">H</text>
+</svg>

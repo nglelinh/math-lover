@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 175" width="270" height="175">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 13.5px; fill: #111; }
+  </style>
+  <line x1="115" y1="148" x2="243.0" y2="148.0" stroke="#0095da" stroke-width="1.5"/>
+  <line x1="115" y1="148" x2="236.7" y2="108.4" stroke="#0095da" stroke-width="1.5"/>
+  <line x1="115" y1="148" x2="218.6" y2="72.8" stroke="#0095da" stroke-width="1.5"/>
+  <line x1="115" y1="148" x2="137.2" y2="21.9" stroke="#0095da" stroke-width="1.5"/>
+  <line x1="115" y1="148" x2="43.4" y2="41.9" stroke="#0095da" stroke-width="1.5"/>
+  <path d="M 118.8 126.3 A 22 22 0 0 0 102.7 129.8" fill="none" stroke="#0095da" stroke-width="1.1"/>
+  <path d="M 132.8 135.1 A 22 22 0 0 0 118.8 126.3" fill="none" stroke="#0095da" stroke-width="1.1"/>
+  <path d="M 147.3 137.5 A 34 34 0 0 0 142.5 128.0" fill="none" stroke="#0095da" stroke-width="1.1"/>
+  <path d="M 151.1 136.3 A 38 38 0 0 0 145.7 125.7" fill="none" stroke="#0095da" stroke-width="1.1"/>
+  <path d="M 149.0 148.0 A 34 34 0 0 0 147.3 137.5" fill="none" stroke="#0095da" stroke-width="1.1"/>
+  <path d="M 153.0 148.0 A 38 38 0 0 0 151.1 136.3" fill="none" stroke="#0095da" stroke-width="1.1"/>
+  <text x="115" y="164" text-anchor="middle">O</text>
+  <text x="51.4" y="43.9">A</text>
+  <text x="143.2" y="25.9">D</text>
+  <text x="222.6" y="84.8">C</text>
+  <text x="240.7" y="120.4">E</text>
+  <text x="241.0" y="164.0">B</text>
+</svg>

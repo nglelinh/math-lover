@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 295" width="275" height="295">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.1; fill: none; }
+    .dark-thin { stroke: #1e293b; stroke-width: 1.1; fill: none; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; }
+    .num { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+    .num-q { font-family: Arial, Helvetica, sans-serif; font-size: 19px; font-weight: bold; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="65.0" y="25.0" width="170.0" height="190.0" class="line" />
+  <polygon points="112.0,125.0 100.0,190.0 194.2,207.4 206.2,142.4" class="line" />
+  <line x1="112.0" y1="125.0" x2="95.4" y2="215.0" class="line" />
+  <circle cx="80.2" cy="165.7" r="51.6" class="thin" />
+  <circle cx="165.2" cy="215.0" r="69.8" class="thin" />
+  <line x1="130.6" y1="154.3" x2="112.0" y2="125.0" class="line" />
+  <line x1="130.6" y1="154.3" x2="100.0" y2="190.0" class="line" />
+  <line x1="130.6" y1="154.3" x2="65.0" y2="215.0" class="line" />
+  <line x1="130.6" y1="154.3" x2="235.0" y2="215.0" class="line" />
+  <text x="61.0" y="17.0" class="label">D'</text>
+  <text x="231.0" y="17.0" class="label">C'</text>
+  <text x="51.0" y="231.0" class="label">A'</text>
+  <text x="241.0" y="221.0" class="label">B'</text>
+  <text x="97.4" y="231.0" class="label">P</text>
+  <text x="114.0" y="119.0" class="label">A</text>
+  <text x="106.0" y="186.0" class="label">B</text>
+  <text x="188.2" y="223.4" class="label">C</text>
+  <text x="211.2" y="138.4" class="label">D</text>
+  <text x="135.6" y="148.3" class="label">E</text>
+</svg>

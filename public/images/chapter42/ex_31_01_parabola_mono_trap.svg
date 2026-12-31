@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <title>Bẫy tính đơn điệu của y = 2x²: nghịch biến khi x &lt; 0, đồng biến khi x &gt; 0</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="299" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="298" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="460.8" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+    <rect x="386" y="78" width="234" height="142" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="64" y1="232" x2="350" y2="232" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <line x1="206" y1="246" x2="206" y2="62" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+  </g>
+  <g id="main">
+    <path d="M 88.4 73.24 L 92.32 83.65 L 96.24 93.7 L 100.16 103.4 L 104.08 112.75 L 108 121.75 L 111.92 130.39 L 115.84 138.68 L 119.76 146.62 L 123.68 154.21 L 127.6 161.44 L 131.52 168.32 L 135.44 174.85 L 139.36 181.02 L 143.28 186.84 L 147.2 192.31 L 151.12 197.43 L 155.04 202.19 L 158.96 206.6 L 162.88 210.66 L 166.8 214.36 L 170.72 217.71 L 174.64 220.71 L 178.56 223.36 L 182.48 225.65 L 186.4 227.59 L 190.32 229.18 L 194.24 230.41 L 198.16 231.29 L 202.08 231.82 L 206 232" fill="none" stroke="#be123c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 206 232 L 209.92 231.82 L 213.84 231.29 L 217.76 230.41 L 221.68 229.18 L 225.6 227.59 L 229.52 225.65 L 233.44 223.36 L 237.36 220.71 L 241.28 217.71 L 245.2 214.36 L 249.12 210.66 L 253.04 206.6 L 256.96 202.19 L 260.88 197.43 L 264.8 192.31 L 268.72 186.84 L 272.64 181.02 L 276.56 174.85 L 280.48 168.32 L 284.4 161.44 L 288.32 154.21 L 292.24 146.62 L 296.16 138.68 L 300.08 130.39 L 304 121.75 L 307.92 112.75 L 311.84 103.4 L 315.76 93.7 L 319.68 83.65 L 323.6 73.24" fill="none" stroke="#0f766e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="markers">
+    <circle cx="206" cy="232" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="248.4" y="26" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bẫy Bậc 2: y = 2x² (a &gt; 0) KHÔNG luôn đồng biến trên cả ℝ!</text>
+    <text x="98" y="92" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x &lt; 0: ĐI XUỐNG</text>
+    <text x="314" y="92" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x &gt; 0: ĐI LÊN</text>
+    <text x="206" y="247" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O(0;0)</text>
+    <text x="503" y="104" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Với y = ax² (a &gt; 0):</text>
+    <text x="503" y="134" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.8px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Khi x &lt; 0: Nghịch biến</text>
+    <text x="503" y="158" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">(x: −2 → −1 thì y giảm 8 → 2)</text>
+    <text x="503" y="190" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.8px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Khi x &gt; 0: Đồng biến</text>
+    <text x="320" y="283" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Đồ thị y = 2x² có hình chữ U đối xứng qua trục Oy: đi xuống bên trái và đi lên bên phải</text>
+  </g>
+</svg>

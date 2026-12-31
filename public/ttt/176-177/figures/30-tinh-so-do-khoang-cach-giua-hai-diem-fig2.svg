@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 162" width="290" height="162">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 11px; fill: #1e293b; font-weight: 500; }
+    .lbl-b { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #0f172a; font-weight: 700; }
+    .ln { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circ { stroke: #0284c7; stroke-width: 1.45; fill: none; }
+    .ra { stroke: #0284c7; stroke-width: 1.05; fill: none; }
+    .dot { fill: #0284c7; }
+    .node { fill: #ffffff; stroke: #0284c7; stroke-width: 1.4; }
+  </style>
+  <rect width="290" height="162" fill="#ffffff" rx="4"/>
+  <line x1="28.0" y1="136.0" x2="262.0" y2="136.0" class="ln-thin"/>
+  <line x1="64.0" y1="136.0" x2="64.0" y2="28.0" class="ln"/>
+  <line x1="224.0" y1="136.0" x2="224.0" y2="82.0" class="ln"/>
+  <line x1="64.0" y1="28.0" x2="224.0" y2="136.0" class="ln-thin"/>
+  <line x1="64.0" y1="136.0" x2="224.0" y2="82.0" class="ln-thin"/>
+  <line x1="170.7" y1="100.0" x2="170.7" y2="136.0" class="ln-thin"/>
+  <polyline points="64.0,129.0 71.0,129.0 71.0,136.0" class="ra"/>
+  <polyline points="224.0,129.0 217.0,129.0 217.0,136.0" class="ra"/>
+  <polyline points="170.7,129.0 177.7,129.0 177.7,136.0" class="ra"/>
+  <text x="64.0" y="152.0" text-anchor="middle" class="lbl">A</text>
+  <text x="64.0" y="20.0" text-anchor="middle" class="lbl">B</text>
+  <text x="224.0" y="152.0" text-anchor="middle" class="lbl">C</text>
+  <text x="224.0" y="74.0" text-anchor="middle" class="lbl">D</text>
+  <text x="172.7" y="91.0" text-anchor="middle" class="lbl">M</text>
+  <text x="170.7" y="152.0" text-anchor="middle" class="lbl">N</text>
+</svg>

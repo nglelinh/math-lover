@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5.2 23.6 320.0 171.4" width="290" height="155">
+<rect x="-5.2" y="23.6" width="320.0" height="171.4" fill="#ffffff"/>
+<line x1="34.80" y1="150.00" x2="274.80" y2="150.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="150.00" y1="63.60" x2="34.80" y2="150.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="150.00" y1="63.60" x2="150.00" y2="150.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="150.00" y1="63.60" x2="178.80" y2="150.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="150.00" y1="63.60" x2="214.80" y2="150.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="150.00" y1="63.60" x2="274.80" y2="150.00" stroke="#1e293b" stroke-width="1.5"/>
+<text x="150.00" y="53.60" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+<text x="24.80" y="156.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">E</text>
+<text x="150.00" y="165.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">H</text>
+<text x="178.80" y="165.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+<text x="214.80" y="165.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">D</text>
+<text x="284.80" y="156.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+</svg>

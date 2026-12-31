@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 180" width="260" height="180">
+  <rect width="260" height="180" fill="#ffffff"/>
+  <!-- Outer 220 x 140 at (20,20) -->
+  <!-- Left square 140x140: (20,20) to (160,160) -->
+  <!-- Right col width 80: top square 80x80 (160,20 to 240,100)? Wait: 140 = 80 + 60! No, if two squares on top of two small squares: 140 = 80 + 60? Actually 140 = 2*56 + 28? No: 140: if top is 60x60, middle is 60x60 -> 120, bottom is 20x20. Or top 56, mid 56, bottom two 28x28 -> 56+56+28=140! Wait: 56 != 80. Let's make left square 130x130, right width 80: top 52? Wait: problem says: cut square of side = width (130), remaining is rect 130 x 80 (length 130 = width of original!). Cut remaining into TWO squares of side = width of remaining? Wait: 130 = 52 + 52 + 26? No, 80 = 2*40? If remaining is 130 x 80, two squares of side 40? No, 52x52! Let's check: width of remaining = 130 - 2*x? If x=50, 50+50+25=125! Right! 50+50+25=125 -> remaining width = 50 -> original rect is 175 x 125! -->
+  <!-- Scale 1px = 1: x=20, y=25. Original rect 175 x 125 -> x1.2 = 210 x 150 -->
+  <!-- Left square: 150x150 at (25,15) -->
+  <!-- Right col width 60: top square 60x60 (175,15 to 235,75), mid square 60x60 (175,75 to 235,135), bottom two 30x30 (175,135 to 205,165 and 205,135 to 235,165)! -->
+  <rect x="25" y="15" width="210" height="150" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="175" y1="15" x2="175" y2="165" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="175" y1="75" x2="235" y2="75" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="175" y1="135" x2="235" y2="135" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="205" y1="135" x2="205" y2="165" stroke="#1e293b" stroke-width="1.8"/>
+</svg>

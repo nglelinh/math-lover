@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 206 206" width="206" height="206">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.1; fill: none; }
+    .dark-thin { stroke: #1e293b; stroke-width: 1.1; fill: none; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; }
+    .num { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+    .num-q { font-family: Arial, Helvetica, sans-serif; font-size: 19px; font-weight: bold; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="15" y="15" width="80" height="80" class="line" />
+  <rect x="111" y="15" width="80" height="80" class="line" />
+  <rect x="15" y="111" width="80" height="80" class="line" />
+  <rect x="111" y="111" width="80" height="80" class="line" />
+  <rect x="63" y="63" width="80" height="80" class="line" />
+  <!-- Top-left square: 7, 7 / 4, 6 -->
+  <text x="35" y="37" class="num">7</text>
+  <text x="79" y="37" class="num">7</text>
+  <text x="35" y="79" class="num">4</text>
+  <text x="79" y="79" class="num">6</text>
+  <!-- Top-right square: 5, 0 / 2, 1 -->
+  <text x="127" y="37" class="num">5</text>
+  <text x="171" y="37" class="num">0</text>
+  <text x="127" y="79" class="num">2</text>
+  <text x="171" y="79" class="num">1</text>
+  <!-- Bottom-left square: 3, 5 / 8, 4 -->
+  <text x="35" y="127" class="num">3</text>
+  <text x="79" y="127" class="num">5</text>
+  <text x="35" y="171" class="num">8</text>
+  <text x="79" y="171" class="num">4</text>
+  <!-- Bottom-right square: ?, 6 / 5, 1 -->
+  <text x="127" y="127" class="num-q">?</text>
+  <text x="171" y="127" class="num">6</text>
+  <text x="127" y="171" class="num">5</text>
+  <text x="171" y="171" class="num">1</text>
+</svg>

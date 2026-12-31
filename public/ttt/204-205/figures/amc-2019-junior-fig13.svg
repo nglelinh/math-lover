@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 390" width="380" height="390">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #111; }
+  </style>
+
+  <!-- 3D house shape -->
+  <g transform="translate(155, 10)">
+    <!-- cube front-left, front-right, back edges -->
+    <polygon points="0,42 40,66 40,106 0,82" fill="none" stroke="#0095da" stroke-width="1.3"/>
+    <polygon points="40,66 80,42 80,82 40,106" fill="none" stroke="#0095da" stroke-width="1.3"/>
+    <!-- roof -->
+    <polygon points="0,42 40,66 20,10" fill="none" stroke="#0095da" stroke-width="1.3"/>
+    <polygon points="40,66 80,42 60,0 20,10" fill="none" stroke="#0095da" stroke-width="1.3"/>
+    <!-- hidden lines -->
+    <line x1="0" y1="82" x2="40" y2="58" stroke="#0095da" stroke-width="1" stroke-dasharray="3,2"/>
+    <line x1="40" y1="58" x2="80" y2="82" stroke="#0095da" stroke-width="1" stroke-dasharray="3,2"/>
+    <line x1="40" y1="58" x2="40" y2="18" stroke="#0095da" stroke-width="1" stroke-dasharray="3,2"/>
+    <line x1="40" y1="18" x2="20" y2="10" stroke="#0095da" stroke-width="1" stroke-dasharray="3,2"/>
+    <line x1="40" y1="18" x2="60" y2="0" stroke="#0095da" stroke-width="1" stroke-dasharray="3,2"/>
+    <line x1="0" y1="42" x2="40" y2="18" stroke="#0095da" stroke-width="1" stroke-dasharray="3,2"/>
+    <line x1="40" y1="18" x2="80" y2="42" stroke="#0095da" stroke-width="1" stroke-dasharray="3,2"/>
+  </g>
+  <text x="12" y="150" font-size="12">(A)</text>
+  <g transform="translate(56, 134)">
+    <rect x="0" y="0" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="22" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="44" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="66" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="88" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/>
+    <rect x="-22" y="44" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="22" y="44" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/>
+    <polygon points="0,0 0,22 -19.1,11.0" fill="none" stroke="#0095da" stroke-width="1.1"/><polygon points="22,88 22,110 41.1,99.0" fill="none" stroke="#0095da" stroke-width="1.1"/>
+  </g>  <text x="132" y="150" font-size="12">(B)</text>
+  <g transform="translate(176, 134)">
+    <rect x="0" y="0" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="22" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="44" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="66" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="88" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/>
+    <rect x="-22" y="0" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="22" y="88" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/>
+    <polygon points="0,44 0,66 -19.1,55.0" fill="none" stroke="#0095da" stroke-width="1.1"/><polygon points="22,44 22,66 41.1,55.0" fill="none" stroke="#0095da" stroke-width="1.1"/>
+  </g>  <text x="252" y="150" font-size="12">(C)</text>
+  <g transform="translate(296, 134)">
+    <rect x="0" y="0" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="22" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="44" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="66" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="88" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/>
+    <polygon points="0,22 0,44 -19.1,33.0" fill="none" stroke="#0095da" stroke-width="1.1"/><polygon points="22,22 22,44 41.1,33.0" fill="none" stroke="#0095da" stroke-width="1.1"/>
+    <polygon points="0,44 -19.1,33.0 -30.1,52.1 -11.0,63.1" fill="none" stroke="#0095da" stroke-width="1.1"/>
+    <polygon points="22,44 41.1,33.0 52.1,52.1 33.0,63.1" fill="none" stroke="#0095da" stroke-width="1.1"/>
+  </g>  <text x="48" y="280" font-size="12">(D)</text>
+  <g transform="translate(94, 264)">
+    <rect x="0" y="0" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="22" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="44" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="66" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="88" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/>
+    <polygon points="0,0 0,22 -19.1,11.0" fill="none" stroke="#0095da" stroke-width="1.1"/><polygon points="22,88 22,110 41.1,99.0" fill="none" stroke="#0095da" stroke-width="1.1"/>
+    <polygon points="0,22 -19.1,11.0 -30.1,30.1 -11.0,41.1" fill="none" stroke="#0095da" stroke-width="1.1"/>
+    <polygon points="22,88 41.1,99.0 52.1,79.9 33.0,68.9" fill="none" stroke="#0095da" stroke-width="1.1"/>
+  </g>  <text x="200" y="280" font-size="12">(E)</text>
+  <g transform="translate(246, 264)">
+    <rect x="0" y="0" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="22" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="44" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="66" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/><rect x="0" y="88" width="22" height="22" fill="none" stroke="#0095da" stroke-width="1.1"/>
+    <polygon points="0,22 0,44 -19.1,33.0" fill="none" stroke="#0095da" stroke-width="1.1"/><polygon points="22,66 22,88 41.1,77.0" fill="none" stroke="#0095da" stroke-width="1.1"/>
+    <polygon points="0,44 -19.1,33.0 -30.1,52.1 -11.0,63.1" fill="none" stroke="#0095da" stroke-width="1.1"/>
+    <polygon points="22,66 41.1,77.0 52.1,57.9 33.0,46.9" fill="none" stroke="#0095da" stroke-width="1.1"/>
+  </g>
+</svg>

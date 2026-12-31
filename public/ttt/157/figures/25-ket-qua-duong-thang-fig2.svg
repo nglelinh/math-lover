@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 285 145" width="285" height="145">
+  <rect width="285" height="145" rx="4" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 13px; }
+    .lbl-it { font-size: 13px; font-style: italic; }
+    .lbl-sm { font-size: 11px; }
+    .sub { font-size: 9px; }
+  </style>
+  <line x1="40" y1="25" x2="245" y2="125" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="45" y1="120" x2="230" y2="25" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="64" y="29" class="lbl">B</text>
+  <text x="200" y="29" class="lbl">C</text>
+  <text x="58" y="129" class="lbl">A</text>
+  <text x="236" y="129" class="lbl">D</text>
+  <text x="137" y="88" class="lbl">O</text>
+  <text x="115" y="75" class="lbl-it">x°</text>
+  <text x="158" y="75" class="lbl-it">x°</text>
+  <text x="137" y="61" class="lbl-it">y°</text>
+  <text x="148" y="100" class="lbl-it">y°</text>
+</svg>

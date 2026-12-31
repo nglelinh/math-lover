@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 232" width="260" height="232">
+
+  <style>
+    .line { stroke: #1a5276; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a5276; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #1a5276; stroke-width: 1.3; fill: none; stroke-dasharray: 4 3; }
+    .fill-soft { fill: #d6eaf8; stroke: #1a5276; stroke-width: 1.5; stroke-linejoin: round; }
+    .fill-y { fill: #fef9e7; stroke: #1a5276; stroke-width: 1.5; }
+    .pt { fill: #1a5276; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 15px; fill: #111; }
+    .lbl-sm { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #111; }
+    .lbl-num { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+    .qmark { font-family: Arial, Helvetica, sans-serif; font-size: 17px; font-weight: bold; fill: #2980b9; }
+  </style>
+
+<polygon class="fill-y" points="130.0,27.0 206.2,159.0 53.8,159.0"/>
+<polygon class="fill-y" points="206.2,71.0 130.0,203.0 53.8,71.0"/>
+<polygon class="line" points="130.0,27.0 206.2,159.0 53.8,159.0"/>
+<line class="line" x1="180.8" y1="115.0" x2="79.2" y2="115.0"/>
+<line class="line" x1="155.4" y1="159.0" x2="104.6" y2="71.0"/>
+<line class="line" x1="104.6" y1="159.0" x2="155.4" y2="71.0"/>
+<text class="lbl-sm" x="130.0" y="60.2" text-anchor="middle">398</text>
+<text class="lbl-sm" x="181.8" y="90.1" text-anchor="middle">401</text>
+<text class="lbl-sm" x="181.8" y="149.9" text-anchor="middle">407</text>
+<text class="lbl-sm" x="130.0" y="179.8" text-anchor="middle">408</text>
+<text class="lbl-sm" x="78.2" y="149.9" text-anchor="middle">405</text>
+<text class="lbl-sm" x="78.2" y="90.1" text-anchor="middle">399</text>
+<text class="lbl-sm" x="130.0" y="89.5" text-anchor="middle">406</text>
+<text class="lbl-sm" x="155.5" y="104.3" text-anchor="middle">403</text>
+<text class="lbl-sm" x="155.5" y="133.7" text-anchor="middle">404</text>
+<text class="lbl-sm" x="130.0" y="148.5" text-anchor="middle">402</text>
+<text class="lbl-sm" x="104.5" y="133.7" text-anchor="middle">400</text>
+<text class="lbl-sm" x="104.5" y="104.3" text-anchor="middle">409</text>
+<text class="lbl" x="61.2" y="120.0">A</text>
+<text class="lbl" x="188.8" y="120.0">B</text>
+<text class="lbl" x="126.0" y="111.0">T</text>
+<text class="lbl-sm" x="130.0" y="222" text-anchor="middle">Hình 6</text>
+</svg>

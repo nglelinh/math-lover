@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 170" width="170" height="170">
+  <style>
+    .line { stroke: #0288d1; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #0288d1; stroke-width: 1.25; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect class="line" x="25" y="25" width="120" height="120"/>
+  <line class="thin" x1="25" y1="25" x2="145" y2="145"/>
+  <line class="thin" x1="145" y1="25" x2="25" y2="145"/>
+  <line class="thin" x1="145" y1="25" x2="25" y2="75"/>
+  <line class="thin" x1="25" y1="75" x2="95" y2="95"/>
+  <line class="thin" x1="145" y1="25" x2="95" y2="95"/>
+  <text class="lbl" x="18" y="19">A</text>
+  <text class="lbl" x="142" y="19">B</text>
+  <text class="lbl" x="142" y="162">C</text>
+  <text class="lbl" x="18" y="162">D</text>
+  <text class="lbl" x="10" y="79">E</text>
+  <text class="lbl" x="88" y="114">M</text>
+</svg>

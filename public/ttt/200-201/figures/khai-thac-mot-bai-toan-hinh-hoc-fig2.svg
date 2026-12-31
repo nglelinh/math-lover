@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 230">
+  <style>
+    .line { stroke: #0077b6; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0077b6; stroke-width: 1.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #0077b6; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+    .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #111; }
+  </style>
+  <polygon class="line" points="110.0,26.0 36.0,192.0 184.0,192.0"/>
+  <line class="line" x1="68.6" y1="119.0" x2="132.2" y2="75.8"/>
+  <line class="line" x1="36.0" y1="192.0" x2="164.8" y2="148.8"/>
+  <line class="line" x1="100.4" y1="97.4" x2="100.4" y2="170.4"/>
+  <line class="line" x1="110.0" y1="26.0" x2="110.0" y2="218.0"/>
+  <text class="lbl" x="106.0" y="19.0">F</text>
+  <text class="lbl" x="53.6" y="122.0">A</text>
+  <text class="lbl" x="139.2" y="78.8">B</text>
+  <text class="lbl" x="188.0" y="206.0">C</text>
+  <text class="lbl" x="26.0" y="206.0">D</text>
+  <text class="lbl" x="171.8" y="152.8">E</text>
+  <text class="lbl" x="90.4" y="90.4">M</text>
+  <text class="lbl" x="90.4" y="184.4">N</text>
+  <text class="lbl" x="98.0" y="218.0">x</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 185" width="210" height="185">
+  <rect width="210" height="185" fill="#ffffff"/>
+  <defs>
+    <clipPath id="sq6"><rect x="45" y="70" width="90" height="90"/></clipPath>
+  </defs>
+  <!-- Tilted 4cm (60px) square -->
+  <g transform="translate(105,65) rotate(-25)">
+    <rect x="-30" y="-30" width="60" height="60" fill="#9ca3af" clip-path="url(#sq6)"/>
+  </g>
+  <rect x="45" y="70" width="90" height="90" fill="none" stroke="#111827" stroke-width="1.8"/>
+  <polygon points="105,25 160,51 134,105 80,79" fill="none" stroke="#111827" stroke-width="1.8"/>
+  <!-- Shaded intersection polygon: inside [45,135]x[70,160] and tilted square (105,25)-(160,51)-(134,105)-(80,79) -->
+  <!-- Wait, let's use clipPath properly on the polygon! -->
+  <polygon points="105,25 160,51 134,105 80,79" fill="#9ca3af" clip-path="url(#sq6)"/>
+  <rect x="45" y="70" width="90" height="90" fill="none" stroke="#111827" stroke-width="1.8"/>
+  <polygon points="105,25 160,51 134,105 80,79" fill="none" stroke="#111827" stroke-width="1.8"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111827">
+    <text x="8" y="118">6 cm</text>
+    <text x="155" y="38">4 cm</text>
+  </g>
+</svg>

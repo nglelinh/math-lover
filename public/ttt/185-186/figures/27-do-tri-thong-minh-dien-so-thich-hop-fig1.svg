@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" width="520" height="190">
+<rect x="0" y="0" width="520" height="190" fill="#ffffff"/>
+<polygon points="20,50 85,20 155,20 220,50 155,80 85,80" fill="#f8fafc" stroke="#0284c7" stroke-width="1.6"/>
+<line x1="85" y1="20" x2="85" y2="80" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="155" y1="20" x2="155" y2="80" stroke="#0284c7" stroke-width="1.5"/>
+<text x="60" y="55" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#0f172a">5 × 4</text>
+<text x="120" y="56" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">6</text>
+<text x="180" y="55" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#0f172a">2 + 6</text>
+<polygon points="280,50 345,20 415,20 480,50 415,80 345,80" fill="#f8fafc" stroke="#0284c7" stroke-width="1.6"/>
+<line x1="345" y1="20" x2="345" y2="80" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="415" y1="20" x2="415" y2="80" stroke="#0284c7" stroke-width="1.5"/>
+<text x="320" y="55" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#0f172a">3 × 7</text>
+<text x="380" y="56" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">8</text>
+<text x="440" y="55" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#0f172a">4 + 1</text>
+<polygon points="20,135 85,105 155,105 220,135 155,165 85,165" fill="#f8fafc" stroke="#0284c7" stroke-width="1.6"/>
+<line x1="85" y1="105" x2="85" y2="165" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="155" y1="105" x2="155" y2="165" stroke="#0284c7" stroke-width="1.5"/>
+<text x="60" y="140" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#0f172a">2 × 3</text>
+<text x="120" y="141" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">2</text>
+<text x="180" y="140" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#0f172a">1 + 1</text>
+<polygon points="280,135 345,105 415,105 480,135 415,165 345,165" fill="#f8fafc" stroke="#0284c7" stroke-width="1.6"/>
+<line x1="345" y1="105" x2="345" y2="165" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="415" y1="105" x2="415" y2="165" stroke="#0284c7" stroke-width="1.5"/>
+<text x="320" y="140" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#0f172a">8 × 2</text>
+<text x="440" y="140" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#0f172a">4 + 2</text>
+</svg>

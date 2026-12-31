@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 165">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .line-dark { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .thin { stroke: #64748b; stroke-width: 1.1; fill: none; }
+    .fill-blue { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.4; }
+    .fill-dark { fill: #0369a1; stroke: #0c4a6e; stroke-width: 1.2; }
+    .fill-gray { fill: #cbd5e1; stroke: #0284c7; stroke-width: 1.3; }
+    .label { font-family: 'Times New Roman', serif; font-size: 16px; fill: #0f172a; }
+    .label-sm { font-family: 'Times New Roman', serif; font-size: 13px; fill: #0f172a; }
+    .sans { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+    .sans-sm { font-family: Arial, sans-serif; font-size: 11px; fill: #0f172a; }
+  </style>
+
+
+  <rect x="35" y="28" width="200" height="110" class="line"/>
+  <line x1="235" y1="28" x2="35" y2="138" class="line"/>
+  <line x1="35" y1="28" x2="101.7" y2="138" class="line"/>
+  <line x1="35" y1="28" x2="168.3" y2="138" class="line"/>
+  <text x="29" y="21" class="sans">A</text>
+  <text x="232" y="21" class="sans">B</text>
+  <text x="232" y="156" class="sans">C</text>
+  <text x="29" y="156" class="sans">D</text>
+  <text x="97" y="156" class="sans">E</text>
+  <text x="164" y="156" class="sans">F</text>
+  <text x="68" y="114" class="sans">X</text>
+  <text x="113" y="86" class="sans">Y</text>
+
+</svg>

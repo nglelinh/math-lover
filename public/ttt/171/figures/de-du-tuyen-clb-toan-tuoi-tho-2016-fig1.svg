@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 338 144" width="338" height="144">
+  <rect width="338" height="144" fill="#ffffff"/>
+  <line x1="91.00" y1="30.00" x2="311.00" y2="30.00" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="311.00" y1="30.00" x2="245.00" y2="118.00" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="245.00" y1="118.00" x2="25.00" y2="118.00" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="25.00" y1="118.00" x2="91.00" y2="30.00" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="91.00" y1="30.00" x2="91.00" y2="118.00" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="245.00" y1="118.00" x2="245.00" y2="30.00" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="91.00" y="21.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">A</text>
+  <text x="245.00" y="21.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">F</text>
+  <text x="317.00" y="21.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">B</text>
+  <text x="19.00" y="134.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">D</text>
+  <text x="91.00" y="134.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">E</text>
+  <text x="245.00" y="134.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">C</text>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 178" width="296" height="178">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.25; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #0f172a; }
+  </style>
+  <rect width="296" height="178" fill="#ffffff" rx="4"/>
+  <line x1="148.0" y1="36.0" x2="36.0" y2="148.0" class="ln"/>
+  <line x1="148.0" y1="36.0" x2="260.0" y2="148.0" class="ln"/>
+  <line x1="36.0" y1="148.0" x2="260.0" y2="148.0" class="ln"/>
+  <line x1="82.4" y1="101.6" x2="213.6" y2="101.6" class="ln"/>
+  <line x1="148.0" y1="36.0" x2="148.0" y2="148.0" class="ln-thin"/>
+  <line x1="82.4" y1="101.6" x2="82.4" y2="148.0" class="ln-thin"/>
+  <line x1="82.4" y1="101.6" x2="260.0" y2="148.0" class="ln-thin"/>
+  <text x="148.0" y="26.0" text-anchor="middle" class="lbl">E'  E</text>
+  <text x="30.0" y="166.0" text-anchor="middle" class="lbl">A</text>
+  <text x="82.4" y="166.0" text-anchor="middle" class="lbl">F</text>
+  <text x="148.0" y="166.0" text-anchor="middle" class="lbl">M</text>
+  <text x="266.0" y="166.0" text-anchor="middle" class="lbl">D</text>
+  <text x="71.4" y="97.6" text-anchor="middle" class="lbl">B</text>
+  <text x="159.0" y="95.6" text-anchor="middle" class="lbl">N</text>
+  <text x="224.6" y="97.6" text-anchor="middle" class="lbl">C</text>
+</svg>

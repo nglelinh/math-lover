@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180">
+  <rect width="220" height="180" fill="#ffffff"/>
+  <rect x="35" y="25" width="144" height="108" stroke="#111827" stroke-width="1.8" fill="#f8fafc"/>
+  <g fill="#111827">
+    <!-- 5 cols x 4 rows: x = 35, 71, 107, 143, 179; y = 25, 61, 97, 133 -->
+    <circle cx="35" cy="25" r="3"/><circle cx="71" cy="25" r="3"/><circle cx="107" cy="25" r="3"/><circle cx="143" cy="25" r="3"/><circle cx="179" cy="25" r="3"/>
+    <circle cx="35" cy="61" r="3"/><circle cx="71" cy="61" r="3"/><circle cx="107" cy="61" r="3"/><circle cx="143" cy="61" r="3"/><circle cx="179" cy="61" r="3"/>
+    <circle cx="35" cy="97" r="3"/><circle cx="71" cy="97" r="3"/><circle cx="107" cy="97" r="3"/><circle cx="143" cy="97" r="3"/><circle cx="179" cy="97" r="3"/>
+    <circle cx="35" cy="133" r="3"/><circle cx="71" cy="133" r="3"/><circle cx="107" cy="133" r="3"/><circle cx="143" cy="133" r="3"/><circle cx="179" cy="133" r="3"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">
+    <text x="20" y="29">A</text><text x="186" y="29">B</text>
+    <text x="186" y="138">C</text><text x="20" y="138">D</text>
+  </g>
+</svg>

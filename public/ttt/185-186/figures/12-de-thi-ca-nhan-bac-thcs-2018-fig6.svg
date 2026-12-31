@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 140" width="360" height="140" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="360" height="140" fill="#ffffff"/>
+  <line x1="30.0" y1="104.0" x2="330.0" y2="104.0" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="150.0" y1="44.0" x2="30.0" y2="104.0" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="150.0" y1="44.0" x2="105.0" y2="104.0" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="150.0" y1="44.0" x2="230.0" y2="104.0" stroke="#0095d9" stroke-width="1.6"/>
+  <line x1="150.0" y1="44.0" x2="330.0" y2="104.0" stroke="#0095d9" stroke-width="1.6"/>
+  <text x="150.0" y="34.0" font-size="14" fill="#1a2430" text-anchor="middle">A</text>
+  <text x="30.0" y="122.0" font-size="14" fill="#1a2430" text-anchor="middle">B</text>
+  <text x="105.0" y="122.0" font-size="14" fill="#1a2430" text-anchor="middle">C</text>
+  <text x="230.0" y="122.0" font-size="14" fill="#1a2430" text-anchor="middle">D</text>
+  <text x="330.0" y="122.0" font-size="14" fill="#1a2430" text-anchor="middle">E</text>
+  <text x="67.5" y="121.0" font-size="13" fill="#1a2430" text-anchor="middle">6</text>
+  <text x="167.5" y="121.0" font-size="13" fill="#1a2430" text-anchor="middle">10</text>
+  <text x="280.0" y="121.0" font-size="13" fill="#1a2430" text-anchor="middle">8</text>
+  <text x="138.5" y="81.0" font-size="13" fill="#1a2430" text-anchor="middle">6</text>
+  <text x="180.0" y="83.0" font-size="13" fill="#1a2430" text-anchor="middle">8</text>
+</svg>

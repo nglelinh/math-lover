@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 235" width="310" height="235">
+  <rect width="310" height="235" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; text-anchor: middle; }
+  </style>
+  <line class="seg" x1="45.00" y1="82.00" x2="265.00" y2="82.00"/>
+  <line class="seg" x1="265.00" y1="82.00" x2="168.00" y2="200.00"/>
+  <line class="seg" x1="168.00" y1="200.00" x2="45.00" y2="82.00"/>
+  <line class="seg" x1="155.00" y1="82.00" x2="106.50" y2="141.00"/>
+  <line class="seg" x1="106.50" y1="141.00" x2="216.50" y2="141.00"/>
+  <line class="seg" x1="216.50" y1="141.00" x2="155.00" y2="82.00"/>
+  <line class="seg" x1="228.00" y1="38.00" x2="106.50" y2="141.00"/>
+  <line class="seg" x1="228.00" y1="38.00" x2="216.50" y2="141.00"/>
+  <text class="lbl" x="41.00" y="72.00">D</text>
+  <text class="lbl" x="155.00" y="72.00">A</text>
+  <text class="lbl" x="269.00" y="72.00">F</text>
+  <text class="lbl" x="228.00" y="28.00">G</text>
+  <text class="lbl" x="92.50" y="153.00">B</text>
+  <text class="lbl" x="230.50" y="153.00">C</text>
+  <text class="lbl" x="168.00" y="220.00">E</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 155" width="270" height="155">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: DejaVu Sans, Arial, sans-serif; text-anchor: middle; dominant-baseline: central; fill: #1a1a1a; font-size: 14px; }
+    .teal { stroke: #1f9bbf; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <line x1="35" y1="130" x2="235" y2="130" class="teal"/>
+  <path d="M 35,130 A 100,100 0 0,1 235,130" class="teal"/>
+  <polyline points="35,130 72,24 235,130" class="teal"/>
+  <polyline points="35,130 165,62 235,130" class="teal"/>
+  <text x="35" y="144">A</text>
+  <text x="235" y="144">B</text>
+  <text x="72" y="12">C</text>
+  <text x="167" y="50">D</text>
+</svg>

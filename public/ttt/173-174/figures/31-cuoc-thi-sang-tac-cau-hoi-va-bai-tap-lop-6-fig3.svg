@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 82" width="380" height="82">
+
+  <style>
+    .line { stroke: #1a5276; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a5276; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2980b9; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #2980b9; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+    .fill-soft { fill: #eaf4fb; stroke: #1a5276; stroke-width: 1.6; }
+    .pt { fill: #1a5276; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; fill: #111; }
+    .lbl-it { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; }
+    .lbl-num { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+  </style>
+
+<line class="line" x1="25" y1="46" x2="355" y2="46"/>
+<circle class="pt" cx="25" cy="46" r="2.5"/>
+<text class="lbl" x="25" y="70" text-anchor="middle">A</text>
+<path class="aux" d="M 25 46 Q 52.5 24 80 46"/>
+<text class="lbl-sm" x="52.5" y="30" text-anchor="middle">1</text>
+<circle class="pt" cx="80" cy="46" r="2.5"/>
+<text class="lbl" x="80" y="70" text-anchor="middle">B</text>
+<path class="aux" d="M 80 46 Q 107.5 24 135 46"/>
+<text class="lbl-sm" x="107.5" y="30" text-anchor="middle">1</text>
+<circle class="pt" cx="135" cy="46" r="2.5"/>
+<text class="lbl" x="135" y="70" text-anchor="middle">C</text>
+<path class="aux" d="M 135 46 Q 162.5 24 190 46"/>
+<text class="lbl-sm" x="162.5" y="30" text-anchor="middle">1</text>
+<circle class="pt" cx="190" cy="46" r="2.5"/>
+<text class="lbl" x="190" y="70" text-anchor="middle">D</text>
+<path class="aux" d="M 190 46 Q 217.5 24 245 46"/>
+<text class="lbl-sm" x="217.5" y="30" text-anchor="middle">1</text>
+<circle class="pt" cx="245" cy="46" r="2.5"/>
+<text class="lbl" x="245" y="70" text-anchor="middle">E</text>
+<path class="aux" d="M 245 46 Q 272.5 24 300 46"/>
+<text class="lbl-sm" x="272.5" y="30" text-anchor="middle">1</text>
+<circle class="pt" cx="300" cy="46" r="2.5"/>
+<text class="lbl" x="300" y="70" text-anchor="middle">F</text>
+<path class="aux" d="M 300 46 Q 327.5 24 355 46"/>
+<text class="lbl-sm" x="327.5" y="30" text-anchor="middle">1</text>
+<circle class="pt" cx="355" cy="46" r="2.5"/>
+<text class="lbl" x="355" y="70" text-anchor="middle">G</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 155" width="215" height="155">
+  <style>
+    .line { stroke: #0288d1; stroke-width: 1.5; fill: none; }
+    .thin { stroke: #0288d1; stroke-width: 1.25; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 13px; fill: #111; }
+  </style>
+  <circle class="line" cx="125.0" cy="80.0" r="58.0"/>
+  <line class="line" x1="36.8" y1="68.4" x2="182.0" y2="29.5"/>
+  <line class="thin" x1="125.0" y1="80.0" x2="70.8" y2="59.3"/>
+  <line class="thin" x1="125.0" y1="80.0" x2="161.6" y2="35.0"/>
+  <line class="thin" x1="125.0" y1="80.0" x2="116.2" y2="47.2"/>
+  <line class="thin" x1="125.0" y1="80.0" x2="141.2" y2="40.5"/>
+  <polyline points="109.4,49.0 111.3,55.7 118.0,53.9" fill="none" stroke="#111" stroke-width="1"/>
+  <text class="lbl" x="38.8" y="62.4">d</text>
+  <text class="lbl" x="60.8" y="53.3">A</text>
+  <text class="lbl" x="112.2" y="40.2">H</text>
+  <text class="lbl" x="137.2" y="33.5">P</text>
+  <text class="lbl" x="159.6" y="28.0">B</text>
+  <text class="lbl" x="121.0" y="96.0">O</text>
+</svg>

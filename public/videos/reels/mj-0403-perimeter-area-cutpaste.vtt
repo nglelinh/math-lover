@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.442
+Cùng một cuộn lưới dài hai mươi bốn mét, liệu diện tích mảnh đất quây được có luôn như nhau?
+
+2
+00:00:07.200 --> 00:00:16.831
+Khi kéo thành hình chữ nhật dài mười một mét, rộng một mét, diện tích chỉ là mười một mét vuông. Nhưng khi nắn thành hình vuông cạnh sáu mét, diện tích tăng vọt lên ba mươi sáu mét vuông.
+
+3
+00:00:18.000 --> 00:00:24.095
+Còn vì sao diện tích hình bình hành bằng đáy nhân chiều cao? Hãy cắt tam giác vuông bên trái rồi trượt sang ghép khít vào cạnh phải.
+
+4
+00:00:26.200 --> 00:00:30.052
+Ta thu được ngay một hình chữ nhật kích thước a nhân h, diện tích không hề thay đổi.
+
+5
+00:00:32.500 --> 00:00:40.543
+Với hình thoi, hai đường chéo m và n chia hình thành bốn tam giác vuông. Xoay ghép hai mảnh dưới lên trên, ta được hình chữ nhật có diện tích bằng một nửa m nhân n.
+
+6
+00:00:43.200 --> 00:00:48.376
+Tương tự, ghép hai hình thang giống hệt nhau ngược chiều lại, ta có một hình bình hành đáy a cộng b, cao h.
+
+7
+00:00:48.596 --> 00:00:53.689
+Chia đôi diện tích hình bình hành đó, ta thu ngay công thức diện tích hình thang: tổng hai đáy nhân chiều cao chia hai.

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 165" width="280" height="154">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+  </marker>
+</defs>
+<rect width="300" height="165" fill="#ffffff"/>
+
+  <path d="M 80 34 L 220 34 A 50 50 0 0 1 220 134 L 80 134 A 50 50 0 0 1 80 34 Z" fill="#f0fdf4" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="80" y1="34" x2="80" y2="134" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="220" y1="34" x2="220" y2="134" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="80" y="24" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">M</text>
+  <text x="220" y="24" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">N</text>
+  <text x="220" y="152" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">P</text>
+  <text x="80" y="152" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">Q</text>
+  <text x="150" y="24" font-family="Times New Roman, serif" font-size="13" fill="#0f172a" text-anchor="middle">y (m)</text>
+  <text x="104" y="88" font-family="Times New Roman, serif" font-size="13" fill="#0f172a" text-anchor="middle">x (m)</text>
+
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" width="220" height="170">
+  <rect width="220" height="170" fill="#ffffff"/>
+  <polygon points="110,20 30,150 190,150" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="70" y1="85" x2="150" y2="85" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="30" y1="150" x2="150" y2="85" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="190" y1="150" x2="70" y2="85" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="110" y="15" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">A</text>
+  <text x="18" y="156" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">B</text>
+  <text x="196" y="156" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">C</text>
+  <text x="56" y="87" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">D</text>
+  <text x="155" y="87" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">E</text>
+  <text x="110" y="122" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">O</text>
+</svg>

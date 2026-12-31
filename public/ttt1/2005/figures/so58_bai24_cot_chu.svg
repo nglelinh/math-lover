@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 190" width="270" height="190">
+  <rect width="270" height="190" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.5" fill="none">
+    <!-- Col 1: 6 cells -->
+    <rect x="20" y="15" width="32" height="162"/>
+    <line x1="20" y1="42" x2="52" y2="42"/><line x1="20" y1="69" x2="52" y2="69"/><line x1="20" y1="96" x2="52" y2="96"/><line x1="20" y1="123" x2="52" y2="123"/><line x1="20" y1="150" x2="52" y2="150"/>
+    <!-- Col 2 -->
+    <rect x="70" y="15" width="32" height="162"/>
+    <line x1="70" y1="42" x2="102" y2="42"/><line x1="70" y1="69" x2="102" y2="69"/><line x1="70" y1="96" x2="102" y2="96"/><line x1="70" y1="123" x2="102" y2="123"/><line x1="70" y1="150" x2="102" y2="150"/>
+    <!-- Col 3 -->
+    <rect x="120" y="15" width="32" height="162"/>
+    <line x1="120" y1="42" x2="152" y2="42"/><line x1="120" y1="69" x2="152" y2="69"/><line x1="120" y1="96" x2="152" y2="96"/><line x1="120" y1="123" x2="152" y2="123"/><line x1="120" y1="150" x2="152" y2="150"/>
+    <!-- Col 4 -->
+    <rect x="170" y="15" width="32" height="162"/>
+    <line x1="170" y1="42" x2="202" y2="42"/><line x1="170" y1="69" x2="202" y2="69"/><line x1="170" y1="96" x2="202" y2="96"/><line x1="170" y1="123" x2="202" y2="123"/><line x1="170" y1="150" x2="202" y2="150"/>
+    <!-- Col 5: 4 cells -->
+    <rect x="220" y="69" width="32" height="108"/>
+    <line x1="220" y1="96" x2="252" y2="96"/><line x1="220" y1="123" x2="252" y2="123"/><line x1="220" y1="150" x2="252" y2="150"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">
+    <text x="36" y="34">A</text><text x="36" y="61">B</text><text x="36" y="88">B</text><text x="36" y="115">B</text><text x="36" y="142">C</text><text x="36" y="169">38</text>
+    <text x="86" y="34">A</text><text x="86" y="61">A</text><text x="86" y="88">B</text><text x="86" y="115">B</text><text x="86" y="142">C</text><text x="86" y="169">36</text>
+    <text x="136" y="34">A</text><text x="136" y="61">A</text><text x="136" y="88">A</text><text x="136" y="115">B</text><text x="136" y="142">C</text><text x="136" y="169">34</text>
+    <text x="186" y="34">A</text><text x="186" y="61">B</text><text x="186" y="88">C</text><text x="186" y="115">C</text><text x="186" y="142">C</text><text x="186" y="169">28</text>
+    <text x="236" y="88">A</text><text x="236" y="115">B</text><text x="236" y="142">C</text><text x="236" y="169">X</text>
+  </g>
+</svg>

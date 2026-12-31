@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 162" width="215" height="162">
+  <style>
+    .lbl { font-family: "Times New Roman", serif; font-size: 13px; fill: #111; font-style: italic; }
+    .dim { font-family: "Times New Roman", serif; font-size: 12px; fill: #111; }
+  </style>
+  <line x1="25" y1="22" x2="25" y2="130" stroke="#0288d1" stroke-width="1"/><line x1="61" y1="22" x2="61" y2="130" stroke="#0288d1" stroke-width="1"/><line x1="97" y1="22" x2="97" y2="130" stroke="#0288d1" stroke-width="1"/><line x1="133" y1="22" x2="133" y2="130" stroke="#0288d1" stroke-width="1"/><line x1="169" y1="22" x2="169" y2="130" stroke="#0288d1" stroke-width="1"/><line x1="25" y1="22" x2="169" y2="22" stroke="#0288d1" stroke-width="1"/><line x1="25" y1="58" x2="169" y2="58" stroke="#0288d1" stroke-width="1"/><line x1="25" y1="94" x2="169" y2="94" stroke="#0288d1" stroke-width="1"/><line x1="25" y1="130" x2="169" y2="130" stroke="#0288d1" stroke-width="1"/>
+  <polyline points="25.0,130.0 25.0,94.0 61.0,94.0 61.0,58.0 73.6,58.0 73.6,40.0 115.0,40.0 115.0,22.0 169.0,22.0" fill="none" stroke="#111" stroke-width="2.2"/>
+  <line x1="25" y1="130" x2="169" y2="22" stroke="#111" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <text class="lbl" x="11" y="143">A</text>
+  <text class="lbl" x="172" y="143">B</text>
+  <text class="lbl" x="171" y="17">C</text>
+  <line x1="25" y1="141" x2="169" y2="141" stroke="#333" stroke-width="0.9"/>
+  <text class="dim" x="97" y="155" text-anchor="middle">4 m</text>
+  <line x1="178" y1="22" x2="178" y2="130" stroke="#333" stroke-width="0.9"/>
+  <text class="dim" x="195" y="80.0" text-anchor="middle">3 m</text>
+</svg>

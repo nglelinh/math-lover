@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 316 228" width="316" height="228">
+  <rect width="100%" height="100%" fill="white"/>
+  <line x1="28" y1="22" x2="288" y2="22" stroke="#aacce0" stroke-width="1.1"/>
+  <line x1="28" y1="68" x2="288" y2="68" stroke="#aacce0" stroke-width="1.1"/>
+  <line x1="28" y1="114" x2="288" y2="114" stroke="#aacce0" stroke-width="1.1"/>
+  <line x1="28" y1="160" x2="288" y2="160" stroke="#aacce0" stroke-width="1.1"/>
+  <line x1="28" y1="206" x2="288" y2="206" stroke="#aacce0" stroke-width="1.1"/>
+  <line x1="28" y1="22" x2="28" y2="206" stroke="#aacce0" stroke-width="1.1"/>
+  <line x1="80" y1="22" x2="80" y2="206" stroke="#aacce0" stroke-width="1.1"/>
+  <line x1="132" y1="22" x2="132" y2="206" stroke="#aacce0" stroke-width="1.1"/>
+  <line x1="184" y1="22" x2="184" y2="206" stroke="#aacce0" stroke-width="1.1"/>
+  <line x1="236" y1="22" x2="236" y2="206" stroke="#aacce0" stroke-width="1.1"/>
+  <line x1="288" y1="22" x2="288" y2="206" stroke="#aacce0" stroke-width="1.1"/>
+  <polyline points="28,206 80,206 80,160 132,160 132,206 184,206 184,160 236,160 236,206 288,206 288,160 288,114 236,114 236,68 288,68 288,22 236,22 184,22 184,68 184,114 132,114 132,68 132,22 80,22 28,22 28,68 80,68 80,114 28,114 28,160 28,206" fill="none" stroke="#111111" stroke-width="2.1" stroke-linejoin="round"/>
+  <circle cx="28" cy="206" r="3.5" fill="#111111"/>
+  <!-- direction arrow at start -->
+  <polygon points="56,206 48,202 48,210" fill="#111111"/>
+  <text x="10" y="220" font-family="serif" font-size="16" font-style="italic" fill="#111111">A</text>
+</svg>

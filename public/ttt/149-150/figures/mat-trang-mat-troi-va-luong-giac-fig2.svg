@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 145" width="330" height="145">
+  <rect width="330" height="145" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0095DA; stroke-width: 1.5; fill: none; stroke-dasharray: 4,3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; text-anchor: middle; }
+    .sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1A1A1A; text-anchor: middle; }
+    .sub { font-size: 11px; }
+  </style>
+  <circle class="seg" cx="35.0" cy="72.0" r="16"/>
+  <circle class="seg" cx="128.0" cy="72.0" r="12.00"/>
+  <circle class="seg" cx="278.0" cy="72.0" r="31.35"/>
+  <line class="seg" x1="35.00" y1="72.00" x2="278.00" y2="40.65"/>
+  <line class="seg" x1="35.00" y1="72.00" x2="278.00" y2="103.35"/>
+  <line class="seg" x1="128.00" y1="60.00" x2="128.00" y2="84.00"/>
+  <line class="seg" x1="278.00" y1="40.65" x2="278.00" y2="103.35"/>
+  <text class="lbl" x="30.00" y="77.00">E</text>
+  <text class="lbl" x="134.00" y="52.00">M<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="134.00" y="102.00">M<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="282.00" y="32.65">S<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="282.00" y="121.35">S<tspan class="sub" dy="3">2</tspan></text>
+</svg>

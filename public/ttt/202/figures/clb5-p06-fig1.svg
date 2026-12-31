@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250">
+  <rect width="360" height="250" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; }
+    .num { font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 600; fill: #1A1A1A; text-anchor: middle; dominant-baseline: central; }
+    .sub { font-size: 11px; }
+  </style>
+  <line class="seg" x1="102.00" y1="42.00" x2="65.00" y2="215.00"/>
+  <line class="seg" x1="65.00" y1="215.00" x2="325.00" y2="215.00"/>
+  <line class="seg" x1="325.00" y1="215.00" x2="102.00" y2="42.00"/>
+  <line class="seg" x1="30.00" y1="132.00" x2="320.00" y2="132.00"/>
+  <line class="seg" x1="65.00" y1="215.00" x2="218.01" y2="132.00"/>
+  <line class="seg" x1="325.00" y1="215.00" x2="82.75" y2="132.00"/>
+  <line class="seg" x1="102.00" y1="42.00" x2="165.65" y2="160.40"/>
+  <line class="seg" x1="82.75" y1="132.00" x2="135.11" y2="103.60"/>
+  <line class="seg" x1="135.11" y1="103.60" x2="218.01" y2="132.00"/>
+  <text class="lbl" x="102.00" y="32.00" text-anchor="middle">A</text>
+  <text class="lbl" x="63.00" y="235.00" text-anchor="middle">B</text>
+  <text class="lbl" x="327.00" y="235.00" text-anchor="middle">C</text>
+  <text class="lbl" x="72.75" y="124.00" text-anchor="middle">D</text>
+  <text class="lbl" x="226.01" y="124.00" text-anchor="middle">E</text>
+  <text class="lbl" x="308.00" y="124.00" text-anchor="middle">m</text>
+  <text class="lbl" x="145.11" y="97.60" text-anchor="middle">K</text>
+  <text class="lbl" x="140.38" y="148.00" text-anchor="middle">N</text>
+  <text class="lbl" x="167.65" y="180.40" text-anchor="middle">M</text>
+</svg>

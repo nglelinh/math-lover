@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 185 165" width="185" height="165">
+  <style>
+    .l { stroke: #008cc8; stroke-width: 1.6; fill: none; }
+    .dim { stroke: #008cc8; stroke-width: 1.2; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 13px; fill: #111; }
+  </style>
+  <rect x="66" y="86" width="64" height="64" class="l"/>
+  <polygon points="66,86 130,86 164,14" class="l"/>
+  <line x1="56" y1="86" x2="56" y2="150" class="dim"/>
+  <polyline points="53,93 56,86 59,93" class="dim"/>
+  <polyline points="53,143 56,150 59,143" class="dim"/>
+  <text x="16" y="122" class="lbl">4 cm</text>
+</svg>

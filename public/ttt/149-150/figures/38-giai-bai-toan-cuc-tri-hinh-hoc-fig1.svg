@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" width="320" height="280">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-dasharray: 4 3; }
+    .axis { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .curve { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .curve-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .node { fill: #ffffff; stroke: #0284c7; stroke-width: 1.6; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 15px; fill: #0f172a; }
+    .lbl-it { font-family: 'Times New Roman', serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect width="320" height="280" fill="#ffffff"/>
+  <circle cx="160" cy="140" r="105" class="line"/>
+  <line x1="160" y1="35" x2="160" y2="245" class="line"/>
+  <line x1="57.3" y1="162.0" x2="262.7" y2="162.0" class="line"/>
+  <line x1="77.3" y1="75.4" x2="57.3" y2="162.0" class="line"/>
+  <line x1="77.3" y1="75.4" x2="242.7" y2="204.6" class="line"/>
+  <line x1="57.3" y1="162.0" x2="242.7" y2="204.6" class="line"/>
+  <line x1="262.7" y1="162.0" x2="242.7" y2="204.6" class="line"/>
+  <line x1="242.7" y1="204.6" x2="242.7" y2="162.0" class="line"/>
+  <rect x="234.7" y="162.0" width="8" height="8" class="thin"/>
+  <text x="156" y="27" class="lbl">F</text>
+  <text x="156" y="263" class="lbl">E</text>
+  <text x="166" y="136" class="lbl">O</text>
+  <text x="146" y="178" class="lbl">K</text>
+  <text x="41.330627741278164" y="167" class="lbl">B</text>
+  <text x="269.66937225872186" y="167" class="lbl">C</text>
+  <text x="62.25887087129421" y="71.35554509080586" class="lbl">A</text>
+  <text x="248.74112912870578" y="218.6444549091941" class="lbl">D</text>
+  <text x="238.74112912870578" y="155" class="lbl">H</text>
+
+</svg>

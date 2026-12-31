@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 210">
+
+  <rect width="540" height="210" fill="#ffffff"/>
+  <!-- Left: Bai toan 1 (Triangle ABC, E=D on BC, H, K) -->
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <polygon points="30,170 250,170 115,85"/>
+    <line x1="115" y1="85" x2="170" y2="170" stroke="#dc2626"/>
+    <line x1="115" y1="85" x2="145" y2="65" stroke="#64748b" stroke-dasharray="3,2"/>
+    <line x1="170" y1="170" x2="145" y2="65" stroke="#2563eb" stroke-dasharray="4,2"/>
+    <line x1="170" y1="170" x2="185" y2="128" stroke="#2563eb" stroke-dasharray="4,2"/>
+  </g>
+  <g font-family="serif" font-size="12" fill="#1e293b">
+    <text x="18" y="175">B</text><text x="254" y="175">C</text>
+    <text x="108" y="78">A</text><text x="160" y="186">E ≡ D</text>
+    <text x="145" y="60" fill="#2563eb">H</text><text x="190" y="128" fill="#2563eb">K</text>
+    <text x="140" y="202" text-anchor="middle" font-size="11" fill="#475569">Bài toán 1</text>
+  </g>
+  <!-- Right: Bai toan 4 (Square ABCD, E on BC, J=I, G=F) -->
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <rect x="320" y="40" width="120" height="120"/>
+    <line x1="440" y1="160" x2="505" y2="160"/>
+    <line x1="320" y1="40" x2="480" y2="105" stroke="#dc2626"/>
+    <line x1="440" y1="40" x2="505" y2="160" stroke="#2563eb"/>
+    <line x1="320" y1="40" x2="440" y2="160" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  </g>
+  <g font-family="serif" font-size="12" fill="#1e293b">
+    <text x="307" y="42">A</text><text x="444" y="42">B</text>
+    <text x="438" y="175">C</text><text x="315" y="175">D</text>
+    <text x="426" y="88">E</text><text x="484" y="108" fill="#dc2626">J ≡ I</text>
+    <text x="504" y="175" fill="#2563eb">G ≡ F</text>
+    <text x="410" y="202" text-anchor="middle" font-size="11" fill="#475569">Bài toán 4</text>
+  </g>
+
+</svg>

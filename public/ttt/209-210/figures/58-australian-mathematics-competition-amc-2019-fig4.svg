@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 155" width="320" height="155">
+  <style>text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #1a202c; }</style>
+  <rect width="320" height="155" fill="#ffffff"/>
+  <!-- A=(45,120), B=(88,42), C=(160,42), D=(248,120), E=(295,120) -->
+  <polygon points="45,120 88,42 160,42 248,120" fill="none" stroke="#0088b8" stroke-width="1.8"/>
+  <line x1="45" y1="120" x2="160" y2="42" stroke="#0088b8" stroke-width="1.5"/>
+  <line x1="248" y1="120" x2="298" y2="120" stroke="#0088b8" stroke-width="1.8"/>
+  <!-- Parallel arrows -->
+  <polyline points="118,38 124,42 118,46" fill="none" stroke="#0088b8" stroke-width="1.5"/>
+  <polyline points="150,116 156,120 150,124" fill="none" stroke="#0088b8" stroke-width="1.5"/>
+  <text x="38" y="138" text-anchor="middle" font-size="15">A</text>
+  <text x="84" y="34" text-anchor="middle" font-size="15">B</text>
+  <text x="162" y="34" text-anchor="middle" font-size="15">C</text>
+  <text x="248" y="138" text-anchor="middle" font-size="15">D</text>
+  <text x="296" y="138" text-anchor="middle" font-size="15">E</text>
+  <text x="256" y="108" font-size="14">140°</text>
+</svg>

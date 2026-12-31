@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 225" width="240" height="225">
+  <rect x="0" y="0" width="240" height="225" fill="#ffffff"/>
+  <circle cx="120.00" cy="112.50" r="73.32" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="148.27" y1="44.85" x2="184.06" y2="76.83" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="184.06" y1="76.83" x2="73.75" y2="169.40" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="73.75" y1="169.40" x2="57.08" y2="74.85" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="57.08" y1="74.85" x2="148.27" y2="44.85" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="150.27" y="36.85" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">P</text>
+  <text x="195.06" y="80.83" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">Q</text>
+  <text x="69.75" y="185.40" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">R</text>
+  <text x="46.08" y="76.85" font-family="serif" font-size="14" text-anchor="middle" fill="#0f172a">S</text>
+  <text x="106.68" y="71.85" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">x</text>
+  <text x="160.17" y="73.84" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">y</text>
+  <text x="75.42" y="124.12" font-family="serif" font-size="13" text-anchor="middle" fill="#0f172a">4</text>
+  <text x="132.91" y="137.11" font-family="serif" font-size="13" text-anchor="middle" fill="#0f172a">6</text>
+  <text x="85.75" y="155.40" font-family="serif" font-size="12" text-anchor="middle" fill="#0f172a">60°</text>
+</svg>

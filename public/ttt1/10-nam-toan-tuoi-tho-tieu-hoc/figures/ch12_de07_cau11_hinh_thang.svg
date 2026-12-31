@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 145" width="225" height="145">
+  <rect width="225" height="145" fill="#ffffff"/>
+  <polygon points="35,20 115,20 195,120 35,120" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="115" y1="20" x2="115" y2="120" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="35" y1="20" x2="195" y2="120" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="35" y1="20" x2="115" y2="120" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="35" y1="120" x2="115" y2="70" stroke="#1e293b" stroke-width="1.5"/>
+  <polyline points="35,28 43,28 43,20" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <polyline points="35,112 43,112 43,120" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <polyline points="107,120 107,112 115,112" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="30" y="15" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">A</text>
+  <text x="115" y="15" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">B</text>
+  <text x="200" y="125" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">C</text>
+  <text x="28" y="135" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">D</text>
+  <text x="115" y="135" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">H</text>
+  <text x="122" y="68" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1e293b">I</text>
+  <text x="86" y="102" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#1e293b">O</text>
+</svg>

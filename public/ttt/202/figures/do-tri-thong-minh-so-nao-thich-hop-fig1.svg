@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 290" width="300" height="290">
+  <rect width="300" height="290" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; }
+    .num { font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 600; fill: #1A1A1A; text-anchor: middle; dominant-baseline: central; }
+    .sub { font-size: 11px; }
+  </style>
+  <circle class="seg" cx="150.0" cy="145.0" r="72.0"/>
+  <line class="seg" x1="222.00" y1="145.00" x2="78.00" y2="145.00"/>
+  <line class="seg" x1="200.91" y1="94.09" x2="99.09" y2="195.91"/>
+  <line class="seg" x1="150.00" y1="73.00" x2="150.00" y2="217.00"/>
+  <line class="seg" x1="99.09" y1="94.09" x2="200.91" y2="195.91"/>
+  <circle class="seg" cx="150.00" cy="45.00" r="18.0" fill="#FFFFFF"/>
+  <text class="num" x="150.00" y="45.00">13</text>
+  <circle class="seg" cx="220.71" cy="74.29" r="18.0" fill="#FFFFFF"/>
+  <text class="num" x="220.71" y="74.29">?</text>
+  <circle class="seg" cx="250.00" cy="145.00" r="18.0" fill="#FFFFFF"/>
+  <text class="num" x="250.00" y="145.00">16</text>
+  <circle class="seg" cx="220.71" cy="215.71" r="18.0" fill="#FFFFFF"/>
+  <text class="num" x="220.71" y="215.71">14</text>
+  <circle class="seg" cx="150.00" cy="245.00" r="18.0" fill="#FFFFFF"/>
+  <text class="num" x="150.00" y="245.00">11</text>
+  <circle class="seg" cx="79.29" cy="215.71" r="18.0" fill="#FFFFFF"/>
+  <text class="num" x="79.29" y="215.71">5</text>
+  <circle class="seg" cx="50.00" cy="145.00" r="18.0" fill="#FFFFFF"/>
+  <text class="num" x="50.00" y="145.00">8</text>
+  <circle class="seg" cx="79.29" cy="74.29" r="18.0" fill="#FFFFFF"/>
+  <text class="num" x="79.29" y="74.29">12</text>
+  <text class="num" x="167.22" y="103.43">4</text>
+  <text class="num" x="191.57" y="127.78">1</text>
+  <text class="num" x="191.57" y="162.22">7</text>
+  <text class="num" x="167.22" y="186.57">5</text>
+  <text class="num" x="132.78" y="186.57">8</text>
+  <text class="num" x="108.43" y="162.22">9</text>
+  <text class="num" x="108.43" y="127.78">7</text>
+  <text class="num" x="132.78" y="103.43">7</text>
+</svg>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 180" width="230" height="180">
+  <style>
+    .ln { stroke: #0284c7; stroke-width: 1.65; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .sub { font-size: 10px; }
+  </style>
+  <rect width="230" height="180" fill="#ffffff" rx="6"/>
+  <!-- Outer rectangle -->
+  <rect x="56" y="42" width="144" height="104" class="ln"/>
+  <!-- Left arc (r5) -->
+  <path d="M 56,42 A 34,52 0 0,0 56,146" class="ln"/>
+  <!-- Top-right arc (r3) -->
+  <path d="M 128,42 A 36,28 0 0,1 200,42" class="ln"/>
+  <!-- Internal segments -->
+  <line x1="128" y1="42" x2="128" y2="94" class="ln"/>
+  <line x1="56" y1="94" x2="128" y2="42" class="ln"/>
+  <line x1="56" y1="94" x2="128" y2="94" class="ln"/>
+  <line x1="56" y1="94" x2="200" y2="146" class="ln"/>
+  <!-- Small circle r6 touching O=(128,94) -->
+  <circle cx="139" cy="103" r="14.2" class="ln"/>
+  <!-- Region labels -->
+  <text x="69" y="64" class="lbl">r<tspan dy="3" class="sub">1</tspan></text>
+  <text x="104" y="84" class="lbl">r<tspan dy="3" class="sub">2</tspan></text>
+  <text x="158" y="34" class="lbl">r<tspan dy="3" class="sub">3</tspan></text>
+  <text x="163" y="72" class="lbl">r<tspan dy="3" class="sub">4</tspan></text>
+  <text x="34" y="98" class="lbl">r<tspan dy="3" class="sub">5</tspan></text>
+  <text x="134" y="107" class="lbl">r<tspan dy="3" class="sub">6</tspan></text>
+  <text x="84" y="132" class="lbl">r<tspan dy="3" class="sub">7</tspan></text>
+  <text x="123" y="166" class="lbl">r<tspan dy="3" class="sub">8</tspan></text>
+</svg>

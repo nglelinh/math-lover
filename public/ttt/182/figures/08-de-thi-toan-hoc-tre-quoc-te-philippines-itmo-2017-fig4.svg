@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 230" width="230" height="230">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+    .fill-l { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 17px; fill: #0f172a; }
+    .lbl-i { font-family: 'Times New Roman', serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 17px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+  <line x1="15" y1="15" x2="15" y2="215" class="thin"/>
+  <line x1="15" y1="15" x2="215" y2="15" class="thin"/>
+  <line x1="35" y1="15" x2="35" y2="215" class="thin"/>
+  <line x1="15" y1="35" x2="215" y2="35" class="thin"/>
+  <line x1="55" y1="15" x2="55" y2="215" class="thin"/>
+  <line x1="15" y1="55" x2="215" y2="55" class="thin"/>
+  <line x1="75" y1="15" x2="75" y2="215" class="thin"/>
+  <line x1="15" y1="75" x2="215" y2="75" class="thin"/>
+  <line x1="95" y1="15" x2="95" y2="215" class="thin"/>
+  <line x1="15" y1="95" x2="215" y2="95" class="thin"/>
+  <line x1="115" y1="15" x2="115" y2="215" class="thin"/>
+  <line x1="15" y1="115" x2="215" y2="115" class="thin"/>
+  <line x1="135" y1="15" x2="135" y2="215" class="thin"/>
+  <line x1="15" y1="135" x2="215" y2="135" class="thin"/>
+  <line x1="155" y1="15" x2="155" y2="215" class="thin"/>
+  <line x1="15" y1="155" x2="215" y2="155" class="thin"/>
+  <line x1="175" y1="15" x2="175" y2="215" class="thin"/>
+  <line x1="15" y1="175" x2="215" y2="175" class="thin"/>
+  <line x1="195" y1="15" x2="195" y2="215" class="thin"/>
+  <line x1="15" y1="195" x2="215" y2="195" class="thin"/>
+  <line x1="215" y1="15" x2="215" y2="215" class="thin"/>
+  <line x1="15" y1="215" x2="215" y2="215" class="thin"/>
+
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 175" width="460" height="175">
+  <rect width="460" height="175" fill="#ffffff"/>
+  <path d="M 178 16 Q 230 42 282 16" fill="none" stroke="#888" stroke-width="1.6"/>
+<g transform="translate(200,27) rotate(14) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">K</text></g>
+<g transform="translate(220,32) rotate(5) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">A</text></g>
+<g transform="translate(240,32) rotate(-5) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">T</text></g>
+<g transform="translate(260,27) rotate(-14) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#1a1a1a">E</text></g>
+  <text x="18" y="88" font-family="Arial,sans-serif" font-size="14" fill="#1a1a1a">(A)</text>
+  <path d="M 44 74 Q 96 100 148 74" fill="none" stroke="#888" stroke-width="1.6"/>
+<g transform="translate(66,85) rotate(14) scale(-1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">E</text></g>
+<g transform="translate(86,90) rotate(5) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">T</text></g>
+<g transform="translate(106,90) rotate(-5) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">A</text></g>
+<g transform="translate(126,85) rotate(-14) scale(-1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#1a1a1a">K</text></g>
+  <text x="166" y="88" font-family="Arial,sans-serif" font-size="14" fill="#1a1a1a">(B)</text>
+  <path d="M 192 74 Q 244 100 296 74" fill="none" stroke="#888" stroke-width="1.6"/>
+<g transform="translate(214,85) rotate(14) scale(-1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">K</text></g>
+<g transform="translate(234,90) rotate(5) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">A</text></g>
+<g transform="translate(254,90) rotate(-5) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">T</text></g>
+<g transform="translate(274,85) rotate(-14) scale(-1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#1a1a1a">E</text></g>
+  <text x="314" y="88" font-family="Arial,sans-serif" font-size="14" fill="#1a1a1a">(C)</text>
+  <path d="M 340 74 Q 392 100 444 74" fill="none" stroke="#888" stroke-width="1.6"/>
+<g transform="translate(362,85) rotate(14) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">E</text></g>
+<g transform="translate(382,90) rotate(5) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">T</text></g>
+<g transform="translate(402,90) rotate(-5) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">A</text></g>
+<g transform="translate(422,85) rotate(-14) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#1a1a1a">K</text></g>
+  <text x="86" y="146" font-family="Arial,sans-serif" font-size="14" fill="#1a1a1a">(D)</text>
+  <path d="M 112 132 Q 164 158 216 132" fill="none" stroke="#888" stroke-width="1.6"/>
+<g transform="translate(134,143) rotate(14) scale(1,-1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">K</text></g>
+<g transform="translate(154,148) rotate(5) scale(1,-1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">A</text></g>
+<g transform="translate(174,148) rotate(-5) scale(1,-1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">T</text></g>
+<g transform="translate(194,143) rotate(-14) scale(1,-1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#1a1a1a">E</text></g>
+  <text x="242" y="146" font-family="Arial,sans-serif" font-size="14" fill="#1a1a1a">(E)</text>
+  <path d="M 268 132 Q 320 158 372 132" fill="none" stroke="#888" stroke-width="1.6"/>
+<g transform="translate(290,143) rotate(14) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">E</text></g>
+<g transform="translate(310,148) rotate(5) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">T</text></g>
+<g transform="translate(330,148) rotate(-5) scale(1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#0095d9">A</text></g>
+<g transform="translate(350,143) rotate(-14) scale(-1,1)"><text x="0" y="6" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#1a1a1a">K</text></g>
+</svg>

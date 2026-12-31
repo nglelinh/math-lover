@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 220" width="310" height="220">
+<rect x="0" y="0" width="310" height="220" fill="#ffffff"/>
+<polyline points="45.00,175.00 55.00,175.00 55.00,185.00" fill="none" stroke="#0284c7" stroke-width="1.2"/><text x="53" y="72" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#0f172a">1</text><text x="248" y="178" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#0f172a">1</text><text x="132" y="122" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#0f172a">2</text><text x="172" y="122" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#0f172a">1</text>
+<line x1="45.00" y1="185.00" x2="45.00" y2="45.00" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="45.00" y1="185.00" x2="265.00" y2="185.00" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="45.00" y1="45.00" x2="265.00" y2="185.00" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="265.00" y1="185.00" x2="265.00" y2="45.00" stroke="#0284c7" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="45.00" y1="185.00" x2="265.00" y2="45.00" stroke="#0f766e" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="45.00" cy="185.00" r="2.4" fill="#0f172a"/>
+<circle cx="45.00" cy="45.00" r="2.4" fill="#0f172a"/>
+<circle cx="265.00" cy="185.00" r="2.4" fill="#0f172a"/>
+<circle cx="265.00" cy="45.00" r="2.4" fill="#0f172a"/>
+<circle cx="155.00" cy="115.00" r="2.4" fill="#0f172a"/>
+<text x="35.00" y="203.00" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">A</text>
+<text x="35.00" y="37.00" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">B</text>
+<text x="261.00" y="203.00" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">C</text>
+<text x="261.00" y="37.00" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">D</text>
+<text x="149.00" y="103.00" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">M</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 132" width="300" height="132">
+  <style>
+    .l { stroke: #008cc8; stroke-width: 1.5; fill: none; }
+  </style>
+  <rect x="16" y="84" width="34" height="34" class="l"/>
+  <rect x="82" y="50" width="34" height="34" class="l"/>
+  <rect x="116" y="50" width="34" height="34" class="l"/>
+  <rect x="82" y="84" width="34" height="34" class="l"/>
+  <rect x="116" y="84" width="34" height="34" class="l"/>
+  <rect x="182" y="16" width="34" height="34" class="l"/>
+  <rect x="216" y="16" width="34" height="34" class="l"/>
+  <rect x="250" y="16" width="34" height="34" class="l"/>
+  <rect x="182" y="50" width="34" height="34" class="l"/>
+  <rect x="216" y="50" width="34" height="34" class="l"/>
+  <rect x="250" y="50" width="34" height="34" class="l"/>
+  <rect x="182" y="84" width="34" height="34" class="l"/>
+  <rect x="216" y="84" width="34" height="34" class="l"/>
+  <rect x="250" y="84" width="34" height="34" class="l"/>
+</svg>

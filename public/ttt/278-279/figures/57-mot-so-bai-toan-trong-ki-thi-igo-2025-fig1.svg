@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210">
+  <style>
+    .s { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+    .gr { font-family: "Times New Roman", serif; font-size: 13px; fill: #0f172a; font-style: italic; }
+  </style>
+  <polygon points="137.5,32.1 55.0,175.0 220.0,175.0" class="s"/>
+  <circle cx="78.1" cy="135.0" r="46.2" class="s"/>
+  <circle cx="187.7" cy="119.1" r="64.6" class="s"/>
+  <line x1="78.1" y1="135.0" x2="187.7" y2="119.1" class="s"/>
+  <line x1="55.0" y1="175.0" x2="123.8" y2="128.4" class="s"/>
+  <line x1="220.0" y1="175.0" x2="123.8" y2="128.4" class="s"/>
+  <circle cx="78.1" cy="135.0" r="2.2" fill="#0f172a"/>
+  <circle cx="187.7" cy="119.1" r="2.2" fill="#0f172a"/>
+  <circle cx="123.8" cy="128.4" r="2.2" fill="#0f172a"/>
+  <text x="132.5" y="24.1" class="lbl">A</text>
+  <text x="41.0" y="189.0" class="lbl">B</text>
+  <text x="226.0" y="189.0" class="lbl">C</text>
+  <text x="60.1" y="138.0" class="lbl">O<tspan dy="3" font-size="11">1</tspan></text>
+  <text x="193.7" y="115.1" class="lbl">O<tspan dy="3" font-size="11">2</tspan></text>
+  <text x="121.8" y="119.4" class="lbl">P</text>
+  <text x="69.0" y="165.0" class="gr">α</text>
+  <text x="198.0" y="163.0" class="gr">β</text>
+</svg>

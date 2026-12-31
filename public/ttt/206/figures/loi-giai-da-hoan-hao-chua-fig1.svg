@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 210" width="310" height="210">
+  <rect width="310" height="210" fill="#ffffff"/>
+  <line x1="45.00" y1="175.00" x2="45.00" y2="35.00" stroke="#0284c7" stroke-width="1.7"/>
+  <line x1="45.00" y1="175.00" x2="275.00" y2="175.00" stroke="#0284c7" stroke-width="1.7"/>
+  <line x1="45.00" y1="35.00" x2="275.00" y2="175.00" stroke="#0284c7" stroke-width="1.7"/>
+  <line x1="45.00" y1="107.80" x2="164.60" y2="107.80" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="164.60" y1="107.80" x2="164.60" y2="175.00" stroke="#0284c7" stroke-width="1.4"/>
+  <path d="M 55.0,175.0 L 55.0,165.0 L 45.0,165.0" fill="none" stroke="#0284c7" stroke-width="1.1"/>
+  <circle cx="45.00" cy="175.00" r="2.3" fill="#0f172a"/>
+  <circle cx="45.00" cy="35.00" r="2.3" fill="#0f172a"/>
+  <circle cx="275.00" cy="175.00" r="2.3" fill="#0f172a"/>
+  <circle cx="45.00" cy="107.80" r="2.3" fill="#0f172a"/>
+  <circle cx="164.60" cy="107.80" r="2.3" fill="#0f172a"/>
+  <circle cx="164.60" cy="175.00" r="2.3" fill="#0f172a"/>
+  <text x="35.00" y="191.00" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">A</text>
+  <text x="45.00" y="25.00" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">B</text>
+  <text x="287.00" y="191.00" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">C</text>
+  <text x="31.00" y="112.80" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">M</text>
+  <text x="174.60" y="99.80" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">P</text>
+  <text x="164.60" y="193.00" font-family="serif" font-style="italic" font-size="14" fill="#0f172a" text-anchor="middle">N</text>
+</svg>

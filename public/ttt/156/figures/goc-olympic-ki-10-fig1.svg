@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 208" width="310" height="208">
+  <defs>
+    <style>
+      .line { fill: none; stroke: #0284c7; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+      .aux { fill: none; stroke: #0369a1; stroke-width: 1.4; }
+      .shade { fill: #7dd3fc; fill-opacity: 0.65; stroke: #0284c7; stroke-width: 1.6; stroke-linejoin: round; }
+      .pt { fill: #0f172a; }
+      .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+      .cap { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #0f172a; }
+    </style>
+  </defs>
+  <rect width="310" height="208" fill="#ffffff"/>
+  <line x1="40.0" y1="175.0" x2="275.0" y2="175.0" class="line"/>
+  <line x1="130.0" y1="85.0" x2="40.0" y2="175.0" class="line"/>
+  <line x1="105.36" y1="69.70" x2="275.0" y2="175.0" class="line"/>
+  <line x1="40.0" y1="175.0" x2="105.36" y2="69.70" class="line"/>
+  <line x1="130.0" y1="85.0" x2="130.0" y2="175.0" class="aux"/>
+  <line x1="105.36" y1="69.70" x2="130.0" y2="175.0" class="aux"/>
+  <line x1="130.0" y1="175.0" x2="235.30" y2="150.36" class="aux"/>
+  <circle cx="130.0" cy="85.0" r="2.3" class="pt"/>
+  <circle cx="40.0" cy="175.0" r="2.3" class="pt"/>
+  <circle cx="275.0" cy="175.0" r="2.3" class="pt"/>
+  <circle cx="130.0" cy="175.0" r="2.3" class="pt"/>
+  <circle cx="105.36" cy="69.70" r="2.3" class="pt"/>
+  <circle cx="235.30" cy="150.36" r="2.3" class="pt"/>
+  <text x="135.0" y="78.0" class="lbl">A</text>
+  <text x="34.0" y="193.0" class="lbl">B</text>
+  <text x="273.0" y="193.0" class="lbl">C</text>
+  <text x="125.0" y="193.0" class="lbl">H</text>
+  <text x="99.4" y="60.7" class="lbl">K</text>
+  <text x="238.3" y="141.4" class="lbl">D</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 155" width="680" height="155">
+  <style>
+    .edge { stroke: #0284c7; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .node { fill: #0369a1; }
+    .lbl { font-family: "Source Sans 3", Arial, sans-serif; font-size: 16px; fill: #0f172a; text-anchor: middle; }
+  </style>
+
+  <!-- a) 2 vertices, 1 edge -->
+  <g transform="translate(20, 0)">
+    <line class="edge" x1="20" y1="95" x2="110" y2="95"/>
+    <circle class="node" cx="20" cy="95" r="3.8"/>
+    <circle class="node" cx="110" cy="95" r="3.8"/>
+    <text class="lbl" x="65" y="138">a)</text>
+  </g>
+
+  <!-- b) 2 vertices, 1 edge + 1 self-loop -->
+  <g transform="translate(175, 0)">
+    <line class="edge" x1="15" y1="88" x2="95" y2="88"/>
+    <circle class="edge" cx="118" cy="88" r="23"/>
+    <circle class="node" cx="15" cy="88" r="3.8"/>
+    <circle class="node" cx="95" cy="88" r="3.8"/>
+    <text class="lbl" x="72" y="138">b)</text>
+  </g>
+
+  <!-- c) 3 vertices, 2 edges + 1 self-loop -->
+  <g transform="translate(345, 0)">
+    <line class="edge" x1="15" y1="45" x2="95" y2="45"/>
+    <line class="edge" x1="95" y1="45" x2="55" y2="108"/>
+    <circle class="edge" cx="117" cy="45" r="22"/>
+    <circle class="node" cx="15" cy="45" r="3.8"/>
+    <circle class="node" cx="95" cy="45" r="3.8"/>
+    <circle class="node" cx="55" cy="108" r="3.8"/>
+    <text class="lbl" x="75" y="138">c)</text>
+  </g>
+
+  <!-- d) 3 vertices, 2 straight edges + 1 curved parallel edge + 1 self-loop -->
+  <g transform="translate(515, 0)">
+    <line class="edge" x1="15" y1="45" x2="95" y2="45"/>
+    <line class="edge" x1="95" y1="45" x2="55" y2="108"/>
+    <path class="edge" d="M 95,45 Q 108,88 55,108"/>
+    <circle class="edge" cx="117" cy="45" r="22"/>
+    <circle class="node" cx="15" cy="45" r="3.8"/>
+    <circle class="node" cx="95" cy="45" r="3.8"/>
+    <circle class="node" cx="55" cy="108" r="3.8"/>
+    <text class="lbl" x="75" y="138">d)</text>
+  </g>
+</svg>

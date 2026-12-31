@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 182" width="280" height="182">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 11px; fill: #1e293b; font-weight: 500; }
+    .sub { font-size: 9px; }
+    .ln { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circ { stroke: #0284c7; stroke-width: 1.45; fill: none; }
+    .ra { stroke: #0284c7; stroke-width: 1.05; fill: none; }
+    .dot { fill: #0284c7; }
+  </style>
+  <rect width="280" height="182" fill="#ffffff" rx="4"/>
+  <polygon points="95.0,24.0 44.0,158.0 248.0,158.0" class="ln"/>
+  <line x1="142.0" y1="114.0" x2="95.0" y2="24.0" class="ln-thin"/>
+  <line x1="142.0" y1="114.0" x2="44.0" y2="158.0" class="ln-thin"/>
+  <line x1="142.0" y1="114.0" x2="248.0" y2="158.0" class="ln-thin"/>
+  <text x="95.0" y="17.0" text-anchor="middle" class="lbl">A</text>
+  <text x="36.0" y="172.0" text-anchor="middle" class="lbl">B</text>
+  <text x="256.0" y="172.0" text-anchor="middle" class="lbl">C</text>
+  <text x="144.0" y="129.0" text-anchor="middle" class="lbl">O</text>
+</svg>

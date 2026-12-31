@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 265" width="290" height="265">
+  <style>
+    .lbl { font-family: "Arial", "Helvetica", sans-serif; font-size: 14px; fill: #1a202c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="130.0" y1="35.0" x2="252.0" y2="125.0" stroke="#8b2252" stroke-width="1.5"/>
+  <line x1="252.0" y1="125.0" x2="40.8" y2="246.2" stroke="#8b2252" stroke-width="1.5"/>
+  <line x1="130.0" y1="35.0" x2="40.8" y2="246.2" stroke="#8b2252" stroke-width="1.5"/>
+  <line x1="130.0" y1="35.0" x2="130.0" y2="246.2" stroke="#8b2252" stroke-width="1.5"/>
+  <line x1="40.8" y1="125.0" x2="252.0" y2="125.0" stroke="#8b2252" stroke-width="1.5"/>
+  <line x1="40.8" y1="246.2" x2="130.0" y2="246.2" stroke="#8b2252" stroke-width="1.5"/>
+  <line x1="40.8" y1="246.2" x2="40.8" y2="125.0" stroke="#8b2252" stroke-width="1.5"/>
+  <line x1="130.0" y1="195.0" x2="92.0" y2="125.0" stroke="#8b2252" stroke-width="1.5"/>
+  <text x="125.0" y="27.0" class="lbl">A</text>
+  <text x="259.0" y="130.0" class="lbl">B</text>
+  <text x="136.0" y="205.0" class="lbl">C</text>
+  <text x="79.0" y="118.0" class="lbl">D</text>
+  <text x="136.0" y="119.0" class="lbl">O</text>
+  <text x="30.8" y="117.0" class="lbl">F</text>
+  <text x="34.8" y="264.2" class="lbl">M</text>
+  <text x="125.0" y="264.2" class="lbl">E</text>
+
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" width="200" height="190">
+  <style>
+    .num { font-family: Arial, sans-serif; font-size: 16px; fill: #111; font-weight: bold; }
+  </style>
+  <polygon points="100.0,17.0 167.5,56.0 167.5,134.0 100.0,173.0 32.5,134.0 32.5,56.0" fill="#f7fbfe" stroke="#1a5276" stroke-width="1.6"/>
+  <line x1="100.0" y1="95.0" x2="100.0" y2="17.0" stroke="#1a5276" stroke-width="1.4"/><line x1="100.0" y1="95.0" x2="167.5" y2="56.0" stroke="#1a5276" stroke-width="1.4"/><line x1="100.0" y1="95.0" x2="167.5" y2="134.0" stroke="#1a5276" stroke-width="1.4"/><line x1="100.0" y1="95.0" x2="100.0" y2="173.0" stroke="#1a5276" stroke-width="1.4"/><line x1="100.0" y1="95.0" x2="32.5" y2="134.0" stroke="#1a5276" stroke-width="1.4"/><line x1="100.0" y1="95.0" x2="32.5" y2="56.0" stroke="#1a5276" stroke-width="1.4"/>
+  <text class="num" x="78.0" y="62.9" text-anchor="middle">61</text><text class="num" x="122.0" y="62.9" text-anchor="middle">52</text><text class="num" x="144.0" y="101.0" text-anchor="middle">63</text><text class="num" x="122.0" y="139.1" text-anchor="middle">94</text><text class="num" x="78.0" y="139.1" text-anchor="middle">?</text><text class="num" x="56.0" y="101.0" text-anchor="middle">18</text>
+</svg>

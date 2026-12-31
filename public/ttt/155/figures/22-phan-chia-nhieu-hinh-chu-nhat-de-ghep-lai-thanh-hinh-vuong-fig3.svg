@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 280" width="265" height="280">
+  <rect width="265" height="280" fill="#ffffff"/>
+  <line x1="45.0" y1="190.0" x2="210.0" y2="190.0" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="45.0" y1="190.0" x2="45.0" y2="90.0" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="45.0" y1="90.0" x2="145.0" y2="90.0" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="145.0" y1="190.0" x2="145.0" y2="25.0" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="210.0" y1="190.0" x2="210.0" y2="125.0" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="145.0" y1="125.0" x2="210.0" y2="125.0" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="45.0" y1="90.0" x2="139.7" y2="235.7" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="145.0" y1="25.0" x2="239.7" y2="170.7" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="110.0" y1="255.0" x2="239.7" y2="170.7" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="45.0" y1="155.0" x2="174.7" y2="70.7" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="110.0" y1="190.0" x2="110.0" y2="255.0" stroke="#0b77b7" stroke-width="1.4"/>
+  <text x="40.0" y="206.0" font-family="sans-serif" font-size="13" fill="#111">A</text>
+  <text x="99.0" y="206.0" font-family="sans-serif" font-size="13" fill="#111">P</text>
+  <text x="132.0" y="206.0" font-family="sans-serif" font-size="13" fill="#111">B=E</text>
+  <text x="213.0" y="206.0" font-family="sans-serif" font-size="13" fill="#111">F</text>
+  <text x="40.0" y="84.0" font-family="sans-serif" font-size="13" fill="#111">D</text>
+  <text x="131.0" y="86.0" font-family="sans-serif" font-size="13" fill="#111">C</text>
+  <text x="131.0" y="130.0" font-family="sans-serif" font-size="13" fill="#111">H</text>
+  <text x="215.0" y="122.0" font-family="sans-serif" font-size="13" fill="#111">G</text>
+  <text x="140.0" y="18.0" font-family="sans-serif" font-size="13" fill="#111">Q</text>
+  <text x="31.0" y="160.0" font-family="sans-serif" font-size="13" fill="#111">S</text>
+  <text x="77.7" y="149.7" font-family="sans-serif" font-size="13" fill="#111">K</text>
+  <text x="179.7" y="67.7" font-family="sans-serif" font-size="13" fill="#111">J</text>
+  <text x="105.0" y="270.0" font-family="sans-serif" font-size="13" fill="#111">V</text>
+  <text x="143.7" y="249.7" font-family="sans-serif" font-size="13" fill="#111">M</text>
+  <text x="245.7" y="174.7" font-family="sans-serif" font-size="13" fill="#111">N</text>
+</svg>

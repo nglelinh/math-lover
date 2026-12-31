@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 148" width="610" height="148" role="img" aria-label="Cách phủ các bảng 2x3, 3x2, 7x12 và 5x9 bằng Tromino L">
+  <style>
+    .cell { stroke: #1e293b; stroke-width: 1.4; }
+    .thin { stroke: #64748b; stroke-width: 0.9; fill: none; }
+    .thick { stroke: #0f172a; stroke-width: 2.2; fill: none; }
+    .lbl { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+    .num { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect class="cell" x="20" y="30" width="26" height="26" fill="#ffffff"/>
+  <rect class="cell" x="46" y="30" width="26" height="26" fill="#ef4444"/>
+  <rect class="cell" x="72" y="30" width="26" height="26" fill="#ef4444"/>
+  <rect class="cell" x="20" y="56" width="26" height="26" fill="#ffffff"/>
+  <rect class="cell" x="46" y="56" width="26" height="26" fill="#ffffff"/>
+  <rect class="cell" x="72" y="56" width="26" height="26" fill="#ef4444"/>
+  <text class="lbl" x="59.0" y="104">Bảng 2 × 3</text>
+  <rect class="cell" x="135" y="18" width="26" height="26" fill="#ef4444"/>
+  <rect class="cell" x="161" y="18" width="26" height="26" fill="#ef4444"/>
+  <rect class="cell" x="135" y="44" width="26" height="26" fill="#ffffff"/>
+  <rect class="cell" x="161" y="44" width="26" height="26" fill="#ef4444"/>
+  <rect class="cell" x="135" y="70" width="26" height="26" fill="#ffffff"/>
+  <rect class="cell" x="161" y="70" width="26" height="26" fill="#ffffff"/>
+  <text class="lbl" x="161" y="118">Bảng 3 × 2</text>
+  <rect class="cell" x="225" y="18" width="75" height="62" fill="#f8b4b4"/>
+  <rect class="cell" x="300" y="18" width="75" height="62" fill="#f8b4b4"/>
+  <rect class="cell" x="225" y="80" width="150" height="26" fill="#ef4444"/>
+  <text class="num" x="262.5" y="49">5 × 6</text>
+  <text class="num" x="337.5" y="49">5 × 6</text>
+  <text class="num" x="300" y="93" fill="#ffffff">2 × n</text>
+  <text class="lbl" x="300" y="126">Bảng 7 × 12 với n = 12</text>
+  <rect x="410" y="16" width="20" height="20" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="430" y="16" width="20" height="20" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="450" y="16" width="20" height="20" fill="#fecaca" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="470" y="16" width="20" height="20" fill="#fce7f3" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="490" y="16" width="20" height="20" fill="#fce7f3" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="510" y="16" width="20" height="20" fill="#fef3c7" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="530" y="16" width="20" height="20" fill="#fef3c7" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="550" y="16" width="20" height="20" fill="#ede9fe" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="570" y="16" width="20" height="20" fill="#ede9fe" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="410" y="36" width="20" height="20" fill="#fee2e2" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="430" y="36" width="20" height="20" fill="#fecaca" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="450" y="36" width="20" height="20" fill="#fecaca" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="470" y="36" width="20" height="20" fill="#fbcfe8" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="490" y="36" width="20" height="20" fill="#fce7f3" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="510" y="36" width="20" height="20" fill="#fde68a" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="530" y="36" width="20" height="20" fill="#fef3c7" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="550" y="36" width="20" height="20" fill="#ddd6fe" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="570" y="36" width="20" height="20" fill="#ede9fe" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="410" y="56" width="20" height="20" fill="#e0f2fe" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="430" y="56" width="20" height="20" fill="#e0f2fe" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="450" y="56" width="20" height="20" fill="#fbcfe8" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="470" y="56" width="20" height="20" fill="#fbcfe8" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="490" y="56" width="20" height="20" fill="#ffedd5" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="510" y="56" width="20" height="20" fill="#fde68a" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="530" y="56" width="20" height="20" fill="#fde68a" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="550" y="56" width="20" height="20" fill="#ddd6fe" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="570" y="56" width="20" height="20" fill="#ddd6fe" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="410" y="76" width="20" height="20" fill="#e0f2fe" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="430" y="76" width="20" height="20" fill="#bae6fd" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="450" y="76" width="20" height="20" fill="#fed7aa" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="470" y="76" width="20" height="20" fill="#ffedd5" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="490" y="76" width="20" height="20" fill="#ffedd5" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="510" y="76" width="20" height="20" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="530" y="76" width="20" height="20" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="550" y="76" width="20" height="20" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="570" y="76" width="20" height="20" fill="#bbf7d0" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="410" y="96" width="20" height="20" fill="#bae6fd" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="430" y="96" width="20" height="20" fill="#bae6fd" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="450" y="96" width="20" height="20" fill="#fed7aa" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="470" y="96" width="20" height="20" fill="#fed7aa" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="490" y="96" width="20" height="20" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="510" y="96" width="20" height="20" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="530" y="96" width="20" height="20" fill="#dcfce7" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="550" y="96" width="20" height="20" fill="#bbf7d0" stroke="#cbd5e1" stroke-width="0.8"/>
+  <rect x="570" y="96" width="20" height="20" fill="#bbf7d0" stroke="#cbd5e1" stroke-width="0.8"/>
+  <line class="thick" x1="410" y1="16" x2="430" y2="16"/>
+  <line class="thick" x1="410" y1="16" x2="410" y2="36"/>
+  <line class="thick" x1="430" y1="16" x2="450" y2="16"/>
+  <line class="thick" x1="430" y1="36" x2="450" y2="36"/>
+  <line class="thick" x1="450" y1="16" x2="450" y2="36"/>
+  <line class="thick" x1="450" y1="16" x2="470" y2="16"/>
+  <line class="thick" x1="450" y1="16" x2="450" y2="36"/>
+  <line class="thick" x1="470" y1="16" x2="470" y2="36"/>
+  <line class="thick" x1="470" y1="16" x2="490" y2="16"/>
+  <line class="thick" x1="470" y1="36" x2="490" y2="36"/>
+  <line class="thick" x1="470" y1="16" x2="470" y2="36"/>
+  <line class="thick" x1="490" y1="16" x2="510" y2="16"/>
+  <line class="thick" x1="510" y1="16" x2="510" y2="36"/>
+  <line class="thick" x1="510" y1="16" x2="530" y2="16"/>
+  <line class="thick" x1="510" y1="36" x2="530" y2="36"/>
+  <line class="thick" x1="510" y1="16" x2="510" y2="36"/>
+  <line class="thick" x1="530" y1="16" x2="550" y2="16"/>
+  <line class="thick" x1="550" y1="16" x2="550" y2="36"/>
+  <line class="thick" x1="550" y1="16" x2="570" y2="16"/>
+  <line class="thick" x1="550" y1="36" x2="570" y2="36"/>
+  <line class="thick" x1="550" y1="16" x2="550" y2="36"/>
+  <line class="thick" x1="570" y1="16" x2="590" y2="16"/>
+  <line class="thick" x1="590" y1="16" x2="590" y2="36"/>
+  <line class="thick" x1="410" y1="56" x2="430" y2="56"/>
+  <line class="thick" x1="410" y1="36" x2="410" y2="56"/>
+  <line class="thick" x1="430" y1="36" x2="430" y2="56"/>
+  <line class="thick" x1="430" y1="36" x2="450" y2="36"/>
+  <line class="thick" x1="430" y1="56" x2="450" y2="56"/>
+  <line class="thick" x1="430" y1="36" x2="430" y2="56"/>
+  <line class="thick" x1="450" y1="56" x2="470" y2="56"/>
+  <line class="thick" x1="470" y1="36" x2="470" y2="56"/>
+  <line class="thick" x1="470" y1="36" x2="490" y2="36"/>
+  <line class="thick" x1="470" y1="36" x2="470" y2="56"/>
+  <line class="thick" x1="490" y1="36" x2="490" y2="56"/>
+  <line class="thick" x1="490" y1="56" x2="510" y2="56"/>
+  <line class="thick" x1="490" y1="36" x2="490" y2="56"/>
+  <line class="thick" x1="510" y1="36" x2="510" y2="56"/>
+  <line class="thick" x1="510" y1="36" x2="530" y2="36"/>
+  <line class="thick" x1="510" y1="36" x2="510" y2="56"/>
+  <line class="thick" x1="530" y1="36" x2="530" y2="56"/>
+  <line class="thick" x1="530" y1="56" x2="550" y2="56"/>
+  <line class="thick" x1="530" y1="36" x2="530" y2="56"/>
+  <line class="thick" x1="550" y1="36" x2="550" y2="56"/>
+  <line class="thick" x1="550" y1="36" x2="570" y2="36"/>
+  <line class="thick" x1="550" y1="36" x2="550" y2="56"/>
+  <line class="thick" x1="570" y1="36" x2="570" y2="56"/>
+  <line class="thick" x1="570" y1="56" x2="590" y2="56"/>
+  <line class="thick" x1="570" y1="36" x2="570" y2="56"/>
+  <line class="thick" x1="590" y1="36" x2="590" y2="56"/>
+  <line class="thick" x1="410" y1="56" x2="430" y2="56"/>
+  <line class="thick" x1="410" y1="56" x2="410" y2="76"/>
+  <line class="thick" x1="430" y1="56" x2="450" y2="56"/>
+  <line class="thick" x1="430" y1="76" x2="450" y2="76"/>
+  <line class="thick" x1="450" y1="56" x2="450" y2="76"/>
+  <line class="thick" x1="450" y1="56" x2="470" y2="56"/>
+  <line class="thick" x1="450" y1="76" x2="470" y2="76"/>
+  <line class="thick" x1="450" y1="56" x2="450" y2="76"/>
+  <line class="thick" x1="470" y1="76" x2="490" y2="76"/>
+  <line class="thick" x1="490" y1="56" x2="490" y2="76"/>
+  <line class="thick" x1="490" y1="56" x2="510" y2="56"/>
+  <line class="thick" x1="490" y1="56" x2="490" y2="76"/>
+  <line class="thick" x1="510" y1="56" x2="510" y2="76"/>
+  <line class="thick" x1="510" y1="76" x2="530" y2="76"/>
+  <line class="thick" x1="510" y1="56" x2="510" y2="76"/>
+  <line class="thick" x1="530" y1="56" x2="550" y2="56"/>
+  <line class="thick" x1="530" y1="76" x2="550" y2="76"/>
+  <line class="thick" x1="550" y1="56" x2="550" y2="76"/>
+  <line class="thick" x1="550" y1="76" x2="570" y2="76"/>
+  <line class="thick" x1="550" y1="56" x2="550" y2="76"/>
+  <line class="thick" x1="570" y1="56" x2="590" y2="56"/>
+  <line class="thick" x1="570" y1="76" x2="590" y2="76"/>
+  <line class="thick" x1="590" y1="56" x2="590" y2="76"/>
+  <line class="thick" x1="410" y1="96" x2="430" y2="96"/>
+  <line class="thick" x1="410" y1="76" x2="410" y2="96"/>
+  <line class="thick" x1="430" y1="76" x2="430" y2="96"/>
+  <line class="thick" x1="430" y1="76" x2="450" y2="76"/>
+  <line class="thick" x1="430" y1="76" x2="430" y2="96"/>
+  <line class="thick" x1="450" y1="76" x2="450" y2="96"/>
+  <line class="thick" x1="450" y1="76" x2="470" y2="76"/>
+  <line class="thick" x1="450" y1="76" x2="450" y2="96"/>
+  <line class="thick" x1="470" y1="76" x2="470" y2="96"/>
+  <line class="thick" x1="470" y1="76" x2="490" y2="76"/>
+  <line class="thick" x1="470" y1="96" x2="490" y2="96"/>
+  <line class="thick" x1="470" y1="76" x2="470" y2="96"/>
+  <line class="thick" x1="490" y1="96" x2="510" y2="96"/>
+  <line class="thick" x1="510" y1="76" x2="510" y2="96"/>
+  <line class="thick" x1="510" y1="76" x2="530" y2="76"/>
+  <line class="thick" x1="510" y1="76" x2="510" y2="96"/>
+  <line class="thick" x1="530" y1="76" x2="530" y2="96"/>
+  <line class="thick" x1="530" y1="76" x2="550" y2="76"/>
+  <line class="thick" x1="530" y1="76" x2="530" y2="96"/>
+  <line class="thick" x1="550" y1="76" x2="570" y2="76"/>
+  <line class="thick" x1="550" y1="96" x2="570" y2="96"/>
+  <line class="thick" x1="570" y1="76" x2="570" y2="96"/>
+  <line class="thick" x1="570" y1="76" x2="590" y2="76"/>
+  <line class="thick" x1="570" y1="76" x2="570" y2="96"/>
+  <line class="thick" x1="590" y1="76" x2="590" y2="96"/>
+  <line class="thick" x1="410" y1="96" x2="430" y2="96"/>
+  <line class="thick" x1="410" y1="116" x2="430" y2="116"/>
+  <line class="thick" x1="410" y1="96" x2="410" y2="116"/>
+  <line class="thick" x1="430" y1="116" x2="450" y2="116"/>
+  <line class="thick" x1="450" y1="96" x2="450" y2="116"/>
+  <line class="thick" x1="450" y1="116" x2="470" y2="116"/>
+  <line class="thick" x1="450" y1="96" x2="450" y2="116"/>
+  <line class="thick" x1="470" y1="96" x2="490" y2="96"/>
+  <line class="thick" x1="470" y1="116" x2="490" y2="116"/>
+  <line class="thick" x1="490" y1="96" x2="490" y2="116"/>
+  <line class="thick" x1="490" y1="96" x2="510" y2="96"/>
+  <line class="thick" x1="490" y1="116" x2="510" y2="116"/>
+  <line class="thick" x1="490" y1="96" x2="490" y2="116"/>
+  <line class="thick" x1="510" y1="116" x2="530" y2="116"/>
+  <line class="thick" x1="530" y1="96" x2="530" y2="116"/>
+  <line class="thick" x1="530" y1="116" x2="550" y2="116"/>
+  <line class="thick" x1="530" y1="96" x2="530" y2="116"/>
+  <line class="thick" x1="550" y1="96" x2="550" y2="116"/>
+  <line class="thick" x1="550" y1="96" x2="570" y2="96"/>
+  <line class="thick" x1="550" y1="116" x2="570" y2="116"/>
+  <line class="thick" x1="550" y1="96" x2="550" y2="116"/>
+  <line class="thick" x1="570" y1="116" x2="590" y2="116"/>
+  <line class="thick" x1="590" y1="96" x2="590" y2="116"/>
+  <text class="lbl" x="500.0" y="136">Bảng 5 × 9 phủ bởi Tromino L</text>
+</svg>

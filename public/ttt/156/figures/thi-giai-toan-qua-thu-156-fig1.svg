@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 145" width="325" height="145">
+  <defs>
+    <style>
+      .line { fill: none; stroke: #0284c7; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+      .aux { fill: none; stroke: #0369a1; stroke-width: 1.4; }
+      .shade { fill: #7dd3fc; fill-opacity: 0.65; stroke: #0284c7; stroke-width: 1.6; stroke-linejoin: round; }
+      .pt { fill: #0f172a; }
+      .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+      .cap { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #0f172a; }
+    </style>
+  </defs>
+  <rect width="325" height="145" fill="#ffffff"/>
+  <rect x="28" y="24" width="42" height="42" class="line"/>
+  <rect x="70" y="24" width="42" height="42" class="line"/>
+  <rect x="28" y="66" width="42" height="42" class="line"/>
+  <rect x="70" y="66" width="42" height="42" class="line"/>
+  <text x="70" y="132" text-anchor="middle" class="cap">Hình 1</text>
+  <rect x="168" y="24" width="42" height="42" class="line"/>
+  <rect x="168" y="66" width="42" height="42" class="line"/>
+  <rect x="210" y="66" width="42" height="42" class="line"/>
+  <rect x="252" y="66" width="42" height="42" class="line"/>
+  <text x="231.0" y="132" text-anchor="middle" class="cap">Hình 2</text>
+</svg>

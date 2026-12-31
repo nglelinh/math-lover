@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 195" width="240" height="195">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 11px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+    .dot { fill: #0284c7; }
+  </style>
+  <rect width="240" height="195" fill="#ffffff" rx="4"/>
+  <circle cx="120.00" cy="102.00" r="68.00" class="ln"/>
+  <circle cx="120.00" cy="102.00" r="2.2" class="dot"/>
+  <line x1="90.19" y1="40.88" x2="53.91" y2="118.00" class="ln-thin"/>
+  <line x1="90.19" y1="40.88" x2="186.09" y2="118.00" class="ln-thin"/>
+  <line x1="53.91" y1="118.00" x2="186.09" y2="118.00" class="ln-thin"/>
+  <line x1="53.91" y1="118.00" x2="162.61" y2="49.01" class="ln-thin"/>
+  <line x1="90.19" y1="40.88" x2="88.08" y2="162.04" class="ln-thin"/>
+  <line x1="162.61" y1="49.01" x2="88.08" y2="162.04" class="ln-thin"/>
+  <line x1="53.91" y1="118.00" x2="88.08" y2="162.04" class="ln-thin"/>
+  <line x1="89.24" y1="95.58" x2="117.12" y2="118.00" class="ln-thin"/>
+  <text x="90.19" y="33.88" text-anchor="middle" class="lbl">A</text>
+  <text x="167.61" y="44.01" text-anchor="start" class="lbl">E</text>
+  <text x="45.91" y="122.00" text-anchor="end" class="lbl">B</text>
+  <text x="194.09" y="122.00" text-anchor="start" class="lbl">C</text>
+  <text x="88.08" y="177.04" text-anchor="middle" class="lbl">F</text>
+  <text x="126.00" y="106.00" text-anchor="start" class="lbl">O</text>
+  <text x="82.24" y="92.58" text-anchor="end" class="lbl">N</text>
+  <text x="93.84" y="132.00" text-anchor="start" class="lbl">M</text>
+  <text x="122.12" y="132.00" text-anchor="start" class="lbl">D</text>
+  <text x="99.18" y="112.79" text-anchor="middle" class="lbl">K</text>
+</svg>

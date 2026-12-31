@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 148" width="330" height="148">
+<style>
+  .line { stroke: #1a6b8a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .mark { stroke: #1a6b8a; stroke-width: 1.1; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; font-style: italic; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #111827; }
+</style>
+<rect width="330" height="148" fill="#ffffff"/>
+<line x1="16.8" y1="122.0" x2="313.2" y2="122.0" class="line"/>
+<line x1="165.0" y1="26.0" x2="16.8" y2="122.0" class="line"/>
+<line x1="165.0" y1="26.0" x2="122.0" y2="122.0" class="line"/>
+<line x1="165.0" y1="26.0" x2="165.0" y2="122.0" class="line"/>
+<line x1="165.0" y1="26.0" x2="208.0" y2="122.0" class="line"/>
+<line x1="165.0" y1="26.0" x2="313.2" y2="122.0" class="line"/>
+<polyline points="165.0,115.0 172.0,115.0 172.0,122.0" class="mark"/>
+<path d="M 35.3,110.0 A 22.0,22.0 0 0 1 38.8,122.0" class="mark"/>
+<path d="M 291.2,122.0 A 22.0,22.0 0 0 1 294.7,110.0" class="mark"/>
+<path d="M 128.5,107.4 A 16.0,16.0 0 0 1 138.0,122.0" class="mark"/>
+<path d="M 192.0,122.0 A 16.0,16.0 0 0 1 201.5,107.4" class="mark"/>
+<text x="161.0" y="18.0" class="lbl">A</text>
+<text x="10.8" y="139.0" class="lbl">E</text>
+<text x="116.0" y="139.0" class="lbl">B</text>
+<text x="160.0" y="139.0" class="lbl">D</text>
+<text x="204.0" y="139.0" class="lbl">C</text>
+<text x="311.2" y="139.0" class="lbl">F</text>
+</svg>

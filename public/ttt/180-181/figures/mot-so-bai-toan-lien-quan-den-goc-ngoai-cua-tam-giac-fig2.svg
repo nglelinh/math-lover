@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 212" width="325" height="212">
+<style>
+  .line { stroke: #1a6b8a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .mark { stroke: #1a6b8a; stroke-width: 1.1; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; font-style: italic; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #111827; }
+</style>
+<rect width="325" height="212" fill="#ffffff"/>
+<polygon points="216.3,58.0 28.0,185.0 302.0,185.0" class="line"/>
+<line x1="216.3" y1="58.0" x2="216.3" y2="185.0" class="line"/>
+<line x1="216.3" y1="58.0" x2="148.8" y2="185.0" class="line"/>
+<line x1="216.3" y1="58.0" x2="255.2" y2="185.0" class="line"/>
+<line x1="302.0" y1="185.0" x2="182.6" y2="121.5" class="line"/>
+<line x1="28.0" y1="185.0" x2="235.7" y2="121.5" class="line"/>
+<line x1="216.3" y1="58.0" x2="202.0" y2="131.8" class="line"/>
+<polyline points="216.3,178.0 223.3,178.0 223.3,185.0" class="mark"/>
+<polyline points="185.8,115.3 192.0,118.6 188.7,124.8" class="mark"/>
+<polyline points="233.7,114.8 227.0,116.8 229.0,123.5" class="mark"/>
+<text x="212.3" y="50.0" class="lbl">A</text>
+<text x="16.0" y="201.0" class="lbl">B</text>
+<text x="304.0" y="201.0" class="lbl">C</text>
+<text x="142.8" y="201.0" class="lbl">D</text>
+<text x="211.3" y="201.0" class="lbl">H</text>
+<text x="251.2" y="201.0" class="lbl">E</text>
+<text x="188.0" y="147.8" class="lbl">O</text>
+<text x="194.3" y="84.0" class="lbl-sm">1</text>
+</svg>

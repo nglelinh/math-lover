@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 230" width="305" height="230">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+  </style>
+  <circle cx="135.0" cy="115.0" r="52.7" class="line"/>
+  <line x1="270.0" y1="115.0" x2="76.7" y2="32.9" class="line"/>
+  <line x1="270.0" y1="115.0" x2="76.7" y2="197.1" class="line"/>
+  <line x1="270.0" y1="115.0" x2="135.0" y2="115.0" class="line"/>
+  <line x1="182.0" y1="77.6" x2="194.2" y2="147.2" class="line"/>
+  <line x1="182.0" y1="77.6" x2="104.5" y2="139.3" class="line"/>
+  <line x1="194.2" y1="147.2" x2="96.5" y2="94.1" class="line"/>
+  <line x1="135.0" y1="115.0" x2="155.6" y2="66.4" class="line"/>
+  <line x1="135.0" y1="115.0" x2="155.6" y2="163.6" class="line"/>
+  <line x1="135.0" y1="115.0" x2="186.9" y2="105.8" class="line"/>
+  <text x="276.0" y="120.0" class="lbl">O</text>
+  <text x="68.7" y="28.9" class="lbl">x</text>
+  <text x="68.7" y="211.1" class="lbl">y</text>
+  <text x="149.6" y="58.4" class="lbl">E</text>
+  <text x="149.6" y="179.6" class="lbl">F</text>
+  <text x="180.0" y="69.6" class="lbl">A</text>
+  <text x="192.2" y="164.2" class="lbl">B</text>
+  <text x="191.9" y="100.8" class="lbl">M</text>
+  <text x="122.0" y="109.0" class="lbl">C</text>
+  <text x="86.5" y="92.1" class="lbl">z</text>
+  <text x="94.5" y="151.3" class="lbl">t</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 245" width="260" height="245">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.7; fill: none; }
+    .aux { stroke: #2563eb; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: Georgia, serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+    .pt { fill: #0f172a; }
+  </style>
+  <!-- Square ABCD -->
+  <rect x="50" y="40" width="160" height="160" class="line"/>
+  <!-- MP and NQ -->
+  <line x1="140" y1="40" x2="90" y2="200" class="line"/>
+  <line x1="50" y1="100" x2="210" y2="150" class="line"/>
+  <!-- BE || MP and CF || NQ -->
+  <line x1="210" y1="40" x2="160" y2="200" class="aux"/>
+  <line x1="210" y1="200" x2="50" y2="150" class="aux"/>
+  <!-- Points -->
+  <circle cx="50" cy="40" r="2.6" class="pt"/>
+  <circle cx="210" cy="40" r="2.6" class="pt"/>
+  <circle cx="210" cy="200" r="2.6" class="pt"/>
+  <circle cx="50" cy="200" r="2.6" class="pt"/>
+  <circle cx="140" cy="40" r="2.6" class="pt"/>
+  <circle cx="90" cy="200" r="2.6" class="pt"/>
+  <circle cx="160" cy="200" r="2.6" class="pt"/>
+  <circle cx="50" cy="100" r="2.6" class="pt"/>
+  <circle cx="210" cy="150" r="2.6" class="pt"/>
+  <circle cx="50" cy="150" r="2.6" class="pt"/>
+  <!-- Labels -->
+  <text x="42" y="32" class="lbl">A</text>
+  <text x="135" y="32" class="lbl">M</text>
+  <text x="208" y="32" class="lbl">B</text>
+  <text x="218" y="155" class="lbl">N</text>
+  <text x="212" y="218" class="lbl">C</text>
+  <text x="155" y="218" class="lbl">E</text>
+  <text x="85" y="218" class="lbl">P</text>
+  <text x="42" y="218" class="lbl">D</text>
+  <text x="33" y="155" class="lbl">F</text>
+  <text x="32" y="105" class="lbl">Q</text>
+</svg>

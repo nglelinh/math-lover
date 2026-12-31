@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 230" width="260" height="230">
+  <defs>
+    <pattern id="hatch5" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(25)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#008BB0" stroke-width="1.1"/>
+    </pattern>
+  </defs>
+  <rect width="260" height="230" fill="#fff"/>
+  <path d="M 55 115 A 75 75 0 0 1 205 115 A 50 50 0 0 0 105 115 A 25 25 0 0 1 55 115 Z"
+        fill="url(#hatch5)" stroke="#008BB0" stroke-width="1.6"/>
+  <g stroke="#008BB0" stroke-width="1.6" fill="none">
+    <circle cx="130" cy="115" r="75"/>
+    <line x1="55" y1="115" x2="205" y2="115"/>
+  </g>
+  <g font-family="DejaVu Serif, Georgia, serif" font-size="15" fill="#111">
+    <text x="38" y="120">A</text>
+    <text x="108" y="133">C</text>
+    <text x="150" y="133">D</text>
+    <text x="210" y="120">B</text>
+  </g>
+</svg>

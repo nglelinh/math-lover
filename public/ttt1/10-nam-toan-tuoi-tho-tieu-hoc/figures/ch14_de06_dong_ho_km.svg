@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 56" width="210" height="56">
+  <style>
+    .box { fill: #fff; stroke: #222; stroke-width: 1.5; }
+    .darkbox { fill: #333; stroke: #222; stroke-width: 1.5; }
+    .num { font-family: monospace; font-size: 20px; font-weight: bold; fill: #222; }
+    .wnum { font-family: monospace; font-size: 20px; font-weight: bold; fill: #fff; }
+  </style>
+  <rect x="10" y="10" width="30" height="36" class="box"/>
+  <rect x="40" y="10" width="30" height="36" class="box"/>
+  <rect x="70" y="10" width="30" height="36" class="box"/>
+  <rect x="100" y="10" width="30" height="36" class="box"/>
+  <rect x="130" y="10" width="30" height="36" class="box"/>
+  <rect x="165" y="10" width="30" height="36" class="darkbox"/>
+  <text x="25" y="35" text-anchor="middle" class="num">3</text>
+  <text x="55" y="35" text-anchor="middle" class="num">8</text>
+  <text x="85" y="35" text-anchor="middle" class="num">2</text>
+  <text x="115" y="35" text-anchor="middle" class="num">2</text>
+  <text x="145" y="35" text-anchor="middle" class="num">0</text>
+  <text x="180" y="35" text-anchor="middle" class="wnum">2</text>
+</svg>

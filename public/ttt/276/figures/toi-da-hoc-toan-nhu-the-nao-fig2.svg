@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 290" width="345" height="290">
+  <defs><style> .seg { stroke: #1a2b3c; stroke-width: 1.4; fill: none; } .aux { stroke: #1a2b3c; stroke-width: 1.05; fill: none; } .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; fill: #1a2b3c; } </style></defs>
+  <line x1="115.00" y1="28.00" x2="30.00" y2="255.00" class="seg"/>
+  <line x1="30.00" y1="255.00" x2="320.00" y2="260.00" class="seg"/>
+  <line x1="320.00" y1="260.00" x2="115.00" y2="28.00" class="seg"/>
+  <line x1="115.00" y1="28.00" x2="175.00" y2="257.50" class="seg"/>
+  <line x1="30.00" y1="255.00" x2="217.50" y2="144.00" class="aux"/>
+  <line x1="115.00" y1="28.00" x2="205.00" y2="195.00" class="aux"/>
+  <line x1="30.00" y1="255.00" x2="205.00" y2="195.00" class="aux"/>
+  <line x1="320.00" y1="260.00" x2="205.00" y2="195.00" class="aux"/>
+  <line x1="115.00" y1="28.00" x2="185.00" y2="236.67" class="aux"/>
+  <line x1="160.00" y1="111.50" x2="175.00" y2="257.50" class="aux"/>
+  <line x1="135.00" y1="104.50" x2="160.00" y2="111.50" class="seg"/>
+  <line x1="155.00" y1="181.00" x2="205.00" y2="195.00" class="seg"/>
+  <line x1="117.50" y1="225.00" x2="217.50" y2="144.00" class="aux"/>
+  <line x1="30.00" y1="255.00" x2="262.50" y2="227.50" class="aux"/>
+  <line x1="320.00" y1="260.00" x2="117.50" y2="225.00" class="aux"/>
+  <text x="111.0" y="20.0" class="lbl">A</text>
+  <text x="16.0" y="269.0" class="lbl">B</text>
+  <text x="324.0" y="274.0" class="lbl">C</text>
+  <text x="169.0" y="273.5" class="lbl">A′</text>
+  <text x="223.5" y="140.0" class="lbl">B′</text>
+  <text x="54.5" y="143.5" class="lbl">C′</text>
+  <text x="209.0" y="209.0" class="lbl">D</text>
+  <text x="139.0" y="185.0" class="lbl">G</text>
+  <text x="172.5" y="180.5" class="lbl">G′</text>
+  <text x="117.0" y="108.5" class="lbl">G₁</text>
+  <text x="166.0" y="109.5" class="lbl">A₂</text>
+  <text x="111.5" y="241.0" class="lbl">B₂</text>
+  <text x="268.5" y="225.5" class="lbl">C₂</text>
+  <text x="189.0" y="250.7" class="lbl">A₁</text>
+  <text x="248.5" y="264.3" class="lbl">E</text>
+</svg>

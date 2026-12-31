@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 245" width="260" height="245">
+  <style>
+    .lbl { font-family: "Arial", "Helvetica", sans-serif; font-size: 14px; fill: #1a202c; }
+    .lbl-it { font-family: "Times New Roman", Georgia, serif; font-size: 15px; font-style: italic; fill: #1a202c; }
+    .lbl-sub { font-family: "Arial", "Helvetica", sans-serif; font-size: 11px; fill: #1a202c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <circle cx="130.0" cy="120.0" r="88.0" fill="none" stroke="#1a202c" stroke-width="1.6"/>
+  <line x1="130.0" y1="32.0" x2="130.0" y2="208.0" stroke="#1a202c" stroke-width="1.5"/>
+  <circle cx="130.0" cy="32.0" r="2.8" fill="#1a202c"/>
+  <circle cx="171.3" cy="42.3" r="2.8" fill="#1a202c"/>
+  <circle cx="203.0" cy="70.8" r="2.8" fill="#1a202c"/>
+  <circle cx="218.0" cy="120.0" r="2.8" fill="#1a202c"/>
+  <circle cx="203.0" cy="169.2" r="2.8" fill="#1a202c"/>
+  <circle cx="130.0" cy="208.0" r="2.8" fill="#1a202c"/>
+  <circle cx="57.0" cy="169.2" r="2.8" fill="#1a202c"/>
+  <circle cx="42.0" cy="120.0" r="2.8" fill="#1a202c"/>
+  <circle cx="88.7" cy="42.3" r="2.8" fill="#1a202c"/>
+  <text x="122.0" y="24.0" class="lbl">A<tspan dy="4" class="lbl-sub">1</tspan></text>
+  <text x="173.3" y="36.3" class="lbl">A<tspan dy="4" class="lbl-sub">2</tspan></text>
+  <text x="209.0" y="68.8" class="lbl">A<tspan dy="4" class="lbl-sub">3</tspan></text>
+  <text x="120.0" y="226.0" class="lbl">A<tspan dy="4" class="lbl-sub">1010</tspan></text>
+  <text x="52.7" y="38.3" class="lbl">A<tspan dy="4" class="lbl-sub">2018</tspan></text>
+
+</svg>

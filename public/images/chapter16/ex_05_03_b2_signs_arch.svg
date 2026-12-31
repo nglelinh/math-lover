@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 295" width="660" height="295">
+  <title>Tính đối xứng của biển báo giao thông và cầu vòm — Bài 3 &amp; Bài 6</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="659" height="294" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="658" height="293" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="217.6" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+    <rect x="375" y="14" width="232.8" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="355" y1="22" x2="355" y2="262" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+  </g>
+  <g id="main">
+    <polygon points="102,204 147.03,126 56.97,126" fill="rgba(217,119,6,0.11)" stroke="#be123c" stroke-width="5.5" stroke-linejoin="round"/>
+    <circle cx="264" cy="152" r="46" fill="rgba(29,78,216,0.16)" stroke="#be123c" stroke-width="5.5"/>
+    <line x1="231.48" y1="119.48" x2="296.52" y2="184.52" stroke="#be123c" stroke-width="5.0" stroke-linecap="round"/>
+    <line x1="385" y1="206" x2="625" y2="206" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 609 206 A 104 104 0 0 0 401 206" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="3.0" stroke-linecap="round"/>
+    <line x1="429" y1="135.01" x2="429" y2="206" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="465" y1="110" x2="465" y2="206" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="505" y1="102" x2="505" y2="206" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="545" y1="110" x2="545" y2="206" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="581" y1="135.01" x2="581" y2="206" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <line x1="102" y1="204" x2="102" y2="126" stroke="#1d4ed8" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+    <line x1="147.03" y1="126" x2="79.48" y2="165" stroke="#1d4ed8" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+    <line x1="56.97" y1="126" x2="124.52" y2="165" stroke="#1d4ed8" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+    <line x1="210" y1="98" x2="318" y2="206" stroke="#0f766e" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+    <line x1="210" y1="206" x2="318" y2="98" stroke="#0f766e" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+    <circle cx="264" cy="152" r="3.5" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <line x1="505" y1="84" x2="505" y2="232" stroke="#be123c" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="labels">
+    <text x="126.8" y="26" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bài 3: Biển báo giao thông</text>
+    <text x="102" y="226" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">3 trục ĐX • 0 tâm ĐX</text>
+    <text x="264" y="226" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2 trục ĐX • 1 tâm ĐX</text>
+    <text x="491.4" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bài 6: Cầu vòm đối xứng trục</text>
+    <text x="505" y="236" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Cân bằng lực đều sang 2 mố cầu</text>
+    <text x="330" y="278" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Đối xứng giúp biển báo dễ nhận diện từ xa và giúp công trình cầu vòm chịu lực cân bằng</text>
+  </g>
+</svg>

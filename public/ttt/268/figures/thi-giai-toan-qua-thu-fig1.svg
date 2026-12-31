@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 114" width="350" height="114">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="16" y="16" width="32" height="32" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="48" y="16" width="32" height="32" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="80" y="16" width="32" height="32" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="16" y="48" width="32" height="32" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="48" y="48" width="32" height="32" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="64.0" y="102" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">Loại 1</text>
+  <rect x="168" y="16" width="32" height="32" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="200" y="16" width="32" height="32" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="136" y="48" width="32" height="32" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="168" y="48" width="32" height="32" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="184.0" y="102" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">Loại 2</text>
+  <rect x="258" y="16" width="32" height="32" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="290" y="16" width="32" height="32" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="258" y="48" width="32" height="32" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="290" y="48" width="32" height="32" fill="#fff1f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="290.0" y="102" text-anchor="middle" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">Loại 3</text>
+</svg>

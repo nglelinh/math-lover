@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <rect width="260" height="220" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.6" stroke-linejoin="round">
+    <!-- Square 180x180 from (20,20) to (200,200), center (110,110) -->
+    <rect x="20" y="20" width="180" height="180" fill="#94a3b8"/>
+    <!-- Big circle radius 90 -->
+    <circle cx="110" cy="110" r="90" fill="#ffffff"/>
+    <!-- 4 shaded pinwheel blades: each blade is a semicircle of r=45 minus semicircle r=22.5? Let's draw 4 symmetric blades cleanly -->
+    <!-- Top-right quadrant: semicircle from (110,20) to (110,110) bulging right, minus smaller white -->
+    <path d="M110,20 A45,45 0 0,1 110,110 A22.5,22.5 0 0,0 110,65 A22.5,22.5 0 0,1 110,20 Z" fill="#94a3b8"/>
+    <path d="M200,110 A45,45 0 0,1 110,110 A22.5,22.5 0 0,0 155,110 A22.5,22.5 0 0,1 200,110 Z" fill="#94a3b8"/>
+    <path d="M110,200 A45,45 0 0,1 110,110 A22.5,22.5 0 0,0 110,155 A22.5,22.5 0 0,1 110,200 Z" fill="#94a3b8"/>
+    <path d="M20,110 A45,45 0 0,1 110,110 A22.5,22.5 0 0,0 65,110 A22.5,22.5 0 0,1 20,110 Z" fill="#94a3b8"/>
+    <!-- Crosshairs -->
+    <line x1="110" y1="20" x2="110" y2="200"/>
+    <line x1="20" y1="110" x2="200" y2="110"/>
+  </g>
+  <!-- Dimension 8 cm -->
+  <g stroke="#111827" stroke-width="1.4" fill="none">
+    <line x1="214" y1="20" x2="214" y2="200"/>
+    <polyline points="210,27 214,20 218,27"/>
+    <polyline points="210,193 214,200 218,193"/>
+  </g>
+  <text x="222" y="115" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111827">8 cm</text>
+</svg>

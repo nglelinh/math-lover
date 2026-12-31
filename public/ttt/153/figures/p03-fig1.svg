@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 255" width="300" height="255">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .shade { fill: #7dd3fc; fill-opacity: 0.75; stroke: #0284c7; stroke-width: 1.8; stroke-linejoin: round; }
+  </style>
+
+  <rect x="0" y="0" width="300" height="255" fill="#ffffff"/>
+
+  <polygon points="150.0,32.0 40.0,222.5 260.0,222.5" class="line"/>
+  <polygon points="95.0,127.2 205.0,127.2 150.0,222.5" class="thin"/>
+  <line x1="150.0" y1="95.5" x2="150.0" y2="127.2" class="thin"/>
+  <line x1="150.0" y1="95.5" x2="177.5" y2="79.6" class="thin"/>
+  <line x1="150.0" y1="95.5" x2="122.5" y2="79.6" class="thin"/>
+  <text x="150.0" y="17.0" class="lbl">A</text>
+  <text x="26.0" y="230.5" class="lbl">B</text>
+  <text x="274.0" y="230.5" class="lbl">C</text>
+  <text x="81.0" y="127.2" class="lbl">K</text>
+  <text x="219.0" y="127.2" class="lbl">E</text>
+  <text x="150.0" y="238.5" class="lbl">F</text>
+  <text x="110.5" y="73.6" class="lbl">J</text>
+  <text x="189.5" y="73.6" class="lbl">I</text>
+  <text x="150.0" y="82.5" class="lbl">O</text>
+  <text x="150.0" y="141.2" class="lbl">D</text>
+
+</svg>

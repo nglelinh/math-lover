@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 184" width="276" height="184">
+  <style>
+    .sol { stroke: #008cc8; stroke-width: 1.4; fill: none; }
+    .dash { stroke: #008cc8; stroke-width: 1.4; stroke-dasharray: 4,3; fill: none; }
+    .node { stroke: #008cc8; stroke-width: 1.5; fill: #fff; }
+  </style>
+  <line x1="42.0" y1="26.0" x2="42.0" y2="158.0" class="dash"/>
+  <line x1="42.0" y1="158.0" x2="234.0" y2="158.0" class="dash"/>
+  <line x1="234.0" y1="20.0" x2="234.0" y2="158.0" class="sol"/>
+  <line x1="42.0" y1="26.0" x2="138.0" y2="158.0" class="sol"/>
+  <line x1="42.0" y1="92.0" x2="234.0" y2="20.0" class="sol"/>
+  <line x1="42.0" y1="92.0" x2="234.0" y2="158.0" class="sol"/>
+  <line x1="138.0" y1="158.0" x2="234.0" y2="88.0" class="sol"/>
+  <circle cx="42.0" cy="26.0" r="13" class="node"/>
+  <circle cx="42.0" cy="92.0" r="13" class="node"/>
+  <circle cx="42.0" cy="158.0" r="13" class="node"/>
+  <circle cx="138.0" cy="158.0" r="13" class="node"/>
+  <circle cx="234.0" cy="158.0" r="13" class="node"/>
+  <circle cx="234.0" cy="88.0" r="13" class="node"/>
+  <circle cx="234.0" cy="20.0" r="13" class="node"/>
+  <circle cx="79.7" cy="77.9" r="13" class="node"/>
+  <circle cx="168.8" cy="135.6" r="13" class="node"/>
+</svg>

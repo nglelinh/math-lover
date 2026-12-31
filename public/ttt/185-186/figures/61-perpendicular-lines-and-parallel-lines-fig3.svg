@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 102" width="265" height="102">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .sq { stroke: #0284c7; stroke-width: 1.1; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <line x1="15" y1="24" x2="250" y2="24" class="line"/>
+  <line x1="15" y1="86" x2="250" y2="86" class="line"/>
+  <line x1="135.0" y1="24.0" x2="52.7" y2="86.0" class="line"/>
+  <line x1="135.0" y1="24.0" x2="181.7" y2="86.0" class="line"/>
+  <polyline points="127.8,29.4 133.2,36.6 140.4,31.2" class="sq"/>
+  <text x="30" y="18" class="lbl">A</text>
+  <text x="131" y="18" class="lbl">E</text>
+  <text x="220" y="18" class="lbl">B</text>
+  <text x="40" y="81" class="lbl">C</text>
+  <text x="186" y="81" class="lbl">D</text>
+  <text x="90" y="42" class="lbl">37°</text>
+</svg>

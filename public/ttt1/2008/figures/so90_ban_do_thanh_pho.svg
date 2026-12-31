@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 280" width="260" height="280">
+  <rect width="260" height="280" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.5" fill="#94a3b8">
+    <!-- Outer city blocks and inner blocks -->
+    <rect x="20" y="30" width="25" height="25"/>
+    <rect x="60" y="30" width="60" height="25"/>
+    <rect x="135" y="30" width="45" height="25"/>
+    <rect x="195" y="30" width="45" height="40"/>
+
+    <rect x="20" y="70" width="25" height="45"/>
+    <rect x="60" y="70" width="15" height="45"/>
+    <rect x="90" y="70" width="20" height="20"/>
+    <rect x="125" y="70" width="20" height="20"/>
+    <rect x="160" y="70" width="20" height="20"/>
+
+    <rect x="90" y="105" width="45" height="25"/>
+    <rect x="150" y="105" width="30" height="25"/>
+    <rect x="195" y="90" width="45" height="15"/>
+
+    <rect x="20" y="130" width="25" height="45"/>
+    <rect x="60" y="130" width="15" height="45"/>
+    <rect x="90" y="145" width="20" height="20"/>
+    <rect x="125" y="145" width="20" height="20"/>
+    <rect x="160" y="145" width="45" height="20"/>
+    <rect x="220" y="120" width="20" height="45"/>
+
+    <rect x="20" y="190" width="25" height="55"/>
+    <rect x="60" y="190" width="15" height="55"/>
+    <rect x="90" y="180" width="20" height="20"/>
+    <rect x="125" y="180" width="55" height="20"/>
+    <rect x="195" y="180" width="45" height="15"/>
+
+    <rect x="90" y="215" width="15" height="30"/>
+    <rect x="120" y="215" width="45" height="30"/>
+    <rect x="180" y="210" width="60" height="35"/>
+  </g>
+  <!-- Road borders -->
+  <g stroke="#111827" stroke-width="1.5" fill="none">
+    <line x1="20" y1="15" x2="20" y2="55"/>
+    <line x1="45" y1="15" x2="45" y2="30"/>
+    <line x1="120" y1="15" x2="120" y2="30"/>
+    <line x1="135" y1="15" x2="135" y2="30"/>
+    <line x1="240" y1="70" x2="255" y2="70"/>
+    <line x1="240" y1="90" x2="255" y2="90"/>
+    <line x1="240" y1="195" x2="255" y2="195"/>
+    <line x1="240" y1="210" x2="255" y2="210"/>
+    <line x1="105" y1="245" x2="105" y2="265"/>
+    <line x1="120" y1="245" x2="120" y2="265"/>
+    <line x1="5" y1="55" x2="20" y2="55"/>
+    <line x1="5" y1="70" x2="20" y2="70"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">
+    <text x="52" y="24" text-anchor="middle">A</text>
+    <text x="127.5" y="24" text-anchor="middle">B</text>
+    <text x="248" y="85" text-anchor="middle">C</text>
+    <text x="248" y="207" text-anchor="middle">D</text>
+    <text x="112.5" y="275" text-anchor="middle">E</text>
+    <text x="12" y="67" text-anchor="middle">F</text>
+  </g>
+</svg>

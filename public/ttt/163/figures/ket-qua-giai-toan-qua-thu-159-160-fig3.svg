@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 205" width="310" height="205">
+  <defs>
+    <style>
+      .line { fill: none; stroke: #0284c7; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+      .aux { fill: none; stroke: #0369a1; stroke-width: 1.4; }
+      .pt { fill: #0f172a; }
+      .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+      .cap { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #0f172a; }
+    </style>
+  </defs>
+  <rect width="310" height="205" fill="#ffffff"/>
+  <polygon points="155.0,55.0 35.0,175.0 275.0,175.0" class="line"/>
+  <line x1="155.0" y1="55.0" x2="155.0" y2="175.0" class="aux"/>
+  <line x1="35.0" y1="175.0" x2="204.71" y2="104.71" class="aux"/>
+  <line x1="155.0" y1="175.0" x2="119.85" y2="139.85" class="aux"/>
+  <circle cx="155.0" cy="55.0" r="2.3" class="pt"/>
+  <circle cx="35.0" cy="175.0" r="2.3" class="pt"/>
+  <circle cx="275.0" cy="175.0" r="2.3" class="pt"/>
+  <circle cx="155.0" cy="175.0" r="2.3" class="pt"/>
+  <circle cx="155.00" cy="125.29" r="2.3" class="pt"/>
+  <circle cx="204.71" cy="104.71" r="2.3" class="pt"/>
+  <circle cx="119.85" cy="139.85" r="2.3" class="pt"/>
+  <text x="150.0" y="46.0" class="lbl">A</text>
+  <text x="29.0" y="193.0" class="lbl">B</text>
+  <text x="271.0" y="193.0" class="lbl">C</text>
+  <text x="150.0" y="193.0" class="lbl">H</text>
+  <text x="143.0" y="118.3" class="lbl">I</text>
+  <text x="210.7" y="99.7" class="lbl">E</text>
+  <text x="107.9" y="131.9" class="lbl">K</text>
+</svg>

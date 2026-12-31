@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20.0 20.0 280.0 176.0" width="270" height="170">
+<rect x="20.0" y="20.0" width="280.0" height="176.0" fill="#ffffff"/>
+<line x1="40.00" y1="60.00" x2="280.00" y2="60.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="40.00" y1="150.00" x2="280.00" y2="150.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="40.00" y1="82.00" x2="280.00" y2="82.00" stroke="#64748b" stroke-width="1.0" stroke-dasharray="3,4"/>
+<line x1="40.00" y1="105.00" x2="280.00" y2="105.00" stroke="#64748b" stroke-width="1.0" stroke-dasharray="3,4"/>
+<line x1="40.00" y1="128.00" x2="280.00" y2="128.00" stroke="#64748b" stroke-width="1.0" stroke-dasharray="3,4"/>
+<line x1="200.00" y1="60.00" x2="200.00" y2="150.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="200.00" y1="60.00" x2="110.00" y2="150.00" stroke="#1e293b" stroke-width="1.5"/>
+<polyline points="200.00,141.00 191.00,141.00 191.00,150.00" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+<path d="M 200.00 84.00 A 24 24 0 0 1 183.03 76.97" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+<text x="200.00" y="50.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+<text x="200.00" y="166.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+<text x="110.00" y="166.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">B'</text>
+<text x="186.00" y="94.00" font-family="Times New Roman, serif" font-size="12" fill="#0f172a" text-anchor="middle">45°</text>
+</svg>

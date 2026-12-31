@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 178" width="282" height="178">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .cw { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 16px; fill: #0f172a; font-weight: 700; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .key-cell { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1.5; }
+    .cell { fill: #ffffff; stroke: #0284c7; stroke-width: 1.4; }
+  </style>
+  <rect width="282" height="178" fill="#ffffff" rx="4"/>
+  <line x1="104.0" y1="47.7" x2="36.0" y2="146.0" class="ln"/>
+  <line x1="36.0" y1="146.0" x2="246.0" y2="146.0" class="ln"/>
+  <line x1="246.0" y1="146.0" x2="104.0" y2="47.7" class="ln"/>
+  <line x1="104.0" y1="47.7" x2="104.0" y2="146.0" class="ln-thin"/>
+  <polyline points="98.3,56.0 106.5,61.6 112.2,53.4" class="ln-thin"/>
+  <polyline points="104.0,136.0 114.0,136.0 114.0,146.0" class="ln-thin"/>
+  <text x="104.0" y="37.7" text-anchor="middle" class="lbl">A</text>
+  <text x="28.0" y="164.0" text-anchor="middle" class="lbl">B</text>
+  <text x="104.0" y="164.0" text-anchor="middle" class="lbl">H</text>
+  <text x="254.0" y="164.0" text-anchor="middle" class="lbl">C</text>
+</svg>

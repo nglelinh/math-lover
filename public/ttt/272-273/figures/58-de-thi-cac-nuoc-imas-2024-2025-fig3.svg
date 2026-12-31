@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 132" width="188" height="132">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <rect x="10" y="10" width="28" height="28" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="38" y="10" width="28" height="28" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="66" y="10" width="28" height="28" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="94" y="10" width="28" height="28" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="122" y="10" width="28" height="28" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="150" y="10" width="28" height="28" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="10" y="38" width="28" height="28" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="38" y="38" width="28" height="28" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="66" y="38" width="28" height="28" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="94" y="38" width="28" height="28" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="122" y="38" width="28" height="28" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="150" y="38" width="28" height="28" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="10" y="66" width="28" height="28" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="38" y="66" width="28" height="28" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="66" y="66" width="28" height="28" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="94" y="66" width="28" height="28" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="122" y="66" width="28" height="28" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="150" y="66" width="28" height="28" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="10" y="94" width="28" height="28" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="38" y="94" width="28" height="28" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="66" y="94" width="28" height="28" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="94" y="94" width="28" height="28" fill="#94a3b8" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="122" y="94" width="28" height="28" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="150" y="94" width="28" height="28" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="164.0" y="30.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="16" font-weight="bold" fill="#0f172a">J</text>
+  <line x1="155.0" y1="24.0" x2="56.0" y2="24.0" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="164.0" y1="33.0" x2="164.0" y2="77.0" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="154" y1="98" x2="174" y2="118" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="174" y1="98" x2="154" y2="118" stroke="#0f172a" stroke-width="1.5"/>
+</svg>

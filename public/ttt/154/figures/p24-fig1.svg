@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 245" width="300" height="245">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <style>
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-i { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="300" height="245" fill="#ffffff"/>
+  <!-- Dashed original corner -->
+  <polyline points="142.9,32.0 40.0,32.0 103.1,141.4" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <!-- Folded flap shaded lightly -->
+  <polygon points="142.9,32.0 103.1,141.4 221.8,98.2" fill="#e0f2fe" fill-opacity="0.45" stroke="#0284c7" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Remaining triangle outline -->
+  <polyline points="142.9,32.0 260.0,32.0 150.0,222.5 103.1,141.4" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Folding arrow -->
+  <line x1="93.0" y1="77.7" x2="141.0" y2="92.7" stroke="#0284c7" stroke-width="1.8" marker-end="url(#arr)"/>
+  <!-- Angle labels -->
+  <text x="186.9" y="49.0" class="lbl">40°</text>
+  <text x="113.1" y="155.4" class="lbl-i">x<tspan font-style="normal">°</tspan></text>
+</svg>

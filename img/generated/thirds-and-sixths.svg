@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240">
+  <rect width="600" height="240" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="300" y="28" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Equal Parts: Thirds (1/3) and Sixths (1/6)</text>
+  <!-- 1/3 circle -->
+  <circle cx="170" cy="122" r="60" fill="#e2e8f0" stroke="#1e293b" stroke-width="2.5"/>
+  <path d="M 170 122 L 170 62 A 60 60 0 0 1 222 152 Z" fill="#10b981" stroke="#1e293b" stroke-width="2"/>
+  <line x1="170" y1="122" x2="170" y2="62" stroke="#1e293b" stroke-width="2"/>
+  <line x1="170" y1="122" x2="222" y2="152" stroke="#1e293b" stroke-width="2"/>
+  <line x1="170" y1="122" x2="118" y2="152" stroke="#1e293b" stroke-width="2"/>
+  <text x="196" y="112" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">1/3</text>
+  <text x="170" y="210" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#059669" text-anchor="middle">3 equal parts (1/3 = 2/6)</text>
+  <!-- 1/6 circle -->
+  <circle cx="430" cy="122" r="60" fill="#e2e8f0" stroke="#1e293b" stroke-width="2.5"/>
+  <path d="M 430 122 L 430 62 A 60 60 0 0 1 482 92 Z" fill="#8b5cf6" stroke="#1e293b" stroke-width="2"/>
+  <line x1="430" y1="62" x2="430" y2="182" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="378" y1="92" x2="482" y2="152" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="378" y1="152" x2="482" y2="92" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="452" y="92" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1/6</text>
+  <text x="430" y="210" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#6d28d9" text-anchor="middle">6 equal parts (1/3 &gt; 1/6)</text>
+</svg>

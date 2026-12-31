@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Chia dài phát hiện chu kì</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+  input[type="number"] { width: 64px; padding: 5px 8px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.95rem; }
+  button { padding: 5px 11px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; cursor: pointer; font-size: 0.9rem; }
+  button.primary { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
+  .res { font-size: 1.1rem; font-weight: 700; margin: 8px 0; color: #1e3a8a; }
+  .cyc { background: #fef08a; padding: 1px 4px; border-radius: 4px; color: #854d0e; }
+  .steps { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.88rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; max-height: 210px; overflow-y: auto; line-height: 1.55; }
+  .rem-dup { color: #b91c1c; font-weight: 700; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <span>Phân số:</span>
+    <input type="number" id="num" value="5" min="1" max="999">
+    <span>/</span>
+    <input type="number" id="den" value="11" min="1" max="99">
+    <button type="button" class="primary" id="run">Chia dài</button>
+    <button type="button" data-p="3" data-q="8">3/8</button>
+    <button type="button" data-p="1" data-q="3">1/3</button>
+    <button type="button" data-p="5" data-q="12">5/12</button>
+    <button type="button" data-p="1" data-q="7">1/7</button>
+  </div>
+  <div class="res" id="res"></div>
+  <div class="steps" id="steps"></div>
+</div>
+<script>
+  function divide(p, q) {
+    var intPart = Math.floor(p / q);
+    var rem = p % q;
+    var digits = [];
+    var seen = {};
+    var lines = [];
+    lines.push("Bước 0: " + p + " : " + q + " = " + intPart + ", dư " + rem);
+    var cycleStart = -1;
+    var step = 1;
+    while (rem !== 0 && step <= 30) {
+      if (seen[rem] !== undefined) {
+        cycleStart = seen[rem];
+        lines.push("-> Số dư " + rem + " lặp lại lần thứ hai (từ bước " + (cycleStart + 1) + ")!");
+        break;
+      }
+      seen[rem] = digits.length;
+      var cur = rem * 10;
+      var d = Math.floor(cur / q);
+      var nextRem = cur % q;
+      digits.push(d);
+      lines.push("Bước " + step + ": hạ 0 được " + cur + " : " + q + " = " + d + ", dư " + nextRem);
+      rem = nextRem;
+      step++;
+    }
+    var outHtml = p + "/" + q + " = " + intPart;
+    if (digits.length > 0) {
+      outHtml += ",";
+      if (cycleStart === -1) {
+        outHtml += digits.join("") + " (Số thập phân hữu hạn)";
+      } else {
+        var pre = digits.slice(0, cycleStart).join("");
+        var cyc = digits.slice(cycleStart).join("");
+        outHtml += pre + '<span class="cyc">(' + cyc + ')</span> (Vô hạn tuần hoàn, chu kì ' + cyc.length + ' chữ số)';
+      }
+    } else {
+      outHtml += " (Số nguyên)";
+    }
+    document.getElementById("res").innerHTML = outHtml;
+    document.getElementById("steps").innerHTML = lines.map(function (l) {
+      return l.indexOf("->") === 0 ? '<div class="rem-dup">' + l + '</div>' : '<div>' + l + '</div>';
+    }).join("");
+  }
+  document.getElementById("run").onclick = function () {
+    var p = Math.max(1, parseInt(document.getElementById("num").value, 10) || 1);
+    var q = Math.max(1, parseInt(document.getElementById("den").value, 10) || 1);
+    divide(p, q);
+  };
+  document.querySelectorAll("button[data-p]").forEach(function (b) {
+    b.onclick = function () {
+      document.getElementById("num").value = b.dataset.p;
+      document.getElementById("den").value = b.dataset.q;
+      divide(parseInt(b.dataset.p, 10), parseInt(b.dataset.q, 10));
+    };
+  });
+  divide(5, 11);
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

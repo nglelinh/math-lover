@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260">
+  <defs><marker id="arrb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0088b8"/></marker></defs>
+  <style>text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #1a202c; }</style>
+  <rect width="420" height="260" fill="#ffffff"/>
+  <!-- Top folding sequence -->
+  <rect x="20" y="16" width="102" height="60" fill="#29b6f6" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="54" y1="16" x2="54" y2="76" stroke="#1a202c" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="88" y1="16" x2="88" y2="76" stroke="#1a202c" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="132" y1="46" x2="152" y2="46" stroke="#0088b8" stroke-width="2" marker-end="url(#arrb)"/>
+  <!-- Z-folded paper -->
+  <polygon points="165,30 245,42 252,74 172,62" fill="#29b6f6" stroke="#1a202c" stroke-width="1.2"/>
+  <polygon points="170,22 250,34 256,66 176,54" fill="#4fc3f7" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="265" y1="46" x2="285" y2="46" stroke="#0088b8" stroke-width="2" marker-end="url(#arrb)"/>
+  <!-- Cut folded piece: top-left chamfer + bottom semi-circle -->
+  <path d="M 312,26 L 390,26 L 390,66 L 364,66 A 14,14 0 0 0 336,66 L 302,66 L 302,36 Z" fill="#29b6f6" stroke="#1a202c" stroke-width="1.2"/>
+
+  <!-- Option (A) -->
+  <text x="65" y="106" text-anchor="middle" font-size="12">(A)</text>
+  <path d="M 32,114 L 98,114 L 110,126 L 110,152 L 98,164 L 32,164 L 20,152 L 20,126 Z" fill="#29b6f6" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="50" y1="114" x2="50" y2="164" stroke="#1a202c" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="80" y1="114" x2="80" y2="164" stroke="#1a202c" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <circle cx="50" cy="139" r="9" fill="#ffffff" stroke="#1a202c" stroke-width="1.1"/>
+  <circle cx="80" cy="139" r="9" fill="#ffffff" stroke="#1a202c" stroke-width="1.1"/>
+
+  <!-- Option (B) -->
+  <text x="205" y="106" text-anchor="middle" font-size="12">(B)</text>
+  <path d="M 168,114 L 210,114 L 220,124 L 230,114 L 250,114 L 250,129 A 10,10 0 0 0 250,149 L 250,164 L 160,164 L 160,124 Z" fill="#29b6f6" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="190" y1="114" x2="190" y2="164" stroke="#1a202c" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="220" y1="124" x2="220" y2="164" stroke="#1a202c" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <circle cx="190" cy="139" r="9" fill="#ffffff" stroke="#1a202c" stroke-width="1.1"/>
+
+  <!-- Option (C) -->
+  <text x="345" y="106" text-anchor="middle" font-size="12">(C)</text>
+  <path d="M 308,114 L 350,114 L 360,124 L 370,114 L 390,114 L 390,129 A 10,10 0 0 0 390,149 L 390,164 L 300,164 L 300,124 Z" fill="#29b6f6" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="330" y1="114" x2="330" y2="164" stroke="#1a202c" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="360" y1="124" x2="360" y2="164" stroke="#1a202c" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <path d="M 330,130 A 9,9 0 0 0 330,148 Z" fill="#ffffff" stroke="#1a202c" stroke-width="1.1"/>
+  <path d="M 360,130 A 9,9 0 0 0 360,148 Z" fill="#ffffff" stroke="#1a202c" stroke-width="1.1"/>
+
+  <!-- Option (D) -->
+  <text x="135" y="192" text-anchor="middle" font-size="12">(D)</text>
+  <path d="M 98,200 L 180,200 L 180,215 A 10,10 0 0 0 180,235 L 180,250 L 160,250 L 150,240 L 140,250 L 90,250 L 90,210 Z" fill="#29b6f6" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="120" y1="200" x2="120" y2="250" stroke="#1a202c" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="150" y1="200" x2="150" y2="240" stroke="#1a202c" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <circle cx="120" cy="225" r="9" fill="#ffffff" stroke="#1a202c" stroke-width="1.1"/>
+
+  <!-- Option (E) -->
+  <text x="275" y="192" text-anchor="middle" font-size="12">(E)</text>
+  <path d="M 238,200 L 312,200 L 320,208 L 320,215 A 10,10 0 0 0 320,235 L 320,250 L 238,250 L 230,242 L 230,208 Z" fill="#29b6f6" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="260" y1="200" x2="260" y2="250" stroke="#1a202c" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="290" y1="200" x2="290" y2="250" stroke="#1a202c" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <circle cx="260" cy="225" r="9" fill="#ffffff" stroke="#1a202c" stroke-width="1.1"/>
+</svg>

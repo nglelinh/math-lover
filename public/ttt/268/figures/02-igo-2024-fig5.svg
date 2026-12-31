@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <style>
+    text { font-family: "DejaVu Sans", Arial, sans-serif; fill: #0f172a; font-size: 14px; font-weight: 500; }
+    .lbl { font-size: 13px; font-style: italic; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <!-- Shaded triangles for clarity -->
+  <polygon points="145.0,28.0 42.0,125.0 25.0,170.0" fill="#94a3b8" fill-opacity="0.45" stroke="#dc2626" stroke-width="1.2"/>
+  <polygon points="145.0,28.0 258.0,125.0 275.0,170.0" fill="#94a3b8" fill-opacity="0.45" stroke="#dc2626" stroke-width="1.2"/>
+  <circle cx="150.0" cy="153.9" r="126.0" fill="none" stroke="#94a3b8" stroke-width="1.0" stroke-dasharray="3,3"/>
+  <circle cx="150.0" cy="106.0" r="78.2" fill="none" stroke="#94a3b8" stroke-width="1.0" stroke-dasharray="3,3"/>
+  <!-- Pentagon and internal segments -->
+  <polygon points="145.0,28.0 258.0,125.0 275.0,170.0 25.0,170.0 42.0,125.0" fill="none" stroke="#dc2626" stroke-width="1.3"/>
+  <line x1="145.0" y1="28.0" x2="105.0" y2="170.0" stroke="#dc2626" stroke-width="1.2"/>
+  <line x1="145.0" y1="28.0" x2="195.0" y2="170.0" stroke="#dc2626" stroke-width="1.2"/>
+  <line x1="42.0" y1="125.0" x2="105.0" y2="170.0" stroke="#dc2626" stroke-width="1.2"/>
+  <line x1="258.0" y1="125.0" x2="195.0" y2="170.0" stroke="#dc2626" stroke-width="1.2"/>
+  <line x1="145.0" y1="28.0" x2="50.1" y2="31.8" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="141.0" y="20.0">A</text>
+  <text x="55.1" y="25.8" class="lbl">t</text>
+  <text x="26.0" y="129.0">E</text>
+  <text x="264.0" y="129.0">B</text>
+  <text x="10.0" y="175.0">D</text>
+  <text x="281.0" y="175.0">C</text>
+  <text x="99.0" y="187.0">Y</text>
+  <text x="190.0" y="187.0">X</text>
+
+</svg>

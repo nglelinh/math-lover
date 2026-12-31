@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 240" width="410" height="240" role="img" aria-label="Phủ bảng 4x4 và phần viền hình chữ L của bảng 14x14 bỏ 4 ô góc bằng Tetromino T">
+  <style>
+    .cell { stroke: #1e293b; stroke-width: 1.4; }
+    .thin { stroke: #64748b; stroke-width: 0.9; fill: none; }
+    .thick { stroke: #0f172a; stroke-width: 2.2; fill: none; }
+    .lbl { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+    .num { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="25" y="40" width="28" height="28" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="53" y="40" width="28" height="28" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="81" y="40" width="28" height="28" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="109" y="40" width="28" height="28" fill="#fef3c7" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="25" y="68" width="28" height="28" fill="#fce7f3" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="53" y="68" width="28" height="28" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="81" y="68" width="28" height="28" fill="#fef3c7" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="109" y="68" width="28" height="28" fill="#fef3c7" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="25" y="96" width="28" height="28" fill="#fce7f3" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="53" y="96" width="28" height="28" fill="#fce7f3" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="81" y="96" width="28" height="28" fill="#dcfce7" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="109" y="96" width="28" height="28" fill="#fef3c7" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="25" y="124" width="28" height="28" fill="#fce7f3" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="53" y="124" width="28" height="28" fill="#dcfce7" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="81" y="124" width="28" height="28" fill="#dcfce7" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="109" y="124" width="28" height="28" fill="#dcfce7" stroke="#94a3b8" stroke-width="0.8"/>
+  <line class="thick" x1="25" y1="40" x2="53" y2="40"/>
+  <line class="thick" x1="25" y1="68" x2="53" y2="68"/>
+  <line class="thick" x1="25" y1="40" x2="25" y2="68"/>
+  <line class="thick" x1="53" y1="40" x2="81" y2="40"/>
+  <line class="thick" x1="81" y1="40" x2="109" y2="40"/>
+  <line class="thick" x1="81" y1="68" x2="109" y2="68"/>
+  <line class="thick" x1="109" y1="40" x2="109" y2="68"/>
+  <line class="thick" x1="109" y1="40" x2="137" y2="40"/>
+  <line class="thick" x1="109" y1="40" x2="109" y2="68"/>
+  <line class="thick" x1="137" y1="40" x2="137" y2="68"/>
+  <line class="thick" x1="25" y1="68" x2="53" y2="68"/>
+  <line class="thick" x1="25" y1="68" x2="25" y2="96"/>
+  <line class="thick" x1="53" y1="68" x2="53" y2="96"/>
+  <line class="thick" x1="53" y1="96" x2="81" y2="96"/>
+  <line class="thick" x1="53" y1="68" x2="53" y2="96"/>
+  <line class="thick" x1="81" y1="68" x2="81" y2="96"/>
+  <line class="thick" x1="81" y1="68" x2="109" y2="68"/>
+  <line class="thick" x1="81" y1="96" x2="109" y2="96"/>
+  <line class="thick" x1="81" y1="68" x2="81" y2="96"/>
+  <line class="thick" x1="137" y1="68" x2="137" y2="96"/>
+  <line class="thick" x1="25" y1="96" x2="25" y2="124"/>
+  <line class="thick" x1="53" y1="96" x2="81" y2="96"/>
+  <line class="thick" x1="53" y1="124" x2="81" y2="124"/>
+  <line class="thick" x1="81" y1="96" x2="81" y2="124"/>
+  <line class="thick" x1="81" y1="96" x2="109" y2="96"/>
+  <line class="thick" x1="81" y1="96" x2="81" y2="124"/>
+  <line class="thick" x1="109" y1="96" x2="109" y2="124"/>
+  <line class="thick" x1="109" y1="124" x2="137" y2="124"/>
+  <line class="thick" x1="109" y1="96" x2="109" y2="124"/>
+  <line class="thick" x1="137" y1="96" x2="137" y2="124"/>
+  <line class="thick" x1="25" y1="152" x2="53" y2="152"/>
+  <line class="thick" x1="25" y1="124" x2="25" y2="152"/>
+  <line class="thick" x1="53" y1="124" x2="53" y2="152"/>
+  <line class="thick" x1="53" y1="124" x2="81" y2="124"/>
+  <line class="thick" x1="53" y1="152" x2="81" y2="152"/>
+  <line class="thick" x1="53" y1="124" x2="53" y2="152"/>
+  <line class="thick" x1="81" y1="152" x2="109" y2="152"/>
+  <line class="thick" x1="109" y1="124" x2="137" y2="124"/>
+  <line class="thick" x1="109" y1="152" x2="137" y2="152"/>
+  <line class="thick" x1="137" y1="124" x2="137" y2="152"/>
+  <text class="lbl" x="81" y="176">Phủ bảng 4 × 4</text>
+  <rect x="185" y="15" width="14" height="14" fill="#64748b" stroke="#0f172a" stroke-width="1"/>
+  <rect x="199" y="15" width="14" height="14" fill="#64748b" stroke="#0f172a" stroke-width="1"/>
+  <rect x="185" y="29" width="14" height="14" fill="#64748b" stroke="#0f172a" stroke-width="1"/>
+  <rect x="199" y="29" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="185" y="43" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="199" y="43" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="185" y="57" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="199" y="57" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="185" y="71" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="199" y="71" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="185" y="85" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="199" y="85" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="185" y="99" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="199" y="99" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="185" y="113" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="199" y="113" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="185" y="127" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="199" y="127" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="185" y="141" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="199" y="141" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="185" y="155" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="199" y="155" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="185" y="169" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="199" y="169" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="185" y="183" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="199" y="183" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="213" y="183" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="227" y="183" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="241" y="183" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="255" y="183" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="269" y="183" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="283" y="183" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="297" y="183" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="311" y="183" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="325" y="183" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="339" y="183" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="353" y="183" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="367" y="183" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="185" y="197" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="199" y="197" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="213" y="197" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="227" y="197" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="241" y="197" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="255" y="197" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="269" y="197" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="283" y="197" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="297" y="197" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="311" y="197" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="325" y="197" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="339" y="197" width="14" height="14" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="353" y="197" width="14" height="14" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+  <rect x="367" y="197" width="14" height="14" fill="#64748b" stroke="#0f172a" stroke-width="1"/>
+  <line class="thick" x1="199" y1="29" x2="213" y2="29"/>
+  <line class="thick" x1="199" y1="29" x2="199" y2="43"/>
+  <line class="thick" x1="213" y1="29" x2="213" y2="43"/>
+  <line class="thick" x1="185" y1="43" x2="199" y2="43"/>
+  <line class="thick" x1="185" y1="57" x2="199" y2="57"/>
+  <line class="thick" x1="185" y1="43" x2="185" y2="57"/>
+  <line class="thick" x1="213" y1="43" x2="213" y2="57"/>
+  <line class="thick" x1="185" y1="57" x2="199" y2="57"/>
+  <line class="thick" x1="185" y1="57" x2="185" y2="71"/>
+  <line class="thick" x1="199" y1="57" x2="199" y2="71"/>
+  <line class="thick" x1="199" y1="71" x2="213" y2="71"/>
+  <line class="thick" x1="199" y1="57" x2="199" y2="71"/>
+  <line class="thick" x1="213" y1="57" x2="213" y2="71"/>
+  <line class="thick" x1="185" y1="71" x2="185" y2="85"/>
+  <line class="thick" x1="199" y1="71" x2="213" y2="71"/>
+  <line class="thick" x1="199" y1="85" x2="213" y2="85"/>
+  <line class="thick" x1="213" y1="71" x2="213" y2="85"/>
+  <line class="thick" x1="185" y1="99" x2="199" y2="99"/>
+  <line class="thick" x1="185" y1="85" x2="185" y2="99"/>
+  <line class="thick" x1="199" y1="85" x2="199" y2="99"/>
+  <line class="thick" x1="199" y1="85" x2="213" y2="85"/>
+  <line class="thick" x1="199" y1="85" x2="199" y2="99"/>
+  <line class="thick" x1="213" y1="85" x2="213" y2="99"/>
+  <line class="thick" x1="185" y1="99" x2="199" y2="99"/>
+  <line class="thick" x1="185" y1="113" x2="199" y2="113"/>
+  <line class="thick" x1="185" y1="99" x2="185" y2="113"/>
+  <line class="thick" x1="213" y1="99" x2="213" y2="113"/>
+  <line class="thick" x1="185" y1="113" x2="199" y2="113"/>
+  <line class="thick" x1="185" y1="113" x2="185" y2="127"/>
+  <line class="thick" x1="199" y1="113" x2="199" y2="127"/>
+  <line class="thick" x1="199" y1="127" x2="213" y2="127"/>
+  <line class="thick" x1="199" y1="113" x2="199" y2="127"/>
+  <line class="thick" x1="213" y1="113" x2="213" y2="127"/>
+  <line class="thick" x1="185" y1="127" x2="185" y2="141"/>
+  <line class="thick" x1="199" y1="127" x2="213" y2="127"/>
+  <line class="thick" x1="199" y1="141" x2="213" y2="141"/>
+  <line class="thick" x1="213" y1="127" x2="213" y2="141"/>
+  <line class="thick" x1="185" y1="155" x2="199" y2="155"/>
+  <line class="thick" x1="185" y1="141" x2="185" y2="155"/>
+  <line class="thick" x1="199" y1="141" x2="199" y2="155"/>
+  <line class="thick" x1="199" y1="141" x2="213" y2="141"/>
+  <line class="thick" x1="199" y1="141" x2="199" y2="155"/>
+  <line class="thick" x1="213" y1="141" x2="213" y2="155"/>
+  <line class="thick" x1="185" y1="155" x2="199" y2="155"/>
+  <line class="thick" x1="185" y1="169" x2="199" y2="169"/>
+  <line class="thick" x1="185" y1="155" x2="185" y2="169"/>
+  <line class="thick" x1="213" y1="155" x2="213" y2="169"/>
+  <line class="thick" x1="185" y1="169" x2="199" y2="169"/>
+  <line class="thick" x1="185" y1="169" x2="185" y2="183"/>
+  <line class="thick" x1="199" y1="169" x2="199" y2="183"/>
+  <line class="thick" x1="199" y1="183" x2="213" y2="183"/>
+  <line class="thick" x1="199" y1="169" x2="199" y2="183"/>
+  <line class="thick" x1="213" y1="169" x2="213" y2="183"/>
+  <line class="thick" x1="185" y1="183" x2="185" y2="197"/>
+  <line class="thick" x1="199" y1="183" x2="213" y2="183"/>
+  <line class="thick" x1="199" y1="197" x2="213" y2="197"/>
+  <line class="thick" x1="213" y1="183" x2="213" y2="197"/>
+  <line class="thick" x1="213" y1="183" x2="227" y2="183"/>
+  <line class="thick" x1="213" y1="183" x2="213" y2="197"/>
+  <line class="thick" x1="227" y1="183" x2="227" y2="197"/>
+  <line class="thick" x1="227" y1="183" x2="241" y2="183"/>
+  <line class="thick" x1="227" y1="197" x2="241" y2="197"/>
+  <line class="thick" x1="227" y1="183" x2="227" y2="197"/>
+  <line class="thick" x1="241" y1="183" x2="255" y2="183"/>
+  <line class="thick" x1="255" y1="183" x2="269" y2="183"/>
+  <line class="thick" x1="255" y1="197" x2="269" y2="197"/>
+  <line class="thick" x1="269" y1="183" x2="269" y2="197"/>
+  <line class="thick" x1="269" y1="183" x2="283" y2="183"/>
+  <line class="thick" x1="269" y1="183" x2="269" y2="197"/>
+  <line class="thick" x1="283" y1="183" x2="283" y2="197"/>
+  <line class="thick" x1="283" y1="183" x2="297" y2="183"/>
+  <line class="thick" x1="283" y1="197" x2="297" y2="197"/>
+  <line class="thick" x1="283" y1="183" x2="283" y2="197"/>
+  <line class="thick" x1="297" y1="183" x2="311" y2="183"/>
+  <line class="thick" x1="311" y1="183" x2="325" y2="183"/>
+  <line class="thick" x1="311" y1="197" x2="325" y2="197"/>
+  <line class="thick" x1="325" y1="183" x2="325" y2="197"/>
+  <line class="thick" x1="325" y1="183" x2="339" y2="183"/>
+  <line class="thick" x1="325" y1="183" x2="325" y2="197"/>
+  <line class="thick" x1="339" y1="183" x2="339" y2="197"/>
+  <line class="thick" x1="339" y1="183" x2="353" y2="183"/>
+  <line class="thick" x1="339" y1="197" x2="353" y2="197"/>
+  <line class="thick" x1="339" y1="183" x2="339" y2="197"/>
+  <line class="thick" x1="353" y1="183" x2="367" y2="183"/>
+  <line class="thick" x1="367" y1="183" x2="381" y2="183"/>
+  <line class="thick" x1="367" y1="197" x2="381" y2="197"/>
+  <line class="thick" x1="381" y1="183" x2="381" y2="197"/>
+  <line class="thick" x1="185" y1="211" x2="199" y2="211"/>
+  <line class="thick" x1="185" y1="197" x2="185" y2="211"/>
+  <line class="thick" x1="199" y1="197" x2="199" y2="211"/>
+  <line class="thick" x1="199" y1="197" x2="213" y2="197"/>
+  <line class="thick" x1="199" y1="211" x2="213" y2="211"/>
+  <line class="thick" x1="199" y1="197" x2="199" y2="211"/>
+  <line class="thick" x1="213" y1="211" x2="227" y2="211"/>
+  <line class="thick" x1="227" y1="197" x2="241" y2="197"/>
+  <line class="thick" x1="227" y1="211" x2="241" y2="211"/>
+  <line class="thick" x1="241" y1="197" x2="241" y2="211"/>
+  <line class="thick" x1="241" y1="211" x2="255" y2="211"/>
+  <line class="thick" x1="241" y1="197" x2="241" y2="211"/>
+  <line class="thick" x1="255" y1="197" x2="255" y2="211"/>
+  <line class="thick" x1="255" y1="197" x2="269" y2="197"/>
+  <line class="thick" x1="255" y1="211" x2="269" y2="211"/>
+  <line class="thick" x1="255" y1="197" x2="255" y2="211"/>
+  <line class="thick" x1="269" y1="211" x2="283" y2="211"/>
+  <line class="thick" x1="283" y1="197" x2="297" y2="197"/>
+  <line class="thick" x1="283" y1="211" x2="297" y2="211"/>
+  <line class="thick" x1="297" y1="197" x2="297" y2="211"/>
+  <line class="thick" x1="297" y1="211" x2="311" y2="211"/>
+  <line class="thick" x1="297" y1="197" x2="297" y2="211"/>
+  <line class="thick" x1="311" y1="197" x2="311" y2="211"/>
+  <line class="thick" x1="311" y1="197" x2="325" y2="197"/>
+  <line class="thick" x1="311" y1="211" x2="325" y2="211"/>
+  <line class="thick" x1="311" y1="197" x2="311" y2="211"/>
+  <line class="thick" x1="325" y1="211" x2="339" y2="211"/>
+  <line class="thick" x1="339" y1="197" x2="353" y2="197"/>
+  <line class="thick" x1="339" y1="211" x2="353" y2="211"/>
+  <line class="thick" x1="353" y1="197" x2="353" y2="211"/>
+  <line class="thick" x1="353" y1="211" x2="367" y2="211"/>
+  <line class="thick" x1="353" y1="197" x2="353" y2="211"/>
+  <line class="thick" x1="367" y1="197" x2="367" y2="211"/>
+  <text class="lbl" x="283" y="231">Phần viền còn lại (bỏ 4 ô tô xám)</text>
+</svg>

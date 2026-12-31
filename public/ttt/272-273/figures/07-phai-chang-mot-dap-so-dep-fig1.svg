@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230" role="img" aria-label="Nửa đường tròn đường kính BC với các điểm O, D, E, F, H, A">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; }
+    .arc { stroke: #1e293b; stroke-width: 2; fill: none; }
+    .pt { fill: #0f172a; }
+    .lbl { font-family: 'DejaVu Serif', Georgia, serif; font-size: 16px; fill: #0f172a; }
+  </style>
+
+  <!-- Nửa đường tròn đường kính BC, tâm O(160, 195), R = 95 -->
+  <path class="arc" d="M 65 195 A 95 95 0 0 1 255 195"/>
+  <!-- Đường kính BC -->
+  <line class="line" x1="65" y1="195" x2="255" y2="195"/>
+  <!-- Đoạn thẳng ED vuông góc BC (E=(120,60), D=(120,195)) -->
+  <line class="line" x1="120" y1="60" x2="120" y2="195"/>
+  <!-- Đoạn thẳng EB cắt nửa đường tròn tại F(92.05, 128.61) -->
+  <line class="line" x1="120" y1="60" x2="65" y2="195"/>
+  <!-- Đoạn thẳng EC cắt nửa đường tròn tại A(160, 100) -->
+  <line class="line" x1="120" y1="60" x2="255" y2="195"/>
+  <!-- Đoạn thẳng CF cắt ED tại H(120, 140) -->
+  <line class="line" x1="255" y1="195" x2="92.05" y2="128.61"/>
+
+  <!-- Các điểm -->
+  <circle class="pt" cx="65" cy="195" r="2.8"/>
+  <circle class="pt" cx="120" cy="195" r="2.8"/>
+  <circle class="pt" cx="160" cy="195" r="2.8"/>
+  <circle class="pt" cx="255" cy="195" r="2.8"/>
+  <circle class="pt" cx="120" cy="60" r="2.8"/>
+  <circle class="pt" cx="92.05" cy="128.61" r="2.8"/>
+  <circle class="pt" cx="120" cy="140" r="2.8"/>
+  <circle class="pt" cx="160" cy="100" r="2.8"/>
+
+  <!-- Nhãn -->
+  <text class="lbl" x="58" y="216">B</text>
+  <text class="lbl" x="114" y="216">D</text>
+  <text class="lbl" x="154" y="216">O</text>
+  <text class="lbl" x="250" y="216">C</text>
+  <text class="lbl" x="114" y="50">E</text>
+  <text class="lbl" x="74" y="130">F</text>
+  <text class="lbl" x="126" y="136">H</text>
+  <text class="lbl" x="166" y="96">A</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 315" width="680" height="315">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="679" height="314" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="678" height="313" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="20" y="12" width="536.8" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="main">
+    <line x1="340" y1="52" x2="340" y2="268" stroke="#e2e8f0" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <line x1="176" y1="82" x2="110" y2="146" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="176" y1="82" x2="242" y2="146" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="110" y1="146" x2="74" y2="212" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="110" y1="146" x2="146" y2="212" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="242" y1="146" x2="206" y2="212" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="242" y1="146" x2="278" y2="212" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="176" cy="82" r="18" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.8"/>
+    <circle cx="110" cy="146" r="18" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.8"/>
+    <circle cx="242" cy="146" r="18" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.8"/>
+    <circle cx="74" cy="212" r="18" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8"/>
+    <circle cx="146" cy="212" r="18" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8"/>
+    <circle cx="206" cy="212" r="18" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8"/>
+    <circle cx="278" cy="212" r="18" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8"/>
+    <line x1="504" y1="82" x2="438" y2="146" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="504" y1="82" x2="570" y2="146" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="438" y1="146" x2="402" y2="212" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="438" y1="146" x2="474" y2="212" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="570" y1="146" x2="534" y2="212" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="570" y1="146" x2="606" y2="212" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="504" cy="82" r="18" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.8"/>
+    <circle cx="438" cy="146" r="18" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.8"/>
+    <circle cx="570" cy="146" r="18" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.8"/>
+    <circle cx="402" cy="212" r="18" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8"/>
+    <circle cx="474" cy="212" r="18" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8"/>
+    <circle cx="534" cy="212" r="18" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8"/>
+    <circle cx="606" cy="212" r="18" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="288.4" y="24" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Sơ đồ cây phân tích ra thừa số nguyên tố: 84 = 2²·3·7 và 225 = 3²·5²</text>
+    <text x="176" y="87" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">84</text>
+    <text x="110" y="151" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4</text>
+    <text x="242" y="151" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">21</text>
+    <text x="74" y="217" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2</text>
+    <text x="146" y="217" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2</text>
+    <text x="206" y="217" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">3</text>
+    <text x="278" y="217" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">7</text>
+    <text x="176" y="254" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">84 = 2² · 3 · 7</text>
+    <text x="504" y="87" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">225</text>
+    <text x="438" y="151" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">9</text>
+    <text x="570" y="151" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">25</text>
+    <text x="402" y="217" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">3</text>
+    <text x="474" y="217" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">3</text>
+    <text x="534" y="217" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">5</text>
+    <text x="606" y="217" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">5</text>
+    <text x="504" y="254" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">225 = 3² · 5²</text>
+    <text x="340" y="298" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Vòng tròn đỏ là thừa số nguyên tố dừng phân tích; số 1 không phải số nguyên tố cũng không phải hợp số</text>
+  </g>
+</svg>

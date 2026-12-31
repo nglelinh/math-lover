@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 182" width="245" height="182">
+  <style>
+    .line { stroke: #111; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 13px; fill: #111; font-style: italic; }
+    .num { font-family: "Times New Roman", serif; font-size: 13px; fill: #111; }
+  </style>
+  <polygon points="22.0,160.0 71.2,104.8 102.0,160.0" fill="#5cc2f2"/>
+  <polygon points="102.0,160.0 175.8,77.2 222.0,160.0" fill="#c9ecfc"/>
+  <polygon points="145.0,22.0 71.2,104.8 175.8,77.2" fill="#5b9bd5"/>
+  <polygon class="line" points="22.0,160.0 145.0,22.0 222.0,160.0"/>
+  <line class="line" x1="102.0" y1="160.0" x2="71.2" y2="104.8"/>
+  <line class="line" x1="102.0" y1="160.0" x2="175.8" y2="77.2"/>
+  <line class="line" x1="71.2" y1="104.8" x2="175.8" y2="77.2"/>
+  <text class="lbl" x="12.0" y="174.0">P</text>
+  <text class="lbl" x="141.0" y="15.0">Q</text>
+  <text class="lbl" x="226.0" y="174.0">R</text>
+  <text class="lbl" x="58.2" y="102.8">S</text>
+  <text class="lbl" x="181.8" y="75.2">T</text>
+  <text class="lbl" x="97.0" y="174.0">U</text>
+  <text class="num" x="58" y="148" text-anchor="middle">120</text>
+  <text class="num" x="160" y="135" text-anchor="middle">270</text>
+</svg>

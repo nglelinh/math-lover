@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 155" width="360" height="155">
+  <style>
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 12.5px; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="360" height="155" fill="#ffffff"/>
+  <!-- Sông Hồng & Sông Đuống -->
+  <path d="M 85 18 L 160 142 L 184 142 L 145 78 C 195 82 260 108 320 132 L 328 118 C 266 94 202 68 140 62 L 104 14 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.3"/>
+  <!-- Tuyến đường qua cầu Chương Dương - cầu vượt Long Biên - cầu Đông Trù -->
+  <line x1="150" y1="126" x2="265" y2="118" stroke="#0284c7" stroke-width="1.6"/>
+  <line x1="196" y1="22" x2="236" y2="142" stroke="#0284c7" stroke-width="1.6"/>
+  <!-- Cầu Chương Dương -->
+  <line x1="150" y1="126" x2="178" y2="124" stroke="#0f172a" stroke-width="2.6"/>
+  <!-- Cầu Đông Trù -->
+  <line x1="214" y1="74" x2="221" y2="96" stroke="#0f172a" stroke-width="2.6"/>
+  <!-- Cầu vượt nút Long Biên -->
+  <line x1="226" y1="112" x2="232" y2="130" stroke="#0f172a" stroke-width="2.6"/>
+  <!-- Labels -->
+  <text x="68" y="42" class="lbl" transform="rotate(55 68 42)">Sông Hồng</text>
+  <text x="268" y="88" class="lbl" transform="rotate(24 268 88)">Sông Đuống</text>
+  <text x="224" y="72" class="lbl">Cầu Đông Trù</text>
+  <text x="145" y="132" class="lbl" text-anchor="end">Cầu Chương Dương</text>
+  <text x="242" y="134" class="lbl">Cầu vượt</text>
+</svg>

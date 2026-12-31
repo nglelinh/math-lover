@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 72" width="380" height="72">
+  <style>
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="380" height="72" fill="#ffffff"/>
+  <path d="M 45 30 Q 115 14 185 30 Q 240 14 295 30" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="45" cy="30" r="6.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="45" cy="30" r="2.8" fill="#0284c7"/>
+  <circle cx="185" cy="30" r="4.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="295" cy="30" r="6.5" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <circle cx="295" cy="30" r="2.8" fill="#0284c7"/>
+  <text x="45" y="56" class="lbl" text-anchor="middle">Pleiku</text>
+  <text x="185" y="56" class="lbl" text-anchor="middle">An Khê</text>
+  <text x="295" y="56" class="lbl" text-anchor="middle">Quy Nhơn</text>
+  <text x="315" y="34" class="lbl">175 km</text>
+</svg>

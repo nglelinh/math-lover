@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 96">
+  <rect width="442" height="96" fill="none"/>
+    <rect x="36" y="14" width="44" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.4"/>
+  <rect x="14" y="48" width="44" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.4"/>
+  <rect x="58" y="48" width="44" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.4"/>
+  <text x="58" y="36" font-family="sans-serif" font-size="15" fill="#0f172a" text-anchor="middle">5</text>
+  <text x="36" y="70" font-family="sans-serif" font-size="15" fill="#0f172a" text-anchor="middle">1</text>
+  <text x="80" y="70" font-family="sans-serif" font-size="15" fill="#0f172a" text-anchor="middle">3</text>
+  <rect x="144" y="14" width="44" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.4"/>
+  <rect x="122" y="48" width="44" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.4"/>
+  <rect x="166" y="48" width="44" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.4"/>
+  <text x="166" y="36" font-family="sans-serif" font-size="15" fill="#0f172a" text-anchor="middle">10</text>
+  <text x="144" y="70" font-family="sans-serif" font-size="15" fill="#0f172a" text-anchor="middle">2</text>
+  <text x="188" y="70" font-family="sans-serif" font-size="15" fill="#0f172a" text-anchor="middle">4</text>
+  <rect x="252" y="14" width="44" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.4"/>
+  <rect x="230" y="48" width="44" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.4"/>
+  <rect x="274" y="48" width="44" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.4"/>
+  <text x="274" y="36" font-family="sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-style="italic">x</text>
+  <text x="252" y="70" font-family="sans-serif" font-size="15" fill="#0f172a" text-anchor="middle">3</text>
+  <text x="296" y="70" font-family="sans-serif" font-size="15" fill="#0f172a" text-anchor="middle">7</text>
+  <rect x="360" y="14" width="44" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.4"/>
+  <rect x="338" y="48" width="44" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.4"/>
+  <rect x="382" y="48" width="44" height="34" fill="#ffffff" stroke="#0088cc" stroke-width="1.4"/>
+  <text x="382" y="36" font-family="sans-serif" font-size="15" fill="#0f172a" text-anchor="middle">40</text>
+  <text x="360" y="70" font-family="sans-serif" font-size="15" fill="#0f172a" text-anchor="middle">4</text>
+  <text x="404" y="70" font-family="sans-serif" font-size="15" fill="#0f172a" text-anchor="middle" font-style="italic">y</text>
+</svg>

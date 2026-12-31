@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 130" width="300" height="130">
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #111; }
+  </style>
+  <rect x="20" y="99" width="112" height="18" fill="#77ccf5" stroke="#111" stroke-width="1"/>
+  <text x="76" y="112" text-anchor="middle" font-size="12" font-weight="bold">FRONT</text>
+  <rect x="48" y="71" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.1"/>
+  <rect x="76" y="71" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.1"/>
+  <rect x="76" y="43" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.1"/>
+  <rect x="76" y="15" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.1"/>
+  <rect x="104" y="71" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.1"/>
+  <rect x="104" y="43" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.1"/>
+  <rect x="168" y="99" width="112" height="18" fill="#77ccf5" stroke="#111" stroke-width="1"/>
+  <text x="224" y="112" text-anchor="middle" font-size="12" font-weight="bold">RIGHT SIDE</text>
+  <rect x="168" y="71" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.1"/>
+  <rect x="168" y="43" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.1"/>
+  <rect x="168" y="15" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.1"/>
+  <rect x="196" y="71" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.1"/>
+  <rect x="224" y="71" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.1"/>
+  <rect x="224" y="43" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.1"/>
+  <rect x="252" y="71" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.1"/>
+</svg>

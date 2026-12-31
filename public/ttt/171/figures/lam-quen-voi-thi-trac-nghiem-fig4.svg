@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 215" width="315" height="215">
+  <rect width="315" height="215" fill="#fff"/>
+  <g stroke="#008BB0" stroke-width="1.6" fill="none">
+    <circle cx="200" cy="115" r="75"/>
+    <line x1="59.0" y1="115" x2="275" y2="115"/>
+    <line x1="59.0" y1="115" x2="237.5" y2="50.0"/>
+    <line x1="200" y1="115" x2="129.5" y2="89.4"/>
+    <line x1="200" y1="115" x2="237.5" y2="50.0"/>
+  </g>
+  <g font-family="DejaVu Serif, Georgia, serif" font-size="14" fill="#111">
+    <text x="51" y="133">A</text>
+    <text x="111" y="133">C</text>
+    <text x="194" y="133">O</text>
+    <text x="280" y="121">B</text>
+    <text x="115" y="84">M</text>
+    <text x="239" y="44">N</text>
+    <text x="90" y="96" font-style="italic">r</text>
+    <text x="167" y="96" font-style="italic">r</text>
+    <text x="223" y="87" font-style="italic">r</text>
+    <text x="91" y="111" font-style="italic">x</text>
+    <text x="155" y="111" font-style="italic">x</text>
+    <text x="208" y="109">60°</text>
+  </g>
+</svg>

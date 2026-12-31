@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220">
+  <rect width="280" height="220" fill="#ffffff"/>
+  <!-- A(125,25), B(30,190), C(250,190) -->
+  <!-- D on BC: 1/6 from B -> (66.7, 190) -->
+  <!-- E on AC: 1/5 from C -> (225, 157) -->
+  <!-- G at 1/3 DE: (119.5, 179); H at 2/3 DE: (172.2, 168) -->
+  <!-- F midpoint AG: (122.2, 102) -->
+  <polygon points="122.2,102 119.5,179 172.2,168" fill="#94a3b8" fill-opacity="0.65"/>
+  <polygon points="125,25 30,190 250,190" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="125" y1="25" x2="66.7" y2="190" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="66.7" y1="190" x2="225" y2="157" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="125" y1="25" x2="119.5" y2="179" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="122.2" y1="102" x2="172.2" y2="168" stroke="#1e293b" stroke-width="1.8"/>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">
+    <text x="120" y="18">A</text>
+    <text x="16" y="196">B</text>
+    <text x="255" y="196">C</text>
+    <text x="62" y="207">D</text>
+    <text x="231" y="158">E</text>
+    <text x="128" y="102">F</text>
+    <text x="108" y="176">G</text>
+    <text x="174" y="182">H</text>
+  </g>
+</svg>

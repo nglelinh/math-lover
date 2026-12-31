@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 255" width="270" height="255">
+  <rect width="270" height="255" fill="#ffffff"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111827" text-anchor="middle">
+    <!-- Top col sums -->
+    <text x="85" y="22">8</text><text x="125" y="22">9</text><text x="165" y="22">13</text><text x="205" y="22">10</text>
+    <text x="50" y="34">8</text>
+    <!-- Left row sums -->
+    <text x="30" y="69">8</text><text x="30" y="109">8</text><text x="30" y="149">10</text><text x="30" y="189">14</text>
+    <text x="50" y="224">8</text>
+    <!-- Right row labels -->
+    <text x="242" y="69" font-weight="bold">1</text>
+    <text x="242" y="109" font-weight="bold">2</text>
+    <text x="242" y="149" font-weight="bold">3</text>
+    <text x="242" y="189" font-weight="bold">4</text>
+    <!-- Bottom col labels -->
+    <text x="85" y="224" font-weight="bold">A</text>
+    <text x="125" y="224" font-weight="bold">B</text>
+    <text x="165" y="224" font-weight="bold">C</text>
+    <text x="205" y="224" font-weight="bold">D</text>
+  </g>
+  <g stroke="#111827" stroke-width="1.3" fill="none">
+    <!-- Arrows -->
+    <line x1="85" y1="26" x2="85" y2="43"/><polyline points="82,39 85,44 88,39"/>
+    <line x1="125" y1="26" x2="125" y2="43"/><polyline points="122,39 125,44 128,39"/>
+    <line x1="165" y1="26" x2="165" y2="43"/><polyline points="162,39 165,44 168,39"/>
+    <line x1="205" y1="26" x2="205" y2="43"/><polyline points="202,39 205,44 208,39"/>
+    <line x1="56" y1="36" x2="70" y2="50"/><polyline points="65,50 70,50 70,45"/>
+    <line x1="41" y1="65" x2="62" y2="65"/><polyline points="58,62 63,65 58,68"/>
+    <line x1="41" y1="105" x2="62" y2="105"/><polyline points="58,102 63,105 58,108"/>
+    <line x1="41" y1="145" x2="62" y2="145"/><polyline points="58,142 63,145 58,148"/>
+    <line x1="41" y1="185" x2="62" y2="185"/><polyline points="58,182 63,185 58,188"/>
+    <line x1="56" y1="213" x2="70" y2="199"/><polyline points="65,199 70,199 70,204"/>
+  </g>
+  <g stroke="#111827" stroke-width="1.6" fill="#ffffff">
+    <circle cx="85" cy="65" r="14"/><circle cx="125" cy="65" r="14"/><circle cx="165" cy="65" r="14"/><circle cx="205" cy="65" r="14"/>
+    <circle cx="85" cy="105" r="14"/><circle cx="125" cy="105" r="14"/><circle cx="165" cy="105" r="14"/><circle cx="205" cy="105" r="14"/>
+    <circle cx="85" cy="145" r="14"/><circle cx="125" cy="145" r="14"/><circle cx="165" cy="145" r="14"/><circle cx="205" cy="145" r="14"/>
+    <circle cx="85" cy="185" r="14"/><circle cx="125" cy="185" r="14"/><circle cx="165" cy="185" r="14"/><circle cx="205" cy="185" r="14"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111827" text-anchor="middle">
+    <text x="85" y="70">1</text><text x="125" y="70">2</text><text x="165" y="70">3</text><text x="205" y="70">2</text>
+    <text x="85" y="110">2</text><text x="125" y="110">2</text><text x="165" y="110">3</text><text x="205" y="110">1</text>
+    <text x="85" y="150">3</text><text x="125" y="150">1</text><text x="165" y="150">2</text><text x="205" y="150">4</text>
+    <text x="85" y="190">2</text><text x="125" y="190">4</text><text x="165" y="190">5</text><text x="205" y="190">3</text>
+  </g>
+</svg>

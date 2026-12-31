@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 215" width="340" height="215">
+
+  <style>
+    .circle { stroke: #0284c7; stroke-width: 1.6; fill: none; }
+    .dash-c { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 2.5 2.5; }
+    .blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; }
+    .black { stroke: #0f172a; stroke-width: 1.8; fill: none; stroke-linecap: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 16px; fill: #0f172a; }
+    .cap { font-family: 'Times New Roman', serif; font-style: italic; font-size: 15px; fill: #0f172a; text-anchor: middle; }
+  </style>
+
+
+  <circle cx="170" cy="115" r="75" class="circle"/>
+  <line x1="35" y1="109.5" x2="295" y2="44.6" class="blue"/>
+  <line x1="170" y1="115" x2="98.1" y2="93.8" class="thin"/>
+  <line x1="170" y1="115" x2="223.5" y2="62.5" class="thin"/>
+  <line x1="170" y1="115" x2="160.8" y2="78.1" class="thin"/>
+  <!-- Right angle mark at H -->
+  <polyline points="151.1,80.5 153.5,90.2 163.2,87.8" class="thin"/>
+  <circle cx="170" cy="115" r="2.2" class="dot"/>
+  <circle cx="197.7" cy="68.9" r="2.2" class="dot"/>
+  <text x="42" y="100" class="lbl">d</text>
+  <text x="82" y="88" class="lbl">A</text>
+  <text x="150" y="70" class="lbl">H</text>
+  <text x="192" y="59" class="lbl">P</text>
+  <text x="225" y="53" class="lbl">B</text>
+  <text x="166" y="136" class="lbl">O</text>
+
+</svg>

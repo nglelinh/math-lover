@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 50" width="460" height="50">
+  <rect width="460" height="50" fill="#fff"/>
+  <g font-family="serif" font-size="14" text-anchor="middle" fill="#222">
+    <rect x="8" y="10" width="58" height="28" fill="none" stroke="#222" stroke-width="1.2"/>
+    <text x="37" y="29">0 | 999</text>
+    <rect x="78" y="10" width="58" height="28" fill="none" stroke="#222" stroke-width="1.2"/>
+    <text x="107" y="29">1 | 998</text>
+    <rect x="148" y="10" width="58" height="28" fill="none" stroke="#222" stroke-width="1.2"/>
+    <text x="177" y="29">2 | 997</text>
+    <rect x="218" y="10" width="58" height="28" fill="none" stroke="#222" stroke-width="1.2"/>
+    <text x="247" y="29">3 | 996</text>
+    <text x="303" y="28" font-size="18">⋯</text>
+    <rect x="330" y="10" width="58" height="28" fill="none" stroke="#222" stroke-width="1.2"/>
+    <text x="359" y="29">998 | 1</text>
+    <rect x="400" y="10" width="54" height="28" fill="none" stroke="#222" stroke-width="1.2"/>
+    <text x="427" y="29">999 | 0</text>
+  </g>
+</svg>

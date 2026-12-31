@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 345" width="400" height="345">
+  <style>
+    .prov { fill: #f8fafc; stroke: #0284c7; stroke-width: 1.8; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect width="400" height="345" fill="#ffffff"/>
+  <polygon class="prov" points="30,52 76,18 118,56 92,86 52,82"/>
+  <polygon class="prov" points="24,80 52,82 92,86 118,56 138,48 138,102 138,148 68,170"/>
+  <polygon class="prov" points="138,60 176,48 236,84 206,118 138,102"/>
+  <polygon class="prov" points="138,102 206,118 198,174 160,184 138,148"/>
+  <polygon class="prov" points="206,118 236,84 278,80 282,104 328,128 272,178 198,174"/>
+  <polygon class="prov" points="272,178 328,128 376,152 350,210 310,224"/>
+  <polygon class="prov" points="68,170 138,148 160,184 165,194 92,226"/>
+  <polygon class="prov" points="160,184 198,174 272,178 310,224 240,260 165,194"/>
+  <polygon class="prov" points="92,226 165,194 240,260 132,326"/>
+  <polygon class="prov" points="46,232 86,220 92,226 132,326 116,328"/>
+  <text class="lbl" x="74" y="50">Vĩnh</text>
+  <text class="lbl" x="74" y="66">Phúc</text>
+  <text class="lbl" x="90" y="118">Hà Nội</text>
+  <text class="lbl" x="176" y="76">Bắc</text>
+  <text class="lbl" x="176" y="92">Ninh</text>
+  <text class="lbl" x="168" y="137">Hưng</text>
+  <text class="lbl" x="168" y="153">Yên</text>
+  <text class="lbl" x="254" y="126">Hải</text>
+  <text class="lbl" x="254" y="142">Dương</text>
+  <text class="lbl" x="324" y="168">Hải</text>
+  <text class="lbl" x="324" y="184">Phòng</text>
+  <text class="lbl" x="115" y="180">Hà</text>
+  <text class="lbl" x="115" y="196">Nam</text>
+  <text class="lbl" x="232" y="204">Thái</text>
+  <text class="lbl" x="232" y="220">Bình</text>
+  <text class="lbl" x="154" y="248">Nam</text>
+  <text class="lbl" x="154" y="264">Định</text>
+  <text class="lbl" x="95" y="274" transform="rotate(66, 95, 274)">Ninh Bình</text>
+</svg>

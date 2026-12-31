@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 195" width="245" height="195">
+
+  <style>
+    .line { stroke: #1a5276; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #1a5276; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .aux { stroke: #2980b9; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #2980b9; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+    .fill-soft { fill: #eaf4fb; stroke: #1a5276; stroke-width: 1.6; }
+    .pt { fill: #1a5276; }
+    .lbl { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; fill: #111; }
+    .lbl-it { font-family: 'Times New Roman', Georgia, serif; font-size: 16px; font-style: italic; fill: #111; }
+    .lbl-sm { font-family: 'Times New Roman', Georgia, serif; font-size: 14px; fill: #111; }
+    .lbl-num { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #111; }
+  </style>
+
+<path class="fill-soft" d="M 85.0 125.0 A 52.74 52.74 0 0 1 175.0 70.0 Z"/>
+<path class="fill-soft" d="M 175.0 70.0 A 27.50 27.50 0 0 1 175.0 125.0 Z"/>
+<path class="fill-soft" d="M 175.0 125.0 A 45.00 45.00 0 0 1 85.0 125.0 Z"/>
+<polygon points="175.0,125.0 175.0,70.0 85.0,125.0" fill="#ffffff" stroke="#1a5276" stroke-width="1.8"/>
+<polyline class="thin" points="167.0,125.0 167.0,117.0 175.0,117.0"/>
+<text class="lbl" x="115" y="75">I</text>
+<text class="lbl" x="183" y="103">II</text>
+<text class="lbl" x="122" y="155">III</text>
+<text class="lbl-it" x="135" y="110">a</text>
+<text class="lbl" x="69.0" y="131.0">C</text>
+<text class="lbl" x="179.0" y="64.0">B</text>
+<text class="lbl" x="181.0" y="141.0">A</text>
+</svg>

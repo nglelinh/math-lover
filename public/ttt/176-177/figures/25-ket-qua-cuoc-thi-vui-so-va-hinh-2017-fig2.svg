@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 128" width="560" height="128">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 11px; fill: #1e293b; font-weight: 500; }
+    .lbl-b { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #0f172a; font-weight: 700; }
+    .ln { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circ { stroke: #0284c7; stroke-width: 1.45; fill: none; }
+    .ra { stroke: #0284c7; stroke-width: 1.05; fill: none; }
+    .dot { fill: #0284c7; }
+    .node { fill: #ffffff; stroke: #0284c7; stroke-width: 1.4; }
+  </style>
+  <rect width="560" height="128" fill="#ffffff" rx="4"/>
+  <rect x="14" y="12" width="90" height="90" class="ln"/>
+  <line x1="50.0" y1="12.0" x2="50.0" y2="48.0" class="ln-thin"/>
+  <line x1="14.0" y1="48.0" x2="104.0" y2="48.0" class="ln-thin"/>
+  <line x1="68.0" y1="48.0" x2="68.0" y2="66.0" class="ln-thin"/>
+  <line x1="32.0" y1="66.0" x2="68.0" y2="66.0" class="ln-thin"/>
+  <line x1="32.0" y1="66.0" x2="32.0" y2="102.0" class="ln-thin"/>
+  <text x="32.0" y="34.0" text-anchor="middle" class="lbl-sm">1</text>
+  <text x="77.0" y="34.0" text-anchor="middle" class="lbl-sm">2</text>
+  <text x="23.0" y="79.0" text-anchor="middle" class="lbl-sm">1</text>
+  <text x="77.0" y="84.4" text-anchor="middle" class="lbl-sm">2</text>
+  <text x="59.0" y="118.0" text-anchor="middle" class="lbl-sm">Cách 6</text>
+  <rect x="122" y="12" width="90" height="90" class="ln"/>
+  <line x1="194.0" y1="12.0" x2="194.0" y2="84.0" class="ln-thin"/>
+  <line x1="122.0" y1="84.0" x2="194.0" y2="84.0" class="ln-thin"/>
+  <line x1="194.0" y1="48.0" x2="212.0" y2="48.0" class="ln-thin"/>
+  <line x1="176.0" y1="84.0" x2="176.0" y2="102.0" class="ln-thin"/>
+  <text x="158.0" y="52.0" text-anchor="middle" class="lbl-sm">2</text>
+  <text x="203.0" y="34.0" text-anchor="middle" class="lbl-sm">1</text>
+  <text x="203.0" y="84.4" text-anchor="middle" class="lbl-sm">1</text>
+  <text x="149.0" y="97.0" text-anchor="middle" class="lbl-sm">1</text>
+  <text x="167.0" y="118.0" text-anchor="middle" class="lbl-sm">Cách 7</text>
+  <rect x="230" y="12" width="90" height="90" class="ln"/>
+  <line x1="284.0" y1="12.0" x2="284.0" y2="66.0" class="ln-thin"/>
+  <line x1="230.0" y1="66.0" x2="284.0" y2="66.0" class="ln-thin"/>
+  <line x1="284.0" y1="30.0" x2="302.0" y2="30.0" class="ln-thin"/>
+  <line x1="302.0" y1="30.0" x2="302.0" y2="102.0" class="ln-thin"/>
+  <line x1="302.0" y1="66.0" x2="320.0" y2="66.0" class="ln-thin"/>
+  <text x="257.0" y="43.0" text-anchor="middle" class="lbl-sm">1</text>
+  <text x="311.0" y="37.6" text-anchor="middle" class="lbl-sm">2</text>
+  <text x="266.0" y="88.0" text-anchor="middle" class="lbl-sm">2</text>
+  <text x="311.0" y="88.0" text-anchor="middle" class="lbl-sm">2</text>
+  <text x="275.0" y="118.0" text-anchor="middle" class="lbl-sm">Cách 8</text>
+  <rect x="338" y="12" width="90" height="90" class="ln"/>
+  <line x1="392.0" y1="12.0" x2="392.0" y2="102.0" class="ln-thin"/>
+  <line x1="338.0" y1="66.0" x2="392.0" y2="66.0" class="ln-thin"/>
+  <line x1="356.0" y1="66.0" x2="356.0" y2="102.0" class="ln-thin"/>
+  <text x="365.0" y="43.0" text-anchor="middle" class="lbl-sm">1</text>
+  <text x="410.0" y="52.0" text-anchor="middle" class="lbl-sm">2</text>
+  <text x="347.0" y="88.0" text-anchor="middle" class="lbl-sm">2</text>
+  <text x="374.0" y="88.0" text-anchor="middle" class="lbl-sm">2</text>
+  <text x="383.0" y="118.0" text-anchor="middle" class="lbl-sm">Cách 9</text>
+  <rect x="446" y="12" width="90" height="90" class="ln"/>
+  <line x1="464.0" y1="12.0" x2="464.0" y2="48.0" class="ln-thin"/>
+  <line x1="446.0" y1="48.0" x2="482.0" y2="48.0" class="ln-thin"/>
+  <line x1="482.0" y1="48.0" x2="482.0" y2="84.0" class="ln-thin"/>
+  <line x1="482.0" y1="84.0" x2="536.0" y2="84.0" class="ln-thin"/>
+  <line x1="500.0" y1="84.0" x2="500.0" y2="102.0" class="ln-thin"/>
+  <text x="455.0" y="34.0" text-anchor="middle" class="lbl-sm">1</text>
+  <text x="505.4" y="52.0" text-anchor="middle" class="lbl-sm">2</text>
+  <text x="464.0" y="79.0" text-anchor="middle" class="lbl-sm">1</text>
+  <text x="518.0" y="97.0" text-anchor="middle" class="lbl-sm">2</text>
+  <text x="491.0" y="118.0" text-anchor="middle" class="lbl-sm">Cách 10</text>
+</svg>

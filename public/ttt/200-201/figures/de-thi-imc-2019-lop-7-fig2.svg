@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 260" width="330" height="260">
+  <defs>
+    <style>
+      .solid { stroke: #0077b6; stroke-width: 1.8; fill: none; }
+      .dash { stroke: #0077b6; stroke-width: 1.5; stroke-dasharray: 6,5; fill: none; }
+      .cut { stroke: #005f8d; stroke-width: 2.0; fill: none; }
+      .cut-dash { stroke: #005f8d; stroke-width: 1.8; stroke-dasharray: 6,5; fill: none; }
+      .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 700; fill: #1a2b3c; }
+    </style>
+  </defs>
+  <line x1="125" y1="45" x2="125" y2="185" class="dash"/>
+  <line x1="70" y1="220" x2="125" y2="185" class="dash"/>
+  <line x1="125" y1="185" x2="265" y2="185" class="dash"/>
+  <line x1="70" y1="220" x2="210" y2="220" class="solid"/>
+  <line x1="210" y1="220" x2="210" y2="80" class="solid"/>
+  <line x1="210" y1="80" x2="70" y2="80" class="solid"/>
+  <line x1="70" y1="80" x2="70" y2="220" class="solid"/>
+  <line x1="70" y1="80" x2="125" y2="45" class="solid"/>
+  <line x1="125" y1="45" x2="265" y2="45" class="solid"/>
+  <line x1="265" y1="45" x2="210" y2="80" class="solid"/>
+  <line x1="265" y1="45" x2="265" y2="185" class="solid"/>
+  <line x1="210" y1="220" x2="265" y2="185" class="solid"/>
+  <line x1="70" y1="220" x2="210" y2="173.33" class="cut"/>
+  <line x1="210" y1="173.33" x2="265" y2="91.67" class="cut"/>
+  <line x1="265" y1="91.67" x2="125" y2="45" class="cut-dash"/>
+  <circle cx="210" cy="173.33" r="3" fill="#005f8d"/>
+  <circle cx="265" cy="91.67" r="3" fill="#005f8d"/>
+  <text x="56" y="236" class="lbl">A</text>
+  <text x="206" y="240" class="lbl">B</text>
+  <text x="273" y="197" class="lbl">C</text>
+  <text x="107" y="183" class="lbl">D</text>
+  <text x="50" y="84" class="lbl">E</text>
+  <text x="194" y="98" class="lbl">F</text>
+  <text x="269" y="37" class="lbl">G</text>
+  <text x="119" y="35" class="lbl">H</text>
+  <text x="192" y="169.33" class="lbl">P</text>
+  <text x="275" y="95.67" class="lbl">Q</text>
+</svg>

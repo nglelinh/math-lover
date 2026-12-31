@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 354" width="380" height="354">
+  <rect x="10" y="10" width="180" height="162" fill="#fff" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="10" y1="34" x2="190" y2="34" stroke="#0099d8" stroke-width="1.1"/>
+  <line x1="10" y1="148" x2="190" y2="148" stroke="#0099d8" stroke-width="1.1"/>
+  <text x="100" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111">n = 1</text>
+  <text x="100" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111">Có 4 tam giác</text>
+  <rect x="35" y="46" width="130" height="90" fill="none" stroke="#0099d8" stroke-width="1.4"/>
+  <line x1="77.9" y1="73.0" x2="35.0" y2="46.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="77.9" y1="73.0" x2="165.0" y2="46.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="77.9" y1="73.0" x2="165.0" y2="136.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="77.9" y1="73.0" x2="35.0" y2="136.0" stroke="#0099d8" stroke-width="1.3"/>
+  <circle cx="35.0" cy="46.0" r="3" fill="#0099d8"/>
+  <circle cx="165.0" cy="46.0" r="3" fill="#0099d8"/>
+  <circle cx="165.0" cy="136.0" r="3" fill="#0099d8"/>
+  <circle cx="35.0" cy="136.0" r="3" fill="#0099d8"/>
+  <circle cx="77.9" cy="73.0" r="3" fill="#0099d8"/>
+  <text x="51.9" y="86.5" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">1</text>
+  <text x="87.0" y="58.6" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">2</text>
+  <text x="128.6" y="83.8" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">3</text>
+  <text x="90.9" y="110.8" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">4</text>
+  <rect x="190" y="10" width="180" height="162" fill="#fff" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="190" y1="34" x2="370" y2="34" stroke="#0099d8" stroke-width="1.1"/>
+  <line x1="190" y1="148" x2="370" y2="148" stroke="#0099d8" stroke-width="1.1"/>
+  <text x="280" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111">n = 2</text>
+  <text x="280" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111">Có 6 tam giác</text>
+  <rect x="215" y="46" width="130" height="90" fill="none" stroke="#0099d8" stroke-width="1.4"/>
+  <line x1="257.9" y1="73.0" x2="215.0" y2="46.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="257.9" y1="73.0" x2="345.0" y2="46.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="257.9" y1="73.0" x2="345.0" y2="136.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="257.9" y1="73.0" x2="215.0" y2="136.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="257.9" y1="73.0" x2="260.5" y2="116.2" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="260.5" y1="116.2" x2="215.0" y2="136.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="260.5" y1="116.2" x2="345.0" y2="136.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="260.5" y1="116.2" x2="345.0" y2="46.0" stroke="#0099d8" stroke-width="1.3"/>
+  <circle cx="215.0" cy="46.0" r="3" fill="#0099d8"/>
+  <circle cx="345.0" cy="46.0" r="3" fill="#0099d8"/>
+  <circle cx="345.0" cy="136.0" r="3" fill="#0099d8"/>
+  <circle cx="215.0" cy="136.0" r="3" fill="#0099d8"/>
+  <circle cx="257.9" cy="73.0" r="3" fill="#0099d8"/>
+  <circle cx="260.5" cy="116.2" r="3" fill="#0099d8"/>
+  <text x="231.9" y="86.5" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">1</text>
+  <text x="267.0" y="58.6" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">2</text>
+  <text x="280.0" y="82.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">3</text>
+  <text x="250.1" y="105.4" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">4</text>
+  <text x="308.6" y="100.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">5</text>
+  <text x="264.4" y="127.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">6</text>
+  <rect x="10" y="182" width="180" height="162" fill="#fff" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="10" y1="206" x2="190" y2="206" stroke="#0099d8" stroke-width="1.1"/>
+  <line x1="10" y1="320" x2="190" y2="320" stroke="#0099d8" stroke-width="1.1"/>
+  <text x="100" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111">n = 3</text>
+  <text x="100" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111">Có 8 tam giác</text>
+  <rect x="35" y="218" width="130" height="90" fill="none" stroke="#0099d8" stroke-width="1.4"/>
+  <line x1="77.9" y1="245.0" x2="35.0" y2="218.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="77.9" y1="245.0" x2="165.0" y2="218.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="77.9" y1="245.0" x2="35.0" y2="308.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="77.9" y1="245.0" x2="80.5" y2="288.2" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="80.5" y1="288.2" x2="35.0" y2="308.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="80.5" y1="288.2" x2="165.0" y2="308.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="77.9" y1="245.0" x2="110.4" y2="261.2" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="110.4" y1="261.2" x2="165.0" y2="218.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="110.4" y1="261.2" x2="165.0" y2="308.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="110.4" y1="261.2" x2="80.5" y2="288.2" stroke="#0099d8" stroke-width="1.3"/>
+  <circle cx="35.0" cy="218.0" r="3" fill="#0099d8"/>
+  <circle cx="165.0" cy="218.0" r="3" fill="#0099d8"/>
+  <circle cx="165.0" cy="308.0" r="3" fill="#0099d8"/>
+  <circle cx="35.0" cy="308.0" r="3" fill="#0099d8"/>
+  <circle cx="77.9" cy="245.0" r="3" fill="#0099d8"/>
+  <circle cx="80.5" cy="288.2" r="3" fill="#0099d8"/>
+  <circle cx="110.4" cy="261.2" r="3" fill="#0099d8"/>
+  <text x="51.9" y="258.5" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">1</text>
+  <text x="87.0" y="230.6" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">2</text>
+  <text x="67.5" y="279.2" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">3</text>
+  <text x="89.6" y="264.8" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">4</text>
+  <text x="92.2" y="299.9" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">5</text>
+  <text x="115.6" y="282.8" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">6</text>
+  <text x="139.0" y="264.8" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">7</text>
+  <text x="110.4" y="245.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">8</text>
+  <rect x="190" y="182" width="180" height="162" fill="#fff" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="190" y1="206" x2="370" y2="206" stroke="#0099d8" stroke-width="1.1"/>
+  <line x1="190" y1="320" x2="370" y2="320" stroke="#0099d8" stroke-width="1.1"/>
+  <text x="280" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111">n = 4</text>
+  <text x="280" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#111">Có 10 tam giác</text>
+  <rect x="215" y="218" width="130" height="90" fill="none" stroke="#0099d8" stroke-width="1.4"/>
+  <line x1="257.9" y1="245.0" x2="215.0" y2="218.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="257.9" y1="245.0" x2="345.0" y2="218.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="257.9" y1="245.0" x2="215.0" y2="308.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="257.9" y1="245.0" x2="260.5" y2="288.2" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="260.5" y1="288.2" x2="215.0" y2="308.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="260.5" y1="288.2" x2="345.0" y2="308.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="257.9" y1="245.0" x2="290.4" y2="261.2" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="290.4" y1="261.2" x2="345.0" y2="218.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="290.4" y1="261.2" x2="345.0" y2="308.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="290.4" y1="261.2" x2="260.5" y2="288.2" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="257.9" y1="245.0" x2="273.5" y2="263.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="260.5" y1="288.2" x2="273.5" y2="263.0" stroke="#0099d8" stroke-width="1.3"/>
+  <line x1="290.4" y1="261.2" x2="273.5" y2="263.0" stroke="#0099d8" stroke-width="1.3"/>
+  <circle cx="215.0" cy="218.0" r="3" fill="#0099d8"/>
+  <circle cx="345.0" cy="218.0" r="3" fill="#0099d8"/>
+  <circle cx="345.0" cy="308.0" r="3" fill="#0099d8"/>
+  <circle cx="215.0" cy="308.0" r="3" fill="#0099d8"/>
+  <circle cx="257.9" cy="245.0" r="3" fill="#0099d8"/>
+  <circle cx="260.5" cy="288.2" r="3" fill="#0099d8"/>
+  <circle cx="290.4" cy="261.2" r="3" fill="#0099d8"/>
+  <circle cx="273.5" cy="263.0" r="3" fill="#0099d8"/>
+  <text x="231.9" y="258.5" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">1</text>
+  <text x="267.0" y="230.6" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">2</text>
+  <text x="247.5" y="279.2" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">3</text>
+  <text x="264.4" y="265.7" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">4</text>
+  <text x="272.2" y="299.9" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">5</text>
+  <text x="276.1" y="274.7" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">6</text>
+  <text x="274.8" y="256.7" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">7</text>
+  <text x="296.9" y="284.6" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">8</text>
+  <text x="321.6" y="264.8" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">9</text>
+  <text x="290.4" y="245.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="11" fill="#111">10</text>
+</svg>

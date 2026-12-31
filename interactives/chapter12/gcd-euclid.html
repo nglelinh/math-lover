@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Thuật toán Euclid tìm ƯCLN bằng cắt hình vuông</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 680px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 10px; font-size: 0.94rem; }
+  input[type=number] { width: 64px; padding: 4px 6px; border: 1px solid #cbd5e1; border-radius: 6px; }
+  svg { width: 100%; max-width: 480px; height: auto; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; display: block; }
+  .out { margin-top: 10px; font-size: 0.95rem; line-height: 1.5; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="controls">
+    <label>Chiều dài a: <input id="a" type="number" min="2" max="120" value="42"></label>
+    <label>Chiều rộng b: <input id="b" type="number" min="2" max="120" value="18"></label>
+  </div>
+  <svg id="svg" viewBox="0 0 420 260"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  var cols = ["#93c5fd","#fcd34d","#86efac","#f9a8d4","#c4b5fd"];
+  function draw() {
+    var a = Math.max(2, Math.min(120, +document.getElementById("a").value || 42));
+    var b = Math.max(2, Math.min(120, +document.getElementById("b").value || 18));
+    var W = Math.max(a, b), H = Math.min(a, b);
+    var scale = Math.min(390 / W, 230 / H);
+    var ox = 15, oy = 15;
+    var x = 0, y = 0, w = W, h = H, step = 0, logs = [];
+    var html = '<rect x="'+ox+'" y="'+oy+'" width="'+(W*scale)+'" height="'+(H*scale)+'" fill="#fff" stroke="#1e293b" stroke-width="2"/>';
+    while (w > 0 && h > 0 && step < 25) {
+      var side = Math.min(w, h);
+      var cnt = Math.floor(Math.max(w, h) / side);
+      var col = cols[step % cols.length];
+      if (w >= h) {
+        for (var k = 0; k < cnt; k++) {
+          html += '<rect x="'+(ox+(x+k*side)*scale)+'" y="'+(oy+y*scale)+'" width="'+(side*scale)+'" height="'+(side*scale)+'" fill="'+col+'" stroke="#1e293b" stroke-width="1.2"/>';
+        }
+        logs.push(w + " = " + cnt + "·" + h + " + " + (w - cnt * side));
+        x += cnt * side;
+        w -= cnt * side;
+      } else {
+        for (var k = 0; k < cnt; k++) {
+          html += '<rect x="'+(ox+x*scale)+'" y="'+(oy+(y+k*side)*scale)+'" width="'+(side*scale)+'" height="'+(side*scale)+'" fill="'+col+'" stroke="#1e293b" stroke-width="1.2"/>';
+        }
+        logs.push(h + " = " + cnt + "·" + w + " + " + (h - cnt * side));
+        y += cnt * side;
+        h -= cnt * side;
+      }
+      var lastSide = side;
+      step++;
+    }
+    var g = lastSide;
+    var lcm = (a * b) / g;
+    document.getElementById("svg").innerHTML = html;
+    document.getElementById("out").innerHTML =
+      "<b>Các bước Euclid:</b> " + logs.join(" → ") + "<br>" +
+      "Ô vuông cuối cùng cạnh <b>" + g + "</b> ⇒ <b>ƯCLN(" + a + ", " + b + ") = " + g + "</b>, <b>BCNN(" + a + ", " + b + ") = " + lcm + "</b>.";
+  }
+  document.getElementById("a").addEventListener("input", draw);
+  document.getElementById("b").addEventListener("input", draw);
+  draw();
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

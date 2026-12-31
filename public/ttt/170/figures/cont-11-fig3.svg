@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 182" width="305" height="182">
+  <style>
+    .l { stroke: #008cc8; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; fill: #111; text-anchor: middle; }
+  </style>
+  <polygon points="46.0,52.0 74.0,52.0 74.0,80.0 46.0,80.0" class="l"/>
+  <polygon points="46.0,80.0 74.0,80.0 74.0,108.0 46.0,108.0" class="l"/>
+  <polygon points="74.0,52.0 102.0,80.0 74.0,80.0" class="l"/>
+  <polygon points="46.0,80.0 46.0,108.0 18.0,108.0" class="l"/>
+  <polygon points="18.0,108.0 46.0,108.0 18.0,136.0" class="l"/>
+    <rect x="204" y="42" width="28" height="28" fill="#00a0e3"/>
+  <rect x="176" y="70" width="28" height="28" fill="#00a0e3"/>
+  <rect x="204" y="70" width="28" height="28" fill="#00a0e3"/>
+  <rect x="232" y="70" width="28" height="28" fill="#00a0e3"/>
+  <rect x="204" y="98" width="28" height="28" fill="#00a0e3"/>
+  <line x1="176" y1="14" x2="232" y2="14" class="l"/>
+  <line x1="148" y1="42" x2="260" y2="42" class="l"/>
+  <line x1="148" y1="70" x2="288" y2="70" class="l"/>
+  <line x1="148" y1="98" x2="288" y2="98" class="l"/>
+  <line x1="176" y1="126" x2="288" y2="126" class="l"/>
+  <line x1="204" y1="154" x2="260" y2="154" class="l"/>
+  <line x1="148" y1="42" x2="148" y2="98" class="l"/>
+  <line x1="176" y1="14" x2="176" y2="126" class="l"/>
+  <line x1="204" y1="14" x2="204" y2="154" class="l"/>
+  <line x1="232" y1="14" x2="232" y2="154" class="l"/>
+  <line x1="260" y1="42" x2="260" y2="154" class="l"/>
+  <line x1="288" y1="70" x2="288" y2="126" class="l"/>
+  <line x1="148" y1="70" x2="176" y2="42" class="l"/>
+  <line x1="148" y1="98" x2="176" y2="70" class="l"/>
+  <line x1="176" y1="42" x2="204" y2="14" class="l"/>
+  <line x1="204" y1="14" x2="232" y2="42" class="l"/>
+  <line x1="232" y1="14" x2="260" y2="42" class="l"/>
+  <line x1="260" y1="70" x2="288" y2="98" class="l"/>
+  <line x1="260" y1="98" x2="288" y2="126" class="l"/>
+  <line x1="232" y1="126" x2="260" y2="154" class="l"/>
+  <line x1="204" y1="126" x2="232" y2="154" class="l"/>
+  <line x1="176" y1="126" x2="204" y2="154" class="l"/>
+  <text x="60" y="172" class="lbl">H.1</text>
+  <text x="218" y="172" class="lbl">H.2</text>
+</svg>

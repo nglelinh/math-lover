@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240">
+  <rect width="260" height="240" fill="#ffffff"/>
+  <polygon points="165.21,35.00 94.79,35.00 45.00,84.79 45.00,155.21 94.79,205.00 165.21,205.00 215.00,155.21 215.00,84.79" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <polygon points="156.00,74.97 104.00,74.97 78.00,120.00 104.00,165.03 156.00,165.03 182.00,120.00" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="94.79" y1="35.00" x2="104.00" y2="74.97" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="170.95" y="25.14" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">A</text>
+  <text x="89.05" y="25.14" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">B</text>
+  <text x="31.14" y="83.05" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">C</text>
+  <text x="31.14" y="164.95" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">D</text>
+  <text x="89.05" y="222.86" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">E</text>
+  <text x="170.95" y="222.86" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">F</text>
+  <text x="228.86" y="164.95" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">G</text>
+  <text x="228.86" y="83.05" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">H</text>
+  <text x="162.50" y="67.71" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">I</text>
+  <text x="97.50" y="67.71" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">J</text>
+  <text x="65.00" y="124.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">K</text>
+  <text x="97.50" y="180.29" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">L</text>
+  <text x="162.50" y="180.29" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">M</text>
+  <text x="195.00" y="124.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">N</text>
+</svg>

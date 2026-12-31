@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 295" width="640" height="295">
+  <title>Bảng thống kê điểm Tin học (12 bạn) và cách đọc biểu đồ tranh</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="294" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="293" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="12" width="225.2" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <rect x="338" y="12" width="232.8" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <rect x="354" y="76" width="250" height="152" fill="rgba(255,255,255,0.92)" stroke="#e2e8f0" stroke-width="1.2" rx="8"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="320" y1="20" x2="320" y2="260" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+  </g>
+  <g id="main">
+    <rect x="82" y="74" width="26" height="24" fill="rgba(29,78,216,0.09)" stroke="#334155" stroke-width="1.6" rx="4"/>
+    <rect x="116" y="74" width="26" height="24" fill="rgba(29,78,216,0.09)" stroke="#334155" stroke-width="1.6" rx="4"/>
+    <rect x="82" y="112" width="26" height="24" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.6" rx="4"/>
+    <rect x="116" y="112" width="26" height="24" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.6" rx="4"/>
+    <rect x="150" y="112" width="26" height="24" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.6" rx="4"/>
+    <rect x="184" y="112" width="26" height="24" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.6" rx="4"/>
+    <rect x="218" y="112" width="26" height="24" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.6" rx="4"/>
+    <rect x="82" y="150" width="26" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.6" rx="4"/>
+    <rect x="116" y="150" width="26" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.6" rx="4"/>
+    <rect x="150" y="150" width="26" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.6" rx="4"/>
+    <rect x="82" y="188" width="26" height="24" fill="rgba(29,78,216,0.09)" stroke="#be123c" stroke-width="1.6" rx="4"/>
+    <rect x="116" y="188" width="26" height="24" fill="rgba(29,78,216,0.09)" stroke="#be123c" stroke-width="1.6" rx="4"/>
+    <rect x="378" y="98" width="32" height="36" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.0" rx="4"/>
+    <rect x="378" y="156" width="16" height="36" fill="rgba(217,119,6,0.11)" stroke="#b45309" stroke-width="2.0" rx="2"/>
+  </g>
+  <g id="labels">
+    <text x="130.6" y="24" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bài 1: Thống kê điểm 12 bạn</text>
+    <text x="48" y="86" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">7 đ</text>
+    <text x="164" y="86" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2</text>
+    <text x="48" y="124" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">8 đ</text>
+    <text x="266" y="124" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">5</text>
+    <text x="48" y="162" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">9 đ</text>
+    <text x="198" y="162" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">3</text>
+    <text x="48" y="200" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">10 đ</text>
+    <text x="164" y="200" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">2</text>
+    <text x="160" y="240" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Tổng: 2 + 5 + 3 + 2 = 12 bạn ✓</text>
+    <text x="454.4" y="24" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bài 2: Quy ước biểu đồ tranh</text>
+    <text x="500" y="116" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">= 20 hộp sữa</text>
+    <text x="500" y="174" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">= 10 hộp sữa (nửa hình)</text>
+    <text x="479" y="212" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Đếm số biểu tượng × 20!</text>
+    <text x="320" y="278" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Luôn đọc kĩ chú giải quy ước của 1 biểu tượng trước khi tính tổng trên biểu đồ tranh</text>
+  </g>
+</svg>

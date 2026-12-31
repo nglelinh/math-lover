@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 248" width="240" height="248">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 15px; fill: #1e293b; font-weight: 600; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dark { stroke: #1e293b; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #0284c7; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+  </style>
+  <rect width="240" height="248" fill="#ffffff" rx="4"/>
+  <rect x="20" y="16" width="200" height="212" class="ln"/>
+  <rect x="20" y="16" width="54" height="54" class="ln"/>
+  <rect x="74" y="16" width="54" height="54" class="ln"/>
+  <rect x="166" y="16" width="54" height="54" class="ln"/>
+  <text x="47" y="48" text-anchor="middle" class="num">3</text>
+  <rect x="20" y="70" width="36" height="36" class="ln"/>
+  <rect x="56" y="70" width="36" height="36" class="ln"/>
+  <rect x="92" y="70" width="36" height="36" class="ln"/>
+  <rect x="184" y="70" width="36" height="36" class="ln"/>
+  <text x="38" y="93" text-anchor="middle" class="num">2</text>
+  <rect x="20" y="106" width="36" height="36" class="ln"/>
+  <rect x="56" y="106" width="36" height="36" class="ln"/>
+  <rect x="92" y="106" width="36" height="36" class="ln"/>
+  <rect x="184" y="106" width="36" height="36" class="ln"/>
+  <rect x="20" y="192" width="36" height="36" class="ln"/>
+  <rect x="56" y="192" width="36" height="36" class="ln"/>
+  <rect x="92" y="192" width="36" height="36" class="ln"/>
+  <rect x="184" y="192" width="36" height="36" class="ln"/>
+  <line x1="26" y1="168" x2="214" y2="168" class="dash"/>
+  <polygon points="22,168 30,164 30,172" fill="#0284c7"/>
+  <polygon points="218,168 210,164 210,172" fill="#0284c7"/>
+  <rect x="98" y="158" width="44" height="20" fill="#ffffff"/>
+  <text x="120" y="173" text-anchor="middle" class="lbl-sm">1002</text>
+  <line x1="146" y1="22" x2="146" y2="222" class="dash"/>
+  <polygon points="146,18 142,26 150,26" fill="#0284c7"/>
+  <polygon points="146,226 142,218 150,218" fill="#0284c7"/>
+  <rect x="136" y="100" width="20" height="44" fill="#ffffff"/>
+  <text x="146" y="126" text-anchor="middle" transform="rotate(90 146 122)" class="lbl-sm">1013</text>
+</svg>

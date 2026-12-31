@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 210" width="350" height="210">
+  <style>
+    .line { stroke: #15803d; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 15px; fill: #0f172a; }
+  </style>
+  <!-- Horizontal line -->
+  <line x1="25" y1="105" x2="325" y2="105" class="line"/>
+  <!-- Rising line -->
+  <line x1="35" y1="130" x2="275" y2="45" class="line"/>
+  <!-- Nearly vertical line -->
+  <line x1="235" y1="15" x2="262" y2="195" class="line"/>
+  <!-- Falling line -->
+  <line x1="135" y1="55" x2="295" y2="175" class="line"/>
+  <!-- Angle labels a, b, c, d -->
+  <text x="249" y="72" class="lbl">a</text>
+  <text x="108" y="122" class="lbl">b</text>
+  <text x="193" y="121" class="lbl">c</text>
+  <text x="242" y="158" class="lbl">d</text>
+</svg>

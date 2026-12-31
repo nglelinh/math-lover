@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 160" width="350" height="160">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="350" height="160" fill="#ffffff"/>
+  <!-- Rectangle ABCD -->
+  <polygon class="line" points="60.0,35.0 220.0,35.0 220.0,125.0 60.0,125.0"/>
+  <!-- Line GF and segments AF, AG -->
+  <line class="line" x1="29.1" y1="125.0" x2="321.8" y2="125.0"/>
+  <line class="line" x1="60.0" y1="35.0" x2="321.8" y2="125.0"/>
+  <line class="line" x1="60.0" y1="35.0" x2="29.1" y2="125.0"/>
+  <!-- Labels -->
+  <text class="lbl" x="55.0" y="27.0">A</text>
+  <text class="lbl" x="215.0" y="27.0">B</text>
+  <text class="lbl" x="226.0" y="88.0">E</text>
+  <text class="lbl" x="23.1" y="145.0">G</text>
+  <text class="lbl" x="55.0" y="145.0">D</text>
+  <text class="lbl" x="215.0" y="145.0">C</text>
+  <text class="lbl" x="317.8" y="145.0">F</text>
+</svg>

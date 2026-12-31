@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 270" width="280" height="270">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 14px; font-weight: 600; }
+    .sm { font-size: 12px; }
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.4; stroke-dasharray: 5,4; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .circ { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+
+  <circle cx="140" cy="130" r="95" class="circ"/>
+  <polygon points="95.4,46.1 57.7,177.5 231.8,154.6" class="line"/>
+  <line x1="187.5" y1="47.7" x2="152.6" y2="91.6" class="aux"/>
+  <line x1="187.5" y1="47.7" x2="202.1" y2="158.5" class="aux"/>
+  <line x1="152.6" y1="91.6" x2="202.1" y2="158.5" class="line"/>
+  <line x1="92.5" y1="212.3" x2="51.2" y2="200.4" class="aux"/>
+  <line x1="92.5" y1="212.3" x2="174.6" y2="109.1" class="aux"/>
+  <line x1="51.2" y1="200.4" x2="174.6" y2="109.1" class="line"/>
+  <line x1="95.4" y1="46.1" x2="152.6" y2="91.6" class="dash"/>
+  <line x1="57.7" y1="177.5" x2="51.2" y2="200.4" class="dash"/>
+  <circle cx="140" cy="130" r="2.5" class="pt"/><text x="126" y="134" class="sm">O</text>
+  <text x="83.40020153534036" y="42.11997867840195" class="lbl">A</text>
+  <text x="42.727586640478336" y="182.5" class="lbl">B</text>
+  <text x="237.7629534974615" y="159.58780928473948" class="lbl">C</text>
+  <text x="191.5" y="41.727586640478336" class="lbl">M</text>
+  <text x="88.49999999999996" y="228.27241335952164" class="lbl">N</text>
+  <text x="148.59227668949035" y="83.61260940477857" class="lbl">E</text>
+  <text x="200.08284217533088" y="172.49527006896992" class="lbl">D</text>
+  <text x="88.97162018127813" y="27.202718376033104" class="lbl">H</text>
+  <text x="180.57087834331145" y="107.09517855836282" class="lbl">I</text>
+  <text x="77.40769796260886" y="167.59253921576956" class="lbl">K</text>
+  <text x="37.15616799454057" y="206.41726030236885" class="lbl">F</text>
+
+</svg>

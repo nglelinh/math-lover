@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 270" width="290" height="270">
+  <rect x="0" y="0" width="290" height="270" fill="#ffffff"/>
+  <line x1="201.69" y1="126.25" x2="67.59" y2="244.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="201.69" y1="126.25" x2="231.12" y2="244.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="67.59" y1="244.00" x2="231.12" y2="244.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="231.12" y1="244.00" x2="58.88" y2="26.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="58.88" y1="26.00" x2="113.38" y2="244.00" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="105.13" y1="211.03" x2="205.07" y2="211.03" stroke="#0284c7" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="205.69" y="118.25" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">A</text>
+  <text x="59.59" y="259.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">B</text>
+  <text x="239.12" y="259.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">C</text>
+  <text x="115.38" y="260.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">M</text>
+  <text x="56.88" y="18.00" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">N</text>
+  <text x="168.14" y="151.22" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">D</text>
+  <text x="93.13" y="207.03" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">E</text>
+  <text x="216.07" y="207.03" font-family="serif" font-style="italic" font-size="14" text-anchor="middle" fill="#0f172a">F</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 240" width="275" height="240">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark-line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .dashed-dark { stroke: #1e293b; stroke-width: 1.4; fill: none; stroke-dasharray: 4,3; stroke-linecap: round; }
+    .shaded { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; stroke-linejoin: round; }
+    .shaded-dark { fill: #7dd3fc; stroke: #1e293b; stroke-width: 1.6; stroke-linejoin: round; }
+    .node { fill: #ffffff; stroke: #0284c7; stroke-width: 1.6; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #111827; }
+    .label-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+    .num { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-weight: bold; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+    .num-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; font-weight: bold; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <line x1="40.0" y1="35.0" x2="220.0" y2="35.0" class="line" />
+  <line x1="40.0" y1="35.0" x2="40.0" y2="115.0" class="line" />
+  <line x1="220.0" y1="35.0" x2="220.0" y2="175.0" class="line" />
+  <line x1="40.0" y1="115.0" x2="40.0" y2="215.0" class="dashed" />
+  <line x1="40.0" y1="215.0" x2="220.0" y2="215.0" class="dashed" />
+  <line x1="220.0" y1="175.0" x2="220.0" y2="215.0" class="dashed" />
+  <polygon points="40.0,115.0 100.0,35.0 244.0,143.0 220.0,175.0" class="line" />
+  <circle cx="220.0" cy="80.0" r="2.5" fill="#0284c7" />
+  <text x="35.0" y="25.0" class="label">A</text>
+  <text x="66.0" y="25.0" class="label-sm">k</text>
+  <text x="86.0" y="25.0" class="label">D = M</text>
+  <text x="150.0" y="25.0" class="label-sm">1 − k</text>
+  <text x="216.0" y="25.0" class="label">B</text>
+  <text x="25.0" y="79.0" class="label-sm">x</text>
+  <text x="24.0" y="121.0" class="label">P</text>
+  <text x="48.0" y="75.0" class="label-sm">1 − x</text>
+  <text x="204.0" y="85.0" class="label">T</text>
+  <text x="228.0" y="80.0" class="label-sm">y</text>
+  <text x="227.0" y="121.0" class="label">Q</text>
+  <text x="250.0" y="147.0" class="label">C</text>
+  <text x="227.0" y="189.0" class="label">R</text>
+</svg>

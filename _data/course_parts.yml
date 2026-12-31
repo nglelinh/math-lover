@@ -1,0 +1,16 @@
+parts:
+  - title_vi: "Tiểu học (Lớp 1–5)"
+    title_en: "Primary School (Grades 1–5)"
+    chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  - title_vi: "Lớp 6"
+    title_en: "Grade 6"
+    chapters: [12, 13, 14, 15, 16, 17, 18]
+  - title_vi: "Lớp 7"
+    title_en: "Grade 7"
+    chapters: [19, 20, 21, 22, 23, 24, 25, 26]
+  - title_vi: "Lớp 8"
+    title_en: "Grade 8"
+    chapters: [27, 28, 29, 30, 31, 32, 33, 34, 35]
+  - title_vi: "Lớp 9"
+    title_en: "Grade 9"
+    chapters: [36, 37, 38, 39, 40, 41, 42, 43, 44]

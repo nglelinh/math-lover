@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 186" width="265" height="186">
+  <rect width="265" height="186" fill="#fff"/>
+  <g stroke="#222" stroke-width="1.4" fill="none" stroke-linejoin="round">
+    <polygon points="120.0,24.0 40.0,160.0 230.0,160.0"/>
+    <line x1="120.0" y1="24.0" x2="135.0" y2="160.0"/>
+    <line x1="40.0" y1="160.0" x2="162.8" y2="76.9"/>
+    <line x1="230.0" y1="160.0" x2="88.9" y2="76.9"/>
+    <line x1="88.9" y1="76.9" x2="162.8" y2="76.9"/>
+  </g>
+  <g font-family="DejaVu Serif, Georgia, serif" font-size="14" fill="#111">
+    <text x="115.0" y="18.0">A</text>
+    <text x="28.0" y="176.0">B</text>
+    <text x="131.0" y="176.0">D</text>
+    <text x="233.0" y="176.0">C</text>
+    <text x="71.9" y="78.9">M</text>
+    <text x="168.8" y="78.9">N</text>
+    <text x="116.4" y="116.2">O</text>
+  </g>
+</svg>

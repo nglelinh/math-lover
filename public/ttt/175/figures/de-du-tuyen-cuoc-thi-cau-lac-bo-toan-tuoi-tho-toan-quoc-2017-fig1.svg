@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 318 200" width="318" height="200">
+<style>
+  .line { stroke: #1a6b8a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .line-bold { stroke: #1a6b8a; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; font-style: italic; }
+  .lbl-num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 17px; font-weight: 500; fill: #111827; }
+</style>
+<rect width="318" height="200" fill="#ffffff"/>
+<line x1="40" y1="100" x2="230" y2="100" class="line-bold"/>
+<line x1="87.5" y1="34" x2="182.5" y2="166" class="line-bold"/>
+<line x1="87.5" y1="166" x2="182.5" y2="34" class="line-bold"/>
+<line x1="182.5" y1="34" x2="277.5" y2="166" class="line-bold"/>
+<line x1="182.5" y1="166" x2="277.5" y2="34" class="line-bold"/>
+<circle cx="40" cy="100" r="18" fill="#ffffff" stroke="#1a6b8a" stroke-width="1.8"/>
+<circle cx="135" cy="100" r="18" fill="#ffffff" stroke="#1a6b8a" stroke-width="1.8"/>
+<text x="135" y="106" text-anchor="middle" class="lbl-num">x</text>
+<circle cx="230" cy="100" r="18" fill="#ffffff" stroke="#1a6b8a" stroke-width="1.8"/>
+<circle cx="87.5" cy="34" r="18" fill="#ffffff" stroke="#1a6b8a" stroke-width="1.8"/>
+<text x="87.5" y="40" text-anchor="middle" class="lbl-num">3</text>
+<circle cx="182.5" cy="34" r="18" fill="#ffffff" stroke="#1a6b8a" stroke-width="1.8"/>
+<circle cx="277.5" cy="34" r="18" fill="#ffffff" stroke="#1a6b8a" stroke-width="1.8"/>
+<text x="277.5" y="40" text-anchor="middle" class="lbl-num">1</text>
+<circle cx="87.5" cy="166" r="18" fill="#ffffff" stroke="#1a6b8a" stroke-width="1.8"/>
+<circle cx="182.5" cy="166" r="18" fill="#ffffff" stroke="#1a6b8a" stroke-width="1.8"/>
+<circle cx="277.5" cy="166" r="18" fill="#ffffff" stroke="#1a6b8a" stroke-width="1.8"/>
+</svg>

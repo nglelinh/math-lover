@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" width="240" height="120">
+  <rect width="240" height="120" fill="#ffffff"/>
+  <style>.ax{stroke:#1a7b94;stroke-width:1.4;} .ln{stroke:#0f4c5c;stroke-width:1.6;} .d{stroke:#1a7b94;stroke-width:1.1;stroke-dasharray:4,3;} .l{font-family:Georgia,serif;font-size:13px;fill:#111827;}</style>
+  <line x1="20" y1="88" x2="220" y2="88" class="ax"/>
+  <polygon points="222,88 214,84.5 214,91.5" fill="#1a7b94"/>
+  <line x1="56" y1="112" x2="56" y2="12" class="ax"/>
+  <polygon points="56,10 52.5,18 59.5,18" fill="#1a7b94"/>
+  <line x1="26" y1="101" x2="206" y2="23" class="ln"/>
+  <line x1="56" y1="36" x2="176" y2="36" class="d"/>
+  <line x1="176" y1="36" x2="176" y2="88" class="d"/>
+  <circle cx="176" cy="36" r="2.5" fill="#0f4c5c"/>
+  <text x="42" y="83" class="l">O</text>
+  <text x="44" y="40" class="l">1</text>
+  <text x="172" y="104" class="l">2</text>
+  <text x="172" y="29" class="l">M</text>
+  <text x="212" y="104" class="l">x</text>
+  <text x="42" y="18" class="l">y</text>
+</svg>

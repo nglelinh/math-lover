@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <defs>
+    <style>
+      .line { fill: none; stroke: #0284c7; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+      .aux { fill: none; stroke: #0369a1; stroke-width: 1.35; }
+      .pt { fill: #0f172a; }
+      .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+      .mono { font-family: "Courier New", Courier, monospace; font-size: 17px; fill: #0f172a; }
+    </style>
+  </defs>
+  <rect width="280" height="260" fill="#ffffff"/>
+  <polygon points="48.0,232.0 242.0,232.0 122.0,132.0" class="line"/>
+  <line x1="122.0" y1="132.0" x2="196.0" y2="32.0" class="line"/>
+  <line x1="242.0" y1="232.0" x2="196.0" y2="32.0" class="line"/>
+  <line x1="110.45" y1="134.66" x2="196.0" y2="32.0" class="aux"/>
+  <line x1="110.45" y1="134.66" x2="133.55" y2="129.34" class="line"/>
+  <line x1="110.45" y1="134.66" x2="48.0" y2="232.0" class="aux"/>
+  <line x1="110.45" y1="134.66" x2="242.0" y2="232.0" class="aux"/>
+  <line x1="133.55" y1="129.34" x2="48.0" y2="232.0" class="aux"/>
+  <line x1="133.55" y1="129.34" x2="242.0" y2="232.0" class="aux"/>
+  <line x1="122.0" y1="132.0" x2="145.0" y2="232.0" class="aux"/>
+  <line x1="122.0" y1="132.0" x2="176.23" y2="183.33" class="aux"/>
+  <line x1="176.23" y1="183.33" x2="145.0" y2="232.0" class="aux"/>
+  <!-- Midpoint tick marks on BM and MC -->
+  <line x1="93.5" y1="237.0" x2="99.5" y2="227.0" class="aux"/>
+  <line x1="190.5" y1="237.0" x2="196.5" y2="227.0" class="aux"/>
+  <!-- Points -->
+  <circle cx="122.0" cy="132.0" r="2.3" class="pt"/>
+  <circle cx="48.0" cy="232.0" r="2.3" class="pt"/>
+  <circle cx="242.0" cy="232.0" r="2.3" class="pt"/>
+  <circle cx="145.0" cy="232.0" r="2.3" class="pt"/>
+  <circle cx="196.0" cy="32.0" r="2.3" class="pt"/>
+  <circle cx="110.45" cy="134.66" r="2.3" class="pt"/>
+  <circle cx="133.55" cy="129.34" r="2.3" class="pt"/>
+  <circle cx="176.23" cy="183.33" r="2.3" class="pt"/>
+  <circle cx="116.64" cy="139.24" r="2.3" class="pt"/>
+  <!-- Labels -->
+  <text x="108.0" y="125.0" class="lbl">A</text>
+  <text x="42.0" y="250.0" class="lbl">B</text>
+  <text x="239.0" y="250.0" class="lbl">C</text>
+  <text x="139.0" y="250.0" class="lbl">M</text>
+  <text x="191.0" y="23.0" class="lbl">N</text>
+  <text x="95.5" y="138.7" class="lbl">I</text>
+  <text x="139.5" y="125.3" class="lbl">K</text>
+  <text x="182.2" y="179.3" class="lbl">L</text>
+  <text x="112.6" y="155.2" class="lbl">H</text>
+</svg>

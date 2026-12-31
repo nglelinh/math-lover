@@ -1,0 +1,65 @@
+---
+layout: default
+---
+
+{% assign issue_data = site.data.ttt1_issues.issues | where: "slug", page.issue_slug | first %}
+{% assign prev_art = nil %}
+{% assign next_art = nil %}
+{% if issue_data and issue_data.articles %}
+  {% for art in issue_data.articles %}
+    {% if art.slug == page.slug %}
+      {% assign idx_prev = forloop.index0 | minus: 1 %}
+      {% assign idx_next = forloop.index0 | plus: 1 %}
+      {% if idx_prev >= 0 %}{% assign prev_art = issue_data.articles[idx_prev] %}{% endif %}
+      {% if idx_next < issue_data.articles.size %}{% assign next_art = issue_data.articles[idx_next] %}{% endif %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+<nav class="ttt-breadcrumb">
+  <a href="{{ '/ttt1/' | relative_url }}">Toán Tuổi Thơ 1</a> /
+  <a href="{{ '/ttt1/' | append: page.issue_slug | append: '/' | relative_url }}">{{ issue_data.label | default: page.issue_slug }}</a> /
+  <span>{{ page.section }}</span>
+</nav>
+
+<div class="ttt-article-bar">
+  <div>
+    <h1>{{ page.title }}</h1>
+    <div class="ttt-article-meta">
+      {{ issue_data.label | default: page.issue_slug }}
+      {% if page.pages %} &middot; Trang {{ page.pages }}{% endif %}
+    </div>
+  </div>
+  <button id="ttt-col-btn" class="ttt-layout-toggle" type="button" onclick="toggleTttCols()">Xem 2 cột tạp chí</button>
+</div>
+
+<article id="ttt-article-body" class="ttt-body">
+  {{ content }}
+</article>
+
+<nav class="ttt-nav-footer">
+  <div>
+    {% if prev_art %}
+      <a class="ttt-nav-btn" href="{{ prev_art.url | relative_url }}">&larr; {{ prev_art.title | truncate: 42 }}</a>
+    {% else %}
+      <a class="ttt-nav-btn" href="{{ '/ttt1/' | append: page.issue_slug | append: '/' | relative_url }}">&larr; Mục lục tập</a>
+    {% endif %}
+  </div>
+  <div>
+    {% if next_art %}
+      <a class="ttt-nav-btn" href="{{ next_art.url | relative_url }}">{{ next_art.title | truncate: 42 }} &rarr;</a>
+    {% else %}
+      <a class="ttt-nav-btn" href="{{ '/ttt1/' | append: page.issue_slug | append: '/' | relative_url }}">Về Mục lục tập &rarr;</a>
+    {% endif %}
+  </div>
+</nav>
+
+<script>
+function toggleTttCols() {
+  var el = document.getElementById('ttt-article-body');
+  var btn = document.getElementById('ttt-col-btn');
+  var isTwo = el.classList.toggle('two-col');
+  btn.classList.toggle('active', isTwo);
+  btn.textContent = isTwo ? 'Xem 1 cột đọc web' : 'Xem 2 cột tạp chí';
+}
+</script>

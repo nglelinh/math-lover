@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 290" width="300" height="290">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-dasharray: 4 3; }
+    .axis { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .curve { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .curve-blue { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .node { fill: #ffffff; stroke: #0284c7; stroke-width: 1.6; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 15px; fill: #0f172a; }
+    .lbl-it { font-family: 'Times New Roman', serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect width="300" height="290" fill="#ffffff"/>
+  <polygon points="150.0,30.0 249.6,87.5 249.6,202.5 150.0,260.0 50.4,202.5 50.4,87.5" class="line"/>
+  <polygon points="150.0,30.0 249.6,202.5 50.4,202.5" class="line"/>
+  <polygon points="249.6,87.5 150.0,260.0 50.4,87.5" class="line"/>
+  <text x="103.7" y="74.3" class="num">668</text>
+  <text x="103.7" y="217.7" class="num">667</text>
+
+</svg>

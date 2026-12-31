@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 190" width="420" height="190">
+  <defs>
+    <style>
+      .sq { fill: #f4faff; stroke: #0077b6; stroke-width: 1.8; }
+      .cap { font-family: Arial, Helvetica, sans-serif; font-size: 15px; fill: #1a2b3c; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect x="35" y="104" width="44" height="44" class="sq"/>
+  <rect x="35" y="60" width="44" height="44" class="sq"/>
+  <rect x="35" y="16" width="44" height="44" class="sq"/>
+  <rect x="79" y="104" width="44" height="44" class="sq"/>
+  <rect x="123" y="104" width="44" height="44" class="sq"/>
+  <rect x="123" y="60" width="44" height="44" class="sq"/>
+  <text x="101.0" y="176" class="cap">(Góc nhìn thẳng)</text>
+  <rect x="245" y="104" width="44" height="44" class="sq"/>
+  <rect x="245" y="60" width="44" height="44" class="sq"/>
+  <rect x="289" y="104" width="44" height="44" class="sq"/>
+  <rect x="289" y="60" width="44" height="44" class="sq"/>
+  <rect x="289" y="16" width="44" height="44" class="sq"/>
+  <rect x="333" y="104" width="44" height="44" class="sq"/>
+  <text x="311.0" y="176" class="cap">(Góc nhìn nghiêng)</text>
+</svg>

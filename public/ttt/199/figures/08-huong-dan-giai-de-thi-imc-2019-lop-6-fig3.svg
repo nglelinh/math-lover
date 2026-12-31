@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 185" width="300" height="185">
+  <style>
+    .ln { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linejoin: round; }
+    .hl { stroke: #0284c7; stroke-width: 1.25; fill: none; }
+    .shade { fill: #bae6fd; stroke: #1e293b; stroke-width: 1.5; stroke-linejoin: round; }
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .sub { font-size: 9.5px; }
+  </style>
+  <rect width="300" height="185" fill="#ffffff" rx="6"/>
+  <!-- Shaded triangle OCD -->
+  <polygon points="137.3,72.7 264.0,158.0 188.0,30.0" class="shade"/>
+  <!-- Trapezoid and diagonals -->
+  <polygon points="74.0,30.0 188.0,30.0 264.0,158.0 36.0,158.0" class="ln"/>
+  <line x1="74.0" y1="30.0" x2="264.0" y2="158.0" class="ln"/>
+  <line x1="36.0" y1="158.0" x2="188.0" y2="30.0" class="ln"/>
+  <!-- Heights h1, h2 -->
+  <line x1="137.3" y1="30.0" x2="137.3" y2="158.0" class="hl"/>
+  <polyline points="137.3,38.0 145.3,38.0 145.3,30.0" class="hl"/>
+  <polyline points="137.3,150.0 145.3,150.0 145.3,158.0" class="hl"/>
+  <!-- Labels -->
+  <text x="70.0" y="22.0" text-anchor="middle" class="lbl">A</text>
+  <text x="192.0" y="22.0" text-anchor="middle" class="lbl">D</text>
+  <text x="30.0" y="176.0" text-anchor="middle" class="lbl">B</text>
+  <text x="270.0" y="176.0" text-anchor="middle" class="lbl">C</text>
+  <text x="121.3" y="74.7" class="lbl">O</text>
+  <text x="119.3" y="57.3" class="lbl">h<tspan dy="3" class="sub">1</tspan></text>
+  <text x="119.3" y="119.3" class="lbl">h<tspan dy="3" class="sub">2</tspan></text>
+  <text x="149.3" y="53.3" class="lbl">9</text>
+  <text x="78.4" y="90.9" class="lbl">10</text>
+  <text x="149.3" y="127.3" class="lbl">8</text>
+</svg>

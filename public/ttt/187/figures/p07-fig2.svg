@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 310" width="325" height="310">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-it { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 15px; fill: #1e293b; font-weight: 500; }
+    .lbl-q { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 16px; fill: #0284c7; font-weight: 700; }
+    .sub { font-size: 10px; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .num-lg { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 20px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.25; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circ { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .dot { fill: #0284c7; }
+  </style>
+  <rect width="325" height="310" fill="#ffffff" rx="4"/>
+  <circle cx="209.3" cy="123.1" r="63.7" class="circ"/>
+  <circle cx="111.7" cy="135.2" r="52.0" class="circ"/>
+  <polygon points="150.0,100.0 123.0,186.0 219.0,186.0" class="ln"/>
+  <polygon points="123.0,186.0 219.0,186.0 171.0,269.1" class="ln"/>
+  <polygon points="219.0,186.0 150.0,100.0 259.0,83.2" class="ln"/>
+  <polygon points="150.0,100.0 123.0,186.0 62.0,119.6" class="ln"/>
+  <line x1="150.0" y1="100.0" x2="171.0" y2="269.1" class="ln-thin"/>
+  <line x1="123.0" y1="186.0" x2="259.0" y2="83.2" class="ln-thin"/>
+  <line x1="219.0" y1="186.0" x2="62.0" y2="119.6" class="ln-thin"/>
+  <text x="146.0" y="90.0" text-anchor="end" class="lbl">A</text>
+  <text x="113.0" y="200.0" text-anchor="end" class="lbl">B</text>
+  <text x="229.0" y="200.0" text-anchor="start" class="lbl">C</text>
+  <text x="171.0" y="286.1" text-anchor="middle" class="lbl">A<tspan dy="3" class="sub">1</tspan></text>
+  <text x="269.0" y="85.2" text-anchor="start" class="lbl">B<tspan dy="3" class="sub">1</tspan></text>
+  <text x="52.0" y="123.6" text-anchor="end" class="lbl">C<tspan dy="3" class="sub">1</tspan></text>
+  <text x="166.4" y="157.0" text-anchor="start" class="lbl">M</text>
+</svg>

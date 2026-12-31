@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 145" width="220" height="145">
+  <rect width="220" height="145" fill="#ffffff"/>
+  <!-- Wooden corner beams in isometric view -->
+  <polygon points="35,70 135,35 152,45 52,80" fill="none" stroke="#0b77b7" stroke-width="1.4"/>
+  <polygon points="35,70 52,80 42,130 25,120" fill="none" stroke="#0b77b7" stroke-width="1.4"/>
+  <polygon points="52,80 152,45 142,95 42,130" fill="none" stroke="#0b77b7" stroke-width="1.4"/>
+  <polygon points="122,20 135,14 190,65 177,71" fill="none" stroke="#0b77b7" stroke-width="1.4"/>
+  <polygon points="177,71 190,65 180,118 167,124" fill="none" stroke="#0b77b7" stroke-width="1.4"/>
+  <polygon points="142,95 167,124 177,71 152,45" fill="none" stroke="#0b77b7" stroke-width="1.4"/>
+  <!-- Metal triangular bracket highlighted -->
+  <polygon points="88,65 148,46 168,72" fill="#ffffff" stroke="#111" stroke-width="2.4"/>
+  <text x="122" y="92" font-family="sans-serif" font-size="18" font-weight="bold" fill="#111">?</text>
+</svg>

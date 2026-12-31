@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 265" width="380" height="265">
+  <style>
+    .line { stroke: #1a1a1a; stroke-width: 1.4; fill: none; }
+    .circle { stroke: #1a1a1a; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #1a1a1a; }
+    .sub { font-family: "Times New Roman", serif; font-size: 11px; font-style: normal; fill: #1a1a1a; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <circle class="circle" cx="135.0" cy="155.0" r="68.0" />
+  <circle class="circle" cx="240.0" cy="155.0" r="82.0" />
+
+  <!-- Tangent MN -->
+  <line class="line" x1="102.1" y1="90.8" x2="252.9" y2="70.5" />
+  <!-- Line d through C, A, D -->
+  <line class="line" x1="51.8" y1="119.6" x2="317.1" y2="82.2" />
+  <!-- Line HAB -->
+  <line class="line" x1="177.5" y1="80.7" x2="177.5" y2="208.1" />
+  <!-- O1O2, O1M, O2N -->
+  <line class="line" x1="135.0" y1="155.0" x2="240.0" y2="155.0" />
+  <line class="line" x1="135.0" y1="155.0" x2="125.9" y2="87.6" />
+  <line class="line" x1="240.0" y1="155.0" x2="229.1" y2="73.7" />
+  <!-- BM, BN, AM, AN -->
+  <line class="line" x1="177.5" y1="208.1" x2="125.9" y2="87.6" />
+  <line class="line" x1="177.5" y1="208.1" x2="229.1" y2="73.7" />
+  <line class="line" x1="177.5" y1="101.9" x2="125.9" y2="87.6" />
+  <line class="line" x1="177.5" y1="101.9" x2="229.1" y2="73.7" />
+
+  <!-- Points -->
+  <circle class="pt" cx="135.0" cy="155.0" r="2.2" />
+  <circle class="pt" cx="240.0" cy="155.0" r="2.2" />
+  <circle class="pt" cx="177.5" cy="101.9" r="2.2" />
+  <circle class="pt" cx="177.5" cy="208.1" r="2.2" />
+  <circle class="pt" cx="125.9" cy="87.6" r="2.2" />
+  <circle class="pt" cx="229.1" cy="73.7" r="2.2" />
+  <circle class="pt" cx="177.5" cy="80.7" r="2.2" />
+  <circle class="pt" cx="79.5" cy="115.7" r="2.2" />
+  <circle class="pt" cx="285.4" cy="86.7" r="2.2" />
+  <circle class="pt" cx="134.6" cy="108.0" r="2.2" />
+  <circle class="pt" cx="220.6" cy="95.8" r="2.2" />
+
+  <!-- Labels -->
+  <text class="lbl" x="116.0" y="171.0">O<tspan class="sub" dy="3">1</tspan></text>
+  <text class="lbl" x="246.0" y="171.0">O<tspan class="sub" dy="3">2</tspan></text>
+  <text class="lbl" x="182.5" y="117.9">A</text>
+  <text class="lbl" x="172.5" y="226.1">B</text>
+  <text class="lbl" x="113.9" y="79.6">M</text>
+  <text class="lbl" x="225.1" y="63.7">N</text>
+  <text class="lbl" x="171.5" y="70.7">H</text>
+  <text class="lbl" x="63.5" y="109.7">C</text>
+  <text class="lbl" x="293.4" y="80.7">D</text>
+  <text class="lbl" x="120.6" y="103.0">F</text>
+  <text class="lbl" x="226.6" y="89.8">G</text>
+  <text class="lbl" x="301.1" y="99.2">d</text>
+</svg>

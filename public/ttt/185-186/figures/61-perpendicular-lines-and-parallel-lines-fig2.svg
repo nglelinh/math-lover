@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 125" width="300" height="125">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .arc { stroke: #0284c7; stroke-width: 1.1; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <!-- Parallel lines g, xy, f -->
+  <line x1="15" y1="22" x2="285" y2="22" class="line"/>
+  <line x1="15" y1="68" x2="285" y2="68" class="line"/>
+  <line x1="15" y1="108" x2="285" y2="108" class="line"/>
+  <!-- Transversal segments AB and BC -->
+  <line x1="105" y1="22" x2="62" y2="68" class="line"/>
+  <line x1="62" y1="68" x2="170" y2="108" class="line"/>
+  <!-- Angle arcs -->
+  <path d="M 88,22 A 17,17 0 0 0 93,34" class="arc"/>
+  <path d="M 75,54 A 18,18 0 0 1 79,74" class="arc"/>
+  <path d="M 146,108 A 24,24 0 0 1 148,100" class="arc"/>
+  <!-- Labels -->
+  <text x="20" y="36" class="lbl">g</text>
+  <text x="20" y="82" class="lbl">x</text>
+  <text x="242" y="82" class="lbl">y</text>
+  <text x="20" y="103" class="lbl">f</text>
+  <text x="103" y="16" class="lbl">A</text>
+  <text x="52" y="64" class="lbl">B</text>
+  <text x="172" y="103" class="lbl">C</text>
+  <text x="72" y="38" class="lbl">m°</text>
+  <text x="86" y="65" class="lbl">p°</text>
+  <text x="128" y="103" class="lbl">n°</text>
+</svg>

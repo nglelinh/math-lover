@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 262" width="280" height="262">
+  <rect width="280" height="262" rx="4" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 13px; }
+    .lbl-it { font-size: 13px; font-style: italic; }
+    .lbl-sm { font-size: 11px; }
+  </style>
+  <polygon points="35.00,26.00 87.50,131.00 105.00,96.00" fill="#7dd3fc" fill-opacity="0.72" stroke="none"/>
+  <polygon points="105.00,96.00 140.00,78.50 175.00,96.00 140.00,131.00" fill="#7dd3fc" fill-opacity="0.72" stroke="none"/>
+  <polygon points="175.00,96.00 203.00,152.00 245.00,131.00" fill="#7dd3fc" fill-opacity="0.72" stroke="none"/>
+  <rect x="35.0" y="26.0" width="210.0" height="210.0" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="35.0" y1="236.0" x2="245.0" y2="26.0" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="245.0" y1="236.0" x2="35.0" y2="26.0" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="35.0" y1="236.0" x2="140.0" y2="26.0" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="35.0" y1="236.0" x2="245.0" y2="131.0" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="245.0" y1="236.0" x2="140.0" y2="26.0" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="245.0" y1="236.0" x2="35.0" y2="131.0" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="245.0" y1="26.0" x2="140.0" y2="236.0" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="245.0" y1="26.0" x2="35.0" y2="131.0" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="35.0" y1="26.0" x2="140.0" y2="236.0" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="35.0" y1="26.0" x2="245.0" y2="131.0" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="29.0" y="19.0" class="lbl">D</text>
+  <text x="135.0" y="19.0" class="lbl">G</text>
+  <text x="242.0" y="19.0" class="lbl">C</text>
+  <text x="20.0" y="135.0" class="lbl">H</text>
+  <text x="251.0" y="135.0" class="lbl">F</text>
+  <text x="30.0" y="252.0" class="lbl">A</text>
+  <text x="136.0" y="252.0" class="lbl">E</text>
+  <text x="242.0" y="252.0" class="lbl">B</text>
+</svg>

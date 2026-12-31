@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 220" width="305" height="220">
+  <style>
+    .ln { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+  </style>
+  <rect x="28" y="30" width="246" height="164" class="ln"/>
+  <line x1="28" y1="112" x2="274" y2="112" class="ln"/>
+  <line x1="110" y1="112" x2="110" y2="194" class="ln"/>
+  <line x1="192" y1="30" x2="192" y2="194" class="ln"/>
+  <line x1="28" y1="112" x2="192" y2="30" class="ln"/>
+  <line x1="192" y1="30" x2="274" y2="194" class="ln"/>
+  <line x1="28" y1="112" x2="274" y2="194" class="ln"/>
+  <line x1="28" y1="194" x2="192" y2="112" class="ln"/>
+  <text x="188" y="22" class="lbl">P</text>
+  <text x="13" y="117" class="lbl">A</text>
+  <text x="179" y="106" class="lbl">E</text>
+  <text x="281" y="117" class="lbl">B</text>
+  <text x="13" y="199" class="lbl">D</text>
+  <text x="281" y="199" class="lbl">C</text>
+  <text x="121.4" y="162.8" class="lbl">O</text>
+</svg>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Mô hình cái cân giải phương trình</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+  button { padding: 5px 10px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; cursor: pointer; font-size: 0.88rem; }
+  button.primary { background: #1e3a8a; color: #fff; border-color: #1e3a8a; }
+  svg { width: 100%; height: 200px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .eq { margin-top: 8px; font-size: 1.05rem; font-weight: 700; color: #1e3a8a; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <span>Giải phương trình 2x + 3 = x + 7:</span>
+    <button type="button" id="s0" class="primary">Ban đầu</button>
+    <button type="button" id="s1">Bớt 3 ở hai đĩa</button>
+    <button type="button" id="s2">Bớt x ở hai đĩa</button>
+  </div>
+  <svg id="svg" viewBox="0 0 540 200"></svg>
+  <div class="eq" id="eq"></div>
+</div>
+<script>
+  function drawScale(lx, lc, rx, rc, txt) {
+    var h = '';
+    h += '<polygon points="270,150 250,185 290,185" fill="#475569"/>';
+    h += '<line x1="120" y1="145" x2="420" y2="145" stroke="#1e293b" stroke-width="4"/>';
+    h += '<rect x="70" y="135" width="110" height="10" fill="#64748b"/>';
+    h += '<rect x="360" y="135" width="110" height="10" fill="#64748b"/>';
+    // left items
+    var x = 80;
+    for (var i = 0; i < lx; i++) {
+      h += '<rect x="'+x+'" y="98" width="26" height="34" rx="4" fill="#2563eb"/><text x="'+(x+13)+'" y="119" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">x</text>';
+      x += 30;
+    }
+    if (lc > 0) {
+      h += '<circle cx="'+(x+16)+'" cy="116" r="16" fill="#f59e0b"/><text x="'+(x+16)+'" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">'+lc+'</text>';
+    }
+    // right items
+    x = 370;
+    for (var j = 0; j < rx; j++) {
+      h += '<rect x="'+x+'" y="98" width="26" height="34" rx="4" fill="#2563eb"/><text x="'+(x+13)+'" y="119" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">x</text>';
+      x += 30;
+    }
+    if (rc > 0) {
+      h += '<circle cx="'+(x+16)+'" cy="116" r="16" fill="#f59e0b"/><text x="'+(x+16)+'" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">'+rc+'</text>';
+    }
+    document.getElementById("svg").innerHTML = h;
+    document.getElementById("eq").textContent = txt;
+  }
+  document.getElementById("s0").onclick = function () { drawScale(2, 3, 1, 7, "2x + 3 = x + 7"); };
+  document.getElementById("s1").onclick = function () { drawScale(2, 0, 1, 4, "Trừ 3 ở cả hai vế: 2x = x + 4"); };
+  document.getElementById("s2").onclick = function () { drawScale(1, 0, 0, 4, "Trừ x ở cả hai vế: x = 4 (Cân vẫn thăng bằng!)"); };
+  drawScale(2, 3, 1, 7, "2x + 3 = x + 7");
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

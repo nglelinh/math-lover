@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 218" width="430" height="218" role="img" aria-label="Đánh số bảng 8x8 trong Bài 6 và cách chia bảng 45x45 bỏ ô tâm trong Bài 7">
+  <style>
+    .cell { stroke: #1e293b; stroke-width: 1.4; }
+    .thin { stroke: #64748b; stroke-width: 0.9; fill: none; }
+    .thick { stroke: #0f172a; stroke-width: 2.2; fill: none; }
+    .lbl { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+    .num { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 14px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect class="cell" x="20" y="18" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="30.5" y="28.5">1</text>
+  <rect class="cell" x="41" y="18" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="51.5" y="28.5">2</text>
+  <rect class="cell" x="62" y="18" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="72.5" y="28.5">1</text>
+  <rect class="cell" x="83" y="18" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="93.5" y="28.5">2</text>
+  <rect class="cell" x="104" y="18" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="114.5" y="28.5">1</text>
+  <rect class="cell" x="125" y="18" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="135.5" y="28.5">2</text>
+  <rect class="cell" x="146" y="18" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="156.5" y="28.5">1</text>
+  <rect class="cell" x="167" y="18" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="177.5" y="28.5">2</text>
+  <rect class="cell" x="20" y="39" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="30.5" y="49.5">1</text>
+  <rect class="cell" x="41" y="39" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="51.5" y="49.5">2</text>
+  <rect class="cell" x="62" y="39" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="72.5" y="49.5">1</text>
+  <rect class="cell" x="83" y="39" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="93.5" y="49.5">2</text>
+  <rect class="cell" x="104" y="39" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="114.5" y="49.5">1</text>
+  <rect class="cell" x="125" y="39" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="135.5" y="49.5">2</text>
+  <rect class="cell" x="146" y="39" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="156.5" y="49.5">1</text>
+  <rect class="cell" x="167" y="39" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="177.5" y="49.5">2</text>
+  <rect class="cell" x="20" y="60" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="30.5" y="70.5">1</text>
+  <rect class="cell" x="41" y="60" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="51.5" y="70.5">2</text>
+  <rect class="cell" x="62" y="60" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="72.5" y="70.5">1</text>
+  <rect class="cell" x="83" y="60" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="93.5" y="70.5">2</text>
+  <rect class="cell" x="104" y="60" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="114.5" y="70.5">1</text>
+  <rect class="cell" x="125" y="60" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="135.5" y="70.5">2</text>
+  <rect class="cell" x="146" y="60" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="156.5" y="70.5">1</text>
+  <rect class="cell" x="167" y="60" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="177.5" y="70.5">2</text>
+  <rect class="cell" x="20" y="81" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="30.5" y="91.5">1</text>
+  <rect class="cell" x="41" y="81" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="51.5" y="91.5">2</text>
+  <rect class="cell" x="62" y="81" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="72.5" y="91.5">1</text>
+  <rect class="cell" x="83" y="81" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="93.5" y="91.5">2</text>
+  <rect class="cell" x="104" y="81" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="114.5" y="91.5">1</text>
+  <rect class="cell" x="125" y="81" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="135.5" y="91.5">2</text>
+  <rect class="cell" x="146" y="81" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="156.5" y="91.5">1</text>
+  <rect class="cell" x="167" y="81" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="177.5" y="91.5">2</text>
+  <rect class="cell" x="20" y="102" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="30.5" y="112.5">1</text>
+  <rect class="cell" x="41" y="102" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="51.5" y="112.5">2</text>
+  <rect class="cell" x="62" y="102" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="72.5" y="112.5">1</text>
+  <rect class="cell" x="83" y="102" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="93.5" y="112.5">2</text>
+  <rect class="cell" x="104" y="102" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="114.5" y="112.5">1</text>
+  <rect class="cell" x="125" y="102" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="135.5" y="112.5">2</text>
+  <rect class="cell" x="146" y="102" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="156.5" y="112.5">1</text>
+  <rect class="cell" x="167" y="102" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="177.5" y="112.5">2</text>
+  <rect class="cell" x="20" y="123" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="30.5" y="133.5">1</text>
+  <rect class="cell" x="41" y="123" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="51.5" y="133.5">2</text>
+  <rect class="cell" x="62" y="123" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="72.5" y="133.5">1</text>
+  <rect class="cell" x="83" y="123" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="93.5" y="133.5">2</text>
+  <rect class="cell" x="104" y="123" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="114.5" y="133.5">1</text>
+  <rect class="cell" x="125" y="123" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="135.5" y="133.5">2</text>
+  <rect class="cell" x="146" y="123" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="156.5" y="133.5">1</text>
+  <rect class="cell" x="167" y="123" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="177.5" y="133.5">2</text>
+  <rect class="cell" x="20" y="144" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="30.5" y="154.5">1</text>
+  <rect class="cell" x="41" y="144" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="51.5" y="154.5">2</text>
+  <rect class="cell" x="62" y="144" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="72.5" y="154.5">1</text>
+  <rect class="cell" x="83" y="144" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="93.5" y="154.5">2</text>
+  <rect class="cell" x="104" y="144" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="114.5" y="154.5">1</text>
+  <rect class="cell" x="125" y="144" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="135.5" y="154.5">2</text>
+  <rect class="cell" x="146" y="144" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="156.5" y="154.5">1</text>
+  <rect class="cell" x="167" y="144" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="177.5" y="154.5">2</text>
+  <rect class="cell" x="20" y="165" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="30.5" y="175.5">1</text>
+  <rect class="cell" x="41" y="165" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="51.5" y="175.5">2</text>
+  <rect class="cell" x="62" y="165" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="72.5" y="175.5">1</text>
+  <rect class="cell" x="83" y="165" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="93.5" y="175.5">2</text>
+  <rect class="cell" x="104" y="165" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="114.5" y="175.5">1</text>
+  <rect class="cell" x="125" y="165" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="135.5" y="175.5">2</text>
+  <rect class="cell" x="146" y="165" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="156.5" y="175.5">1</text>
+  <rect class="cell" x="167" y="165" width="21" height="21" fill="#ffffff"/>
+  <text class="num" x="177.5" y="175.5">2</text>
+  <text class="lbl" x="104" y="208">Bài 6: Đánh số bảng 8 × 8</text>
+  <rect class="cell" x="235" y="18" width="88" height="80" fill="#e0f2fe"/>
+  <text class="num" x="279.0" y="58.0">22 × 23</text>
+  <rect class="cell" x="323" y="18" width="80" height="88" fill="#fef3c7"/>
+  <text class="num" x="363.0" y="62.0">23 × 22</text>
+  <rect class="cell" x="235" y="98" width="80" height="88" fill="#dcfce7"/>
+  <text class="num" x="275.0" y="142.0">23 × 22</text>
+  <rect class="cell" x="315" y="106" width="88" height="80" fill="#fce7f3"/>
+  <text class="num" x="359.0" y="146.0">22 × 23</text>
+  <rect x="315" y="98" width="8" height="8" fill="#0f172a"/>
+  <text class="lbl" x="319.0" y="208">Bài 7: Chia bảng 45 × 45 bỏ ô tâm</text>
+</svg>

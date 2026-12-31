@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330" width="360" height="330">
+  <style>
+    .main { fill: none; stroke: #0284c7; stroke-width: 1.8; }
+    .locus { fill: none; stroke: #0369a1; stroke-width: 1.5; stroke-dasharray: 5,4; }
+    .seg { fill: none; stroke: #0284c7; stroke-width: 1.5; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 600; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect width="360" height="330" fill="#ffffff"/>
+  <circle class="main" cx="180.0" cy="165.0" r="130.0"/>
+  <circle class="locus" cx="151.0" cy="138.5" r="83.1"/>
+  <line class="seg" x1="122.0" y1="112.0" x2="276.0" y2="252.7"/>
+  <line class="seg" x1="122.0" y1="112.0" x2="191.9" y2="35.5"/>
+  <line class="seg" x1="276.0" y1="252.7" x2="191.9" y2="35.5"/>
+  <line class="seg" x1="122.0" y1="112.0" x2="233.9" y2="144.1"/>
+  <line class="seg" x1="180.0" y1="165.0" x2="233.9" y2="144.1"/>
+  <line class="seg" x1="122.0" y1="112.0" x2="56.0" y2="126.0"/>
+  <line class="seg" x1="122.0" y1="112.0" x2="160.6" y2="293.5"/>
+  <line class="seg" x1="56.0" y1="126.0" x2="160.6" y2="293.5"/>
+  <line class="seg" x1="122.0" y1="112.0" x2="108.3" y2="209.8"/>
+  <line class="seg" x1="180.0" y1="165.0" x2="108.3" y2="209.8"/>
+  <circle cx="180.0" cy="165.0" r="2.5" fill="#0f172a"/>
+  <circle cx="122.0" cy="112.0" r="2.5" fill="#0f172a"/>
+  <circle cx="151.0" cy="138.5" r="2.5" fill="#0f172a"/>
+  <circle cx="233.9" cy="144.1" r="2.5" fill="#0f172a"/>
+  <circle cx="108.3" cy="209.8" r="2.5" fill="#0f172a"/>
+  <text class="lbl" x="192.0" y="177.0">O</text>
+  <text class="lbl" x="120.0" y="98.0">P</text>
+  <text class="lbl" x="163.0" y="128.5">I</text>
+  <text class="lbl" x="288.0" y="262.7">A</text>
+  <text class="lbl" x="199.9" y="23.5">B</text>
+  <text class="lbl" x="247.9" y="142.1">M</text>
+  <text class="lbl" x="42.0" y="128.0">A&apos;</text>
+  <text class="lbl" x="156.6" y="307.5">B&apos;</text>
+  <text class="lbl" x="94.3" y="219.8">M&apos;</text>
+</svg>

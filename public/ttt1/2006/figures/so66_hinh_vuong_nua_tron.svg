@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 190" width="310" height="190">
+  <rect width="310" height="190" fill="#ffffff"/>
+  <!-- Squares ABCD and DCEG: side = 90, A(35,40), D(125,40), G(215,40), B(35,130), C(125,130), E(215,130) -->
+  <!-- Semicircle on GE: center (215, 85), radius 45, F(260, 85) -->
+  <!-- Shaded region: above line AF, bounded by AD, DG, arc GF, and segment FA -->
+  <path d="M 35,40 L 215,40 A 45,45 0 0,1 260,85 Z" fill="#94a3b8" fill-opacity="0.65"/>
+  <rect x="35" y="40" width="90" height="90" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <rect x="125" y="40" width="90" height="90" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <path d="M 215,40 A 45,45 0 0,1 215,130" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="35" y1="40" x2="260" y2="85" stroke="#1e293b" stroke-width="2"/>
+  <g font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">
+    <text x="27" y="32">A</text>
+    <text x="120" y="32">D</text>
+    <text x="210" y="32">G</text>
+    <text x="27" y="148">B</text>
+    <text x="120" y="148">C</text>
+    <text x="210" y="148">E</text>
+    <text x="267" y="90">F</text>
+  </g>
+</svg>

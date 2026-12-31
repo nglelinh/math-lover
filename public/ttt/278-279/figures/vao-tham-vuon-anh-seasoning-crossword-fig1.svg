@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340">
+  <style>
+    .box { fill: #ffffff; stroke: #1e293b; stroke-width: 1.5; }
+    .hi { fill: #f9a8d4; stroke: #1e293b; stroke-width: 1.6; }
+    .ltr { font-family: Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; }
+    .rnum { font-family: Arial, sans-serif; font-size: 13px; fill: #475569; }
+  </style>
+  <text x="26" y="38" text-anchor="end" class="rnum">1</text>
+  <rect x="46" y="16" width="34" height="34" class="box"/>
+  <rect x="80" y="16" width="34" height="34" class="box"/>
+  <rect x="114" y="16" width="34" height="34" class="box"/>
+  <rect x="148" y="16" width="34" height="34" class="box"/>
+  <rect x="182" y="16" width="34" height="34" class="hi"/>
+  <text x="199.0" y="39" text-anchor="middle" class="ltr">S</text>
+  <rect x="216" y="16" width="34" height="34" class="box"/>
+  <rect x="250" y="16" width="34" height="34" class="box"/>
+  <rect x="284" y="16" width="34" height="34" class="box"/>
+  <rect x="318" y="16" width="34" height="34" class="box"/>
+  <text x="26" y="72" text-anchor="end" class="rnum">2</text>
+  <rect x="46" y="50" width="34" height="34" class="box"/>
+  <rect x="80" y="50" width="34" height="34" class="box"/>
+  <rect x="114" y="50" width="34" height="34" class="box"/>
+  <rect x="148" y="50" width="34" height="34" class="box"/>
+  <rect x="182" y="50" width="34" height="34" class="hi"/>
+  <text x="199.0" y="73" text-anchor="middle" class="ltr">E</text>
+  <rect x="216" y="50" width="34" height="34" class="box"/>
+  <text x="26" y="106" text-anchor="end" class="rnum">3</text>
+  <rect x="148" y="84" width="34" height="34" class="box"/>
+  <rect x="182" y="84" width="34" height="34" class="hi"/>
+  <text x="199.0" y="107" text-anchor="middle" class="ltr">A</text>
+  <rect x="216" y="84" width="34" height="34" class="box"/>
+  <rect x="250" y="84" width="34" height="34" class="box"/>
+  <text x="26" y="140" text-anchor="end" class="rnum">4</text>
+  <rect x="114" y="118" width="34" height="34" class="box"/>
+  <rect x="148" y="118" width="34" height="34" class="box"/>
+  <rect x="182" y="118" width="34" height="34" class="hi"/>
+  <text x="199.0" y="141" text-anchor="middle" class="ltr">S</text>
+  <rect x="216" y="118" width="34" height="34" class="box"/>
+  <rect x="250" y="118" width="34" height="34" class="box"/>
+  <rect x="284" y="118" width="34" height="34" class="box"/>
+  <rect x="318" y="118" width="34" height="34" class="box"/>
+  <text x="26" y="174" text-anchor="end" class="rnum">5</text>
+  <rect x="148" y="152" width="34" height="34" class="box"/>
+  <rect x="182" y="152" width="34" height="34" class="hi"/>
+  <text x="199.0" y="175" text-anchor="middle" class="ltr">O</text>
+  <rect x="216" y="152" width="34" height="34" class="box"/>
+  <rect x="250" y="152" width="34" height="34" class="box"/>
+  <rect x="284" y="152" width="34" height="34" class="box"/>
+  <rect x="318" y="152" width="34" height="34" class="box"/>
+  <rect x="352" y="152" width="34" height="34" class="box"/>
+  <rect x="386" y="152" width="34" height="34" class="box"/>
+  <text x="26" y="208" text-anchor="end" class="rnum">6</text>
+  <rect x="46" y="186" width="34" height="34" class="box"/>
+  <rect x="80" y="186" width="34" height="34" class="box"/>
+  <rect x="114" y="186" width="34" height="34" class="box"/>
+  <rect x="148" y="186" width="34" height="34" class="box"/>
+  <rect x="182" y="186" width="34" height="34" class="hi"/>
+  <text x="199.0" y="209" text-anchor="middle" class="ltr">N</text>
+  <rect x="216" y="186" width="34" height="34" class="box"/>
+  <rect x="250" y="186" width="34" height="34" class="box"/>
+  <rect x="284" y="186" width="34" height="34" class="box"/>
+  <text x="26" y="242" text-anchor="end" class="rnum">7</text>
+  <rect x="114" y="220" width="34" height="34" class="box"/>
+  <rect x="148" y="220" width="34" height="34" class="box"/>
+  <rect x="182" y="220" width="34" height="34" class="hi"/>
+  <text x="199.0" y="243" text-anchor="middle" class="ltr">I</text>
+  <rect x="216" y="220" width="34" height="34" class="box"/>
+  <rect x="250" y="220" width="34" height="34" class="box"/>
+  <text x="26" y="276" text-anchor="end" class="rnum">8</text>
+  <rect x="114" y="254" width="34" height="34" class="box"/>
+  <rect x="148" y="254" width="34" height="34" class="box"/>
+  <rect x="182" y="254" width="34" height="34" class="hi"/>
+  <text x="199.0" y="277" text-anchor="middle" class="ltr">N</text>
+  <rect x="216" y="254" width="34" height="34" class="box"/>
+  <rect x="250" y="254" width="34" height="34" class="box"/>
+  <rect x="284" y="254" width="34" height="34" class="box"/>
+  <text x="26" y="310" text-anchor="end" class="rnum">9</text>
+  <rect x="114" y="288" width="34" height="34" class="box"/>
+  <rect x="148" y="288" width="34" height="34" class="box"/>
+  <rect x="182" y="288" width="34" height="34" class="hi"/>
+  <text x="199.0" y="311" text-anchor="middle" class="ltr">G</text>
+  <rect x="216" y="288" width="34" height="34" class="box"/>
+  <rect x="250" y="288" width="34" height="34" class="box"/>
+</svg>

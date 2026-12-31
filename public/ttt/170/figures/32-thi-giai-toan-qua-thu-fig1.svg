@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 190" width="270" height="190">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 15px; fill: #0f172a; }
+    .lbl-it { font-family: 'Times New Roman', serif; font-size: 15px; font-style: italic; fill: #0f172a; }
+  </style>
+  <rect width="270" height="190" fill="#ffffff"/>
+  <defs>
+    <clipPath id="clipM"><circle cx="108" cy="118" r="52"/></clipPath>
+    <clipPath id="clipN"><circle cx="152" cy="76" r="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#clipM)">
+    <g clip-path="url(#clipN)">
+      <circle cx="176" cy="122" r="52" fill="#0ea5e9" fill-opacity="0.75"/>
+    </g>
+  </g>
+  <circle cx="108" cy="118" r="52" class="line"/>
+  <circle cx="152" cy="76" r="52" class="line"/>
+  <circle cx="176" cy="122" r="52" class="line"/>
+  <text x="36" y="122" class="lbl">M</text>
+  <text x="206" y="46" class="lbl">N</text>
+  <text x="234" y="126" class="lbl">P</text>
+
+</svg>

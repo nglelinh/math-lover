@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 245" width="330" height="245">
+  <style>
+    .ln { stroke: #0284c7; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+  </style>
+  <circle cx="115.0" cy="145.0" r="80.0" class="ln"/>
+  <circle cx="232.0" cy="145.0" r="62.0" class="ln"/>
+  <circle cx="115.0" cy="145.0" r="2.2" fill="#0284c7"/>
+  <circle cx="232.0" cy="145.0" r="2.2" fill="#0284c7"/>
+  <line x1="48.3" y1="53.6" x2="315.6" y2="95.3" class="ln"/>
+  <line x1="115.0" y1="145.0" x2="127.3" y2="66.0" class="ln"/>
+  <line x1="232.0" y1="145.0" x2="241.5" y2="83.7" class="ln"/>
+  <line x1="184.4" y1="74.8" x2="184.4" y2="184.8" class="ln"/>
+  <text x="122.3" y="58.0" class="lbl">E</text>
+  <text x="180.4" y="66.8" class="lbl">K</text>
+  <text x="237.5" y="75.7" class="lbl">F</text>
+  <text x="190.4" y="111.2" class="lbl">B</text>
+  <text x="188.4" y="200.8" class="lbl">A</text>
+  <text x="105.0" y="163.0" class="lbl">O<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="226.0" y="163.0" class="lbl">O<tspan dy="3" font-size="10">2</tspan></text>
+</svg>

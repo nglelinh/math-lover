@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 412" width="412" height="412">
+  <style>
+    .coord { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 600; fill: #1e293b; text-anchor: middle; dominant-baseline: central; }
+    .piece { font-family: "DejaVu Sans", "Segoe UI Symbol", "Apple Symbols", serif; font-size: 33px; text-anchor: middle; dominant-baseline: central; }
+    .white-piece { fill: #ffffff; stroke: #0f172a; stroke-width: 1.6; paint-order: stroke; }
+    .black-piece { fill: #0f172a; stroke: #ffffff; stroke-width: 0.6; paint-order: stroke; }
+  </style>
+  <rect x="0" y="0" width="412" height="412" rx="8" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="30" y="30" width="44" height="44" fill="#f8fafc"/>
+  <rect x="74" y="30" width="44" height="44" fill="#93c5fd"/>
+  <rect x="118" y="30" width="44" height="44" fill="#f8fafc"/>
+  <rect x="162" y="30" width="44" height="44" fill="#93c5fd"/>
+  <rect x="206" y="30" width="44" height="44" fill="#f8fafc"/>
+  <rect x="250" y="30" width="44" height="44" fill="#93c5fd"/>
+  <rect x="294" y="30" width="44" height="44" fill="#f8fafc"/>
+  <rect x="338" y="30" width="44" height="44" fill="#93c5fd"/>
+  <rect x="30" y="74" width="44" height="44" fill="#93c5fd"/>
+  <rect x="74" y="74" width="44" height="44" fill="#f8fafc"/>
+  <rect x="118" y="74" width="44" height="44" fill="#93c5fd"/>
+  <rect x="162" y="74" width="44" height="44" fill="#f8fafc"/>
+  <rect x="206" y="74" width="44" height="44" fill="#93c5fd"/>
+  <rect x="250" y="74" width="44" height="44" fill="#f8fafc"/>
+  <rect x="294" y="74" width="44" height="44" fill="#93c5fd"/>
+  <rect x="338" y="74" width="44" height="44" fill="#f8fafc"/>
+  <rect x="30" y="118" width="44" height="44" fill="#f8fafc"/>
+  <rect x="74" y="118" width="44" height="44" fill="#93c5fd"/>
+  <rect x="118" y="118" width="44" height="44" fill="#f8fafc"/>
+  <rect x="162" y="118" width="44" height="44" fill="#93c5fd"/>
+  <rect x="206" y="118" width="44" height="44" fill="#f8fafc"/>
+  <rect x="250" y="118" width="44" height="44" fill="#93c5fd"/>
+  <rect x="294" y="118" width="44" height="44" fill="#f8fafc"/>
+  <rect x="338" y="118" width="44" height="44" fill="#93c5fd"/>
+  <rect x="30" y="162" width="44" height="44" fill="#93c5fd"/>
+  <rect x="74" y="162" width="44" height="44" fill="#f8fafc"/>
+  <rect x="118" y="162" width="44" height="44" fill="#93c5fd"/>
+  <rect x="162" y="162" width="44" height="44" fill="#f8fafc"/>
+  <rect x="206" y="162" width="44" height="44" fill="#93c5fd"/>
+  <rect x="250" y="162" width="44" height="44" fill="#f8fafc"/>
+  <rect x="294" y="162" width="44" height="44" fill="#93c5fd"/>
+  <rect x="338" y="162" width="44" height="44" fill="#f8fafc"/>
+  <rect x="30" y="206" width="44" height="44" fill="#f8fafc"/>
+  <rect x="74" y="206" width="44" height="44" fill="#93c5fd"/>
+  <rect x="118" y="206" width="44" height="44" fill="#f8fafc"/>
+  <rect x="162" y="206" width="44" height="44" fill="#93c5fd"/>
+  <rect x="206" y="206" width="44" height="44" fill="#f8fafc"/>
+  <rect x="250" y="206" width="44" height="44" fill="#93c5fd"/>
+  <rect x="294" y="206" width="44" height="44" fill="#f8fafc"/>
+  <rect x="338" y="206" width="44" height="44" fill="#93c5fd"/>
+  <rect x="30" y="250" width="44" height="44" fill="#93c5fd"/>
+  <rect x="74" y="250" width="44" height="44" fill="#f8fafc"/>
+  <rect x="118" y="250" width="44" height="44" fill="#93c5fd"/>
+  <rect x="162" y="250" width="44" height="44" fill="#f8fafc"/>
+  <rect x="206" y="250" width="44" height="44" fill="#93c5fd"/>
+  <rect x="250" y="250" width="44" height="44" fill="#f8fafc"/>
+  <rect x="294" y="250" width="44" height="44" fill="#93c5fd"/>
+  <rect x="338" y="250" width="44" height="44" fill="#f8fafc"/>
+  <rect x="30" y="294" width="44" height="44" fill="#f8fafc"/>
+  <rect x="74" y="294" width="44" height="44" fill="#93c5fd"/>
+  <rect x="118" y="294" width="44" height="44" fill="#f8fafc"/>
+  <rect x="162" y="294" width="44" height="44" fill="#93c5fd"/>
+  <rect x="206" y="294" width="44" height="44" fill="#f8fafc"/>
+  <rect x="250" y="294" width="44" height="44" fill="#93c5fd"/>
+  <rect x="294" y="294" width="44" height="44" fill="#f8fafc"/>
+  <rect x="338" y="294" width="44" height="44" fill="#93c5fd"/>
+  <rect x="30" y="338" width="44" height="44" fill="#93c5fd"/>
+  <rect x="74" y="338" width="44" height="44" fill="#f8fafc"/>
+  <rect x="118" y="338" width="44" height="44" fill="#93c5fd"/>
+  <rect x="162" y="338" width="44" height="44" fill="#f8fafc"/>
+  <rect x="206" y="338" width="44" height="44" fill="#93c5fd"/>
+  <rect x="250" y="338" width="44" height="44" fill="#f8fafc"/>
+  <rect x="294" y="338" width="44" height="44" fill="#93c5fd"/>
+  <rect x="338" y="338" width="44" height="44" fill="#f8fafc"/>
+  <rect x="30" y="30" width="352" height="352" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <text class="coord" x="52.0" y="15.0">a</text>
+  <text class="coord" x="52.0" y="397.0">a</text>
+  <text class="coord" x="96.0" y="15.0">b</text>
+  <text class="coord" x="96.0" y="397.0">b</text>
+  <text class="coord" x="140.0" y="15.0">c</text>
+  <text class="coord" x="140.0" y="397.0">c</text>
+  <text class="coord" x="184.0" y="15.0">d</text>
+  <text class="coord" x="184.0" y="397.0">d</text>
+  <text class="coord" x="228.0" y="15.0">e</text>
+  <text class="coord" x="228.0" y="397.0">e</text>
+  <text class="coord" x="272.0" y="15.0">f</text>
+  <text class="coord" x="272.0" y="397.0">f</text>
+  <text class="coord" x="316.0" y="15.0">g</text>
+  <text class="coord" x="316.0" y="397.0">g</text>
+  <text class="coord" x="360.0" y="15.0">h</text>
+  <text class="coord" x="360.0" y="397.0">h</text>
+  <text class="coord" x="15.0" y="52.0">8</text>
+  <text class="coord" x="397.0" y="52.0">8</text>
+  <text class="coord" x="15.0" y="96.0">7</text>
+  <text class="coord" x="397.0" y="96.0">7</text>
+  <text class="coord" x="15.0" y="140.0">6</text>
+  <text class="coord" x="397.0" y="140.0">6</text>
+  <text class="coord" x="15.0" y="184.0">5</text>
+  <text class="coord" x="397.0" y="184.0">5</text>
+  <text class="coord" x="15.0" y="228.0">4</text>
+  <text class="coord" x="397.0" y="228.0">4</text>
+  <text class="coord" x="15.0" y="272.0">3</text>
+  <text class="coord" x="397.0" y="272.0">3</text>
+  <text class="coord" x="15.0" y="316.0">2</text>
+  <text class="coord" x="397.0" y="316.0">2</text>
+  <text class="coord" x="15.0" y="360.0">1</text>
+  <text class="coord" x="397.0" y="360.0">1</text>
+  <text class="piece white-piece" x="52.0" y="317.0">♟</text>
+  <text class="piece black-piece" x="52.0" y="141.0">♚</text>
+  <text class="piece black-piece" x="52.0" y="97.0">♟</text>
+  <text class="piece white-piece" x="96.0" y="229.0">♟</text>
+  <text class="piece black-piece" x="96.0" y="141.0">♟</text>
+  <text class="piece white-piece" x="140.0" y="317.0">♟</text>
+  <text class="piece white-piece" x="140.0" y="97.0">♝</text>
+  <text class="piece white-piece" x="184.0" y="317.0">♚</text>
+  <text class="piece white-piece" x="184.0" y="141.0">♞</text>
+  <text class="piece white-piece" x="228.0" y="185.0">♜</text>
+  <text class="piece black-piece" x="272.0" y="361.0">♜</text>
+  <text class="piece black-piece" x="272.0" y="229.0">♜</text>
+  <text class="piece black-piece" x="316.0" y="317.0">♝</text>
+  <text class="piece black-piece" x="316.0" y="141.0">♟</text>
+  <text class="piece white-piece" x="360.0" y="317.0">♟</text>
+  <text class="piece white-piece" x="360.0" y="185.0">♟</text>
+  <text class="piece black-piece" x="360.0" y="97.0">♟</text>
+</svg>

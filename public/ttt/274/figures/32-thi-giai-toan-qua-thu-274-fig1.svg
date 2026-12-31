@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <rect width="320" height="260" fill="#ffffff"/>
+  <polygon points="65.0,95.0 185.0,42.0 255.0,185.0 92.0,222.0" fill="#fef2f2" fill-opacity="0.35" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="65.0" y1="95.0" x2="255.0" y2="185.0" stroke="#b91c1c" stroke-width="1.8"/>
+  <circle cx="65.0" cy="95.0" r="2.6" fill="#1e293b"/>
+  <text x="49.0" y="99.0" font-family="DejaVu Serif, Georgia, serif" font-size="17" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+  <circle cx="185.0" cy="42.0" r="2.6" fill="#1e293b"/>
+  <text x="187.0" y="30.0" font-family="DejaVu Serif, Georgia, serif" font-size="17" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+  <circle cx="255.0" cy="185.0" r="2.6" fill="#1e293b"/>
+  <text x="271.0" y="191.0" font-family="DejaVu Serif, Georgia, serif" font-size="17" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+  <circle cx="92.0" cy="222.0" r="2.6" fill="#1e293b"/>
+  <text x="80.0" y="240.0" font-family="DejaVu Serif, Georgia, serif" font-size="17" font-style="italic" fill="#0f172a" text-anchor="middle">D</text>
+</svg>

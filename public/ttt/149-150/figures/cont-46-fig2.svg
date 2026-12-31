@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0095DA; stroke-width: 1.5; fill: none; stroke-dasharray: 4,3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; text-anchor: middle; }
+    .sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1A1A1A; text-anchor: middle; }
+    .sub { font-size: 11px; }
+  </style>
+  <circle class="seg" cx="150.0" cy="150.0" r="105.0"/>
+  <circle cx="150.00" cy="45.00" r="2.5" fill="#0095DA"/>
+  <text class="lbl" x="150.00" y="31.00">B</text>
+  <circle cx="202.50" cy="59.07" r="2.5" fill="#0095DA"/>
+  <text class="lbl" x="212.00" y="47.61">C</text>
+  <circle cx="240.93" cy="97.50" r="2.5" fill="#0095DA"/>
+  <text class="lbl" x="257.39" y="93.00">D</text>
+  <circle cx="255.00" cy="150.00" r="2.5" fill="#0095DA"/>
+  <text class="lbl" x="274.00" y="155.00">E</text>
+  <circle cx="240.93" cy="202.50" r="2.5" fill="#0095DA"/>
+  <text class="lbl" x="257.39" y="217.00">F</text>
+  <circle cx="202.50" cy="240.93" r="2.5" fill="#0095DA"/>
+  <text class="lbl" x="212.00" y="262.39">G</text>
+  <circle cx="150.00" cy="255.00" r="2.5" fill="#0095DA"/>
+  <text class="lbl" x="150.00" y="279.00">H</text>
+  <circle cx="97.50" cy="240.93" r="2.5" fill="#0095DA"/>
+  <text class="lbl" x="88.00" y="262.39">I</text>
+  <circle cx="59.07" cy="202.50" r="2.5" fill="#0095DA"/>
+  <text class="lbl" x="42.61" y="217.00">J</text>
+  <circle cx="45.00" cy="150.00" r="2.5" fill="#0095DA"/>
+  <text class="lbl" x="26.00" y="155.00">K</text>
+  <circle cx="59.07" cy="97.50" r="2.5" fill="#0095DA"/>
+  <text class="lbl" x="42.61" y="93.00">L</text>
+  <circle cx="97.50" cy="59.07" r="2.5" fill="#0095DA"/>
+  <text class="lbl" x="88.00" y="47.61">A</text>
+  <line class="seg" x1="150.00" y1="150.00" x2="97.50" y2="59.07"/>
+  <line class="seg" x1="150.00" y1="150.00" x2="255.00" y2="150.00"/>
+  <line class="seg" x1="97.50" y1="59.07" x2="255.00" y2="150.00"/>
+  <line class="seg" x1="150.00" y1="150.00" x2="97.50" y2="240.93"/>
+  <line class="seg" x1="150.00" y1="150.00" x2="202.50" y2="240.93"/>
+  <line class="seg" x1="97.50" y1="240.93" x2="202.50" y2="240.93"/>
+  <text class="lbl" x="159.00" y="142.00">O</text>
+  <text class="lbl" x="119.50" y="87.07">x</text>
+  <text class="lbl" x="182.50" y="232.93">y</text>
+</svg>

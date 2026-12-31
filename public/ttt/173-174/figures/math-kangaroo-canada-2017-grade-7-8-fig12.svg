@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 155" width="305" height="155">
+  <rect width="305" height="155" fill="#fff"/>
+  <g stroke="#008BB0" stroke-width="1.6" fill="none" stroke-linejoin="round">
+    <polygon points="30.0,130.0 250.0,130.0 275.0,28.0 55.0,28.0"/>
+    <line x1="30.0" y1="130.0" x2="275.0" y2="28.0"/>
+    <line x1="250.0" y1="130.0" x2="55.0" y2="28.0"/>
+    <line x1="30.0" y1="130.0" x2="125.0" y2="28.0"/>
+    <line x1="250.0" y1="130.0" x2="125.0" y2="28.0"/>
+  </g>
+  <g font-family="DejaVu Serif, Georgia, serif" font-size="14" fill="#111">
+    <text x="16" y="142">A</text>
+    <text x="254" y="142">B</text>
+    <text x="278" y="24">C</text>
+    <text x="40" y="24">D</text>
+    <text x="119" y="21">M</text>
+    <text x="87.1" y="56.6">E</text>
+    <text x="177.7" y="62.4">F</text>
+    <text x="147.5" y="96.0">O</text>
+  </g>
+</svg>

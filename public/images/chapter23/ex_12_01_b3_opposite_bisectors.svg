@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300">
+  <title>Tia phân giác hai góc đối đỉnh và bài toán tỉ lệ 3:2 — Bài 5 &amp; Bài 6</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="659" height="299" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="658" height="298" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="286" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <path d="M 162 158 L 190.19 147.74 A 30 30 0 0 0 181.28 135.02 Z" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 162 158 L 183.85 131.95 A 34 34 0 0 0 167.9 124.52 Z" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 162 158 L 133.81 168.26 A 30 30 0 0 0 142.72 180.98 Z" fill="rgba(29,78,216,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 162 158 L 140.15 184.05 A 34 34 0 0 0 156.1 191.48 Z" fill="rgba(29,78,216,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <rect x="348" y="14" width="339.2" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <path d="M 496 214 L 528 214 A 32 32 0 0 0 521.89 195.19 Z" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 496 214 L 525.12 192.84 A 36 36 0 0 0 507.12 179.76 Z" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 496 214 L 505.27 185.47 A 30 30 0 0 0 466 214 Z" fill="rgba(29,78,216,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="328" y1="22" x2="328" y2="266" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+  </g>
+  <g id="main">
+    <line x1="51.12" y1="198.36" x2="272.88" y2="117.64" stroke="#334155" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="144.29" y1="258.45" x2="179.71" y2="57.55" stroke="#334155" stroke-width="2.1" stroke-linecap="round"/>
+    <line x1="90.01" y1="243.8" x2="233.99" y2="72.2" stroke="#be123c" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="370" y1="214" x2="622" y2="214" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="496" y1="214" x2="534.32" y2="96.07" stroke="#1d4ed8" stroke-width="2.3" stroke-linecap="round"/>
+    <line x1="496" y1="214" x2="597.94" y2="139.94" stroke="#be123c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5,3"/>
+  </g>
+  <g id="markers">
+    <path d="M 190.19 147.74 A 30 30 0 0 0 181.28 135.02" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 183.85 131.95 A 34 34 0 0 0 167.9 124.52" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 133.81 168.26 A 30 30 0 0 0 142.72 180.98" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 140.15 184.05 A 34 34 0 0 0 156.1 191.48" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+    <circle cx="162" cy="158" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <path d="M 528 214 A 32 32 0 0 0 521.89 195.19" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 525.12 192.84 A 36 36 0 0 0 507.12 179.76" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 505.27 185.47 A 30 30 0 0 0 466 214" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+    <circle cx="496" cy="214" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="161" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bài 5: Om và On là hai tia đối nhau</text>
+    <text x="148" y="154" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="280.4" y="114.91" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="43.6" y="201.09" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x&#x27;</text>
+    <text x="181.1" y="49.67" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y</text>
+    <text x="142.9" y="266.33" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y&#x27;</text>
+    <text x="239.13" y="66.07" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">m</text>
+    <text x="84.87" y="249.93" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">n</text>
+    <text x="517.6" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Bài 6: xOy = 72°, yOx&#x27; = 108°, mOx&#x27; = 144°</text>
+    <text x="543.55" y="198.55" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">36°</text>
+    <text x="527.74" y="170.31" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">36°</text>
+    <text x="467.79" y="175.17" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">108°</text>
+    <text x="496" y="229" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:14.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="618" y="228" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x</text>
+    <text x="376" y="228" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x&#x27;</text>
+    <text x="522.32" y="90.07" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">y</text>
+    <text x="607.94" y="135.94" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:12.5px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">m</text>
+    <text x="330" y="283" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Hình trái: ∠mOn = 180° nên Om, On đối nhau  |  Hình phải: ∠mOx&#x27; = 180° − 36° = 144°</text>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 305" width="660" height="305">
+  <title>Lát sàn ngũ giác đều bị hở 36° và ghép chuỗi lục giác đều — Bậc 5</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="659" height="304" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="658" height="303" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="232.8" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+    <rect x="335" y="14" width="286" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="315" y1="22" x2="315" y2="272" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+  </g>
+  <g id="main">
+    <polygon points="158,152 205.55,136.55 205.55,86.55 158,71.1 128.61,111.55" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="158,152 128.61,111.55 81.06,127 81.06,177 128.61,192.45" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="158,152 128.61,192.45 158,232.9 205.55,217.45 205.55,167.45" fill="rgba(217,119,6,0.11)" stroke="#b45309" stroke-width="2.0" stroke-linejoin="round"/>
+    <polygon points="453.11,138 415,116 376.89,138 376.89,182 415,204 453.11,182" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/>
+    <polygon points="529.32,138 491.21,116 453.11,138 453.11,182 491.21,204 529.32,182" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/>
+    <polygon points="605.53,138 567.42,116 529.32,138 529.32,182 567.42,204 605.53,182" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/>
+    <line x1="453.11" y1="138" x2="453.11" y2="182" stroke="#be123c" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+    <line x1="529.32" y1="138" x2="529.32" y2="182" stroke="#be123c" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+  </g>
+  <g id="markers">
+    <path d="M 158 152 L 203.65 166.83 A 48 48 0 0 0 203.65 137.17 Z" fill="rgba(190,18,60,0.16)" stroke="#be123c" stroke-width="2.0" stroke-linecap="round"/>
+    <circle cx="158" cy="152" r="3.5" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="134.4" y="26" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Câu 1: 3 ngũ giác đều hở 36°</text>
+    <text x="226" y="152" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Hở 36°!</text>
+    <text x="158" y="256" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">3 × 108° = 324° &lt; 360°</text>
+    <text x="478" y="26" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Câu 2: Ghép n lục giác đều nối tiếp</text>
+    <text x="415" y="160" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Hình 1</text>
+    <text x="491.21" y="160" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Hình 2</text>
+    <text x="567.42" y="160" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Hình 3</text>
+    <text x="492" y="232" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">n = 2 ⇒ 10 cạnh ngoài (C = 10a)</text>
+    <text x="492" y="252" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Tổng quát n hình: C = (4n + 2)a</text>
+    <text x="330" y="288" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Ngũ giác đều không lát kín mặt phẳng (360° không chia hết 108°)  |  Ghép n lục giác đều giảm cạnh chung</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 198" width="250" height="198">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #334155; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; font-style: italic; }
+  .lbl-rm { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #111827; }
+  .lbl-num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; font-weight: 500; fill: #111827; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #111827; }
+</style>
+<rect width="250" height="198" fill="#ffffff"/>
+<rect x="45" y="62" width="120" height="106" class="line"/>
+<polyline points="45,62 95,24 215,24 215,130 165,168" class="line"/>
+<line x1="165" y1="62" x2="215" y2="24" class="line"/>
+<line x1="45" y1="62" x2="215" y2="24" class="line"/>
+<line x1="95" y1="24" x2="165" y2="62" class="line"/>
+<line x1="95" y1="24" x2="95" y2="130" class="dash"/>
+<line x1="95" y1="130" x2="45" y2="168" class="dash"/>
+<line x1="95" y1="130" x2="215" y2="130" class="dash"/>
+<line x1="45" y1="168" x2="215" y2="130" class="dash"/>
+<line x1="95" y1="130" x2="165" y2="168" class="dash"/>
+<text x="31" y="186" class="lbl">A  10</text>
+<text x="161" y="186" class="lbl">D</text>
+<text x="101" y="125" class="lbl">B</text>
+<text x="221" y="134" class="lbl">C</text>
+<text x="219" y="150" class="lbl">20</text>
+<text x="30" y="66" class="lbl">E</text>
+<text x="89" y="17" class="lbl">F</text>
+<text x="219" y="18" class="lbl">G</text>
+<text x="171" y="66" class="lbl">H</text>
+</svg>

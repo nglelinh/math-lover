@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 125" width="520" height="125">
+  <rect width="520" height="125" fill="#ffffff"/>
+  <line x1="25" y1="75" x2="85" y2="75" stroke="#0b77b7" stroke-width="2"/>
+  <circle cx="25" cy="75" r="3.2" fill="#0b77b7"/>
+  <circle cx="85" cy="75" r="3.2" fill="#0b77b7"/>
+  <text x="50" y="110" font-family="sans-serif" font-size="15" fill="#111">a)</text>
+  <line x1="130" y1="62" x2="190" y2="62" stroke="#0b77b7" stroke-width="2"/>
+  <circle cx="208" cy="62" r="18" fill="none" stroke="#0b77b7" stroke-width="2"/>
+  <circle cx="130" cy="62" r="3.2" fill="#0b77b7"/>
+  <circle cx="190" cy="62" r="3.2" fill="#0b77b7"/>
+  <text x="165" y="110" font-family="sans-serif" font-size="15" fill="#111">b)</text>
+  <line x1="265" y1="36" x2="325" y2="36" stroke="#0b77b7" stroke-width="2"/>
+  <line x1="325" y1="36" x2="295" y2="82" stroke="#0b77b7" stroke-width="2"/>
+  <circle cx="341" cy="30" r="17" fill="none" stroke="#0b77b7" stroke-width="2"/>
+  <circle cx="265" cy="36" r="3.2" fill="#0b77b7"/>
+  <circle cx="325" cy="36" r="3.2" fill="#0b77b7"/>
+  <circle cx="295" cy="82" r="3.2" fill="#0b77b7"/>
+  <text x="303" y="110" font-family="sans-serif" font-size="15" fill="#111">c)</text>
+  <line x1="395" y1="36" x2="455" y2="36" stroke="#0b77b7" stroke-width="2"/>
+  <line x1="455" y1="36" x2="425" y2="82" stroke="#0b77b7" stroke-width="2"/>
+  <path d="M 455,36 Q 463,70 425,82" fill="none" stroke="#0b77b7" stroke-width="2"/>
+  <circle cx="471" cy="30" r="17" fill="none" stroke="#0b77b7" stroke-width="2"/>
+  <circle cx="395" cy="36" r="3.2" fill="#0b77b7"/>
+  <circle cx="455" cy="36" r="3.2" fill="#0b77b7"/>
+  <circle cx="425" cy="82" r="3.2" fill="#0b77b7"/>
+  <text x="433" y="110" font-family="sans-serif" font-size="15" fill="#111">d)</text>
+</svg>

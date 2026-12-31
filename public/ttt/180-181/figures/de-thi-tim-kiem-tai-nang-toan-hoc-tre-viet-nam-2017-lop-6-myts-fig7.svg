@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 205" width="265" height="205">
+  <rect width="265" height="205" fill="#ffffff" rx="4"/>
+  <line x1="105" y1="30" x2="105" y2="145" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="105" y1="145" x2="220" y2="145" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="45" y1="185" x2="105" y2="145" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="45" y1="70" x2="160" y2="70" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="160" y1="70" x2="160" y2="185" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="160" y1="185" x2="45" y2="185" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="45" y1="185" x2="45" y2="70" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="45" y1="70" x2="105" y2="30" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="160" y1="70" x2="220" y2="30" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="160" y1="185" x2="220" y2="145" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="105" y1="30" x2="220" y2="30" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="220" y1="30" x2="220" y2="145" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 232" width="225" height="232">
+  <style>
+    .line { fill: none; stroke: #0099d8; stroke-width: 1.5; stroke-linejoin: round; }
+    .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  </style>
+  <line x1="36.0" y1="106.0" x2="136.0" y2="106.0" class="line"/>
+  <line x1="136.0" y1="106.0" x2="136.0" y2="206.0" class="line"/>
+  <line x1="136.0" y1="206.0" x2="36.0" y2="206.0" class="line"/>
+  <line x1="36.0" y1="206.0" x2="36.0" y2="106.0" class="line"/>
+  <line x1="36.0" y1="142.0" x2="204.4" y2="206.0" class="line"/>
+  <line x1="136.0" y1="206.0" x2="204.4" y2="206.0" class="line"/>
+  <line x1="58.0" y1="206.0" x2="136.0" y2="20.3" class="line"/>
+  <line x1="136.0" y1="106.0" x2="136.0" y2="20.3" class="line"/>
+  <text x="36.0" y="98.0" text-anchor="middle" class="lbl">A</text>
+  <text x="146.0" y="108.0" text-anchor="start" class="lbl">B</text>
+  <text x="26.0" y="146.0" text-anchor="end" class="lbl">F</text>
+  <text x="36.0" y="222.0" text-anchor="middle" class="lbl">D</text>
+  <text x="58.0" y="222.0" text-anchor="middle" class="lbl">E</text>
+  <text x="136.0" y="222.0" text-anchor="middle" class="lbl">C</text>
+  <text x="204.4" y="222.0" text-anchor="middle" class="lbl">I</text>
+  <text x="146.0" y="178.0" text-anchor="start" class="lbl">M</text>
+  <text x="106.0" y="121.0" text-anchor="start" class="lbl">N</text>
+  <text x="136.0" y="12.3" text-anchor="middle" class="lbl">K</text>
+</svg>

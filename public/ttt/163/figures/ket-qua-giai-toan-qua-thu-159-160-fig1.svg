@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 228" width="315" height="228">
+  <defs>
+    <style>
+      .line { fill: none; stroke: #0284c7; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+      .aux { fill: none; stroke: #0369a1; stroke-width: 1.4; }
+      .pt { fill: #0f172a; }
+      .lbl { font-family: "Times New Roman", Times, serif; font-size: 15px; fill: #0f172a; font-style: italic; }
+      .cap { font-family: "Times New Roman", Times, serif; font-size: 14px; fill: #0f172a; }
+    </style>
+  </defs>
+  <rect width="315" height="228" fill="#ffffff"/>
+  <polygon points="125.0,40.0 35.0,160.0 285.0,160.0" class="line"/>
+  <line x1="125.0" y1="40.0" x2="125.0" y2="200.0" class="aux"/>
+  <line x1="178.33" y1="80.00" x2="125.0" y2="80.0" class="aux"/>
+  <line x1="35.0" y1="160.0" x2="125.0" y2="200.0" class="aux"/>
+  <line x1="125.0" y1="200.0" x2="178.33" y2="80.00" class="aux"/>
+  <line x1="35.0" y1="160.0" x2="178.33" y2="80.00" class="aux"/>
+  <!-- Right angle marks at P and H -->
+  <polyline points="134.0,80.0 134.0,89.0 125.0,89.0" class="aux"/>
+  <polyline points="116.0,160.0 116.0,151.0 125.0,151.0" class="aux"/>
+  <circle cx="125.0" cy="40.0" r="2.3" class="pt"/>
+  <circle cx="35.0" cy="160.0" r="2.3" class="pt"/>
+  <circle cx="285.0" cy="160.0" r="2.3" class="pt"/>
+  <circle cx="125.0" cy="160.0" r="2.3" class="pt"/>
+  <circle cx="125.0" cy="200.0" r="2.3" class="pt"/>
+  <circle cx="178.33" cy="80.00" r="2.3" class="pt"/>
+  <circle cx="125.0" cy="80.0" r="2.3" class="pt"/>
+  <text x="120.0" y="31.0" class="lbl">A</text>
+  <text x="20.0" y="165.0" class="lbl">B</text>
+  <text x="292.0" y="165.0" class="lbl">C</text>
+  <text x="109.0" y="176.0" class="lbl">H</text>
+  <text x="119.0" y="218.0" class="lbl">M</text>
+  <text x="182.3" y="73.0" class="lbl">N</text>
+  <text x="110.0" y="85.0" class="lbl">P</text>
+</svg>

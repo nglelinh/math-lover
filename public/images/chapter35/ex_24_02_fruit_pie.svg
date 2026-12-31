@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 315" width="680" height="315">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="679" height="314" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="678" height="313" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="20" y="12" width="498.8" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="main">
+    <path d="M 178.0 158.0 L 178.0 72.0 A 86 86 0 0 1 228.5 227.6 Z" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M 178.0 158.0 L 228.5 227.6 A 86 86 0 0 1 96.2 184.6 Z" fill="rgba(217,119,6,0.11)" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M 178.0 158.0 L 96.2 184.6 A 86 86 0 0 1 127.5 88.4 Z" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M 178.0 158.0 L 127.5 88.4 A 86 86 0 0 1 178.0 72.0 Z" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.8" stroke-linejoin="round"/>
+    <rect x="316" y="60" width="342" height="196" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4" rx="10"/>
+    <rect x="332" y="104" width="310" height="28" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <rect x="332" y="140" width="310" height="28" fill="rgba(217,119,6,0.11)" stroke="#b45309" stroke-width="1.1" rx="6"/>
+    <rect x="332" y="176" width="310" height="28" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+    <rect x="332" y="212" width="310" height="28" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="labels">
+    <text x="269.4" y="24" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Khảo sát 50 học sinh: đổi số lượng sang % và góc ở tâm (× 3,6°)</text>
+    <text x="228.71" y="145.52" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">40%</text>
+    <text x="161.52" y="212.71" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">30%</text>
+    <text x="127.29" y="145.52" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">20%</text>
+    <text x="158.87" y="103.11" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">10%</text>
+    <text x="487" y="84" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Bảng quy đổi (N = 50 học sinh)</text>
+    <text x="344" y="122" fill="#0f172a" text-anchor="start" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Táo: 20/50 = 40%  →  144°</text>
+    <text x="344" y="158" fill="#0f172a" text-anchor="start" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Cam: 15/50 = 30%  →  108°</text>
+    <text x="344" y="194" fill="#0f172a" text-anchor="start" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Xoài: 10/50 = 20%  →  72°</text>
+    <text x="344" y="230" fill="#0f172a" text-anchor="start" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">• Dưa hấu: 5/50 = 10%  →  36°</text>
+    <text x="340" y="298" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Tổng các tỉ lệ phần trăm luôn bằng 100% và tổng các góc ở tâm luôn bằng 360°</text>
+  </g>
+</svg>

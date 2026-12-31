@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 254 204" width="254" height="204">
+<style>
+  .line { stroke: #1a6b8a; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .mark { stroke: #1a6b8a; stroke-width: 1.1; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; font-style: italic; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 12px; fill: #111827; }
+</style>
+<rect width="254" height="204" fill="#ffffff"/>
+<line x1="32.0" y1="178.0" x2="224.7" y2="178.0" class="line"/>
+<line x1="184.0" y1="26.0" x2="32.0" y2="178.0" class="line"/>
+<line x1="184.0" y1="26.0" x2="96.2" y2="178.0" class="line"/>
+<line x1="184.0" y1="26.0" x2="224.7" y2="178.0" class="line"/>
+<line x1="224.7" y1="178.0" x2="128.4" y2="122.4" class="line"/>
+<line x1="32.0" y1="178.0" x2="128.4" y2="122.4" class="line"/>
+<polyline points="131.9,116.3 137.9,119.8 134.4,125.9" class="mark"/>
+<text x="181.0" y="19.0" class="lbl">A</text>
+<text x="22.0" y="194.0" class="lbl">B</text>
+<text x="91.2" y="194.0" class="lbl">C</text>
+<text x="222.7" y="194.0" class="lbl">D</text>
+<text x="113.4" y="118.4" class="lbl">H</text>
+<text x="88.2" y="173.0" class="lbl-sm">1</text>
+<text x="104.2" y="173.0" class="lbl-sm">2</text>
+</svg>

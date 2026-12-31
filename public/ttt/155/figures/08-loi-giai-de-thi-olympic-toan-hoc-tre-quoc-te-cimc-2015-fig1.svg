@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 205" width="305" height="205">
+  <style>
+    .line { stroke: #0f172a; stroke-width: 1.5; fill: none; }
+    .shade { fill: #bae6fd; stroke: none; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="305" height="205" fill="#ffffff"/>
+  <!-- Shaded polygon M-E-B-Z-N -->
+  <polygon class="shade" points="110.0,100.0 190.0,30.0 270.0,30.0 270.0,100.0 150.0,135.0"/>
+  <!-- Rectangle ABCD -->
+  <polygon class="line" points="30.0,30.0 270.0,30.0 270.0,170.0 30.0,170.0"/>
+  <!-- Internal segments -->
+  <line class="line" x1="30.0" y1="30.0" x2="270.0" y2="170.0"/>
+  <line class="line" x1="270.0" y1="30.0" x2="30.0" y2="170.0"/>
+  <line class="line" x1="30.0" y1="170.0" x2="190.0" y2="30.0"/>
+  <line class="line" x1="30.0" y1="170.0" x2="270.0" y2="100.0"/>
+  <line class="line" x1="190.0" y1="30.0" x2="270.0" y2="170.0"/>
+  <line class="line" x1="190.0" y1="30.0" x2="270.0" y2="100.0"/>
+  <line class="line" x1="190.0" y1="30.0" x2="150.0" y2="135.0"/>
+  <line class="line" x1="110.0" y1="100.0" x2="150.0" y2="135.0"/>
+  <!-- Labels -->
+  <text class="lbl" x="22.0" y="22.0">A</text>
+  <text class="lbl" x="185.0" y="22.0">E</text>
+  <text class="lbl" x="266.0" y="22.0">B</text>
+  <text class="lbl" x="278.0" y="105.0">Z</text>
+  <text class="lbl" x="266.0" y="190.0">C</text>
+  <text class="lbl" x="24.0" y="190.0">D</text>
+  <text class="lbl" x="92.0" y="104.0">M</text>
+  <text class="lbl" x="144.0" y="153.0">N</text>
+</svg>

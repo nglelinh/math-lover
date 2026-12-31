@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260" role="img" aria-label="Hình tròn ngoại tiếp tam giác với bốn vị trí a, b, c, d">
+  <style>
+    .outer { fill: #f8fafc; stroke: #1e293b; stroke-width: 2; }
+    .tri { fill: #67b8de; stroke: #1e293b; stroke-width: 2; stroke-linejoin: round; }
+    .dot { fill: #0284c7; stroke: #0f172a; stroke-width: 1.2; }
+    .lbl { font-family: 'DejaVu Serif', Georgia, serif; font-size: 26px; font-style: italic; fill: #0f172a; }
+  </style>
+
+  <circle class="outer" cx="130" cy="130" r="105"/>
+  <polygon class="tri" points="130,25 47.3,194.7 212.7,194.7"/>
+
+  <circle class="dot" cx="58" cy="108" r="5.5"/>
+  <text class="lbl" x="66" y="92">a</text>
+
+  <circle class="dot" cx="176" cy="104" r="5.5"/>
+  <text class="lbl" x="184" y="88">b</text>
+
+  <circle class="dot" cx="114" cy="214" r="5.5"/>
+  <text class="lbl" x="130" y="223">c</text>
+
+  <circle class="dot" cx="124" cy="132" r="5.5"/>
+  <text class="lbl" x="138" y="146">d</text>
+</svg>

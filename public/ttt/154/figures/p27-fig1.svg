@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 146" width="290" height="146">
+  <defs>
+    <marker id="arr-p27" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <style>
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .lbl-i { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-style: italic; fill: #0f172a; }
+  </style>
+  <rect x="0" y="0" width="290" height="146" fill="#ffffff"/>
+  <line x1="36" y1="118" x2="264" y2="118" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="36" y1="118" x2="150.4" y2="40.8" stroke="#0284c7" stroke-width="1.8"/>
+  <path d="M 102.0 118.0 A 66 66 0 0 0 90.7 81.1" fill="none" stroke="#0284c7" stroke-width="1.5" marker-end="url(#arr-p27)"/>
+  <circle cx="36" cy="118" r="2.8" fill="#0284c7"/>
+  <circle cx="150.4" cy="40.8" r="2.8" fill="#0284c7"/>
+  <text x="30" y="136" class="lbl">O</text>
+  <text x="260" y="136" class="lbl-i">x</text>
+  <text x="146.4" y="30.8" class="lbl">P</text>
+  <text x="79.2" y="71.4" class="lbl-i">r</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 175 240" width="175" height="240">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; }
+    .label-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+    .chess-piece { font-family: "DejaVu Sans", "Segoe UI Symbol", Arial, sans-serif; font-size: 24px; text-anchor: middle; dominant-baseline: central; fill: #111827; }
+    .chess-coord { font-family: "Times New Roman", Georgia, serif; font-size: 13px; text-anchor: middle; dominant-baseline: central; fill: #111827; }
+  </style>
+  <polygon points="35.0,95.0 35.0,20.0 140.0,95.0" class="line" />
+  <line x1="35.0" y1="20.0" x2="73.6" y2="95.0" class="line" />
+  <line x1="73.6" y1="95.0" x2="96.0" y2="63.6" class="line" />
+  <line x1="140.0" y1="95.0" x2="140.0" y2="224.0" class="line" />
+  <line x1="73.6" y1="95.0" x2="140.0" y2="224.0" class="line" />
+  <text x="21.0" y="24.0" class="label">B</text>
+  <text x="29.0" y="112.0" class="label">A</text>
+  <text x="61.6" y="112.0" class="label">D</text>
+  <text x="147.0" y="100.0" class="label">C</text>
+  <text x="101.0" y="58.6" class="label">H</text>
+  <text x="146.0" y="228.0" class="label">E</text>
+</svg>

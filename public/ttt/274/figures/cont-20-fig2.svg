@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 270" width="270" height="270">
+  <rect width="270" height="270" fill="#ffffff"/>
+  <rect x="50" y="16" width="34" height="238" fill="#b8c4d4"/>
+  <rect x="118" y="16" width="34" height="238" fill="#b8c4d4"/>
+  <rect x="186" y="16" width="34" height="238" fill="#b8c4d4"/>
+  <line x1="16" y1="16" x2="254" y2="16" stroke="#334155" stroke-width="1.2"/>
+  <line x1="16" y1="16" x2="16" y2="254" stroke="#334155" stroke-width="1.2"/>
+  <line x1="16" y1="50" x2="254" y2="50" stroke="#334155" stroke-width="1.2"/>
+  <line x1="50" y1="16" x2="50" y2="254" stroke="#334155" stroke-width="1.2"/>
+  <line x1="16" y1="84" x2="254" y2="84" stroke="#334155" stroke-width="1.2"/>
+  <line x1="84" y1="16" x2="84" y2="254" stroke="#334155" stroke-width="1.2"/>
+  <line x1="16" y1="118" x2="254" y2="118" stroke="#334155" stroke-width="1.2"/>
+  <line x1="118" y1="16" x2="118" y2="254" stroke="#334155" stroke-width="1.2"/>
+  <line x1="16" y1="152" x2="254" y2="152" stroke="#334155" stroke-width="1.2"/>
+  <line x1="152" y1="16" x2="152" y2="254" stroke="#334155" stroke-width="1.2"/>
+  <line x1="16" y1="186" x2="254" y2="186" stroke="#334155" stroke-width="1.2"/>
+  <line x1="186" y1="16" x2="186" y2="254" stroke="#334155" stroke-width="1.2"/>
+  <line x1="16" y1="220" x2="254" y2="220" stroke="#334155" stroke-width="1.2"/>
+  <line x1="220" y1="16" x2="220" y2="254" stroke="#334155" stroke-width="1.2"/>
+  <line x1="16" y1="254" x2="254" y2="254" stroke="#334155" stroke-width="1.2"/>
+  <line x1="254" y1="16" x2="254" y2="254" stroke="#334155" stroke-width="1.2"/>
+  <rect x="16" y="16" width="238" height="238" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+</svg>

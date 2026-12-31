@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 175" width="260" height="175">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .ln { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dark { stroke: #1e293b; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #0284c7; }
+  </style>
+  <rect width="260" height="175" fill="#ffffff" rx="4"/>
+  <polygon points="46,152 74,30 168,34 214,114" class="ln"/>
+  <line x1="46" y1="152" x2="168" y2="34" class="ln"/>
+  <text x="36" y="166" text-anchor="middle" class="lbl">A</text>
+  <text x="64" y="25" text-anchor="middle" class="lbl">B</text>
+  <text x="176" y="27" text-anchor="middle" class="lbl">C</text>
+  <text x="227" y="119" text-anchor="middle" class="lbl">D</text>
+</svg>

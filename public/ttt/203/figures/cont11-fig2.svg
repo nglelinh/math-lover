@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 210" width="275" height="210">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark-line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .right-angle { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .arc { stroke: #0284c7; stroke-width: 1.3; fill: none; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #111827; font-style: italic; }
+    .label-rm { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; }
+    .label-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7" />
+    </marker>
+  </defs>
+  <line x1="25" y1="145" x2="255" y2="145" class="line" marker-end="url(#arr)" />
+  <line x1="70" y1="195" x2="70" y2="20" class="line" marker-end="url(#arr)" />
+  <line x1="48" y1="48" x2="215" y2="178" class="line" />
+  <text x="54" y="164" class="label-rm">O</text>
+  <text x="54" y="36" class="label">y</text>
+  <text x="242" y="165" class="label">x</text>
+  <text x="167" y="165" class="label-rm">2</text>
+</svg>

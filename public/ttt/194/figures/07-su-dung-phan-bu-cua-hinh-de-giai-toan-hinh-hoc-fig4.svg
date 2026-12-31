@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 225" width="290" height="225">
+  <style>
+    .ln { stroke: #0284c7; stroke-width: 1.55; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+  </style>
+  <rect width="290" height="225" fill="#ffffff" rx="6"/>
+  <polygon points="115.0,28.0 36.0,198.0 252.0,198.0" class="ln"/>
+  <line x1="36.0" y1="198.0" x2="169.8" y2="96.0" class="ln"/>
+  <line x1="252.0" y1="198.0" x2="62.3" y2="141.3" class="ln"/>
+  <line x1="252.0" y1="198.0" x2="74.4" y2="115.5" class="ln"/>
+  <line x1="169.8" y1="96.0" x2="98.7" y2="63.0" class="ln"/>
+  <text x="115.0" y="20.0" text-anchor="middle" class="lbl">A</text>
+  <text x="30.0" y="216.0" text-anchor="middle" class="lbl">B</text>
+  <text x="258.0" y="216.0" text-anchor="middle" class="lbl">C</text>
+  <text x="46.3" y="145.3" class="lbl">M</text>
+  <text x="177.8" y="98.0" class="lbl">N</text>
+  <text x="59.4" y="117.5" class="lbl">H</text>
+  <text x="84.7" y="65.0" class="lbl">K</text>
+  <text x="98.8" y="169.6" text-anchor="middle" class="lbl">I</text>
+</svg>

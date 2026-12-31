@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" width="280" height="180" style="background:#ffffff;font-family:'Times New Roman',serif;">
+  <line x1="45.00" y1="32.00" x2="45.00" y2="130.00" stroke="#0072b2" stroke-width="1.6" stroke-dasharray="5,4" stroke-linecap="round"/>
+  <line x1="45.00" y1="130.00" x2="105.00" y2="130.00" stroke="#0072b2" stroke-width="1.6" stroke-dasharray="5,4" stroke-linecap="round"/>
+  <line x1="45.00" y1="32.00" x2="105.00" y2="130.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="105.00" y1="130.00" x2="245.00" y2="130.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="245.00" y1="130.00" x2="45.00" y2="32.00" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="45.00" y1="32.00" x2="230.04" y2="152.89" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="105.00" y1="130.00" x2="131.92" y2="88.79" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="245.00" y1="130.00" x2="230.04" y2="152.89" stroke="#0072b2" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="45.00" cy="32.00" r="2.2" fill="#1a202c"/>
+  <circle cx="105.00" cy="130.00" r="2.2" fill="#1a202c"/>
+  <circle cx="245.00" cy="130.00" r="2.2" fill="#1a202c"/>
+  <circle cx="195.00" cy="130.00" r="2.2" fill="#1a202c"/>
+  <circle cx="131.92" cy="88.79" r="2.2" fill="#1a202c"/>
+  <circle cx="230.04" cy="152.89" r="2.2" fill="#1a202c"/>
+  <circle cx="45.00" cy="130.00" r="2.2" fill="#1a202c"/>
+  <text x="45.00" y="22.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">A</text>
+  <text x="45.00" y="147.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">H</text>
+  <text x="105.00" y="147.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">B</text>
+  <text x="191.00" y="147.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">D</text>
+  <text x="257.00" y="135.00" font-size="15" text-anchor="middle" fill="#1a202c" style="">C</text>
+  <text x="139.92" y="103.79" font-size="15" text-anchor="middle" fill="#1a202c" style="">E</text>
+  <text x="232.04" y="169.89" font-size="15" text-anchor="middle" fill="#1a202c" style="">F</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 195" width="760" height="195">
+  <style>
+    .tri { fill: none; stroke: #0082c8; stroke-width: 2.2; stroke-linejoin: round; }
+    .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 20px; fill: #1a1a1a; text-anchor: middle; dominant-baseline: central; }
+    .qmark { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 28px; font-weight: bold; fill: #1a1a1a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <polygon class="tri" points="105.0,37.7 39.0,152.0 171.0,152.0" />
+  <text class="num" x="52.0" y="90.8">8</text>
+  <text class="num" x="158.0" y="90.8">4</text>
+  <text class="num" x="105.0" y="172.0">3</text>
+  <text class="num" x="105.0" y="110.8">6</text>
+  <polygon class="tri" points="290.0,37.7 224.0,152.0 356.0,152.0" />
+  <text class="num" x="237.0" y="90.8">9</text>
+  <text class="num" x="343.0" y="90.8">1</text>
+  <text class="num" x="290.0" y="172.0">2</text>
+  <text class="num" x="290.0" y="110.8">5</text>
+  <polygon class="tri" points="475.0,37.7 409.0,152.0 541.0,152.0" />
+  <text class="num" x="422.0" y="90.8">7</text>
+  <text class="num" x="528.0" y="90.8">7</text>
+  <text class="num" x="475.0" y="172.0">10</text>
+  <text class="num" x="475.0" y="110.8">9</text>
+  <polygon class="tri" points="660.0,37.7 594.0,152.0 726.0,152.0" />
+  <text class="num" x="607.0" y="90.8">9</text>
+  <text class="num" x="713.0" y="90.8">10</text>
+  <text class="num" x="660.0" y="172.0">8</text>
+  <text class="qmark" x="660.0" y="110.8">?</text>
+</svg>

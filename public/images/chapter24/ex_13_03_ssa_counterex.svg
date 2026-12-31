@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <title>Phản ví dụ vì sao không có c.c.g và g.g.g</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="299" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="298" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="12" width="308.8" height="24" fill="rgba(190,18,60,0.09)" stroke="#be123c" stroke-width="1.1" rx="6"/>
+    <path d="M 56 216 L 84 216 A 28 28 0 0 0 78.6 199.47 Z" fill="rgba(29,78,216,0.09)" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <rect x="338" y="12" width="248" height="24" fill="rgba(217,119,6,0.11)" stroke="#b45309" stroke-width="1.1" rx="6"/>
+    <path d="M 376 216 L 400 216 A 24 24 0 0 0 388.11 195.28 Z" fill="none" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 590 216 L 573.99 200.91 A 22 22 0 0 0 568 216 Z" fill="none" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <path d="M 495.84 216 L 479.83 200.91 A 22 22 0 0 0 473.84 216 Z" fill="none" stroke="none" stroke-width="0" stroke-linecap="round"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="320" y1="20" x2="320" y2="265" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+  </g>
+  <g id="main">
+    <line x1="56" y1="216" x2="295" y2="216" stroke="#334155" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <polygon points="56,216 190,118 108,216" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.3" stroke-linejoin="round"/>
+    <line x1="190" y1="118" x2="272" y2="216" stroke="#be123c" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 89.31 196.67 A 127.78 127.78 0 0 0 290.69 196.67" fill="none" stroke="#be123c" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4,3"/>
+    <polygon points="376,216 590,216 452,86" fill="rgba(217,119,6,0.11)" stroke="#b45309" stroke-width="2.3" stroke-linejoin="round"/>
+    <polygon points="376,216 495.84,216 418.56,143.2" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.4" stroke-linejoin="round"/>
+  </g>
+  <g id="markers">
+    <path d="M 84 216 A 28 28 0 0 0 78.6 199.47" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="153.22" y1="170.53" x2="144.78" y2="163.47" stroke="#be123c" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="235.22" y1="163.47" x2="226.78" y2="170.53" stroke="#be123c" stroke-width="1.7" stroke-linecap="round"/>
+    <circle cx="56" cy="216" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="190" cy="118" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="108" cy="216" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="272" cy="216" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+    <path d="M 400 216 A 24 24 0 0 0 388.11 195.28" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 573.99 200.91 A 22 22 0 0 0 568 216" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M 479.83 200.91 A 22 22 0 0 0 473.84 216" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g id="labels">
+    <text x="172.4" y="24" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Không có c.c.g (2 tam giác khác nhau!)</text>
+    <text x="95.92" y="202.96" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">α</text>
+    <text x="44" y="228" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">A</text>
+    <text x="190" y="104" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">B</text>
+    <text x="108" y="232" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">C₁</text>
+    <text x="272" y="232" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:13px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">C₂</text>
+    <text x="462" y="24" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Không có g.g.g (chỉ đồng dạng)</text>
+    <text x="535" y="134" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Cùng 3 góc</text>
+    <text x="535" y="152" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">nhưng cạnh khác!</text>
+    <text x="320" y="283" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Góc phải xen giữa hai cạnh (c.g.c); nếu chỉ có 3 góc bằng nhau thì tam giác có thể bị phóng to</text>
+  </g>
+</svg>

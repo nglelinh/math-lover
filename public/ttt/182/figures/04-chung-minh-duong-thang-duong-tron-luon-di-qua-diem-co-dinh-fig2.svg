@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="300" height="260">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+    .fill-l { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 17px; fill: #0f172a; }
+    .lbl-i { font-family: 'Times New Roman', serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 17px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+
+  <circle cx="150" cy="130" r="102" class="line"/>
+  <!-- A=(150,28), B=(65,186), C=(235,186), N=(235,74) (diam BN), M=(96,44) -->
+  <polygon points="150,28 65,186 235,186" class="line"/>
+  <line x1="150" y1="28" x2="150" y2="186" class="thin"/>
+  <line x1="65" y1="186" x2="235" y2="74" class="thin"/>
+  <line x1="235" y1="74" x2="235" y2="186" class="thin"/>
+  <line x1="150" y1="28" x2="235" y2="74" class="thin"/>
+  <line x1="96" y1="44" x2="150" y2="28" class="thin"/>
+  <line x1="96" y1="44" x2="65" y2="186" class="thin"/>
+  <line x1="96" y1="44" x2="235" y2="186" class="thin"/>
+  <line x1="96" y1="44" x2="235" y2="74" class="thin"/>
+  <line x1="65" y1="186" x2="147" y2="96" class="thin"/>
+  <line x1="235" y1="186" x2="74" y2="145" class="thin"/>
+  <line x1="96" y1="44" x2="96" y2="150" class="thin"/>
+  <line x1="150" y1="125" x2="235" y2="186" class="thin"/>
+  <line x1="96" y1="150" x2="255" y2="95" class="thin"/>
+  <circle cx="150" cy="130" r="2.2" class="dot"/>
+  <text x="145" y="20" class="lbl">A</text>
+  <text x="82" y="42" class="lbl">M</text>
+  <text x="242" y="76" class="lbl">N</text>
+  <text x="50" y="198" class="lbl">B</text>
+  <text x="240" y="198" class="lbl">C</text>
+  <text x="140" y="92" class="lbl">D</text>
+  <text x="56" y="150" class="lbl">E</text>
+  <text x="92" y="168" class="lbl">K</text>
+  <text x="135" y="122" class="lbl">H</text>
+  <text x="155" y="144" class="lbl-sm">O</text>
+
+</svg>

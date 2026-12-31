@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 225" width="320" height="225">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-dasharray: 4 3; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 15px; fill: #0f172a; }
+  </style>
+  <rect width="320" height="225" fill="#ffffff"/>
+  <polygon points="45.0,195.0 105.0,85.0 285.0,85.0 225.0,195.0" class="line"/>
+  <line x1="45.0" y1="195.0" x2="285.0" y2="85.0" class="line"/>
+  <line x1="105.0" y1="85.0" x2="225.0" y2="195.0" class="line"/>
+  <line x1="45.0" y1="195.0" x2="195.0" y2="32.0" class="line"/>
+  <line x1="285.0" y1="85.0" x2="195.0" y2="32.0" class="line"/>
+  <line x1="105.0" y1="85.0" x2="120.0" y2="113.5" class="line"/>
+  <line x1="120.0" y1="113.5" x2="165.0" y2="140.0" class="line"/>
+  <line x1="105.0" y1="85.0" x2="150.0" y2="111.5" class="line"/>
+  <line x1="165.0" y1="140.0" x2="150.0" y2="111.5" class="line"/>
+  <line x1="195.0" y1="32.0" x2="150.0" y2="111.5" class="line"/>
+  <text x="33.0" y="211.0" class="lbl">A</text>
+  <text x="93.0" y="79.0" class="lbl">B</text>
+  <text x="291.0" y="89.0" class="lbl">C</text>
+  <text x="229.0" y="211.0" class="lbl">D</text>
+  <text x="191.0" y="24.0" class="lbl">F</text>
+  <text x="132.2" y="79.0" class="lbl">K</text>
+  <text x="102.0" y="127.5" class="lbl">M</text>
+  <text x="156.0" y="113.5" class="lbl">E</text>
+  <text x="159.0" y="158.0" class="lbl">O</text>
+
+</svg>

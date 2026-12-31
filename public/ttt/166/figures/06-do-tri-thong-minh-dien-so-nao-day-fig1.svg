@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 170" width="570" height="170">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; }
+    .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 20px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .qmark { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 26px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="0" y="0" width="570" height="170" fill="#ffffff"/>
+  <circle class="line" cx="100" cy="85" r="68.0"/>
+  <line class="line" x1="100" y1="85" x2="100.0" y2="153.0"/>
+  <line class="line" x1="100" y1="85" x2="41.1" y2="51.0"/>
+  <line class="line" x1="100" y1="85" x2="158.9" y2="51.0"/>
+  <text class="num" x="100" y="51">13</text>
+  <text class="num" x="68" y="105">19</text>
+  <text class="num" x="132" y="105">8</text>
+  <circle class="line" cx="285" cy="85" r="68.0"/>
+  <line class="line" x1="285" y1="85" x2="285.0" y2="153.0"/>
+  <line class="line" x1="285" y1="85" x2="226.1" y2="51.0"/>
+  <line class="line" x1="285" y1="85" x2="343.9" y2="51.0"/>
+  <text class="num" x="285" y="51">29</text>
+  <text class="num" x="253" y="105">15</text>
+  <text class="num" x="317" y="105">11</text>
+  <circle class="line" cx="470" cy="85" r="68.0"/>
+  <line class="line" x1="470" y1="85" x2="470.0" y2="153.0"/>
+  <line class="line" x1="470" y1="85" x2="411.1" y2="51.0"/>
+  <line class="line" x1="470" y1="85" x2="528.9" y2="51.0"/>
+  <text class="num" x="470" y="51">31</text>
+  <text class="qmark" x="438" y="105">?</text>
+  <text class="num" x="502" y="105">16</text>
+</svg>

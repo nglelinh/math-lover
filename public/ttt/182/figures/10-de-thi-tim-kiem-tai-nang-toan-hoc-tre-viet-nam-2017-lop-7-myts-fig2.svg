@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 185" width="210" height="185">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+    .fill-l { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 17px; fill: #0f172a; }
+    .lbl-i { font-family: 'Times New Roman', serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 17px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+
+  <polygon points="88,28 28,155 182,155" class="line"/>
+  <line x1="28" y1="155" x2="100" y2="112" class="thin"/>
+  <line x1="182" y1="155" x2="100" y2="112" class="thin"/>
+  <text x="82" y="20" class="lbl">A</text>
+  <text x="85" y="56" class="lbl">?</text>
+  <text x="102" y="106" class="lbl">D</text>
+  <text x="86" y="140" class="lbl-sm">114°</text>
+  <text x="16" y="172" class="lbl">B</text>
+  <text x="184" y="172" class="lbl">C</text>
+
+</svg>

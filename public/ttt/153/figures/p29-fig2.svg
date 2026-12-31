@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 340" width="360" height="340">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: DejaVu Sans, Arial, sans-serif; text-anchor: middle; dominant-baseline: central; }
+    .num { fill: #1f9bbf; font-size: 16px; font-weight: 600; }
+    .num-bold { fill: #1a1a1a; font-size: 16px; font-weight: 700; }
+    .num-sm { fill: #1f9bbf; font-size: 13px; font-weight: 600; }
+    .num-sm-bold { fill: #1a1a1a; font-size: 13px; font-weight: 700; }
+    .line { stroke: #1f9bbf; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .node { stroke: #1f9bbf; stroke-width: 1.6; fill: #ffffff; }
+  </style>
+  <polygon points="180.0,22.0 308.2,96.0 308.2,244.0 180.0,318.0 51.8,244.0 51.8,96.0" class="line"/>
+  <polygon points="180.0,22.0 308.2,244.0 51.8,244.0" class="line"/>
+  <polygon points="308.2,96.0 180.0,318.0 51.8,96.0" class="line"/>
+  <text x="180.0" y="71.3" class="num-sm">678</text>
+  <text x="265.4" y="120.7" class="num-sm">676</text>
+  <text x="265.4" y="219.3" class="num-sm">674</text>
+  <text x="180.0" y="268.7" class="num-sm">677</text>
+  <text x="94.6" y="219.3" class="num-sm">673</text>
+  <text x="94.6" y="120.7" class="num-sm">672</text>
+  <text x="237.0" y="71.3" class="num-sm">669</text>
+  <text x="293.9" y="170.0" class="num-sm">670</text>
+  <text x="237.0" y="268.7" class="num-sm">671</text>
+  <text x="123.0" y="268.7" class="num-sm-bold">667</text>
+  <text x="66.1" y="170.0" class="num-sm">675</text>
+  <text x="123.0" y="71.3" class="num-sm-bold">668</text>
+</svg>

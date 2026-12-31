@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 290" width="380" height="290">
+  <rect width="380" height="290" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; }
+    .num { font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 600; fill: #1A1A1A; text-anchor: middle; dominant-baseline: central; }
+    .sub { font-size: 11px; }
+  </style>
+  <line class="seg" x1="180.00" y1="78.00" x2="120.00" y2="190.00"/>
+  <line class="seg" x1="120.00" y1="190.00" x2="325.00" y2="190.00"/>
+  <line class="seg" x1="325.00" y1="190.00" x2="180.00" y2="78.00"/>
+  <line class="seg" x1="222.50" y1="249.18" x2="284.83" y2="92.14"/>
+  <line class="seg" x1="284.83" y1="92.14" x2="117.67" y2="116.68"/>
+  <line class="seg" x1="117.67" y1="116.68" x2="222.50" y2="249.18"/>
+  <line class="seg" x1="117.67" y1="116.68" x2="180.00" y2="78.00"/>
+  <line class="seg" x1="117.67" y1="116.68" x2="120.00" y2="190.00"/>
+  <line class="seg" x1="48.16" y1="97.90" x2="188.49" y2="135.81"/>
+  <line class="seg" x1="188.49" y1="135.81" x2="180.00" y2="78.00"/>
+  <line class="seg" x1="188.49" y1="135.81" x2="120.00" y2="190.00"/>
+  <line class="seg" x1="188.49" y1="135.81" x2="325.00" y2="190.00"/>
+  <text class="lbl" x="180.00" y="68.00" text-anchor="middle">A</text>
+  <text class="lbl" x="116.00" y="210.00" text-anchor="middle">B</text>
+  <text class="lbl" x="331.00" y="210.00" text-anchor="middle">C</text>
+  <text class="lbl" x="222.50" y="269.18" text-anchor="middle">I</text>
+  <text class="lbl" x="296.83" y="97.14" text-anchor="middle">J</text>
+  <text class="lbl" x="111.67" y="106.68" text-anchor="middle">K</text>
+  <text class="lbl" x="58.16" y="91.90" text-anchor="middle">x</text>
+  <text class="lbl" x="204.49" y="129.81" text-anchor="middle">M'</text>
+  <text class="lbl" x="198.49" y="153.81" text-anchor="middle">M</text>
+</svg>

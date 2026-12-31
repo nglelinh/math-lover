@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="260" height="225">
+  <style>text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #1a202c; }</style>
+  <rect width="260" height="225" fill="#ffffff"/>
+  <rect x="40.0" y="32.0" width="72" height="36" fill="none" stroke="#0088b8" stroke-width="1.8"/>
+  <line x1="58.0" y1="64.0" x2="58.0" y2="72.0" stroke="#0088b8" stroke-width="1.4"/>
+  <line x1="94.0" y1="64.0" x2="94.0" y2="72.0" stroke="#0088b8" stroke-width="1.4"/>
+  <rect x="76.0" y="68.0" width="72" height="36" fill="none" stroke="#0088b8" stroke-width="1.8"/>
+  <line x1="94.0" y1="100.0" x2="94.0" y2="108.0" stroke="#0088b8" stroke-width="1.4"/>
+  <line x1="130.0" y1="100.0" x2="130.0" y2="108.0" stroke="#0088b8" stroke-width="1.4"/>
+  <rect x="112.0" y="104.0" width="72" height="36" fill="none" stroke="#0088b8" stroke-width="1.8"/>
+  <line x1="130.0" y1="136.0" x2="130.0" y2="144.0" stroke="#0088b8" stroke-width="1.4"/>
+  <line x1="166.0" y1="136.0" x2="166.0" y2="144.0" stroke="#0088b8" stroke-width="1.4"/>
+  <rect x="148.0" y="140.0" width="72" height="36" fill="none" stroke="#0088b8" stroke-width="1.8"/>
+  <text x="76.0" y="24" text-anchor="middle" font-size="14">4</text>
+  <text x="28" y="55.0" text-anchor="middle" font-size="14">2</text>
+  <circle cx="182" cy="188" r="2.6" fill="#1a202c"/>
+  <circle cx="192" cy="200" r="2.6" fill="#1a202c"/>
+  <circle cx="202" cy="212" r="2.6" fill="#1a202c"/>
+</svg>

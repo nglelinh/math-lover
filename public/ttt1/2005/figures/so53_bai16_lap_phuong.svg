@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120">
+  <rect width="360" height="120" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.8" stroke-linejoin="round">
+    <!-- Cube 1 -->
+    <polygon points="20,40 60,25 100,40 60,55" fill="#e5e7eb"/>
+    <polygon points="20,40 60,55 60,100 20,85" fill="#9ca3af"/>
+    <polygon points="60,55 100,40 100,85 60,100" fill="#4b5563"/>
+    <!-- Cube 2 -->
+    <polygon points="135,40 175,25 215,40 175,55" fill="#e5e7eb"/>
+    <polygon points="135,40 175,55 175,100 135,85" fill="#9ca3af"/>
+    <polygon points="175,55 215,40 215,85 175,100" fill="#4b5563"/>
+    <!-- Cube 3 -->
+    <polygon points="250,40 290,25 330,40 290,55" fill="#e5e7eb"/>
+    <polygon points="250,40 290,55 290,100 250,85" fill="#9ca3af"/>
+    <polygon points="290,55 330,40 330,85 290,100" fill="#4b5563"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">
+    <text x="60" y="45" fill="#111827">H</text><text x="40" y="75" fill="#111827">E</text><text x="80" y="75" fill="#ffffff">S</text>
+    <text x="175" y="45" fill="#111827">S</text><text x="155" y="75" fill="#111827">O</text><text x="195" y="75" fill="#ffffff">P</text>
+    <text x="290" y="45" fill="#111827">H</text><text x="270" y="75" fill="#111827">S</text><text x="310" y="75" fill="#ffffff">d</text>
+  </g>
+</svg>

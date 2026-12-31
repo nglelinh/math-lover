@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 346 186" width="346" height="186">
+  <rect width="346" height="186" fill="#ffffff"/>
+  <rect x="28.0" y="28.0" width="290.0" height="130.0" fill="none" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="28.00" y1="28.00" x2="318.00" y2="158.00" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="28.00" y1="28.00" x2="318.00" y2="93.00" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="318.00" y1="158.00" x2="173.00" y2="28.00" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="318.00" y1="28.00" x2="173.00" y2="93.00" stroke="#0284c7" stroke-width="1.4"/>
+  <path d="M 203.77,67.40 A 18.0,18.0 0 0,0 234.74,83.35" fill="none" stroke="#0284c7" stroke-width="1.2"/>
+  <circle cx="28.00" cy="28.00" r="2.0" fill="#0f172a"/>
+  <circle cx="318.00" cy="28.00" r="2.0" fill="#0f172a"/>
+  <circle cx="318.00" cy="158.00" r="2.0" fill="#0f172a"/>
+  <circle cx="28.00" cy="158.00" r="2.0" fill="#0f172a"/>
+  <circle cx="173.00" cy="28.00" r="2.0" fill="#0f172a"/>
+  <circle cx="318.00" cy="93.00" r="2.0" fill="#0f172a"/>
+  <circle cx="173.00" cy="93.00" r="2.0" fill="#0f172a"/>
+  <circle cx="221.33" cy="71.33" r="2.0" fill="#0f172a"/>
+  <text x="18.00" y="22.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">A</text>
+  <text x="328.00" y="22.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">B</text>
+  <text x="328.00" y="172.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">C</text>
+  <text x="18.00" y="172.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">D</text>
+  <text x="173.00" y="19.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">P</text>
+  <text x="330.00" y="97.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">Q</text>
+  <text x="167.00" y="109.00" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">S</text>
+  <text x="225.33" y="61.33" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">R</text>
+  <text x="124.67" y="42.67" font-family="sans-serif" font-style="italic" font-size="13" fill="#0f172a" text-anchor="middle">x</text>
+  <text x="281.67" y="112.67" font-family="sans-serif" font-style="italic" font-size="13" fill="#0f172a" text-anchor="middle">y</text>
+  <text x="90.50" y="74.50" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">3</text>
+  <text x="235.50" y="139.50" font-family="sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">3</text>
+  <text x="213.33" y="95.33" font-family="sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">150°</text>
+</svg>

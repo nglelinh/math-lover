@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 225" width="220" height="225">
+  <rect width="220" height="225" fill="#ffffff"/>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#475569" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <g stroke="#111827" stroke-width="1.6" fill="#f8fafc">
+    <rect x="20" y="15" width="72" height="120" fill="url(#hatch)"/>
+    <rect x="92" y="15" width="96" height="96"/>
+    <rect x="116" y="111" width="72" height="72"/>
+    <rect x="92" y="111" width="24" height="24" fill="#111827"/>
+    <rect x="20" y="135" width="48" height="48"/>
+    <rect x="68" y="135" width="48" height="48"/>
+  </g>
+  <line x1="104" y1="135" x2="104" y2="195" stroke="#111827" stroke-width="1.4"/>
+  <polygon points="104,199 101,192 107,192" fill="#111827"/>
+  <text x="104" y="214" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111827" text-anchor="middle">4 cm²</text>
+</svg>

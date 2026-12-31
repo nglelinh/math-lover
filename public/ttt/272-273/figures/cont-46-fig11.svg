@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-61.1 20.0 356.7 279.1" width="290" height="227">
+<rect x="-61.1" y="20.0" width="356.7" height="279.1" fill="#ffffff"/>
+<line x1="180.00" y1="60.00" x2="106.39" y2="102.50" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="106.39" y1="102.50" x2="180.00" y2="145.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="180.00" y1="145.00" x2="253.61" y2="102.50" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="253.61" y1="102.50" x2="180.00" y2="60.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="180.00" y1="60.00" x2="180.00" y2="145.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="106.39" y1="102.50" x2="253.61" y2="102.50" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="180.00" y1="60.00" x2="-21.11" y2="261.11" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="180.00" y1="145.00" x2="-21.11" y2="261.11" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="180.00" y1="60.00" x2="233.89" y2="113.89" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="180.00" y1="60.00" x2="216.81" y2="123.75" stroke="#1e293b" stroke-width="1.5"/>
+<text x="180.00" y="50.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+<text x="94.39" y="106.50" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+<text x="180.00" y="161.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+<text x="265.61" y="106.50" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">D</text>
+<text x="122.11" y="127.89" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">M</text>
+<text x="-31.11" y="269.11" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">N</text>
+<text x="241.89" y="127.89" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">P</text>
+<text x="220.81" y="137.75" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">H</text>
+</svg>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minh hoạ: Vị trí tương đối đường thẳng và đường tròn</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #fff; color: #111827; }
+  .wrap { padding: 14px 16px; max-width: 640px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+  button { padding: 5px 11px; border: 1px solid #cbd5e1; border-radius: 6px; background: #1e3a8a; color: #fff; cursor: pointer; }
+  svg { width: 100%; height: 220px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+  .out { margin-top: 8px; font-size: 0.95rem; font-weight: 700; }
+</style>
+<style id="kid-ux-polish">
+  html, body { height: 100%; }
+  body { padding: 14px 16px !important; transition: all 0.2s ease; }
+  .controls {
+    gap: 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  .controls label { font-size: 14px !important; gap: 8px !important; }
+  .controls input[type=range] { min-width: 110px; height: 8px; cursor: pointer; }
+  .controls button {
+    padding: 8px 15px !important;
+    font-size: 13.5px !important;
+    border-radius: 10px !important;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+  .controls button:active { transform: scale(0.97); }
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 290px;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  .status { font-size: 15px !important; margin-top: 10px !important; letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <button type="button" id="toggle">Tạm dừng</button>
+    <label>Khoảng cách d = <b id="dv">70</b> (R = 70)
+      <input type="range" id="d" min="15" max="125" value="70">
+    </label>
+  </div>
+  <svg id="svg" viewBox="0 0 540 220"></svg>
+  <div class="out" id="out"></div>
+</div>
+<script>
+  var playing = true, dir = 1, d = 30, R = 70;
+  function render() {
+    document.getElementById("d").value = Math.round(d);
+    document.getElementById("dv").textContent = Math.round(d);
+    var cx = 240, cy = 110;
+    var lx = cx + d;
+    var col = d < R - 2 ? "#2563eb" : (Math.abs(d - R) <= 2 ? "#dc2626" : "#64748b");
+    var h = '';
+    h += '<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="#dbeafe" fill-opacity="0.4" stroke="#1e3a8a" stroke-width="2.2"/>';
+    h += '<circle cx="'+cx+'" cy="'+cy+'" r="4" fill="#1e3a8a"/><text x="'+(cx-14)+'" y="'+(cy-6)+'" font-size="12" font-weight="700">O</text>';
+    h += '<line x1="'+lx+'" y1="15" x2="'+lx+'" y2="205" stroke="'+col+'" stroke-width="2.6"/>';
+    h += '<line x1="'+cx+'" y1="'+cy+'" x2="'+lx+'" y2="'+cy+'" stroke="#0f172a" stroke-dasharray="4"/>';
+    h += '<text x="'+(cx+d/2)+'" y="'+(cy-6)+'" text-anchor="middle" font-size="11" font-weight="700">d</text>';
+    if (d < R - 2) {
+      var dy = Math.sqrt(R*R - d*d);
+      h += '<circle cx="'+lx+'" cy="'+(cy-dy)+'" r="4.5" fill="#dc2626"/>';
+      h += '<circle cx="'+lx+'" cy="'+(cy+dy)+'" r="4.5" fill="#dc2626"/>';
+    } else if (Math.abs(d - R) <= 2) {
+      h += '<circle cx="'+lx+'" cy="'+cy+'" r="6" fill="#dc2626"/>';
+    }
+    document.getElementById("svg").innerHTML = h;
+    var msg, out = document.getElementById("out");
+    if (d < R - 2) { msg = "d < R: Đường thẳng CẮT đường tròn tại 2 điểm (Cát tuyến)"; out.style.color = "#1d4ed8"; }
+    else if (Math.abs(d - R) <= 2) { msg = "d = R: Đường thẳng TIẾP XÚC đường tròn tại 1 điểm (Tiếp tuyến, vuông góc bán kính!)"; out.style.color = "#dc2626"; }
+    else { msg = "d > R: Đường thẳng và đường tròn KHÔNG GIAO NHAU"; out.style.color = "#475569"; }
+    out.textContent = msg;
+  }
+  function tick() {
+    if (playing) {
+      d += 0.35 * dir;
+      if (d >= 120) { d = 120; dir = -1; }
+      if (d <= 20) { d = 20; dir = 1; }
+      render();
+    }
+    requestAnimationFrame(tick);
+  }
+  document.getElementById("toggle").onclick = function () {
+    playing = !playing;
+    this.textContent = playing ? "Tạm dừng" : "Chạy tự động";
+  };
+  document.getElementById("d").oninput = function () {
+    playing = false;
+    document.getElementById("toggle").textContent = "Chạy tự động";
+    d = parseFloat(this.value);
+    render();
+  };
+  tick();
+</script>
+<script id="kid-ux-fs">
+(function() {
+  const ctrl = document.querySelector('.controls');
+  if (ctrl && !ctrl.querySelector('.fs-btn')) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fs-btn';
+    b.textContent = '⛶ Toàn màn hình';
+    b.style.marginLeft = 'auto';
+    b.style.background = '#334155';
+    b.style.color = '#ffffff';
+    b.onclick = function() {
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (document.documentElement.requestFullscreen) {
+        document.documentElement.requestFullscreen();
+      }
+    };
+    ctrl.appendChild(b);
+  }
+  if (window.self === window.top) {
+    document.body.style.maxWidth = '1120px';
+    document.body.style.margin = '20px auto';
+    document.body.style.padding = '22px';
+  }
+})();
+</script>
+</body>
+</html>

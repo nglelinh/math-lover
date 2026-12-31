@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" width="320" height="140">
+  <style>text { font-family: "Helvetica Neue", Arial, sans-serif; }</style>
+  <rect width="320" height="140" fill="#ffffff"/>
+  <rect x="54" y="78" width="30" height="30" fill="#cfd8dc" stroke="#455a64" stroke-width="1.2"/>
+  <rect x="84" y="78" width="30" height="30" fill="#cfd8dc" stroke="#455a64" stroke-width="1.2"/>
+  <rect x="84" y="48" width="30" height="30" fill="#cfd8dc" stroke="#455a64" stroke-width="1.2"/>
+  <rect x="84" y="18" width="30" height="30" fill="#cfd8dc" stroke="#455a64" stroke-width="1.2"/>
+  <rect x="114" y="78" width="30" height="30" fill="#cfd8dc" stroke="#455a64" stroke-width="1.2"/>
+  <rect x="114" y="48" width="30" height="30" fill="#cfd8dc" stroke="#455a64" stroke-width="1.2"/>
+  <rect x="24" y="108" width="120" height="18" fill="#29b6f6" stroke="#1a202c" stroke-width="1.1"/>
+  <text x="84" y="121" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">FRONT</text>
+  <rect x="176" y="78" width="30" height="30" fill="#cfd8dc" stroke="#455a64" stroke-width="1.2"/>
+  <rect x="176" y="48" width="30" height="30" fill="#cfd8dc" stroke="#455a64" stroke-width="1.2"/>
+  <rect x="176" y="18" width="30" height="30" fill="#cfd8dc" stroke="#455a64" stroke-width="1.2"/>
+  <rect x="206" y="78" width="30" height="30" fill="#cfd8dc" stroke="#455a64" stroke-width="1.2"/>
+  <rect x="236" y="78" width="30" height="30" fill="#cfd8dc" stroke="#455a64" stroke-width="1.2"/>
+  <rect x="236" y="48" width="30" height="30" fill="#cfd8dc" stroke="#455a64" stroke-width="1.2"/>
+  <rect x="266" y="78" width="30" height="30" fill="#cfd8dc" stroke="#455a64" stroke-width="1.2"/>
+  <rect x="176" y="108" width="120" height="18" fill="#29b6f6" stroke="#1a202c" stroke-width="1.1"/>
+  <text x="236" y="121" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">RIGHT SIDE</text>
+</svg>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 290" width="340" height="290">
+  <style>
+    .lbl { font-family: "Arial", "Helvetica", sans-serif; font-size: 14px; fill: #1a202c; }
+    .lbl-num { font-family: "Arial", "Helvetica", sans-serif; font-size: 15px; fill: #1a202c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <circle cx="170.0" cy="125.0" r="82.0" fill="none" stroke="#1a202c" stroke-width="1.4"/>
+  <line x1="144.7" y1="47.0" x2="-41.3" y2="260.9" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="144.7" y1="47.0" x2="374.3" y2="185.0" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="24.7" y1="185.0" x2="374.3" y2="185.0" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="89.2" y1="110.8" x2="250.8" y2="110.8" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="144.7" y1="47.0" x2="191.2" y2="204.2" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="89.2" y1="110.8" x2="191.2" y2="204.2" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="250.8" y1="110.8" x2="191.2" y2="204.2" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="-41.3" y1="260.9" x2="191.2" y2="204.2" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="374.3" y1="185.0" x2="191.2" y2="204.2" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="89.2" y1="110.8" x2="374.3" y2="185.0" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="250.8" y1="110.8" x2="-41.3" y2="260.9" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="89.2" y1="110.8" x2="221.0" y2="92.9" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="250.8" y1="110.8" x2="58.3" y2="146.4" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="191.2" y1="204.2" x2="58.3" y2="146.4" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="191.2" y1="204.2" x2="221.0" y2="92.9" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="-47.5" y1="181.2" x2="221.0" y2="92.9" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="89.2" y1="110.8" x2="185.5" y2="185.0" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="250.8" y1="110.8" x2="185.5" y2="185.0" stroke="#1a202c" stroke-width="1.2"/>
+  <line x1="160.7" y1="101.1" x2="250.8" y2="110.8" stroke="#1a202c" stroke-width="1.2"/>
+  <circle cx="144.7" cy="47.0" r="2.0" fill="#1a202c"/>
+  <circle cx="89.2" cy="110.8" r="2.0" fill="#1a202c"/>
+  <circle cx="250.8" cy="110.8" r="2.0" fill="#1a202c"/>
+  <circle cx="24.7" cy="185.0" r="2.0" fill="#1a202c"/>
+  <circle cx="374.3" cy="185.0" r="2.0" fill="#1a202c"/>
+  <circle cx="191.2" cy="204.2" r="2.0" fill="#1a202c"/>
+  <circle cx="160.7" cy="101.1" r="2.0" fill="#1a202c"/>
+  <circle cx="58.3" cy="146.4" r="2.0" fill="#1a202c"/>
+  <circle cx="221.0" cy="92.9" r="2.0" fill="#1a202c"/>
+  <circle cx="185.5" cy="185.0" r="2.0" fill="#1a202c"/>
+  <circle cx="196.4" cy="138.7" r="2.0" fill="#1a202c"/>
+  <circle cx="-41.3" cy="260.9" r="2.0" fill="#1a202c"/>
+  <circle cx="339.9" cy="164.3" r="2.0" fill="#1a202c"/>
+  <text x="139.7" y="39.0" class="lbl">A</text>
+  <text x="74.2" y="114.8" class="lbl">B</text>
+  <text x="256.8" y="114.8" class="lbl">C</text>
+  <text x="9.7" y="190.0" class="lbl">D</text>
+  <text x="380.3" y="195.0" class="lbl">E</text>
+  <text x="189.2" y="220.2" class="lbl">P</text>
+  <text x="164.7" y="95.1" class="lbl">Q</text>
+  <text x="225.0" y="86.9" class="lbl">K</text>
+  <text x="42.3" y="150.4" class="lbl">H</text>
+  <text x="200.4" y="134.7" class="lbl">S</text>
+  <text x="181.5" y="200.0" class="lbl">F</text>
+  <text x="-55.3" y="274.9" class="lbl">M</text>
+  <text x="345.9" y="162.3" class="lbl">N</text>
+  <text x="-57.5" y="177.2" class="lbl">t</text>
+
+</svg>

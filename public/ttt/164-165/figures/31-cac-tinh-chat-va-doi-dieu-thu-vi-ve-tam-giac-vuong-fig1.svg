@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 195" width="360" height="195">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 11px; fill: #1e293b; font-weight: 500; }
+    .sub { font-size: 9px; }
+    .ln { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .circ { stroke: #0284c7; stroke-width: 1.45; fill: none; }
+    .ra { stroke: #0284c7; stroke-width: 1.05; fill: none; }
+    .dot { fill: #0284c7; }
+  </style>
+  <rect width="360" height="195" fill="#ffffff" rx="4"/>
+  <polygon points="112.0,41.1 36.0,168.0 324.0,168.0" class="ln"/>
+  <line x1="112.0" y1="41.1" x2="112.0" y2="168.0" class="ln-thin"/>
+  <line x1="112.0" y1="41.1" x2="76.9" y2="168.0" class="ln-thin"/>
+  <line x1="112.0" y1="41.1" x2="183.9" y2="168.0" class="ln-thin"/>
+  <line x1="36.0" y1="168.0" x2="148.0" y2="104.5" class="ln-thin"/>
+  <line x1="324.0" y1="168.0" x2="94.5" y2="104.5" class="ln-thin"/>
+  <line x1="112.0" y1="168.0" x2="84.5" y2="140.5" class="ln-thin"/>
+  <line x1="112.0" y1="168.0" x2="157.9" y2="122.1" class="ln-thin"/>
+  <line x1="84.5" y1="140.5" x2="157.9" y2="122.1" class="ln-thin"/>
+  <polyline points="112.0,161.0 119.0,161.0 119.0,168.0" class="ra"/>
+  <text x="112.0" y="33.1" text-anchor="middle" class="lbl">A</text>
+  <text x="32.0" y="183.0" text-anchor="middle" class="lbl">B</text>
+  <text x="328.0" y="183.0" text-anchor="middle" class="lbl">C</text>
+  <text x="112.0" y="183.0" text-anchor="middle" class="lbl">H</text>
+  <text x="74.9" y="183.0" text-anchor="middle" class="lbl">P</text>
+  <text x="185.9" y="183.0" text-anchor="middle" class="lbl">Q</text>
+  <text x="132.4" y="104.5" text-anchor="middle" class="lbl">I</text>
+  <text x="83.5" y="106.5" text-anchor="middle" class="lbl">K</text>
+  <text x="158.0" y="100.5" text-anchor="middle" class="lbl">J</text>
+  <text x="74.5" y="144.5" text-anchor="middle" class="lbl">D</text>
+  <text x="167.9" y="124.1" text-anchor="middle" class="lbl">E</text>
+</svg>

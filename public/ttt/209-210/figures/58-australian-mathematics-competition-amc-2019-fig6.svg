@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 245" width="340" height="245">
+  <style>text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #1a202c; }</style>
+  <rect width="340" height="245" fill="#ffffff"/>
+  <circle cx="75.7" cy="127.1" r="29.4" fill="#7cd3f7" stroke="#1a202c" stroke-width="1.4"/>
+  <circle cx="75.7" cy="127.1" r="4.5" fill="#ffffff" stroke="#1a202c" stroke-width="1.2"/>
+  <circle cx="75.7" cy="127.1" r="1.8" fill="#1a202c"/>
+  <text x="75.7" y="117.1" text-anchor="middle" font-size="14">21</text>
+  <circle cx="140.0" cy="90.0" r="44.8" fill="#7cd3f7" stroke="#1a202c" stroke-width="1.4"/>
+  <circle cx="140.0" cy="90.0" r="4.5" fill="#ffffff" stroke="#1a202c" stroke-width="1.2"/>
+  <circle cx="140.0" cy="90.0" r="1.8" fill="#1a202c"/>
+  <text x="140.0" y="80.0" text-anchor="middle" font-size="14">32</text>
+  <circle cx="230.5" cy="160.7" r="70.0" fill="#7cd3f7" stroke="#1a202c" stroke-width="1.4"/>
+  <circle cx="230.5" cy="160.7" r="4.5" fill="#ffffff" stroke="#1a202c" stroke-width="1.2"/>
+  <circle cx="230.5" cy="160.7" r="1.8" fill="#1a202c"/>
+  <text x="230.5" y="150.7" text-anchor="middle" font-size="14">50</text>
+  <circle cx="288.1" cy="92.0" r="19.6" fill="#7cd3f7" stroke="#1a202c" stroke-width="1.4"/>
+  <circle cx="288.1" cy="92.0" r="4.5" fill="#ffffff" stroke="#1a202c" stroke-width="1.2"/>
+  <circle cx="288.1" cy="92.0" r="1.8" fill="#1a202c"/>
+  <text x="288.1" y="82.0" text-anchor="middle" font-size="14">14</text>
+</svg>

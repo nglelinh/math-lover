@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 170" width="170" height="170">
+  <rect x="40" y="10" width="30" height="30" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="55.0" y="31.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">↓</text>
+  <rect x="70" y="10" width="30" height="30" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="85.0" y="31.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">↘</text>
+  <rect x="100" y="10" width="30" height="30" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="115.0" y="31.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">↙</text>
+  <rect x="10" y="40" width="30" height="30" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="25.0" y="61.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">↘</text>
+  <rect x="40" y="40" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="55.0" y="61.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">2</text>
+  <rect x="70" y="40" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="85.0" y="61.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">2</text>
+  <rect x="100" y="40" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="115.0" y="61.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">2</text>
+  <rect x="130" y="40" width="30" height="30" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="145.0" y="61.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">↙</text>
+  <rect x="10" y="70" width="30" height="30" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="25.0" y="91.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">↗</text>
+  <rect x="40" y="70" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="55.0" y="91.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">4</text>
+  <rect x="70" y="70" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="85.0" y="91.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">1</text>
+  <rect x="100" y="70" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="115.0" y="91.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">2</text>
+  <rect x="130" y="70" width="30" height="30" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="145.0" y="91.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">↖</text>
+  <rect x="10" y="100" width="30" height="30" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="25.0" y="121.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">→</text>
+  <rect x="40" y="100" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="55.0" y="121.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">3</text>
+  <rect x="70" y="100" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="85.0" y="121.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">7</text>
+  <rect x="100" y="100" width="30" height="30" fill="#ffffff" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="115.0" y="121.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">2</text>
+  <rect x="130" y="100" width="30" height="30" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="145.0" y="121.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">←</text>
+  <rect x="40" y="130" width="30" height="30" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="55.0" y="151.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">↗</text>
+  <rect x="70" y="130" width="30" height="30" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="85.0" y="151.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">↑</text>
+  <rect x="100" y="130" width="30" height="30" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="115.0" y="151.0" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#0f172a">↖</text>
+</svg>

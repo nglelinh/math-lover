@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 310" width="380" height="310">
+  <style>
+    .line { stroke: #1e293b; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .aux { stroke: #475569; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #0f172a; font-style: italic; }
+    .num { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #0f172a; }
+  </style>
+  <!-- Quadrilateral ABCD -->
+  <polygon points="55.0,195.0 100.0,117.1 235.0,39.1 325.0,195.0" class="line"/>
+  <!-- Auxiliary segments BK and DK -->
+  <line x1="100.0" y1="117.1" x2="190.0" y2="272.9" class="aux"/>
+  <line x1="325.0" y1="195.0" x2="190.0" y2="272.9" class="aux"/>
+  <!-- Angle 60 deg at A -->
+  <path d="M 79.0,195.0 A 24,24 0 0,0 67.0,174.2" stroke="#1e293b" stroke-width="1.2" fill="none"/>
+  <!-- Right angle at K -->
+  <polyline points="184.5,263.4 194.0,257.9 199.5,267.4" stroke="#475569" stroke-width="1.2" fill="none"/>
+  <!-- Vertex labels -->
+  <text x="37.0" y="201.0" class="lbl">A</text>
+  <text x="85.0" y="109.1" class="lbl">B</text>
+  <text x="231.0" y="29.1" class="lbl">C</text>
+  <text x="333.0" y="201.0" class="lbl">D</text>
+  <text x="151.0" y="187.0" class="lbl">E</text>
+  <text x="184.0" y="291.9" class="lbl">K</text>
+  <!-- Edge lengths & angle -->
+  <text x="59.5" y="156.0" class="num">1</text>
+  <text x="96.0" y="213.0" class="num">1</text>
+  <text x="231.0" y="213.0" class="num">2</text>
+  <text x="145.5" y="68.1" class="num">√3</text>
+  <text x="292.0" y="117.1" class="num">2</text>
+  <text x="82.0" y="188.0" class="num">60°</text>
+</svg>

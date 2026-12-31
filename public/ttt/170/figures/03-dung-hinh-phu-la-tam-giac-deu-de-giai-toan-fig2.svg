@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 245" width="420" height="245">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #0f172a; }
+    .cap { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; }
+  </style>
+  <rect x="0" y="0" width="420" height="245" fill="#ffffff"/>
+  <!-- H.3 -->
+  <polygon class="line" points="195.0,45.5 224.0,210.0 166.0,210.0"/>
+  <line class="line" x1="166.0" y1="210.0" x2="205.1" y2="102.7"/>
+  <line class="line" x1="195.0" y1="45.5" x2="38.1" y2="102.7"/>
+  <line class="line" x1="166.0" y1="210.0" x2="38.1" y2="102.7"/>
+  <line class="line" x1="205.1" y1="102.7" x2="38.1" y2="102.7"/>
+  <text class="lbl" x="190.0" y="37.5">A</text>
+  <text class="lbl" x="211.1" y="107.7">D</text>
+  <text class="lbl" x="28.1" y="120.7">E</text>
+  <text class="lbl" x="158.0" y="226.0">C</text>
+  <text class="lbl" x="226.0" y="226.0">B</text>
+  <text class="cap" x="195" y="236">(H.3)</text>
+
+  <!-- H.4 -->
+  <polygon class="line" points="325.0,45.5 354.0,210.0 296.0,210.0"/>
+  <line class="line" x1="296.0" y1="210.0" x2="335.1" y2="102.7"/>
+  <line class="line" x1="325.0" y1="45.5" x2="379.5" y2="65.4"/>
+  <line class="line" x1="335.1" y1="102.7" x2="379.5" y2="65.4"/>
+  <line class="line" x1="296.0" y1="210.0" x2="379.5" y2="65.4"/>
+  <text class="lbl" x="320.0" y="37.5">A</text>
+  <text class="lbl" x="341.1" y="112.7">D</text>
+  <text class="lbl" x="384.5" y="63.4">E</text>
+  <text class="lbl" x="288.0" y="226.0">C</text>
+  <text class="lbl" x="356.0" y="226.0">B</text>
+  <text class="cap" x="325" y="236">(H.4)</text>
+</svg>

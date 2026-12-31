@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 20.0 226.0 216.0" width="250" height="239">
+<rect x="16.0" y="20.0" width="226.0" height="216.0" fill="#ffffff"/>
+<line x1="60.00" y1="200.00" x2="200.00" y2="200.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="200.00" y1="200.00" x2="200.00" y2="60.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="200.00" y1="60.00" x2="60.00" y2="60.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="60.00" y1="60.00" x2="60.00" y2="200.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="60.00" y1="200.00" x2="130.00" y2="60.00" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="200.00" y1="200.00" x2="60.00" y2="130.00" stroke="#1e293b" stroke-width="1.5"/>
+<polyline points="83.98,152.05 92.02,156.07 96.05,148.02" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+<text x="48.00" y="206.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+<text x="212.00" y="206.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+<text x="212.00" y="56.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">C</text>
+<text x="48.00" y="56.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">D</text>
+<text x="46.00" y="134.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">M</text>
+<text x="130.00" y="50.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">N</text>
+<text x="82.00" y="134.00" font-family="Times New Roman, serif" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">I</text>
+</svg>

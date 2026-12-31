@@ -1,0 +1,51 @@
+---
+layout: default
+---
+
+{% assign full_name = page.chapter | prepend: "chapter" %}
+{% assign current_lang = page.lang | default: site.default_lang %}
+{% assign current_posts = site.categories[full_name] %}
+{% if current_posts == nil %}
+  {% assign current_posts = "" | split: "" %}
+{% endif %}
+{% assign current_posts = current_posts | where: "lang", current_lang | sort: "order" %}
+{% assign current_posts = current_posts | where_exp: "post", "post.hidden != true" %}
+{% assign required_posts = current_posts | where: "lesson_type", "required" %}
+{% assign optional_posts = current_posts | where: "lesson_type", "optional" %}
+{% assign display_chapter = page.sequence | default: page.chapter %}
+
+<div class="page">
+    <nav class="seo-breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">{% if current_lang == 'vi' %}Trang chủ{% else %}Home{% endif %}</a>
+    <span aria-hidden="true">/</span>
+    <span>{{ page.title }}</span>
+  </nav>
+  <h1>{{ display_chapter }}. {{ page.title }}</h1>
+
+  <div class="chapter-overview">
+    {{ content }}
+  </div>
+
+  <h2>{% if current_lang == "vi" %}🎯 Lộ trình cốt lõi{% else %}🎯 Core learning path{% endif %}</h2>
+
+  {% if required_posts.size > 0 %}
+    <ul class="chapter-lesson-list">
+      {% for post in required_posts %}
+        <li>
+          <a href="{{ post.url | absolute_url }}">{{ post.title }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+  {% if optional_posts.size > 0 %}
+    <h2>{% if current_lang == "vi" %}✨ Mở rộng và khám phá thêm{% else %}✨ Enrichment and exploration{% endif %}</h2>
+    <ul class="chapter-lesson-list">
+      {% for post in optional_posts %}
+        <li>
+          <a href="{{ post.url | absolute_url }}">{{ post.title }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</div>

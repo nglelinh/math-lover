@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 188">
+  <rect width="200" height="188" fill="none"/>
+  <g stroke="#0088cc" stroke-width="1.5" fill="none" stroke-linejoin="round">
+    <rect x="36" y="30" width="128" height="128"/>
+    <line x1="100" y1="30" x2="100" y2="158"/>
+    <polyline points="36,30 100,78 164,30"/>
+    <polyline points="36,30 100,158 164,30"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <text x="28" y="24">A</text>
+    <text x="95" y="24">N</text>
+    <text x="162" y="24">B</text>
+    <text x="106" y="88">M</text>
+    <text x="28" y="176">D</text>
+    <text x="95" y="176">E</text>
+    <text x="162" y="176">C</text>
+  </g>
+</svg>

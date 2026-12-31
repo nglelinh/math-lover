@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 195">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.1; fill: none; opacity: 0.85; }
+    .dash { stroke: #0284c7; stroke-width: 1.1; fill: none; stroke-dasharray: 4,3; }
+    .label { font-family: Arial, sans-serif; font-size: 13px; fill: #0f172a; }
+  </style>
+  <line x1="178.8" y1="40.1" x2="35.0" y2="130.0" class="line"/>
+  <line x1="35.0" y1="130.0" x2="235.0" y2="130.0" class="line"/>
+  <line x1="235.0" y1="130.0" x2="178.8" y2="40.1" class="line"/>
+  <line x1="178.8" y1="40.1" x2="158.1" y2="130.0" class="thin"/>
+  <line x1="158.1" y1="130.0" x2="123.5" y2="74.7" class="line"/>
+  <line x1="158.1" y1="130.0" x2="213.4" y2="95.4" class="line"/>
+  <line x1="35.0" y1="130.0" x2="213.4" y2="95.4" class="thin"/>
+  <line x1="235.0" y1="130.0" x2="123.5" y2="74.7" class="thin"/>
+  <line x1="178.8" y1="40.1" x2="178.8" y2="163.2" class="thin"/>
+  <line x1="178.8" y1="40.1" x2="144.8" y2="108.7" class="thin"/>
+  <line x1="178.8" y1="40.1" x2="192.1" y2="108.7" class="thin"/>
+  <line x1="144.8" y1="108.7" x2="192.1" y2="108.7" class="thin"/>
+  <line x1="35.0" y1="130.0" x2="178.8" y2="163.2" class="thin"/>
+  <line x1="158.1" y1="130.0" x2="178.8" y2="163.2" class="thin"/>
+  <circle cx="178.8" cy="40.1" r="2.0" fill="#0f172a"/>
+  <circle cx="35.0" cy="130.0" r="2.0" fill="#0f172a"/>
+  <circle cx="235.0" cy="130.0" r="2.0" fill="#0f172a"/>
+  <circle cx="158.1" cy="130.0" r="2.0" fill="#0f172a"/>
+  <circle cx="123.5" cy="74.7" r="2.0" fill="#0f172a"/>
+  <circle cx="213.4" cy="95.4" r="2.0" fill="#0f172a"/>
+  <circle cx="178.8" cy="102.1" r="2.0" fill="#0f172a"/>
+  <circle cx="144.8" cy="108.7" r="2.0" fill="#0f172a"/>
+  <circle cx="192.1" cy="108.7" r="2.0" fill="#0f172a"/>
+  <circle cx="178.8" cy="163.2" r="2.0" fill="#0f172a"/>
+  <text x="174.8" y="31.1" class="label">A</text>
+  <text x="20.0" y="135.0" class="label">B</text>
+  <text x="240.0" y="138.0" class="label">C</text>
+  <text x="146.1" y="145.0" class="label">D</text>
+  <text x="109.5" y="72.7" class="label">E</text>
+  <text x="219.4" y="97.4" class="label">F</text>
+  <text x="181.8" y="96.1" class="label">H</text>
+  <text x="132.8" y="121.7" class="label">I</text>
+  <text x="197.1" y="120.7" class="label">K</text>
+  <text x="173.8" y="179.2" class="label">M</text>
+</svg>

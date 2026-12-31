@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 205" width="310" height="205">
+  <style>
+    .line { stroke: #1a1a1a; stroke-width: 1.4; fill: none; }
+    .shade { fill: #b8dce8; stroke: #1a1a1a; stroke-width: 1.3; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 15px; fill: #1a1a1a; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <!-- Shaded triangle APQ -->
+  <polygon class="shade" points="94.1,77.5 99.0,144.0 214.0,68.6" />
+  <!-- Triangle ABC -->
+  <polygon class="line" points="94.1,77.5 40.0,175.0 270.0,175.0" />
+  <!-- Altitude AH, AM, PM, QM -->
+  <line class="line" x1="94.1" y1="77.5" x2="94.1" y2="175.0" />
+  <line class="line" x1="94.1" y1="77.5" x2="158.0" y2="175.0" />
+  <line class="line" x1="99.0" y1="144.0" x2="158.0" y2="175.0" />
+  <line class="line" x1="214.0" y1="68.6" x2="158.0" y2="175.0" />
+
+  <!-- Points -->
+  <circle class="pt" cx="94.1" cy="77.5" r="2.0" />
+  <circle class="pt" cx="40.0" cy="175.0" r="2.0" />
+  <circle class="pt" cx="270.0" cy="175.0" r="2.0" />
+  <circle class="pt" cx="94.1" cy="175.0" r="2.0" />
+  <circle class="pt" cx="158.0" cy="175.0" r="2.0" />
+  <circle class="pt" cx="126.0" cy="126.2" r="2.0" />
+  <circle class="pt" cx="99.0" cy="144.0" r="2.0" />
+  <circle class="pt" cx="214.0" cy="68.6" r="2.0" />
+
+  <!-- Labels -->
+  <text class="lbl" x="90.1" y="69.5">A</text>
+  <text class="lbl" x="34.0" y="193.0">B</text>
+  <text class="lbl" x="266.0" y="193.0">C</text>
+  <text class="lbl" x="89.1" y="193.0">H</text>
+  <text class="lbl" x="152.0" y="193.0">M</text>
+  <text class="lbl" x="124.0" y="143.2">I</text>
+  <text class="lbl" x="85.0" y="149.0">P</text>
+  <text class="lbl" x="220.0" y="73.6">Q</text>
+</svg>

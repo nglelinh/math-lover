@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 152" width="290" height="152">
+  <rect width="290" height="152" rx="4" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 13px; }
+    .lbl-it { font-size: 13px; font-style: italic; }
+    .lbl-sm { font-size: 11px; }
+  </style>
+  <rect x="24" y="91" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="194" y="91" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="228" y="91" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="58" y="91" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="58" y="57" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="58" y="23" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="92" y="91" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="92" y="57" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="92" y="23" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="126" y="91" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="126" y="57" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="126" y="23" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="160" y="91" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="160" y="57" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="160" y="23" width="34" height="34" fill="none" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="58" y1="125" x2="194" y2="31.5" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="54" y="141" class="lbl">A</text>
+  <text x="201" y="26" class="lbl">M</text>
+  <text x="201" y="36.5" class="lbl">B</text>
+  <text x="201" y="62" class="lbl">N</text>
+</svg>

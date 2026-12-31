@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 244" width="225" height="244">
+  <style>
+    .ln { stroke: #0082c8; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+    .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 16px; fill: #1a1a1a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <line class="ln" x1="45.0" y1="32.0" x2="45.0" y2="176.0" />
+  <line class="ln" x1="45.0" y1="176.0" x2="189.0" y2="176.0" />
+  <line class="ln" x1="189.0" y1="176.0" x2="45.0" y2="32.0" />
+  <line class="ln" x1="45.0" y1="176.0" x2="81.0" y2="68.0" />
+  <line class="ln" x1="45.0" y1="176.0" x2="153.0" y2="212.0" />
+  <line class="ln" x1="189.0" y1="176.0" x2="153.0" y2="212.0" />
+  <line class="ln" x1="81.0" y1="68.0" x2="153.0" y2="212.0" />
+  <text class="lbl" x="40.0" y="24.0">A</text>
+  <text class="lbl" x="37.0" y="193.0">B</text>
+  <text class="lbl" x="193.0" y="190.0">C</text>
+  <text class="lbl" x="87.0" y="64.0">D</text>
+  <text class="lbl" x="148.0" y="229.0">E</text>
+</svg>

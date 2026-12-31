@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255 200" width="255" height="200">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dark-line { stroke: #1e293b; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .dashed-dark { stroke: #1e293b; stroke-width: 1.4; fill: none; stroke-dasharray: 4,3; stroke-linecap: round; }
+    .shaded { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; stroke-linejoin: round; }
+    .shaded-dark { fill: #7dd3fc; stroke: #1e293b; stroke-width: 1.6; stroke-linejoin: round; }
+    .node { fill: #ffffff; stroke: #0284c7; stroke-width: 1.6; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #111827; }
+    .label-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+    .num { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-weight: bold; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+    .num-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; font-weight: bold; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <polygon points="55,40 155,25 230,175 25,175" class="line" />
+  <line x1="55" y1="40" x2="230" y2="175" class="line" />
+  <line x1="155" y1="25" x2="25" y2="175" class="line" />
+  <text x="40" y="38" class="label">A</text>
+  <text x="152" y="18" class="label">B</text>
+  <text x="234" y="188" class="label">C</text>
+  <text x="14" y="188" class="label">D</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 64" width="430" height="64">
+  <polygon points="10.0,51.6 34.0,10.0 130.0,10.0 106.0,51.6" fill="none" stroke="#0099d8" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="34.0" y1="10.0" x2="58.0" y2="51.6" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="58.0" y1="51.6" x2="82.0" y2="10.0" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="82.0" y1="10.0" x2="106.0" y2="51.6" stroke="#0099d8" stroke-width="1.5"/>
+  <text x="34.0" y="37.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="14" fill="#111">A</text>
+  <text x="58.0" y="24.5" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="14" fill="#111">B</text>
+  <text x="82.0" y="37.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="14" fill="#111">C</text>
+  <text x="106.0" y="24.5" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="14" fill="#111">D</text>
+  <polygon points="155.0,51.6 179.0,10.0 275.0,10.0 251.0,51.6" fill="none" stroke="#0099d8" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="179.0" y1="10.0" x2="203.0" y2="51.6" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="203.0" y1="51.6" x2="227.0" y2="10.0" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="227.0" y1="10.0" x2="251.0" y2="51.6" stroke="#0099d8" stroke-width="1.5"/>
+  <text x="179.0" y="37.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="14" fill="#111">R</text>
+  <text x="203.0" y="24.5" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="14" fill="#111">B</text>
+  <text x="227.0" y="37.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="14" fill="#111">G</text>
+  <text x="251.0" y="24.5" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="14" fill="#111">Y</text>
+  <polygon points="300.0,51.6 324.0,10.0 420.0,10.0 396.0,51.6" fill="none" stroke="#0099d8" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="324.0" y1="10.0" x2="348.0" y2="51.6" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="348.0" y1="51.6" x2="372.0" y2="10.0" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="372.0" y1="10.0" x2="396.0" y2="51.6" stroke="#0099d8" stroke-width="1.5"/>
+  <text x="324.0" y="37.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="14" fill="#111">Y</text>
+  <text x="348.0" y="24.5" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="14" fill="#111">G</text>
+  <text x="372.0" y="37.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="14" fill="#111">B</text>
+  <text x="396.0" y="24.5" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="14" fill="#111">R</text>
+</svg>

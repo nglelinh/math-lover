@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 185" width="215" height="185">
+  <style>
+    text { font-family: "DejaVu Sans", Arial, sans-serif; fill: #0f172a; font-size: 14px; font-weight: 500; }
+    .lbl { font-size: 13px; font-style: italic; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="45" y="25" width="130" height="130" fill="none" stroke="#0284c7" stroke-width="1.6"/>
+  <circle cx="45" cy="90" r="2.8" fill="#0284c7"/>
+  <!-- Ray from A(45,25) to BC at (120,155) and reflected segment -->
+  <line x1="45" y1="25" x2="120" y2="155" stroke="#0284c7" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="120" y1="155" x2="144" y2="114" stroke="#0284c7" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <!-- Angle arcs at reflection point (120,155) -->
+  <path d="M 103,155 A 17,17 0 0,1 111.5,140.3" fill="none" stroke="#0284c7" stroke-width="1.2"/>
+  <path d="M 128.5,140.3 A 17,17 0 0,1 137,155" fill="none" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="40" y="18">A</text>
+  <text x="172" y="18">D</text>
+  <text x="38" y="172">B</text>
+  <text x="170" y="172">C</text>
+  <text x="24" y="95">M</text>
+
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 95" width="380" height="95">
+  <rect width="380" height="95" fill="#fff"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#111">
+    <rect x="12" y="12" width="165" height="30" fill="#fff" stroke="#008BB0" stroke-width="1.5"/><line x1="67" y1="12" x2="67" y2="42" stroke="#008BB0" stroke-width="1.4"/><line x1="122" y1="12" x2="122" y2="42" stroke="#008BB0" stroke-width="1.4"/><text x="39.5" y="32" text-anchor="middle">11</text><text x="94.5" y="32" text-anchor="middle">47</text><text x="149.5" y="32" text-anchor="middle">28</text>
+    <rect x="202" y="12" width="165" height="30" fill="#fff" stroke="#008BB0" stroke-width="1.5"/><line x1="257" y1="12" x2="257" y2="42" stroke="#008BB0" stroke-width="1.4"/><line x1="312" y1="12" x2="312" y2="42" stroke="#008BB0" stroke-width="1.4"/><text x="229.5" y="32" text-anchor="middle">14</text><text x="284.5" y="32" text-anchor="middle">68</text><text x="339.5" y="32" text-anchor="middle">48</text>
+    <rect x="12" y="54" width="165" height="30" fill="#fff" stroke="#008BB0" stroke-width="1.5"/><line x1="67" y1="54" x2="67" y2="84" stroke="#008BB0" stroke-width="1.4"/><line x1="122" y1="54" x2="122" y2="84" stroke="#008BB0" stroke-width="1.4"/><text x="39.5" y="74" text-anchor="middle">10</text><text x="94.5" y="74" text-anchor="middle">28</text><text x="149.5" y="74" text-anchor="middle">16</text>
+    <rect x="202" y="54" width="165" height="30" fill="#fff" stroke="#008BB0" stroke-width="1.5"/><line x1="257" y1="54" x2="257" y2="84" stroke="#008BB0" stroke-width="1.4"/><line x1="312" y1="54" x2="312" y2="84" stroke="#008BB0" stroke-width="1.4"/><text x="229.5" y="74" text-anchor="middle" font-style="italic">x</text><text x="284.5" y="74" text-anchor="middle">59</text><text x="339.5" y="74" text-anchor="middle" font-style="italic">y</text>
+  </g>
+</svg>

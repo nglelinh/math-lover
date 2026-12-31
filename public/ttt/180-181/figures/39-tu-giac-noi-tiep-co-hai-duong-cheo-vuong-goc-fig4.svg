@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 290" width="310" height="290" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="310" height="290" fill="#ffffff"/>
+  <circle cx="155.0" cy="145.0" r="104.0" fill="none" stroke="#1b8a9c" stroke-width="1.5"/>
+  <line x1="180.2" y1="44.1" x2="66.8" y2="200.1" stroke="#1a2430" stroke-width="1.5"/>
+  <line x1="66.8" y1="200.1" x2="243.2" y2="200.1" stroke="#1a2430" stroke-width="1.5"/>
+  <line x1="243.2" y1="200.1" x2="180.2" y2="44.1" stroke="#1a2430" stroke-width="1.5"/>
+  <line x1="180.2" y1="44.1" x2="180.2" y2="245.9" stroke="#1b8a9c" stroke-width="1.4"/>
+  <line x1="66.8" y1="200.1" x2="180.2" y2="245.9" stroke="#1b8a9c" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="243.2" y1="200.1" x2="180.2" y2="245.9" stroke="#1b8a9c" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="123.5" y1="122.1" x2="211.7" y2="122.1" stroke="#1b8a9c" stroke-width="1.1"/>
+  <line x1="155.0" y1="145.0" x2="180.2" y2="200.1" stroke="#1a2430" stroke-width="1.3"/>
+  <line x1="167.6" y1="172.6" x2="123.5" y2="122.1" stroke="#d95f02" stroke-width="1.5"/>
+  <line x1="167.6" y1="172.6" x2="211.7" y2="122.1" stroke="#d95f02" stroke-width="1.5"/>
+  <circle cx="180.2" cy="44.1" r="2.3" fill="#1a2430"/>
+  <circle cx="66.8" cy="200.1" r="2.3" fill="#1a2430"/>
+  <circle cx="243.2" cy="200.1" r="2.3" fill="#1a2430"/>
+  <circle cx="180.2" cy="245.9" r="2.3" fill="#1a2430"/>
+  <circle cx="155.0" cy="145.0" r="2.3" fill="#1a2430"/>
+  <circle cx="180.2" cy="200.1" r="2.3" fill="#1a2430"/>
+  <circle cx="123.5" cy="122.1" r="2.3" fill="#1a2430"/>
+  <circle cx="211.7" cy="122.1" r="2.3" fill="#1a2430"/>
+  <circle cx="167.6" cy="172.6" r="2.3" fill="#1a2430"/>
+  <text x="184.2" y="34.1" font-size="13" fill="#1a2430" text-anchor="middle">A</text>
+  <text x="54.8" y="210.1" font-size="13" fill="#1a2430" text-anchor="middle">B</text>
+  <text x="255.2" y="210.1" font-size="13" fill="#1a2430" text-anchor="middle">C</text>
+  <text x="190.2" y="259.9" font-size="13" fill="#1a2430" text-anchor="middle">D</text>
+  <text x="143.0" y="149.0" font-size="13" fill="#1a2430" text-anchor="middle">O</text>
+  <text x="190.2" y="194.1" font-size="13" fill="#1a2430" text-anchor="middle">I</text>
+  <text x="110.5" y="118.1" font-size="13" fill="#1a2430" text-anchor="middle">M</text>
+  <text x="224.7" y="118.1" font-size="13" fill="#1a2430" text-anchor="middle">N</text>
+  <text x="155.6" y="182.6" font-size="13" fill="#1a2430" text-anchor="middle">J</text>
+</svg>

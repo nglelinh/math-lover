@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 295" width="250" height="295">
+  <style>
+    .ln { stroke: #0082c8; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #1a1a1a; }
+  </style>
+  <circle class="ln" cx="91.4" cy="78.8" r="27.2" />
+  <circle class="ln" cx="131.6" cy="196.2" r="90.2" />
+  <line class="ln" x1="74.0" y1="28.0" x2="39.2" y2="197.7" />
+  <line class="ln" x1="74.0" y1="28.0" x2="205.5" y2="140.7" />
+  <line class="ln" x1="58.0" y1="106.0" x2="165.0" y2="106.0" />
+  <line class="ln" x1="74.0" y1="28.0" x2="131.6" y2="106.0" />
+  <line class="ln" x1="91.4" y1="106.0" x2="91.4" y2="51.5" />
+  <line class="ln" x1="58.0" y1="106.0" x2="91.4" y2="78.8" />
+  <line class="ln" x1="165.0" y1="106.0" x2="91.4" y2="78.8" />
+  <line class="ln" x1="58.0" y1="106.0" x2="131.6" y2="196.2" />
+  <line class="ln" x1="165.0" y1="106.0" x2="131.6" y2="196.2" />
+  <line class="ln" x1="58.0" y1="106.0" x2="131.6" y2="133.2" />
+  <line class="ln" x1="165.0" y1="106.0" x2="131.6" y2="133.2" />
+  <line class="ln" x1="131.6" y1="196.2" x2="131.6" y2="106.0" />
+  <line class="ln" x1="111.5" y1="106.0" x2="91.4" y2="78.8" />
+  <line class="ln" x1="111.5" y1="106.0" x2="131.6" y2="133.2" />
+  <text class="lbl" x="69.0" y="20.0">A</text>
+  <text class="lbl" x="43.0" y="111.0">B</text>
+  <text class="lbl" x="171.0" y="108.0">C</text>
+  <text class="lbl" x="80.4" y="82.8">I</text>
+  <text class="lbl" x="79.4" y="54.5">P</text>
+  <text class="lbl" x="83.4" y="121.0">L</text>
+  <text class="lbl" x="107.5" y="121.0">M</text>
+  <text class="lbl" x="135.6" y="120.0">D</text>
+  <text class="lbl" x="137.6" y="137.2">K</text>
+  <text class="lbl" x="128.6" y="213.2">J</text>
+</svg>

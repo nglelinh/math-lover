@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <rect width="320" height="120" fill="#ffffff"/>
+  <!-- Tetrahedron -->
+  <g stroke="#111827" stroke-width="1.6" fill="none" stroke-linejoin="round">
+    <polygon points="45,20 18,90 62,100 82,78"/>
+    <line x1="45" y1="20" x2="62" y2="100"/>
+    <line x1="18" y1="90" x2="82" y2="78" stroke-dasharray="4,3"/>
+  </g>
+  <!-- Arrow -->
+  <line x1="98" y1="60" x2="122" y2="60" stroke="#111827" stroke-width="2"/>
+  <polyline points="116,55 123,60 116,65" fill="none" stroke="#111827" stroke-width="2"/>
+  <!-- Net 1 -->
+  <g stroke="#111827" stroke-width="1.6" fill="none" stroke-linejoin="round">
+    <polygon points="165,15 145,50 185,50"/>
+    <polygon points="145,50 185,50 165,85"/>
+    <polygon points="145,50 165,85 125,85"/>
+    <polygon points="125,85 165,85 145,115"/>
+  </g>
+  <!-- Net 2 -->
+  <g stroke="#111827" stroke-width="1.6" fill="none" stroke-linejoin="round">
+    <polygon points="255,15 215,90 295,90"/>
+    <polygon points="235,52.5 275,52.5 255,90"/>
+  </g>
+</svg>

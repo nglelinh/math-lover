@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335 275" width="335" height="275">
+  <style>
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1a202c; font-style: italic; }
+    .lbl-roman { font-family: "Arial", "Helvetica", sans-serif; font-size: 15px; fill: #1a202c; }
+    .lbl-bold { font-family: "Arial", "Helvetica", sans-serif; font-size: 15px; font-weight: bold; fill: #1a202c; }
+    .lbl-sm { font-family: "Arial", "Helvetica", sans-serif; font-size: 13px; fill: #1a202c; }
+  </style>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="135.0,35.0 45.0,240.0 295.0,240.0" fill="none" stroke="#0088cc" stroke-width="2"/>
+  <line x1="45.0" y1="240.0" x2="200.4" y2="118.7" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="295.0" y1="240.0" x2="85.4" y2="148.0" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="135.0" y1="35.0" x2="172.0" y2="240.0" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="135.0" y1="35.0" x2="135.0" y2="169.8" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="135.0" y1="169.8" x2="158.6" y2="165.5" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="158.6" y1="165.5" x2="85.4" y2="148.0" stroke="#0088cc" stroke-width="1.6"/>
+  <line x1="158.6" y1="165.5" x2="200.4" y2="118.7" stroke="#0088cc" stroke-width="1.6"/>
+  <text x="130.0" y="27.0" class="lbl-roman">A</text>
+  <text x="35.0" y="258.0" class="lbl-roman">B</text>
+  <text x="299.0" y="258.0" class="lbl-roman">C</text>
+  <text x="206.4" y="116.7" class="lbl-roman">D</text>
+  <text x="69.4" y="146.0" class="lbl-roman">E</text>
+  <text x="131.0" y="187.8" class="lbl-roman">H</text>
+  <text x="169.0" y="258.0" class="lbl-roman">I</text>
+  <text x="165.6" y="171.5" class="lbl-roman">K</text>
+
+</svg>

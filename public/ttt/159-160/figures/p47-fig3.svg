@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 165" width="220" height="165">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: DejaVu Sans, Arial, sans-serif; text-anchor: middle; dominant-baseline: central; fill: #1a1a1a; font-size: 14px; }
+    .teal { stroke: #1f9bbf; stroke-width: 1.8; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .dark { stroke: #1a1a1a; stroke-width: 1.5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    .thin { stroke: #9aa5b1; stroke-width: 0.9; fill: none; }
+    .lbl { font-size: 14px; font-style: italic; }
+    
+  </style>
+  <polygon points="110.0,36.0 149.8,59.0 110.0,82.0 70.2,59.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round"/>
+  <polygon points="70.2,59.0 110.0,82.0 110.0,128.0 70.2,105.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round"/>
+  <polygon points="110.0,82.0 149.8,59.0 149.8,105.0 110.0,128.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round"/>
+  <g transform="translate(110.0,59.0) matrix(0.866,0.5,-0.866,0.5,0,0) rotate(0)"><text x="0" y="0" style="fill:#1f9bbf;font-size:18px;font-weight:700;">13</text></g>
+  <g transform="translate(90.1,93.5) matrix(0.866,0.5,0,1,0,0) rotate(0)"><text x="0" y="0" style="fill:#1f9bbf;font-size:18px;font-weight:700;">5</text></g>
+  <g transform="translate(129.9,93.5) matrix(0.866,-0.5,0,1,0,0) rotate(0)"><text x="0" y="0" style="fill:#1f9bbf;font-size:18px;font-weight:700;">17</text></g>
+</svg>

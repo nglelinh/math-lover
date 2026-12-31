@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210">
+  <rect width="600" height="210" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="300" y="28" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Measurement: Length (cm), Mass (kg), Capacity (mL)</text>
+  <!-- Ruler -->
+  <rect x="35" y="75" width="160" height="36" rx="4" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+  <line x1="55" y1="75" x2="55" y2="90" stroke="#854d0e" stroke-width="2"/>
+  <line x1="85" y1="75" x2="85" y2="90" stroke="#854d0e" stroke-width="2"/>
+  <line x1="115" y1="75" x2="115" y2="90" stroke="#854d0e" stroke-width="2"/>
+  <line x1="145" y1="75" x2="145" y2="90" stroke="#854d0e" stroke-width="2"/>
+  <line x1="175" y1="75" x2="175" y2="90" stroke="#854d0e" stroke-width="2"/>
+  <text x="115" y="155" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Length (cm, m)</text>
+  <!-- Weight -->
+  <polygon points="270,130 330,130 320,82 280,82" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+  <circle cx="300" cy="72" r="10" fill="none" stroke="#334155" stroke-width="3"/>
+  <text x="300" y="114" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1 kg</text>
+  <text x="300" y="155" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Mass (g, kg)</text>
+  <!-- Beaker -->
+  <rect x="445" y="65" width="70" height="72" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <rect x="447" y="95" width="66" height="40" fill="#38bdf8" opacity="0.65"/>
+  <line x1="445" y1="95" x2="465" y2="95" stroke="#0369a1" stroke-width="2"/>
+  <line x1="445" y1="115" x2="460" y2="115" stroke="#0369a1" stroke-width="2"/>
+  <text x="480" y="155" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">Capacity (mL, L)</text>
+</svg>

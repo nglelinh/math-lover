@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 186" width="192" height="186">
+  <rect width="192" height="186" fill="#ffffff" rx="4"/>
+  <rect x="16.0" y="14.0" width="46.0" height="46.0" fill="#ffffff" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="62.0" y="14.0" width="46.0" height="46.0" fill="#ffffff" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="108.0" y="14.0" width="46.0" height="46.0" fill="#ffffff" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="154.0" y="14.0" width="22.0" height="46.0" fill="#a8a29e" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="16.0" y="60.0" width="46.0" height="46.0" fill="#ffffff" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="62.0" y="60.0" width="46.0" height="46.0" fill="#ffffff" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="108.0" y="60.0" width="46.0" height="46.0" fill="#ffffff" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="154.0" y="60.0" width="22.0" height="46.0" fill="#a8a29e" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="16.0" y="106.0" width="46.0" height="22.0" fill="#a8a29e" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="62.0" y="106.0" width="46.0" height="22.0" fill="#a8a29e" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="108.0" y="106.0" width="46.0" height="22.0" fill="#a8a29e" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="154.0" y="106.0" width="22.0" height="22.0" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="16.0" y="128.0" width="46.0" height="22.0" fill="#a8a29e" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="62.0" y="128.0" width="46.0" height="22.0" fill="#a8a29e" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="108.0" y="128.0" width="46.0" height="22.0" fill="#a8a29e" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="154.0" y="128.0" width="22.0" height="22.0" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="16.0" y="150.0" width="46.0" height="22.0" fill="#a8a29e" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="62.0" y="150.0" width="46.0" height="22.0" fill="#a8a29e" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="108.0" y="150.0" width="46.0" height="22.0" fill="#a8a29e" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="154.0" y="150.0" width="22.0" height="22.0" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.3"/>
+</svg>

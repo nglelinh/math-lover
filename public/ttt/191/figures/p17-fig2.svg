@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305 200" width="305" height="200">
+  <style>
+    .ln { stroke: #0082c8; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ra { stroke: #0082c8; stroke-width: 1.1; fill: none; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; fill: #1a1a1a; }
+    .cap { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; font-style: italic; fill: #1a1a1a; }
+  </style>
+  <line class="ln" x1="35.0" y1="95.0" x2="165.0" y2="30.0" />
+  <line class="ln" x1="165.0" y1="30.0" x2="265.0" y2="95.0" />
+  <line class="ln" x1="265.0" y1="95.0" x2="165.0" y2="175.0" />
+  <line class="ln" x1="165.0" y1="175.0" x2="35.0" y2="95.0" />
+  <line class="ln" x1="35.0" y1="95.0" x2="265.0" y2="95.0" />
+  <line class="ln" x1="165.0" y1="30.0" x2="165.0" y2="175.0" />
+  <polyline class="ra" points="165.0,87.0 173.0,87.0 173.0,95.0" />
+  <text class="lbl" x="21.0" y="109.0">A</text>
+  <text class="lbl" x="160.0" y="22.0">B</text>
+  <text class="lbl" x="271.0" y="109.0">C</text>
+  <text class="lbl" x="160.0" y="192.0">D</text>
+  <text class="lbl" x="149.0" y="89.0">H</text>
+  <text class="lbl" x="172.0" y="111.0">K</text>
+  <text class="cap" x="230" y="185">Hình 2</text>
+</svg>

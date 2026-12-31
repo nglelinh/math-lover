@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <rect width="240" height="190" fill="#ffffff"/>
+  <!-- 4 outer circles: (50,40), (190,40), (50,150), (190,150); center: (120,95) -->
+  <g stroke="#1e293b" stroke-width="2">
+    <line x1="50" y1="40" x2="190" y2="40"/>
+    <line x1="190" y1="40" x2="190" y2="150"/>
+    <line x1="190" y1="150" x2="50" y2="150"/>
+    <line x1="50" y1="150" x2="50" y2="40"/>
+    <line x1="50" y1="150" x2="120" y2="95"/>
+  </g>
+  <g fill="#ffffff" stroke="#1e293b" stroke-width="2.2">
+    <circle cx="50" cy="40" r="18"/>
+    <circle cx="190" cy="40" r="18"/>
+    <circle cx="50" cy="150" r="18"/>
+    <circle cx="190" cy="150" r="18"/>
+    <circle cx="120" cy="95" r="18"/>
+  </g>
+</svg>

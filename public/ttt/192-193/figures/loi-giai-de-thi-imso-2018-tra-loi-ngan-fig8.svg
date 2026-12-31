@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 164" width="244" height="164">
+  <line x1="32" y1="82" x2="80" y2="82" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="80" y1="82" x2="122" y2="62" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="80" y1="82" x2="122" y2="102" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="122" y1="24" x2="122" y2="62" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="122" y1="62" x2="122" y2="102" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="122" y1="102" x2="122" y2="140" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="122" y1="62" x2="164" y2="82" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="122" y1="102" x2="164" y2="82" stroke="#0099d8" stroke-width="1.5"/>
+  <line x1="164" y1="82" x2="212" y2="82" stroke="#0099d8" stroke-width="1.5"/>
+  <polygon points="47.0,82.0 39.5,95.0 24.5,95.0 17.0,82.0 24.5,69.0 39.5,69.0" fill="#fff" stroke="#0099d8" stroke-width="1.5"/>
+  <text x="32" y="83" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="13" fill="#111">A</text>
+  <polygon points="95.0,82.0 87.5,95.0 72.5,95.0 65.0,82.0 72.5,69.0 87.5,69.0" fill="#fff" stroke="#0099d8" stroke-width="1.5"/>
+  <text x="80" y="83" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="13" fill="#111">B</text>
+  <polygon points="137.0,24.0 129.5,37.0 114.5,37.0 107.0,24.0 114.5,11.0 129.5,11.0" fill="#fff" stroke="#0099d8" stroke-width="1.5"/>
+  <text x="122" y="25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="13" fill="#111">G</text>
+  <polygon points="137.0,62.0 129.5,75.0 114.5,75.0 107.0,62.0 114.5,49.0 129.5,49.0" fill="#fff" stroke="#0099d8" stroke-width="1.5"/>
+  <text x="122" y="63" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="13" fill="#111">C</text>
+  <polygon points="137.0,102.0 129.5,115.0 114.5,115.0 107.0,102.0 114.5,89.0 129.5,89.0" fill="#fff" stroke="#0099d8" stroke-width="1.5"/>
+  <text x="122" y="103" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="13" fill="#111">D</text>
+  <polygon points="137.0,140.0 129.5,153.0 114.5,153.0 107.0,140.0 114.5,127.0 129.5,127.0" fill="#fff" stroke="#0099d8" stroke-width="1.5"/>
+  <text x="122" y="141" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="13" fill="#111">H</text>
+  <polygon points="179.0,82.0 171.5,95.0 156.5,95.0 149.0,82.0 156.5,69.0 171.5,69.0" fill="#fff" stroke="#0099d8" stroke-width="1.5"/>
+  <text x="164" y="83" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="13" fill="#111">E</text>
+  <polygon points="227.0,82.0 219.5,95.0 204.5,95.0 197.0,82.0 204.5,69.0 219.5,69.0" fill="#fff" stroke="#0099d8" stroke-width="1.5"/>
+  <text x="212" y="83" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="13" fill="#111">F</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310">
+  <title>Hình quạt tròn R = 9 cm, n = 80° và hình vành khuyên R = 7, r = 3</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="309" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="308" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="12" width="255.6" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <path d="M 114 218 L 146 218 A 32 32 0 0 0 119.56 186.49 Z" fill="none" stroke="none" stroke-width="0" stroke-linecap="round"/>
+    <rect x="338" y="12" width="255.6" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="320" y1="20" x2="320" y2="264" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+  </g>
+  <g id="main">
+    <polygon points="114,218 218,218 217.75,210.75 216.99,203.53 215.73,196.38 213.97,189.33 211.73,182.43 209.01,175.7 205.83,169.17 202.2,162.89 198.14,156.87 193.67,151.15 188.81,145.76 183.59,140.71 178.03,136.05 172.16,131.78 166,127.93 159.59,124.53 152.96,121.57 146.14,119.09 139.16,117.09 132.06,115.58" fill="rgba(15,118,110,0.09)" stroke="#0f766e" stroke-width="2.0" stroke-linejoin="round"/>
+    <path d="M 218 218 L 217.75 210.75 L 216.99 203.53 L 215.73 196.38 L 213.97 189.33 L 211.73 182.43 L 209.01 175.7 L 205.83 169.17 L 202.2 162.89 L 198.14 156.87 L 193.67 151.15 L 188.81 145.76 L 183.59 140.71 L 178.03 136.05 L 172.16 131.78 L 166 127.93 L 159.59 124.53 L 152.96 121.57 L 146.14 119.09 L 139.16 117.09 L 132.06 115.58" fill="none" stroke="#be123c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="480" cy="158" r="76" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="2.2"/>
+    <circle cx="480" cy="158" r="33" fill="#ffffff" stroke="#0f766e" stroke-width="2.0"/>
+    <line x1="480" y1="158" x2="513" y2="158" stroke="#0f766e" stroke-width="2.0" stroke-linecap="round"/>
+    <line x1="480" y1="158" x2="538.22" y2="109.15" stroke="#be123c" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <path d="M 146 218 A 32 32 0 0 0 119.56 186.49" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round"/>
+    <circle cx="480" cy="158" r="3.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="145.8" y="24" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Hình quạt tròn (R = 9, n = 80°)</text>
+    <text x="150.77" y="187.15" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">80°</text>
+    <text x="166" y="234" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">R = 9 cm</text>
+    <text x="246" y="128" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">l = 4π cm</text>
+    <text x="246" y="152" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">S_q = 18π cm²</text>
+    <text x="465.8" y="24" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Hình vành khuyên (R = 7, r = 3)</text>
+    <text x="468" y="170" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:Georgia, 'Times New Roman', 'DejaVu Serif', serif;font-size:11px;font-style:italic;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">O</text>
+    <text x="498" y="172" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:10.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">r=3</text>
+    <text x="534" y="118" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">R=7</text>
+    <text x="480" y="254" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">S = π(R² − r²) = 40π cm²</text>
+    <text x="320" y="293" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Diện tích hình quạt S_q = l·R/2; diện tích hình vành khuyên bằng hiệu hai hình tròn đồng tâm</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 180" width="260" height="180">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="45.0,148.0 45.0,32.0 165.0,32.0 215.0,148.0" fill="#e0f2fe" fill-opacity="0.25" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="45.0,75.0 80.0,148.0 134.7,32.0" fill="#fef3c7" fill-opacity="0.4" stroke="#b91c1c" stroke-width="1.6"/>
+  <polyline points="48.5,82.2 55.7,78.8 52.2,71.5" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+  <circle cx="45.0" cy="148.0" r="2.3" fill="#0f172a"/>
+  <circle cx="45.0" cy="32.0" r="2.3" fill="#0f172a"/>
+  <circle cx="165.0" cy="32.0" r="2.3" fill="#0f172a"/>
+  <circle cx="215.0" cy="148.0" r="2.3" fill="#0f172a"/>
+  <circle cx="45.0" cy="75.0" r="2.3" fill="#0f172a"/>
+  <circle cx="80.0" cy="148.0" r="2.3" fill="#0f172a"/>
+  <circle cx="134.7" cy="32.0" r="2.3" fill="#0f172a"/>
+  <text x="41.0" y="164.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">A</text>
+  <text x="41.0" y="22.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">B</text>
+  <text x="169.0" y="22.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">C</text>
+  <text x="219.0" y="164.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">D</text>
+  <text x="33.0" y="80.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">E</text>
+  <text x="80.0" y="164.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">M</text>
+  <text x="134.7" y="22.0" font-family="serif" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">N</text>
+  <text x="55.0" y="105.0" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">α</text>
+  <text x="106.7" y="45.0" font-family="serif" font-size="12" font-style="italic" text-anchor="middle" fill="#0f172a">α</text>
+</svg>

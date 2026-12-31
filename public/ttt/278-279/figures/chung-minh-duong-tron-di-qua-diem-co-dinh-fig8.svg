@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="164.5,171.8 193.5,117.3 114.4,91.6" fill="#f472b6" fill-opacity="0.45"/>
+  <circle cx="130.0" cy="125.0" r="96.0" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <circle cx="112.2" cy="129.1" r="48.0" fill="none" stroke="#0f172a" stroke-width="1.25"/>
+  <circle cx="146.5" cy="127.3" r="48.0" fill="none" stroke="#334155" stroke-width="1.15" stroke-dasharray="5,4"/>
+  <line x1="48.6" y1="175.9" x2="214.8" y2="170.1" stroke="#0f172a" stroke-width="1.35"/>
+  <line x1="91.0" y1="37.3" x2="48.6" y2="175.9" stroke="#0f172a" stroke-width="1.35"/>
+  <line x1="91.0" y1="37.3" x2="214.8" y2="170.1" stroke="#0f172a" stroke-width="1.35"/>
+  <line x1="91.0" y1="37.3" x2="95.7" y2="174.2" stroke="#0f172a" stroke-width="1.35"/>
+  <line x1="48.6" y1="175.9" x2="140.4" y2="90.3" stroke="#0f172a" stroke-width="1.35"/>
+  <line x1="214.8" y1="170.1" x2="64.4" y2="124.1" stroke="#0f172a" stroke-width="1.35"/>
+  <line x1="95.7" y1="174.2" x2="140.4" y2="90.3" stroke="#0f172a" stroke-width="1.35"/>
+  <line x1="140.4" y1="90.3" x2="64.4" y2="124.1" stroke="#0f172a" stroke-width="1.35"/>
+  <line x1="64.4" y1="124.1" x2="95.7" y2="174.2" stroke="#0f172a" stroke-width="1.35"/>
+  <line x1="159.7" y1="33.7" x2="48.6" y2="175.9" stroke="#334155" stroke-width="1.05" stroke-dasharray="4,3"/>
+  <line x1="159.7" y1="33.7" x2="214.8" y2="170.1" stroke="#334155" stroke-width="1.05" stroke-dasharray="4,3"/>
+  <line x1="159.7" y1="33.7" x2="164.5" y2="171.8" stroke="#334155" stroke-width="1.05" stroke-dasharray="4,3"/>
+  <line x1="48.6" y1="175.9" x2="193.5" y2="117.3" stroke="#334155" stroke-width="1.05" stroke-dasharray="4,3"/>
+  <line x1="214.8" y1="170.1" x2="114.4" y2="91.6" stroke="#334155" stroke-width="1.05" stroke-dasharray="4,3"/>
+  <line x1="164.5" y1="171.8" x2="193.5" y2="117.3" stroke="#334155" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="193.5" y1="117.3" x2="114.4" y2="91.6" stroke="#334155" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="114.4" y1="91.6" x2="164.5" y2="171.8" stroke="#334155" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <circle cx="130.0" cy="125.0" r="2.0" fill="#0f172a"/>
+  <circle cx="48.6" cy="175.9" r="2.0" fill="#0f172a"/>
+  <circle cx="214.8" cy="170.1" r="2.0" fill="#0f172a"/>
+  <circle cx="131.7" cy="173.0" r="2.0" fill="#0f172a"/>
+  <circle cx="91.0" cy="37.3" r="2.0" fill="#0f172a"/>
+  <circle cx="159.7" cy="33.7" r="2.0" fill="#0f172a"/>
+  <circle cx="95.7" cy="174.2" r="2.0" fill="#0f172a"/>
+  <circle cx="140.4" cy="90.3" r="2.0" fill="#0f172a"/>
+  <circle cx="64.4" cy="124.1" r="2.0" fill="#0f172a"/>
+  <circle cx="164.5" cy="171.8" r="2.0" fill="#0f172a"/>
+  <circle cx="193.5" cy="117.3" r="2.0" fill="#0f172a"/>
+  <circle cx="114.4" cy="91.6" r="2.0" fill="#0f172a"/>
+  <circle cx="112.2" cy="129.1" r="2.0" fill="#0f172a"/>
+  <circle cx="146.5" cy="127.3" r="2.0" fill="#0f172a"/>
+  <text x="126.0" y="140.0" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">O</text>
+  <text x="36.6" y="189.9" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">B</text>
+  <text x="220.8" y="178.1" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">C</text>
+  <text x="127.7" y="189.0" font-family="DejaVu Serif, Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">S</text>
+  <text x="81.0" y="29.3" font-family="DejaVu Serif, Georgia, serif" font-size="12.5" fill="#0f172a">A₁</text>
+  <text x="161.7" y="25.7" font-family="DejaVu Serif, Georgia, serif" font-size="12.5" fill="#0f172a">A₂</text>
+  <text x="90.7" y="190.2" font-family="DejaVu Serif, Georgia, serif" font-size="12" fill="#0f172a">D₁</text>
+  <text x="159.5" y="187.8" font-family="DejaVu Serif, Georgia, serif" font-size="12" fill="#0f172a">D₂</text>
+  <text x="145.4" y="85.3" font-family="DejaVu Serif, Georgia, serif" font-size="12" fill="#0f172a">E₁</text>
+  <text x="199.5" y="121.3" font-family="DejaVu Serif, Georgia, serif" font-size="12" fill="#0f172a">E₂</text>
+  <text x="47.4" y="128.1" font-family="DejaVu Serif, Georgia, serif" font-size="12" fill="#0f172a">F₁</text>
+  <text x="98.4" y="89.6" font-family="DejaVu Serif, Georgia, serif" font-size="12" fill="#0f172a">F₂</text>
+</svg>

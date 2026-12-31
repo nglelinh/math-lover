@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <title>Minh họa hình học 3 trường hợp biệt thức Δ: 2 nghiệm, nghiệm kép, vô nghiệm</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="299" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="298" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="14" width="438" height="24" fill="rgba(29,78,216,0.09)" stroke="#1d4ed8" stroke-width="1.1" rx="6"/>
+  </g>
+  <g id="main">
+    <line x1="32" y1="166" x2="196" y2="166" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <path d="M 52 130.34 L 56 137.54 L 60 144.26 L 64 150.5 L 68 156.26 L 72 161.54 L 76 166.34 L 80 170.66 L 84 174.5 L 88 177.86 L 92 180.74 L 96 183.14 L 100 185.06 L 104 186.5 L 108 187.46 L 112 187.94 L 116 187.94 L 120 187.46 L 124 186.5 L 128 185.06 L 132 183.14 L 136 180.74 L 140 177.86 L 144 174.5 L 148 170.66 L 152 166.34 L 156 161.54 L 160 156.26 L 164 150.5 L 168 144.26 L 172 137.54 L 176 130.34" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="238" y1="166" x2="402" y2="166" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <path d="M 258 108.34 L 262 115.54 L 266 122.26 L 270 128.5 L 274 134.26 L 278 139.54 L 282 144.34 L 286 148.66 L 290 152.5 L 294 155.86 L 298 158.74 L 302 161.14 L 306 163.06 L 310 164.5 L 314 165.46 L 318 165.94 L 322 165.94 L 326 165.46 L 330 164.5 L 334 163.06 L 338 161.14 L 342 158.74 L 346 155.86 L 350 152.5 L 354 148.66 L 358 144.34 L 362 139.54 L 366 134.26 L 370 128.5 L 374 122.26 L 378 115.54 L 382 108.34" fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="444" y1="166" x2="608" y2="166" stroke="#334155" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr-ink)"/>
+    <path d="M 464 88.34 L 468 95.54 L 472 102.26 L 476 108.5 L 480 114.26 L 484 119.54 L 488 124.34 L 492 128.66 L 496 132.5 L 500 135.86 L 504 138.74 L 508 141.14 L 512 143.06 L 516 144.5 L 520 145.46 L 524 145.94 L 528 145.94 L 532 145.46 L 536 144.5 L 540 143.06 L 544 141.14 L 548 138.74 L 552 135.86 L 556 132.5 L 560 128.66 L 564 124.34 L 568 119.54 L 572 114.26 L 576 108.5 L 580 102.26 L 584 95.54 L 588 88.34" fill="none" stroke="#be123c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="markers">
+    <circle cx="75.7" cy="166" r="3.6" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="152.3" cy="166" r="3.6" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+    <circle cx="320" cy="166" r="4.0" fill="#be123c" stroke="#ffffff" stroke-width="1.8"/>
+  </g>
+  <g id="labels">
+    <text x="237" y="26" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Ý nghĩa hình học của biệt thức Δ = b² − 4ac (với a &gt; 0)</text>
+    <text x="114" y="206" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Δ &gt; 0: 2 nghiệm</text>
+    <text x="114" y="228" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x² − 7x + 10 = 0</text>
+    <text x="114" y="248" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x₁ = 2, x₂ = 5</text>
+    <text x="320" y="206" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Δ = 0: Nghiệm kép</text>
+    <text x="320" y="228" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">4x² + 4x + 1 = 0</text>
+    <text x="320" y="248" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x₁ = x₂ = −1/2</text>
+    <text x="526" y="206" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Δ &lt; 0: Vô nghiệm</text>
+    <text x="526" y="228" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">x² + 2x + 5 = 0</text>
+    <text x="526" y="248" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Không cắt trục Ox</text>
+    <text x="320" y="283" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Số nghiệm thực của ax² + bx + c = 0 bằng đúng số giao điểm của parabol với trục hoành Ox</text>
+  </g>
+</svg>

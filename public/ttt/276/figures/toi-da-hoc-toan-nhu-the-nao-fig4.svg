@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.8 4.0 383.8 239.0" width="350" height="218">
+  <defs><style> .seg { stroke: #1a2b3c; stroke-width: 1.4; fill: none; } .aux { stroke: #1a2b3c; stroke-width: 1.05; fill: none; } .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; fill: #1a2b3c; } </style></defs>
+  <line x1="210.00" y1="28.00" x2="135.00" y2="215.00" class="seg"/>
+  <line x1="135.00" y1="215.00" x2="355.00" y2="215.00" class="seg"/>
+  <line x1="355.00" y1="215.00" x2="210.00" y2="28.00" class="seg"/>
+  <line x1="19.25" y1="215.00" x2="355.00" y2="215.00" class="seg"/>
+  <line x1="19.25" y1="215.00" x2="299.20" y2="174.70" class="seg"/>
+  <line x1="19.25" y1="215.00" x2="258.06" y2="107.03" class="seg"/>
+  <line x1="210.00" y1="28.00" x2="265.00" y2="150.00" class="aux"/>
+  <line x1="135.00" y1="215.00" x2="265.00" y2="150.00" class="aux"/>
+  <line x1="355.00" y1="215.00" x2="265.00" y2="150.00" class="aux"/>
+  <line x1="210.00" y1="28.00" x2="213.11" y2="195.83" class="seg"/>
+  <line x1="135.00" y1="215.00" x2="258.06" y2="107.03" class="seg"/>
+  <line x1="355.00" y1="215.00" x2="191.16" y2="137.27" class="seg"/>
+  <line x1="135.00" y1="215.00" x2="299.20" y2="174.70" class="aux"/>
+  <line x1="355.00" y1="215.00" x2="181.80" y2="191.60" class="aux"/>
+  <line x1="210.00" y1="28.00" x2="299.20" y2="174.70" class="aux"/>
+  <line x1="355.00" y1="215.00" x2="233.10" y2="79.24" class="aux"/>
+  <line x1="210.00" y1="28.00" x2="181.80" y2="191.60" class="aux"/>
+  <line x1="135.00" y1="215.00" x2="233.10" y2="79.24" class="aux"/>
+  <text x="206.0" y="20.0" class="lbl">A</text>
+  <text x="131.0" y="231.0" class="lbl">B</text>
+  <text x="359.0" y="229.0" class="lbl">C</text>
+  <text x="5.2" y="219.0" class="lbl">P</text>
+  <text x="270.0" y="154.0" class="lbl">D</text>
+  <text x="215.1" y="83.2" class="lbl">A₂</text>
+  <text x="177.8" y="206.6" class="lbl">B₂</text>
+  <text x="303.2" y="188.7" class="lbl">C₂</text>
+  <text x="211.1" y="210.8" class="lbl">A₁</text>
+  <text x="263.1" y="105.0" class="lbl">B₁</text>
+  <text x="175.2" y="135.3" class="lbl">C₁</text>
+  <text x="217.2" y="159.3" class="lbl">G′</text>
+</svg>

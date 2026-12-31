@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" width="640" height="305">
+  <title>Trải phẳng mặt xung quanh hình nón thành nửa hình tròn (180°): R = l/2 = 5</title>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f172a"/></marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0f766e"/></marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#be123c"/></marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1d4ed8"/></marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748b"/></marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#b45309"/></marker>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12.0" cy="12.0" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="304" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="1" y="1" width="638" height="303" rx="9.5" fill="url(#dotgrid)"/>
+  <g id="fills">
+    <rect x="18" y="12" width="263.2" height="24" fill="rgba(217,119,6,0.11)" stroke="#b45309" stroke-width="1.1" rx="6"/>
+    <rect x="338" y="12" width="263.2" height="24" fill="rgba(15,118,110,0.08)" stroke="#0f766e" stroke-width="1.1" rx="6"/>
+    <polygon points="480,74 424,212 536,212" fill="rgba(15,118,110,0.09)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+    <polygon points="480,212 480,203 489,203 489,212" fill="rgba(71,85,105,0.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+  </g>
+  <g id="grid_aux">
+    <line x1="320" y1="20" x2="320" y2="264" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,5"/>
+    <line x1="480" y1="74" x2="480" y2="212" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5,4"/>
+  </g>
+  <g id="main">
+    <polygon points="254,206 253.64,197.81 252.57,189.68 250.8,181.67 248.33,173.85 245.19,166.27 241.41,159 237,152.08 232.01,145.58 226.47,139.53 220.42,133.99 213.92,129 207,124.59 199.73,120.81 192.15,117.67 184.33,115.2 176.32,113.43 168.19,112.36 160,112 151.81,112.36 143.68,113.43 135.67,115.2 127.85,117.67 120.27,120.81 113,124.59 106.08,129 99.58,133.99 93.53,139.53 87.99,145.58 83,152.08 78.59,159 74.81,166.27 71.67,173.85 69.2,181.67 67.43,189.68 66.36,197.81 66,206" fill="rgba(217,119,6,0.11)" stroke="#b45309" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M 254 206 L 253.64 197.81 L 252.57 189.68 L 250.8 181.67 L 248.33 173.85 L 245.19 166.27 L 241.41 159 L 237 152.08 L 232.01 145.58 L 226.47 139.53 L 220.42 133.99 L 213.92 129 L 207 124.59 L 199.73 120.81 L 192.15 117.67 L 184.33 115.2 L 176.32 113.43 L 168.19 112.36 L 160 112 L 151.81 112.36 L 143.68 113.43 L 135.67 115.2 L 127.85 117.67 L 120.27 120.81 L 113 124.59 L 106.08 129 L 99.58 133.99 L 93.53 139.53 L 87.99 145.58 L 83 152.08 L 78.59 159 L 74.81 166.27 L 71.67 173.85 L 69.2 181.67 L 67.43 189.68 L 66.36 197.81 L 66 206" fill="none" stroke="#be123c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="480" cy="212" rx="56" ry="18" fill="rgba(255,255,255,0.6)" stroke="#0f766e" stroke-width="2.0"/>
+    <line x1="480" y1="74" x2="424" y2="212" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="480" y1="74" x2="536" y2="212" stroke="#be123c" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="480" y1="212" x2="536" y2="212" stroke="#0f766e" stroke-width="2.0" stroke-linecap="round"/>
+  </g>
+  <g id="markers">
+    <path d="M 480 203 L 489 203 L 489 212" fill="none" stroke="#1d4ed8" stroke-width="1.6" stroke-linejoin="miter"/>
+  </g>
+  <g id="labels">
+    <text x="149.6" y="24" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Trải phẳng: nửa hình tròn (180°)</text>
+    <text x="207" y="222" fill="#0f172a" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:13.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">l = 10 cm</text>
+    <text x="160" y="100" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.8px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Cung tròn = πl = 10π</text>
+    <text x="160" y="248" fill="#b45309" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">Chu vi đáy = 2πR = 10π ⇒ R = 5 cm</text>
+    <text x="469.6" y="24" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12px;font-weight:700">Cuộn thành hình nón (h ≈ 8,7 cm)</text>
+    <text x="454" y="152" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">h ≈ 8,7</text>
+    <text x="508" y="226" fill="#0f766e" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">R = 5</text>
+    <text x="534" y="138" fill="#be123c" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.5px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">l = 10</text>
+    <text x="480" y="250" fill="#1d4ed8" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:11.2px;font-weight:700;paint-order:stroke;stroke:#ffffff;stroke-width:3.6px;stroke-linejoin:round">h = √(10² − 5²) = 5√3 ≈ 8,7 cm</text>
+    <text x="320" y="288" fill="#334155" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Segoe UI', 'DejaVu Sans', sans-serif;font-size:12.5px">Độ dài cung tròn khi trải phẳng bằng đúng chu vi đáy 2πR của hình nón</text>
+  </g>
+</svg>

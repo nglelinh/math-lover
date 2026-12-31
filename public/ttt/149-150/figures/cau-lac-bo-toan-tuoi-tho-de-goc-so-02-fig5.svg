@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 210" width="275" height="210">
+  <rect width="275" height="210" fill="#FFFFFF"/>
+  <style>
+    .seg { stroke: #0095DA; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0095DA; stroke-width: 1.5; fill: none; stroke-dasharray: 4,3; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #1A1A1A; text-anchor: middle; }
+    .sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #1A1A1A; text-anchor: middle; }
+    .sub { font-size: 11px; }
+  </style>
+  <line class="seg" x1="60.00" y1="175.00" x2="60.00" y2="45.00"/>
+  <line class="seg" x1="60.00" y1="45.00" x2="233.33" y2="175.00"/>
+  <line class="seg" x1="233.33" y1="175.00" x2="60.00" y2="175.00"/>
+  <line class="seg" x1="60.00" y1="175.00" x2="122.40" y2="91.80"/>
+  <line class="seg" x1="60.00" y1="175.00" x2="164.00" y2="123.00"/>
+  <polyline class="seg" points="60.0,165.0 70.0,165.0 70.0,175.0"/>
+  <polyline class="seg" points="129.60,97.20 124.20,104.40 117.00,99.00"/>
+  <path class="seg" d="M 75.60 154.20 A 26.0 26.0 0 0 1 83.26 163.37"/>
+  <path class="seg" d="M 86.83 161.58 A 30.0 30.0 0 0 1 90.00 175.00"/>
+  <text class="lbl" x="56.00" y="193.00">A</text>
+  <text class="lbl" x="60.00" y="37.00">B</text>
+  <text class="lbl" x="239.33" y="193.00">C</text>
+  <text class="lbl" x="128.40" y="83.80">H</text>
+  <text class="lbl" x="172.00" y="115.00">D</text>
+  <text class="sm" x="36.00" y="115.00">6 cm</text>
+  <text class="sm" x="146.67" y="193.00">8 cm</text>
+  <text class="sm" x="94.00" y="151.00">1</text>
+  <text class="sm" x="102.00" y="169.00">2</text>
+</svg>

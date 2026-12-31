@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <style>
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 500; }
+    .lbl-sm { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 12px; fill: #1e293b; font-weight: 500; }
+    .num { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 15px; fill: #1e293b; font-weight: 600; }
+    .ln { stroke: #0284c7; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-dark { stroke: #1e293b; stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ln-thin { stroke: #0284c7; stroke-width: 1.2; fill: none; }
+    .dash { stroke: #0284c7; stroke-width: 1.2; stroke-dasharray: 4,3; fill: none; }
+  </style>
+  <rect width="256" height="256" fill="#ffffff" rx="4"/>
+  <rect x="18" y="18" width="96" height="124" class="ln"/>
+  <rect x="114" y="18" width="124" height="96" class="ln"/>
+  <rect x="142" y="114" width="96" height="124" class="ln"/>
+  <rect x="18" y="142" width="124" height="96" class="ln"/>
+  <rect x="114" y="114" width="28" height="28" class="ln"/>
+  <text x="66.0" y="38" text-anchor="middle" class="lbl-sm">1002</text>
+  <text x="32" y="92.0" text-anchor="middle" transform="rotate(90 32 88.0)" class="lbl-sm">1013</text>
+  <text x="128.0" y="133.0" text-anchor="middle" class="lbl-sm">11</text>
+</svg>

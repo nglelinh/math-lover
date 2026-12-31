@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 240" width="540" height="240" role="img" aria-label="Sơ đồ hai cửa thang máy A và B tại tầng 10 chung cư Yên Bình">
+  <style>
+    .wall { fill: #f8fafc; stroke: #334155; stroke-width: 2; }
+    .frame { fill: #e2e8f0; stroke: #1e293b; stroke-width: 2; }
+    .door { fill: #cbd5e1; stroke: #475569; stroke-width: 1.5; }
+    .badge { fill: #ffffff; stroke: #1e293b; stroke-width: 1.6; }
+    .txt { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .sub { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px; fill: #334155; text-anchor: middle; }
+  </style>
+
+  <!-- Tường hành lang tầng 10 -->
+  <rect class="wall" x="15" y="15" width="510" height="210" rx="6"/>
+
+  <!-- Thang máy A -->
+  <g transform="translate(55, 55)">
+    <!-- Đèn báo mũi tên lên (đỏ) + chữ A -->
+    <polygon points="45,-28 34,-10 56,-10" fill="#dc2626" stroke="#1e293b" stroke-width="1.2"/>
+    <circle class="badge" cx="76" cy="-19" r="12"/>
+    <text class="txt" x="76" y="-19">A</text>
+    <!-- Cửa thang máy A -->
+    <rect class="frame" x="0" y="0" width="120" height="150"/>
+    <rect class="door" x="10" y="10" width="48" height="138"/>
+    <rect class="door" x="62" y="10" width="48" height="138"/>
+    <text class="sub" x="60" y="166">Thang máy A (đi lên)</text>
+  </g>
+
+  <!-- Biển tầng 10 ở giữa -->
+  <g transform="translate(245, 95)">
+    <rect class="badge" x="0" y="0" width="50" height="44" rx="4"/>
+    <text class="txt" x="25" y="22">10</text>
+    <rect class="badge" x="13" y="54" width="24" height="32" rx="3"/>
+    <polygon points="25,60 19,68 31,68" fill="#475569"/>
+    <polygon points="25,80 19,72 31,72" fill="#475569"/>
+    <text class="sub" x="25" y="108">Tầng 10</text>
+  </g>
+
+  <!-- Thang máy B -->
+  <g transform="translate(365, 55)">
+    <!-- Chữ B + đèn báo mũi tên xuống -->
+    <circle class="badge" cx="44" cy="-19" r="12"/>
+    <text class="txt" x="44" y="-19">B</text>
+    <polygon points="75,-10 64,-28 86,-28" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+    <!-- Cửa thang máy B -->
+    <rect class="frame" x="0" y="0" width="120" height="150"/>
+    <rect class="door" x="10" y="10" width="48" height="138"/>
+    <rect class="door" x="62" y="10" width="48" height="138"/>
+    <text class="sub" x="60" y="166">Thang máy B (đi xuống)</text>
+  </g>
+</svg>

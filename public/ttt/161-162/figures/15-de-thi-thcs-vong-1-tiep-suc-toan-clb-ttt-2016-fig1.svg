@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 160" width="260" height="160">
+  <style>
+    .l { stroke: #1a8db0; stroke-width: 1.6; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 15px; font-style: italic; fill: #111; }
+  </style>
+  <polyline points="34.0,56.0 34.0,136.0 226.0,136.0 226.0,24.0" class="l"/>
+  <polyline points="34.0,56.0 146.0,136.0 226.0,24.0" class="l"/>
+  <polyline points="34.0,128.0 42.0,128.0 42.0,136.0" class="l"/>
+  <polyline points="218.0,136.0 218.0,128.0 226.0,128.0" class="l"/>
+  <polyline points="139.5,131.4 144.1,124.8 150.6,129.5" class="l"/>
+  <text x="29.0" y="49.0" class="lbl">A</text>
+  <text x="29.0" y="152.0" class="lbl">B</text>
+  <text x="141.0" y="152.0" class="lbl">C</text>
+  <text x="221.0" y="152.0" class="lbl">D</text>
+  <text x="222.0" y="17.0" class="lbl">E</text>
+</svg>

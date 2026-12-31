@@ -1,0 +1,52 @@
+{% assign node = include.node %}
+{% assign node_ch_str = node.chapter | append: "" %}
+{% assign menu_posts = site.data.chapter_posts_by_lang_chapter[current_lang][node_ch_str] %}
+{% if menu_posts == nil %}
+  {% assign node_ch_num = node.chapter | plus: 0 | append: "" %}
+  {% assign menu_posts = site.data.chapter_posts_by_lang_chapter[current_lang][node_ch_num] %}
+{% endif %}
+{% if menu_posts == nil %}
+  {% assign menu_posts = "" | split: "" %}
+{% endif %}
+{% assign submenu_id = "sidebar-submenu-" | append: current_lang | append: "-" | append: node.chapter %}
+{% assign is_current_chapter = false %}
+{% assign page_ch_key = page.chapter | plus: 0 | append: "" %}
+{% assign node_ch_key = node.chapter | plus: 0 | append: "" %}
+{% if page.chapter and page_ch_key == node_ch_key %}
+  {% assign is_current_chapter = true %}
+{% endif %}
+{% assign display_chapter = node.sequence | default: node.chapter %}
+
+<div class="sidebar-nav-group{% if is_current_chapter %} is-open{% endif %}">
+  <div class="sidebar-nav-group-heading">
+    <a class="sidebar-nav-item sidebar-nav-chapter{% if page.url == node.url %} active{% endif %}" href="{{ node.url | absolute_url }}">
+      <span class="sidebar-nav-title-row">
+        <span class="sidebar-nav-chapter-label">{{ display_chapter }}. {{ node.title }}</span>
+      </span>
+    </a>
+    <button
+      class="sidebar-submenu-toggle"
+      type="button"
+      aria-controls="{{ submenu_id }}"
+      aria-expanded="{% if is_current_chapter %}true{% else %}false{% endif %}"
+      aria-label="{% if current_lang == 'vi' %}Ẩn hiện danh sách bài học chương {{ display_chapter }}{% else %}Toggle lessons for chapter {{ display_chapter }}{% endif %}">
+      <span class="sr-only">
+        {% if current_lang == 'vi' %}
+          Ẩn hiện danh sách bài học chương {{ display_chapter }}
+        {% else %}
+          Toggle lessons for chapter {{ display_chapter }}
+        {% endif %}
+      </span>
+    </button>
+  </div>
+
+  <div class="sidebar-submenu" id="{{ submenu_id }}"{% unless is_current_chapter %} hidden{% endunless %}>
+    {% for post in menu_posts %}
+      <a class="sidebar-nav-item sidebar-nav-subitem{% if post.hidden %} is-archived{% endif %}{% if page.url == post.url %} active{% endif %}" href="{{ post.url | absolute_url }}" title="{{ post.title | escape }}">
+        <span class="sidebar-nav-subitem-inner">
+          <span class="sidebar-nav-subitem-title">{{ post.title }}</span>
+        </span>
+      </a>
+    {% endfor %}
+  </div>
+</div>

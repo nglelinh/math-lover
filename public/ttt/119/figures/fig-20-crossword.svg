@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 340" width="290" height="340">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #1e293b; }
+    .lbl { font-size: 14px; font-weight: 600; }
+    .sm { font-size: 12px; }
+    .line { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .dash { stroke: #64748b; stroke-width: 1.4; stroke-dasharray: 5,4; fill: none; }
+    .aux { stroke: #0284c7; stroke-width: 1.4; fill: none; }
+    .circ { stroke: #1d4ed8; stroke-width: 1.8; fill: none; }
+    .pt { fill: #1e293b; }
+  </style>
+  <rect x="15" y="239" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="43" y="15" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="57" y="34" text-anchor="middle" class="lbl">L</text>
+  <rect x="43" y="43" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="43" y="71" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="43" y="99" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="43" y="127" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="57" y="146" text-anchor="middle" class="lbl">R</text>
+  <rect x="43" y="239" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="43" y="295" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="71" y="15" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="85" y="34" text-anchor="middle" class="lbl">M</text>
+  <rect x="71" y="43" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="71" y="71" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="71" y="99" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="71" y="127" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="71" y="155" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="85" y="174" text-anchor="middle" class="lbl">I</text>
+  <rect x="71" y="239" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="71" y="295" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="85" y="314" text-anchor="middle" class="lbl">F</text>
+  <rect x="99" y="15" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="99" y="155" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="99" y="183" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="99" y="211" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="99" y="239" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="113" y="258" text-anchor="middle" class="lbl">T</text>
+  <rect x="99" y="267" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="99" y="295" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="113" y="314" text-anchor="middle" class="lbl">R</text>
+  <rect x="127" y="15" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="127" y="155" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="127" y="239" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="127" y="295" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="155" y="155" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="155" y="239" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="155" y="295" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="183" y="155" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="183" y="239" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="183" y="295" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="211" y="155" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <rect x="211" y="239" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="225" y="258" text-anchor="middle" class="lbl">N</text>
+  <rect x="239" y="155" width="28" height="28" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="253" y="174" text-anchor="middle" class="lbl">N</text>
+
+</svg>

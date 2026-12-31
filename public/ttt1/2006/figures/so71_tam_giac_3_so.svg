@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 130" width="180" height="130">
+  <rect width="180" height="130" fill="#ffffff"/>
+  <polygon points="40,30 140,30 90,105" fill="none" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="3,3"/>
+  <g font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a">
+    <text x="24" y="35">A</text>
+    <text x="145" y="35">B</text>
+    <text x="85" y="122">C</text>
+  </g>
+</svg>

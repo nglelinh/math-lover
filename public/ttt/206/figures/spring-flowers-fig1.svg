@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 412" width="384" height="412">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5,4; stroke-linecap: round; }
+    .cell { stroke: #0284c7; stroke-width: 1.5; fill: #ffffff; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 16px; fill: #111827; }
+    .label-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+    .cw-letter { font-family: "Times New Roman", Georgia, serif; font-size: 17px; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+    .cw-num { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <rect x="32" y="144" width="28" height="28" class="cell" />
+  <rect x="32" y="172" width="28" height="28" class="cell" />
+  <rect x="32" y="200" width="28" height="28" class="cell" />
+  <rect x="32" y="228" width="28" height="28" class="cell" />
+  <rect x="32" y="256" width="28" height="28" class="cell" />
+  <rect x="60" y="32" width="28" height="28" class="cell" />
+  <rect x="60" y="60" width="28" height="28" class="cell" />
+  <rect x="60" y="88" width="28" height="28" class="cell" />
+  <rect x="60" y="116" width="28" height="28" class="cell" />
+  <rect x="60" y="144" width="28" height="28" class="cell" />
+  <rect x="60" y="172" width="28" height="28" class="cell" />
+  <rect x="60" y="340" width="28" height="28" class="cell" />
+  <rect x="88" y="144" width="28" height="28" class="cell" />
+  <rect x="88" y="340" width="28" height="28" class="cell" />
+  <rect x="116" y="116" width="28" height="28" class="cell" />
+  <rect x="116" y="144" width="28" height="28" class="cell" />
+  <rect x="116" y="228" width="28" height="28" class="cell" />
+  <rect x="116" y="340" width="28" height="28" class="cell" />
+  <rect x="144" y="116" width="28" height="28" class="cell" />
+  <rect x="144" y="144" width="28" height="28" class="cell" />
+  <rect x="144" y="228" width="28" height="28" class="cell" />
+  <rect x="144" y="256" width="28" height="28" class="cell" />
+  <rect x="144" y="284" width="28" height="28" class="cell" />
+  <rect x="144" y="312" width="28" height="28" class="cell" />
+  <rect x="144" y="340" width="28" height="28" class="cell" />
+  <rect x="144" y="368" width="28" height="28" class="cell" />
+  <rect x="172" y="116" width="28" height="28" class="cell" />
+  <rect x="172" y="144" width="28" height="28" class="cell" />
+  <rect x="172" y="228" width="28" height="28" class="cell" />
+  <rect x="172" y="312" width="28" height="28" class="cell" />
+  <rect x="172" y="340" width="28" height="28" class="cell" />
+  <rect x="200" y="32" width="28" height="28" class="cell" />
+  <rect x="200" y="60" width="28" height="28" class="cell" />
+  <rect x="200" y="88" width="28" height="28" class="cell" />
+  <rect x="200" y="116" width="28" height="28" class="cell" />
+  <rect x="200" y="144" width="28" height="28" class="cell" />
+  <rect x="200" y="172" width="28" height="28" class="cell" />
+  <rect x="200" y="200" width="28" height="28" class="cell" />
+  <rect x="200" y="228" width="28" height="28" class="cell" />
+  <rect x="200" y="256" width="28" height="28" class="cell" />
+  <rect x="200" y="312" width="28" height="28" class="cell" />
+  <rect x="228" y="116" width="28" height="28" class="cell" />
+  <rect x="228" y="144" width="28" height="28" class="cell" />
+  <rect x="228" y="284" width="28" height="28" class="cell" />
+  <rect x="228" y="312" width="28" height="28" class="cell" />
+  <rect x="228" y="340" width="28" height="28" class="cell" />
+  <rect x="228" y="368" width="28" height="28" class="cell" />
+  <rect x="256" y="116" width="28" height="28" class="cell" />
+  <rect x="256" y="144" width="28" height="28" class="cell" />
+  <rect x="256" y="312" width="28" height="28" class="cell" />
+  <rect x="284" y="60" width="28" height="28" class="cell" />
+  <rect x="284" y="88" width="28" height="28" class="cell" />
+  <rect x="284" y="116" width="28" height="28" class="cell" />
+  <rect x="284" y="144" width="28" height="28" class="cell" />
+  <rect x="284" y="172" width="28" height="28" class="cell" />
+  <rect x="284" y="312" width="28" height="28" class="cell" />
+  <rect x="312" y="116" width="28" height="28" class="cell" />
+  <rect x="312" y="144" width="28" height="28" class="cell" />
+  <rect x="312" y="172" width="28" height="28" class="cell" />
+  <rect x="312" y="200" width="28" height="28" class="cell" />
+  <rect x="312" y="228" width="28" height="28" class="cell" />
+  <rect x="312" y="312" width="28" height="28" class="cell" />
+  <rect x="340" y="144" width="28" height="28" class="cell" />
+  <rect x="340" y="312" width="28" height="28" class="cell" />
+  <text x="46.0" y="158.0" class="cw-letter">P</text>
+  <text x="74.0" y="158.0" class="cw-letter">E</text>
+  <text x="214.0" y="130.0" class="cw-letter">F</text>
+  <text x="298.0" y="130.0" class="cw-letter">I</text>
+  <text x="326.0" y="130.0" class="cw-letter">L</text>
+  <text x="214.0" y="158.0" class="cw-letter">L</text>
+  <text x="298.0" y="158.0" class="cw-letter">S</text>
+  <text x="326.0" y="158.0" class="cw-letter">O</text>
+  <text x="158.0" y="242.0" class="cw-letter">O</text>
+  <text x="214.0" y="242.0" class="cw-letter">E</text>
+  <text x="158.0" y="326.0" class="cw-letter">H</text>
+  <text x="242.0" y="326.0" class="cw-letter">I</text>
+  <text x="158.0" y="354.0" class="cw-letter">I</text>
+  <text x="46.0" y="130.0" class="cw-num">1</text>
+  <text x="74.0" y="18.0" class="cw-num">2</text>
+  <text x="158.0" y="214.0" class="cw-num">3</text>
+  <text x="214.0" y="18.0" class="cw-num">4</text>
+  <text x="242.0" y="270.0" class="cw-num">5</text>
+  <text x="298.0" y="46.0" class="cw-num">6</text>
+  <text x="326.0" y="102.0" class="cw-num">7</text>
+  <text x="102.0" y="130.0" class="cw-num">8</text>
+  <text x="18.0" y="158.0" class="cw-num">9</text>
+  <text x="102.0" y="242.0" class="cw-num">10</text>
+  <text x="130.0" y="326.0" class="cw-num">11</text>
+  <text x="46.0" y="354.0" class="cw-num">12</text>
+</svg>

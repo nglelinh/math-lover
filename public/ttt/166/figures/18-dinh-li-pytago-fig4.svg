@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 225" width="220" height="225">
+  <rect width="220" height="225" fill="#ffffff"/>
+  <line x1="25" y1="195" x2="195" y2="195" stroke="#0b77b7" stroke-width="1.6"/>
+  <line x1="110" y1="35" x2="110" y2="195" stroke="#333" stroke-width="3"/>
+  <!-- Antenna top -->
+  <line x1="88" y1="35" x2="142" y2="22" stroke="#333" stroke-width="2"/>
+  <line x1="95" y1="22" x2="95" y2="44" stroke="#333" stroke-width="1.5"/>
+  <line x1="118" y1="18" x2="118" y2="38" stroke="#333" stroke-width="1.5"/>
+  <line x1="136" y1="14" x2="136" y2="32" stroke="#333" stroke-width="1.5"/>
+  <!-- Guy wires -->
+  <line x1="110" y1="42" x2="65" y2="195" stroke="#0b77b7" stroke-width="1.5"/>
+  <line x1="110" y1="42" x2="155" y2="195" stroke="#0b77b7" stroke-width="1.5"/>
+  <text x="68" y="122" font-family="sans-serif" font-size="13" fill="#111">11 m</text>
+  <text x="122" y="213" font-family="sans-serif" font-size="13" fill="#111">2 m</text>
+</svg>

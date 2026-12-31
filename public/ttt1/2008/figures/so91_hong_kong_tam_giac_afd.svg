@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" width="220" height="170">
+  <rect width="220" height="170" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.8" fill="none" stroke-linejoin="round">
+    <polygon points="95,22 30,145 190,145" fill="#f8fafc"/>
+    <line x1="95" y1="22" x2="110" y2="145"/>
+    <!-- F is 1/3 down from A to E: (100, 63) -->
+    <!-- Line from B(30,145) through F(100,63) hits AC at D: ~ (124, 59) -->
+    <line x1="30" y1="145" x2="124" y2="59"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">
+    <text x="95" y="16" text-anchor="middle">A</text>
+    <text x="20" y="158">B</text>
+    <text x="110" y="160" text-anchor="middle">E</text>
+    <text x="192" y="158">C</text>
+    <text x="130" y="56">D</text>
+    <text x="106" y="75">F</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 275" width="310" height="275">
+<rect x="0" y="0" width="310" height="275" fill="#ffffff"/>
+<line x1="55.14" y1="112.55" x2="155.00" y2="40.00" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="155.00" y1="40.00" x2="254.86" y2="112.55" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="254.86" y1="112.55" x2="216.72" y2="229.95" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="216.72" y1="229.95" x2="93.28" y2="229.95" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="93.28" y1="229.95" x2="55.14" y2="112.55" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="55.14" cy="112.55" r="2.4" fill="#0f172a"/>
+<circle cx="155.00" cy="40.00" r="2.4" fill="#0f172a"/>
+<circle cx="254.86" cy="112.55" r="2.4" fill="#0f172a"/>
+<circle cx="216.72" cy="229.95" r="2.4" fill="#0f172a"/>
+<circle cx="93.28" cy="229.95" r="2.4" fill="#0f172a"/>
+<text x="35.14" y="118.55" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">A</text>
+<text x="149.00" y="28.00" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">B</text>
+<text x="264.86" y="118.55" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">C</text>
+<text x="222.72" y="245.95" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">D</text>
+<text x="75.28" y="245.95" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">E</text>
+</svg>

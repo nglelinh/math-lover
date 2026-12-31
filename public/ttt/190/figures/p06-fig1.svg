@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 175" width="420" height="175">
+  <style>
+    .hdr { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .tri { fill: none; stroke: #0284c7; stroke-width: 1.8; stroke-linejoin: round; }
+    .tick { stroke: #0284c7; stroke-width: 1.5; }
+  </style>
+  <rect x="2" y="2" width="416" height="171" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="2" y="2" width="416" height="28" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="210" y="16" class="hdr">With respect to sides</text>
+  <line x1="140" y1="30" x2="140" y2="173" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="280" y1="30" x2="280" y2="173" stroke="#0284c7" stroke-width="1.2"/>
+
+  <!-- Scalene -->
+  <polygon points="16,120 96,56 122,120" class="tri"/>
+  <text x="44" y="82" class="lbl">14</text>
+  <text x="122" y="84" class="lbl">10</text>
+  <text x="70" y="110" class="lbl">13</text>
+  <text x="71" y="143" class="lbl">Scalene</text>
+  <text x="71" y="160" class="lbl">triangle</text>
+
+  <!-- Isosceles -->
+  <polygon points="160,120 210,42 260,120" class="tri"/>
+  <line x1="179" y1="78" x2="191" y2="85" class="tick"/>
+  <line x1="241" y1="78" x2="229" y2="85" class="tick"/>
+  <path d="M 176,120 A 16,16 0 0 0 169,106" fill="none" stroke="#0284c7" stroke-width="1.3"/>
+  <path d="M 244,120 A 16,16 0 0 1 251,106" fill="none" stroke="#0284c7" stroke-width="1.3"/>
+  <text x="210" y="143" class="lbl">Isosceles</text>
+  <text x="210" y="160" class="lbl">triangle</text>
+
+  <!-- Equilateral -->
+  <polygon points="300,120 350,42 400,120" class="tri"/>
+  <line x1="319" y1="78" x2="331" y2="85" class="tick"/>
+  <line x1="381" y1="78" x2="369" y2="85" class="tick"/>
+  <line x1="350" y1="113" x2="350" y2="127" class="tick"/>
+  <path d="M 316,120 A 16,16 0 0 0 309,106" fill="none" stroke="#0284c7" stroke-width="1.3"/>
+  <path d="M 384,120 A 16,16 0 0 1 391,106" fill="none" stroke="#0284c7" stroke-width="1.3"/>
+  <path d="M 341,56 A 16,16 0 0 0 359,56" fill="none" stroke="#0284c7" stroke-width="1.3"/>
+  <text x="350" y="143" class="lbl">Equilateral</text>
+  <text x="350" y="160" class="lbl">triangle</text>
+</svg>

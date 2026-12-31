@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" width="300" height="240">
+  <rect width="300" height="240" fill="#ffffff"/>
+  <g stroke="#0077b6" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="150.0,25.0 25.0,215.0 275.0,215.0"/>
+    <path d="M 25.0 215.0 A 125.8 125.8 0 0 1 275.0 215.0"/>
+    <path d="M 150.0 25.0 A 152.5 152.5 0 0 1 25.0 215.0"/>
+    <line x1="150.0" y1="25.0" x2="150.0" y2="215.0"/>
+    <line x1="25.0" y1="215.0" x2="212.5" y2="120.0"/>
+    <line x1="25.0" y1="215.0" x2="150.0" y2="103.4"/>
+    <line x1="150.0" y1="25.0" x2="111.1" y2="171.4"/>
+    <line x1="275.0" y1="215.0" x2="122.7" y2="127.8"/>
+    <line x1="150.0" y1="215.0" x2="111.1" y2="171.4"/>
+    <line x1="150.0" y1="215.0" x2="212.5" y2="120.0"/>
+    <line x1="212.5" y1="120.0" x2="198.8" y2="171.4"/>
+    <line x1="150.0" y1="215.0" x2="198.8" y2="171.4"/>
+  </g>
+  <g font-family="serif" font-size="14" fill="#111111" text-anchor="middle">
+    <text x="150.0" y="17.0">A</text>
+    <text x="17.0" y="229.0">B</text>
+    <text x="150.0" y="231.0">M</text>
+    <text x="283.0" y="229.0">C</text>
+    <text x="222.5" y="116.0">D</text>
+    <text x="159.0" y="117.4">E</text>
+    <text x="112.7" y="129.8">I</text>
+    <text x="101.1" y="169.4">F</text>
+    <text x="160.6" y="162.8">K</text>
+    <text x="202.8" y="187.4">N</text>
+  </g>
+</svg>

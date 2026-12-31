@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="260" height="225">
+  <style>
+    .grid { stroke: #1a7a9e; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #111; }
+    .sub { font-family: "Times New Roman", serif; font-size: 10px; font-style: normal; fill: #111; }
+    .dots { font-family: "Times New Roman", serif; font-size: 15px; fill: #111; }
+  </style>
+  <rect x="65" y="18" width="165" height="165" class="grid"/>
+  <line x1="65" y1="45" x2="230" y2="45" class="grid"/>
+  <line x1="65" y1="72" x2="230" y2="72" class="grid"/>
+  <line x1="65" y1="156" x2="230" y2="156" class="grid"/>
+  <line x1="92" y1="18" x2="92" y2="183" class="grid"/>
+  <line x1="119" y1="18" x2="119" y2="183" class="grid"/>
+  <line x1="203" y1="18" x2="203" y2="183" class="grid"/>
+  <text x="44" y="36" class="lbl">x<tspan dy="4" class="sub">1</tspan></text>
+  <text x="44" y="63" class="lbl">x<tspan dy="4" class="sub">2</tspan></text>
+  <text x="50" y="96" class="dots">.</text>
+  <text x="50" y="112" class="dots">.</text>
+  <text x="50" y="128" class="dots">.</text>
+  <text x="28" y="174" class="lbl">x<tspan dy="4" class="sub">2015</tspan></text>
+  <text x="72" y="202" class="lbl">y<tspan dy="4" class="sub">1</tspan></text>
+  <text x="99" y="202" class="lbl">y<tspan dy="4" class="sub">2</tspan></text>
+  <text x="145" y="202" class="dots">. . . .</text>
+  <text x="200" y="202" class="lbl">y<tspan dy="4" class="sub">2015</tspan></text>
+</svg>

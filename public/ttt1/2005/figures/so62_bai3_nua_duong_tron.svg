@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 190" width="210" height="190">
+  <rect width="210" height="190" fill="#ffffff"/>
+  <!-- O=(165,155), A=(165,25), B=(35,155), R=130 -->
+  <!-- Semicircle on OA: center (165,90), r=65, left half -->
+  <!-- Semicircle on OB: center (100,155), r=65, top half -->
+  <!-- Intersection of two semicircles is (100, 90) -->
+  <!-- Shaded regions: (1) outer crescent inside quarter-circle outside both semicircles? Look at PNG: shaded is top-right crescent? No, top semicircle inside quarter-circle minus bottom semicircle? Wait: look at page-344.png! -->
+  <!-- In page-344.png: the lens overlap (from (165,155) to (100,90)) is WHITE, the outer crescent between quarter circle AB and the two semicircles is SHADED, AND the two non-overlapping parts of the semicircles: wait - bottom-left part of OB semicircle is SHADED, top-right part of OA semicircle is SHADED? Let's look closely at page-344.png! -->
+  <!-- In page-344.png: -->
+  <!-- 1) Between quarter-circle arc AB and outer arcs of the two semicircles: top-left is WHITE! Wait: the top-right crescent (between OA semicircle and quarter-circle AB) is SHADED? No! Look at the semicircle on OA: its right side is OA (vertical). Its left arc goes from O(165,155) through (100,90) to A(165,25). Inside that semicircle: the bottom-left overlap lens is WHITE, and the upper part is SHADED! -->
+  <!-- And inside semicircle on OB: its bottom is OB (horizontal), its top arc goes from O(165,155) through (100,90) to B(35,155). The right overlap lens is WHITE, and the left part is SHADED! -->
+  <!-- Wait: the region between the quarter circle arc AB and the two semicircles is WHITE! Let's re-verify: in page-344.png, the crescent between the quarter-circle AB and the two semicircles is WHITE! Wait no: the quarter-circle arc goes from A to B. Above (100,90) to the left of OA semicircle is WHITE, and the shaded parts are the two semi-crescents inside the semicircles? YES! Look at A and B: the shaded part touches A and OA, and touches B and OB, while the lens between O and (100,90) is WHITE, and the outer region touching the arc AB is WHITE! -->
+  <path d="M 165,155 A 65,65 0 0,1 165,25 A 65,65 0 0,0 100,90 A 65,65 0 0,1 165,155 Z" fill="#9ca3af"/>
+  <path d="M 165,155 A 65,65 0 0,0 35,155 A 65,65 0 0,1 100,90 A 65,65 0 0,0 165,155 Z" fill="#9ca3af"/>
+  <g stroke="#111827" stroke-width="1.6" fill="none">
+    <path d="M 35,155 A 130,130 0 0,1 165,25 L 165,155 Z"/>
+    <path d="M 165,155 A 65,65 0 0,1 165,25"/>
+    <path d="M 165,155 A 65,65 0 0,0 35,155"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#111827">
+    <text x="172" y="25" font-weight="bold">A</text>
+    <text x="20" y="170" font-weight="bold">B</text>
+    <text x="165" y="174" font-weight="bold" text-anchor="middle">O</text>
+    <text x="173" y="95">3 cm</text>
+    <text x="100" y="174" text-anchor="middle">3 cm</text>
+  </g>
+</svg>

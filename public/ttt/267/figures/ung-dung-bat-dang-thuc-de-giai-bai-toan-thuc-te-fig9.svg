@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 225" width="280" height="225">
+  <style>
+    .axis { stroke: #880e4f; stroke-width: 1.4; fill: none; }
+    .curve { stroke: #880e4f; stroke-width: 1.6; fill: none; }
+    .rect { stroke: #880e4f; stroke-width: 1.3; fill: none; }
+    .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; font-style: italic; fill: #111; }
+    .num { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111; }
+  </style>
+  <!-- Axes -->
+  <line x1="30" y1="45" x2="252" y2="45" class="axis"/>
+  <polyline points="245,41 252,45 245,49" class="axis"/>
+  <line x1="140" y1="212" x2="140" y2="18" class="axis"/>
+  <polyline points="136,25 140,18 144,25" class="axis"/>
+  <text x="242" y="62" class="lbl">x</text>
+  <text x="148" y="25" class="lbl">y</text>
+  <!-- Parabola -->
+  <polyline points="47.6,209.6 51.8,194.9 56.0,181.0 60.2,167.7 64.4,155.2 68.6,143.3 72.8,132.0 77.0,121.5 81.2,111.6 85.4,102.5 89.6,94.0 93.8,86.1 98.0,79.0 102.2,72.5 106.4,66.8 110.6,61.7 114.8,57.2 119.0,53.5 123.2,50.4 127.4,48.1 131.6,46.4 135.8,45.3 140.0,45.0 144.2,45.3 148.4,46.4 152.6,48.1 156.8,50.4 161.0,53.5 165.2,57.2 169.4,61.7 173.6,66.8 177.8,72.5 182.0,79.0 186.2,86.1 190.4,94.0 194.6,102.5 198.8,111.6 203.0,121.5 207.2,132.0 211.4,143.3 215.6,155.2 219.8,167.7 224.0,181.0 228.2,194.9 232.4,209.6" class="curve"/>
+  <!-- Rectangle ABCD -->
+  <rect x="91.5" y="90.3" width="97.0" height="90.7" class="rect"/>
+  <!-- Axis numbers -->
+  <text x="48" y="61" class="num">-2</text>
+  <text x="90" y="61" class="num">-1</text>
+  <text x="178" y="61" class="num">1</text>
+  <text x="220" y="61" class="num">2</text>
+  <text x="122" y="83" class="num">-1</text>
+  <text x="122" y="117" class="num">-2</text>
+  <text x="122" y="151" class="num">-3</text>
+  <text x="122" y="185" class="num">-4</text>
+  <!-- Vertices A, B, C, D -->
+  <text x="77.5" y="95.3" class="lbl">B</text>
+  <text x="194.5" y="95.3" class="lbl">C</text>
+  <text x="79.5" y="197.0" class="lbl">A</text>
+  <text x="192.5" y="197.0" class="lbl">D</text>
+</svg>

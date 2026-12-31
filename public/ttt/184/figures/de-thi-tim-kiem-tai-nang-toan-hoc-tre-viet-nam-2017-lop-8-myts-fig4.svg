@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 232" width="295" height="232">
+<style>
+  .line { stroke: #1e293b; stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #475569; stroke-width: 1.0; fill: none; }
+  .dash { stroke: #334155; stroke-width: 1.2; fill: none; stroke-dasharray: 4 3; }
+  .grid { stroke: #cbd5e1; stroke-width: 0.8; fill: none; }
+  .lbl { font-family: "Times New Roman", Georgia, serif; font-size: 14px; fill: #111827; font-style: italic; }
+  .lbl-rm { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 13px; fill: #111827; }
+  .lbl-num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 15px; font-weight: 500; fill: #111827; }
+  .lbl-sm { font-family: "Times New Roman", Georgia, serif; font-size: 11px; fill: #111827; }
+</style>
+<rect width="295" height="232" fill="#ffffff"/>
+<rect x="38.0" y="36.0" width="187.2" height="172.8" class="line"/>
+<path d="M 38.0,36.0 A 93.6,93.6 0 0 0 225.2,36.0" class="line"/>
+<path d="M 38.0,208.8 A 93.6,93.6 0 0 1 225.2,208.8" class="line"/>
+<line x1="95.6" y1="122.4" x2="167.6" y2="122.4" class="thin"/>
+<text x="131.6" y="126.4" text-anchor="middle" class="lbl-rm" style="fill:#111827">? cm</text>
+<text x="24.0" y="40.0" class="lbl">A</text>
+<text x="231.2" y="40.0" class="lbl">B</text>
+<text x="231.2" y="220.8" class="lbl">C</text>
+<text x="24.0" y="220.8" class="lbl">D</text>
+<text x="131.6" y="26.0" text-anchor="middle" class="lbl-rm">104 cm</text>
+<text x="237.2" y="126.4" class="lbl-rm">96 cm</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 130" width="250" height="130">
+  <rect width="250" height="130" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.6" fill="#f8fafc">
+    <rect x="20" y="15" width="210" height="100"/>
+    <!-- Horizontal split at y=85 (70px top, 30px bottom) -->
+    <line x1="20" y1="85" x2="230" y2="85"/>
+    <!-- 7 vertical strips -->
+    <line x1="50" y1="15" x2="50" y2="85"/>
+    <line x1="80" y1="15" x2="80" y2="85"/>
+    <line x1="110" y1="15" x2="110" y2="85"/>
+    <line x1="140" y1="15" x2="140" y2="85"/>
+    <line x1="170" y1="15" x2="170" y2="85"/>
+    <line x1="200" y1="15" x2="200" y2="85"/>
+    <!-- 3 horizontal strips -->
+    <line x1="90" y1="85" x2="90" y2="115"/>
+    <line x1="160" y1="85" x2="160" y2="115"/>
+  </g>
+</svg>

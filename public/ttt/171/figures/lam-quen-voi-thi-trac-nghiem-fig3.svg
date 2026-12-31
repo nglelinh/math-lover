@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220">
+  <rect width="280" height="220" fill="#fff"/>
+  <g stroke="#008BB0" stroke-width="1.7" fill="none">
+    <circle cx="140" cy="110" r="80"/>
+    <line x1="60" y1="110" x2="220" y2="110"/>
+    <line x1="60" y1="110" x2="180" y2="40.7"/>
+    <line x1="220" y1="110" x2="180" y2="40.7"/>
+  </g>
+  <circle cx="140" cy="110" r="2.5" fill="#008BB0"/>
+  <g font-family="DejaVu Serif, Georgia, serif" font-size="15" fill="#111">
+    <text x="42" y="115">A</text>
+    <text x="226" y="115">B</text>
+    <text x="184" y="34">C</text>
+    <text x="134" y="128">O</text>
+    <text x="96" y="126">1</text>
+  </g>
+</svg>

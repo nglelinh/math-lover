@@ -1,0 +1,11 @@
+{% assign lesson_config = site.data.vi_interactive_lessons[page.path] %}
+{% if lesson_config %}
+{% include vi-interactive-block.html config=lesson_config title="Trạm khám phá tương tác" %}
+{% if lesson_config.extras %}
+  {% for extra in lesson_config.extras %}
+    {% include vi-interactive-block.html config=extra title=extra.title %}
+  {% endfor %}
+{% endif %}
+{% else %}
+<!-- Missing Vietnamese interactive config for {{ page.path }} -->
+{% endif %}

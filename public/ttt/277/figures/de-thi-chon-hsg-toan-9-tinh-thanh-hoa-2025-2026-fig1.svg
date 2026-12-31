@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210">
+  <style>
+    .line { stroke: #1a1a1a; stroke-width: 1.4; fill: none; }
+    .circle { stroke: #1a1a1a; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; fill: #1a1a1a; }
+    .pt { fill: #1a1a1a; }
+  </style>
+  <!-- Line d -->
+  <line class="line" x1="25" y1="40.0" x2="295" y2="40.0" />
+  <!-- Circles A and B -->
+  <circle class="circle" cx="85.0" cy="140.0" r="25.0" />
+  <circle class="circle" cx="235.0" cy="140.0" r="50.0" />
+  <!-- Segments HA, KB, AB, MN, MP -->
+  <line class="line" x1="85.0" y1="40.0" x2="85.0" y2="140.0" />
+  <line class="line" x1="235.0" y1="40.0" x2="235.0" y2="140.0" />
+  <line class="line" x1="85.0" y1="140.0" x2="235.0" y2="140.0" />
+  <line class="line" x1="148.0" y1="40.0" x2="98.3" y2="118.8" />
+  <line class="line" x1="148.0" y1="40.0" x2="202.2" y2="102.3" />
+
+  <!-- Points -->
+  <circle class="pt" cx="85.0" cy="40.0" r="2.2" />
+  <circle class="pt" cx="148.0" cy="40.0" r="2.2" />
+  <circle class="pt" cx="235.0" cy="40.0" r="2.2" />
+  <circle class="pt" cx="85.0" cy="140.0" r="2.2" />
+  <circle class="pt" cx="235.0" cy="140.0" r="2.2" />
+  <circle class="pt" cx="98.3" cy="118.8" r="2.2" />
+  <circle class="pt" cx="202.2" cy="102.3" r="2.2" />
+
+  <!-- Labels -->
+  <text class="lbl" x="80.0" y="30.0">H</text>
+  <text class="lbl" x="142.0" y="30.0">M</text>
+  <text class="lbl" x="230.0" y="30.0">K</text>
+  <text class="lbl" x="276" y="30.0">d</text>
+  <text class="lbl" x="71.0" y="153.0">A</text>
+  <text class="lbl" x="242.0" y="146.0">B</text>
+  <text class="lbl" x="85.3" y="114.8">N</text>
+  <text class="lbl" x="188.2" y="110.3">P</text>
+  <text class="lbl" x="43.0" y="94.0">40 m</text>
+  <text class="lbl" x="144.0" y="158.0">60 m</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 180" width="210" height="180">
+  <rect width="210" height="180" fill="#ffffff"/>
+  <!-- P=(105,25), Q=(40,145), R=(170,145) -->
+  <!-- U = 1/3 PQ = (83.3, 65), V = 2/3 PQ = (61.7, 105) -->
+  <!-- W = 1/3 QR = (83.3, 145), X = 2/3 QR = (126.7, 145) -->
+  <!-- Z = 1/3 PR = (126.7, 65), Y = 2/3 PR = (148.3, 105) -->
+  <polygon points="83.3,65 83.3,145 126.7,145 148.3,105" fill="#9ca3af" stroke="#111827" stroke-width="1.6"/>
+  <polygon points="105,25 40,145 170,145" fill="none" stroke="#111827" stroke-width="1.8" stroke-linejoin="round"/>
+  <g fill="#111827">
+    <circle cx="83.3" cy="65" r="2.5"/><circle cx="61.7" cy="105" r="2.5"/>
+    <circle cx="83.3" cy="145" r="2.5"/><circle cx="126.7" cy="145" r="2.5"/>
+    <circle cx="126.7" cy="65" r="2.5"/><circle cx="148.3" cy="105" r="2.5"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">
+    <text x="105" y="18" text-anchor="middle">P</text>
+    <text x="68" y="65">U</text><text x="46" y="108">V</text>
+    <text x="26" y="160">Q</text><text x="83" y="162" text-anchor="middle">W</text><text x="127" y="162" text-anchor="middle">X</text><text x="176" y="160">R</text>
+    <text x="134" y="65">Z</text><text x="156" y="108">Y</text>
+  </g>
+</svg>

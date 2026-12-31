@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 230" width="230" height="230">
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .label { font-family: "Times New Roman", Georgia, serif; font-size: 15px; fill: #111827; }
+    .label-sm { font-family: "Times New Roman", Georgia, serif; font-size: 13px; fill: #111827; }
+    .chess-piece { font-family: "DejaVu Sans", "Segoe UI Symbol", Arial, sans-serif; font-size: 24px; text-anchor: middle; dominant-baseline: central; fill: #111827; }
+    .chess-coord { font-family: "Times New Roman", Georgia, serif; font-size: 13px; text-anchor: middle; dominant-baseline: central; fill: #111827; }
+  </style>
+  <polygon points="115.0,27.0 162.6,41.0 195.0,78.4 202.1,127.5 181.5,172.6 139.8,199.4 90.2,199.4 48.5,172.6 27.9,127.5 35.0,78.4 67.4,41.0" class="line" />
+  <text x="110.0" y="17.0" class="label">E</text>
+  <text x="189.5" y="182.6" class="label">C</text>
+  <text x="137.8" y="217.4" class="label">B</text>
+  <text x="82.2" y="217.4" class="label">A</text>
+  <text x="30.5" y="182.6" class="label">D</text>
+</svg>

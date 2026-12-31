@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" width="340" height="210" style="background:#ffffff;font-family:'Times New Roman',serif;">
+  <line x1="120.00" y1="35.00" x2="45.00" y2="175.00" stroke="#0072b2" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="45.00" y1="175.00" x2="295.00" y2="175.00" stroke="#0072b2" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="295.00" y1="175.00" x2="120.00" y2="35.00" stroke="#0072b2" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="195.00" y1="175.00" x2="90.00" y2="91.00" stroke="#0072b2" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="195.00" y1="175.00" x2="225.00" y2="119.00" stroke="#0072b2" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="120.00" cy="35.00" r="2.6" fill="#1a202c"/>
+  <circle cx="45.00" cy="175.00" r="2.6" fill="#1a202c"/>
+  <circle cx="295.00" cy="175.00" r="2.6" fill="#1a202c"/>
+  <circle cx="90.00" cy="91.00" r="2.6" fill="#1a202c"/>
+  <circle cx="225.00" cy="119.00" r="2.6" fill="#1a202c"/>
+  <circle cx="195.00" cy="175.00" r="2.6" fill="#1a202c"/>
+  <text x="120.00" y="25.00" font-size="16" text-anchor="middle" fill="#1a202c" style="">A</text>
+  <text x="33.00" y="191.00" font-size="16" text-anchor="middle" fill="#1a202c" style="">B</text>
+  <text x="307.00" y="191.00" font-size="16" text-anchor="middle" fill="#1a202c" style="">C</text>
+  <text x="76.00" y="89.00" font-size="16" text-anchor="middle" fill="#1a202c" style="">D</text>
+  <text x="239.00" y="115.00" font-size="16" text-anchor="middle" fill="#1a202c" style="">E</text>
+  <text x="195.00" y="193.00" font-size="16" text-anchor="middle" fill="#1a202c" style="">M</text>
+</svg>

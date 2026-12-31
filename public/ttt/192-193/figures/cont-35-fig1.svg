@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 210">
+  <rect width="225" height="210" fill="none"/>
+  <g stroke="#0088cc" stroke-width="1.5" fill="none" stroke-linejoin="round">
+    <polygon points="110.0,28.0 42.0,185.0 178.0,185.0"/>
+    <line x1="110.0" y1="28.0" x2="86.0" y2="130.0"/>
+    <line x1="110.0" y1="28.0" x2="134.0" y2="130.0"/>
+    <line x1="42.0" y1="185.0" x2="86.0" y2="130.0"/>
+    <line x1="178.0" y1="185.0" x2="134.0" y2="130.0"/>
+    <line x1="86.0" y1="130.0" x2="134.0" y2="130.0"/>
+    <line x1="110.0" y1="28.0" x2="183.5" y2="138.6"/>
+    <line x1="134.0" y1="130.0" x2="168.0" y2="115.3"/>
+    <line x1="178.0" y1="185.0" x2="168.0" y2="115.3"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" fill="#0f172a">
+    <text x="105.0" y="20.0">A</text>
+    <text x="36.0" y="203.0">B</text>
+    <text x="175.0" y="203.0">C</text>
+    <text x="80.0" y="146.0">P</text>
+    <text x="129.0" y="146.0">Q</text>
+    <text x="174.0" y="113.3">R</text>
+    <text x="188.5" y="142.6">x</text>
+  </g>
+</svg>

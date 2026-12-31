@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 315" width="380" height="315">
+  <defs>
+    <marker id="ax3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <style>
+      .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 11px; fill: #0f172a; }
+      .axlbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #0f172a; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="380" height="315" rx="8" fill="#ffffff"/>
+
+  <!-- Axes -->
+  <line x1="90" y1="275" x2="360" y2="275" stroke="#0284c7" stroke-width="1.8" marker-end="url(#ax3)"/>
+  <line x1="90" y1="275" x2="90" y2="14" stroke="#0284c7" stroke-width="1.8" marker-end="url(#ax3)"/>
+
+  <!-- Y ticks & labels -->
+  <line x1="86" y1="255.0" x2="94" y2="255.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="86" y1="235.0" x2="94" y2="235.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="86" y1="215.0" x2="94" y2="215.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="86" y1="195.0" x2="94" y2="195.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="86" y1="175.0" x2="94" y2="175.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="86" y1="155.0" x2="94" y2="155.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="86" y1="135.0" x2="94" y2="135.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="86" y1="115.0" x2="94" y2="115.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="86" y1="95.0" x2="94" y2="95.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="86" y1="75.0" x2="94" y2="75.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="86" y1="55.0" x2="94" y2="55.0" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="86" y1="35.0" x2="94" y2="35.0" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="80" y="259.0" class="lbl" text-anchor="end">10000</text>
+  <text x="80" y="239.0" class="lbl" text-anchor="end">20000</text>
+  <text x="80" y="219.0" class="lbl" text-anchor="end">30000</text>
+  <text x="80" y="199.0" class="lbl" text-anchor="end">40000</text>
+  <text x="80" y="179.0" class="lbl" text-anchor="end">50000</text>
+  <text x="80" y="159.0" class="lbl" text-anchor="end">60000</text>
+  <text x="80" y="139.0" class="lbl" text-anchor="end">70000</text>
+  <text x="80" y="119.0" class="lbl" text-anchor="end">80000</text>
+  <text x="80" y="99.0" class="lbl" text-anchor="end">90000</text>
+  <text x="80" y="79.0" class="lbl" text-anchor="end">100000</text>
+  <text x="80" y="59.0" class="lbl" text-anchor="end">110000</text>
+  <text x="80" y="39.0" class="lbl" text-anchor="end">120000</text>
+
+  <!-- X ticks & labels -->
+  <line x1="112.0" y1="271" x2="112.0" y2="279" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="134.0" y1="271" x2="134.0" y2="279" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="156.0" y1="271" x2="156.0" y2="279" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="178.0" y1="271" x2="178.0" y2="279" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="200.0" y1="271" x2="200.0" y2="279" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="222.0" y1="271" x2="222.0" y2="279" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="244.0" y1="271" x2="244.0" y2="279" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="266.0" y1="271" x2="266.0" y2="279" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="288.0" y1="271" x2="288.0" y2="279" stroke="#0284c7" stroke-width="1.4"/>
+  <line x1="310.0" y1="271" x2="310.0" y2="279" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="112.0" y="295" class="lbl" text-anchor="middle">1</text>
+  <text x="134.0" y="295" class="lbl" text-anchor="middle">2</text>
+  <text x="156.0" y="295" class="lbl" text-anchor="middle">3</text>
+  <text x="178.0" y="295" class="lbl" text-anchor="middle">4</text>
+  <text x="200.0" y="295" class="lbl" text-anchor="middle">5</text>
+  <text x="222.0" y="295" class="lbl" text-anchor="middle">6</text>
+  <text x="244.0" y="295" class="lbl" text-anchor="middle">7</text>
+  <text x="266.0" y="295" class="lbl" text-anchor="middle">8</text>
+  <text x="288.0" y="295" class="lbl" text-anchor="middle">9</text>
+  <text x="310.0" y="295" class="lbl" text-anchor="middle">10</text>
+
+  <!-- Origin -->
+  <text x="80" y="292" class="lbl" text-anchor="end">0</text>
+
+  <!-- Axis titles -->
+  <text x="102" y="28" class="axlbl">V</text>
+  <text x="348" y="264" class="axlbl">t</text>
+
+  <!-- Exponential curve V = 2000 * 1.5^t -->
+  <polyline points="90.0,271.0 92.2,270.8 94.4,270.7 96.6,270.5 98.8,270.3 101.0,270.1 103.2,269.9 105.4,269.7 107.6,269.5 109.8,269.2 112.0,269.0 114.2,268.8 116.4,268.5 118.6,268.2 120.8,267.9 123.0,267.7 125.2,267.3 127.4,267.0 129.6,266.7 131.8,266.4 134.0,266.0 136.2,265.6 138.4,265.2 140.6,264.8 142.8,264.4 145.0,264.0 147.2,263.5 149.4,263.0 151.6,262.6 153.8,262.0 156.0,261.5 158.2,260.9 160.4,260.4 162.6,259.8 164.8,259.1 167.0,258.5 169.2,257.8 171.4,257.1 173.6,256.3 175.8,255.6 178.0,254.8 180.2,253.9 182.4,253.0 184.6,252.1 186.8,251.2 189.0,250.2 191.2,249.2 193.4,248.1 195.6,247.0 197.8,245.8 200.0,244.6 202.2,243.4 204.4,242.1 206.6,240.7 208.8,239.3 211.0,237.8 213.2,236.3 215.4,234.7 217.6,233.0 219.8,231.2 222.0,229.4 224.2,227.6 226.4,225.6 228.6,223.5 230.8,221.4 233.0,219.2 235.2,216.9 237.4,214.5 239.6,212.0 241.8,209.4 244.0,206.7 246.2,203.8 248.4,200.9 250.6,197.8 252.8,194.6 255.0,191.3 257.2,187.8 259.4,184.2 261.6,180.5 263.8,176.6 266.0,172.5 268.2,168.2 270.4,163.8 272.6,159.2 274.8,154.4 277.0,149.4 279.2,144.2 281.4,138.8 283.6,133.2 285.8,127.3 288.0,121.2 290.2,114.9 292.4,108.2 294.6,101.3 296.8,94.2 299.0,86.7 301.2,78.9 303.4,70.8 305.6,62.3 307.8,53.5 310.0,44.3 312.2,34.8 314.4,24.9" fill="none" stroke="#0369a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

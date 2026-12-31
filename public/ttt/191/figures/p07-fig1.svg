@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 168" width="245" height="168">
+  <style>
+    .seg { stroke: #0088cc; stroke-width: 1.5; fill: none; }
+    .lbl { font-family: 'Arial', sans-serif; font-size: 13px; fill: #111; }
+  </style>
+  <line x1="32.0" y1="26.0" x2="212.0" y2="26.0" class="seg"/>
+  <line x1="212.0" y1="26.0" x2="212.0" y2="142.0" class="seg"/>
+  <line x1="212.0" y1="142.0" x2="32.0" y2="142.0" class="seg"/>
+  <line x1="32.0" y1="142.0" x2="32.0" y2="26.0" class="seg"/>
+  <line x1="32.0" y1="72.0" x2="212.0" y2="72.0" class="seg"/>
+  <line x1="32.0" y1="72.0" x2="212.0" y2="26.0" class="seg"/>
+  <line x1="32.0" y1="72.0" x2="212.0" y2="142.0" class="seg"/>
+  <line x1="212.0" y1="26.0" x2="122.0" y2="107.0" class="seg"/>
+  <line x1="212.0" y1="142.0" x2="167.0" y2="66.5" class="seg"/>
+  <line x1="212.0" y1="26.0" x2="189.5" y2="104.2" class="seg"/>
+  <line x1="212.0" y1="142.0" x2="200.8" y2="65.1" class="seg"/>
+  <text x="26.0" y="18.0" class="lbl">A</text>
+  <text x="208.0" y="18.0" class="lbl">B</text>
+  <text x="208.0" y="158.0" class="lbl">C</text>
+  <text x="26.0" y="158.0" class="lbl">D</text>
+  <text x="17.0" y="77.0" class="lbl">E</text>
+  <text x="218.0" y="77.0" class="lbl">M</text>
+  <text x="112.0" y="123.0" class="lbl">F</text>
+  <text x="155.0" y="60.5" class="lbl">G</text>
+  <text x="175.5" y="114.2" class="lbl">H</text>
+  <text x="203.8" y="59.1" class="lbl">I</text>
+</svg>

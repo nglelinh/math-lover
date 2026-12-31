@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 235" width="330" height="235">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+    .fill-l { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 17px; fill: #0f172a; }
+    .lbl-i { font-family: 'Times New Roman', serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 17px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+
+  <!-- A=(80,205), B=(230,205), C=(305,85), D=(105,30), E=(30,75) -->
+  <!-- M=(155,205), P=(267.5,145), N=(205,57.5), Q=(67.5,52.5) -->
+  <!-- K mid QP=(167.5,98.75), L mid MN=(180,131.25) -->
+  <polygon points="80,205 230,205 305,85 105,30 30,75" class="line"/>
+  <line x1="155" y1="205" x2="205" y2="57.5" class="thin"/>
+  <line x1="67.5" y1="52.5" x2="267.5" y2="145" class="thin"/>
+  <line x1="167.5" y1="98.75" x2="180" y2="131.25" class="thin"/>
+  <text x="72" y="224" class="lbl">A</text>
+  <text x="148" y="224" class="lbl">M</text>
+  <text x="228" y="224" class="lbl">B</text>
+  <text x="275" y="156" class="lbl">P</text>
+  <text x="312" y="88" class="lbl">C</text>
+  <text x="206" y="48" class="lbl">N</text>
+  <text x="98" y="22" class="lbl">D</text>
+  <text x="52" y="48" class="lbl">Q</text>
+  <text x="12" y="80" class="lbl">E</text>
+  <text x="166" y="90" class="lbl">K</text>
+  <text x="186" y="142" class="lbl">L</text>
+
+</svg>

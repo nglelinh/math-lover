@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 365" width="640" height="365">
+  <style>
+    .cell { fill: #ffffff; stroke: #0284c7; stroke-width: 1.8; }
+    .num { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 20px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .qmark { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 22px; font-weight: bold; fill: #0284c7; text-anchor: middle; dominant-baseline: central; }
+    .lbl { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 18px; font-weight: bold; fill: #0f172a; text-anchor: middle; }
+  </style>
+  <rect x="0" y="0" width="640" height="365" fill="#ffffff"/>
+  <rect class="cell" x="220" y="16" width="50" height="44"/>
+  <text class="num" x="245.0" y="38.0">5</text>
+  <rect class="cell" x="270" y="16" width="50" height="44"/>
+  <text class="num" x="295.0" y="38.0">2</text>
+  <rect class="cell" x="320" y="16" width="50" height="44"/>
+  <text class="num" x="345.0" y="38.0">3</text>
+  <rect class="cell" x="370" y="16" width="50" height="44"/>
+  <text class="num" x="395.0" y="38.0">10</text>
+  <rect class="cell" x="220" y="60" width="50" height="44"/>
+  <text class="num" x="245.0" y="82.0">6</text>
+  <rect class="cell" x="270" y="60" width="50" height="44"/>
+  <text class="num" x="295.0" y="82.0">4</text>
+  <rect class="cell" x="320" y="60" width="50" height="44"/>
+  <text class="num" x="345.0" y="82.0">1</text>
+  <rect class="cell" x="370" y="60" width="50" height="44"/>
+  <text class="num" x="395.0" y="82.0">11</text>
+  <rect class="cell" x="220" y="104" width="50" height="44"/>
+  <text class="num" x="245.0" y="126.0">1</text>
+  <rect class="cell" x="270" y="104" width="50" height="44"/>
+  <text class="num" x="295.0" y="126.0">9</text>
+  <rect class="cell" x="320" y="104" width="50" height="44"/>
+  <text class="qmark" x="345.0" y="126.0">?</text>
+  <rect class="cell" x="370" y="104" width="50" height="44"/>
+  <text class="num" x="395.0" y="126.0">12</text>
+  <rect class="cell" x="220" y="148" width="50" height="44"/>
+  <text class="num" x="245.0" y="170.0">12</text>
+  <rect class="cell" x="270" y="148" width="50" height="44"/>
+  <text class="qmark" x="295.0" y="170.0">?</text>
+  <rect class="cell" x="320" y="148" width="50" height="44"/>
+  <text class="num" x="345.0" y="170.0">6</text>
+  <rect class="cell" x="370" y="148" width="50" height="44"/>
+  <text class="qmark" x="395.0" y="170.0">?</text>
+  <rect class="cell" x="68" y="222" width="44" height="40"/>
+  <text class="num" x="90.0" y="242.0">4</text>
+  <rect class="cell" x="24" y="262" width="44" height="40"/>
+  <text class="num" x="46.0" y="282.0">16</text>
+  <rect class="cell" x="112" y="262" width="44" height="40"/>
+  <text class="num" x="134.0" y="282.0">29</text>
+  <text class="lbl" x="90.0" y="330">A</text>
+  <rect class="cell" x="220" y="222" width="44" height="40"/>
+  <text class="num" x="242.0" y="242.0">2</text>
+  <rect class="cell" x="176" y="262" width="44" height="40"/>
+  <text class="num" x="198.0" y="282.0">15</text>
+  <rect class="cell" x="264" y="262" width="44" height="40"/>
+  <text class="num" x="286.0" y="282.0">33</text>
+  <text class="lbl" x="242.0" y="330">B</text>
+  <rect class="cell" x="372" y="222" width="44" height="40"/>
+  <text class="num" x="394.0" y="242.0">7</text>
+  <rect class="cell" x="328" y="262" width="44" height="40"/>
+  <text class="num" x="350.0" y="282.0">14</text>
+  <rect class="cell" x="416" y="262" width="44" height="40"/>
+  <text class="num" x="438.0" y="282.0">35</text>
+  <text class="lbl" x="394.0" y="330">C</text>
+  <rect class="cell" x="524" y="222" width="44" height="40"/>
+  <text class="num" x="546.0" y="242.0">3</text>
+  <rect class="cell" x="480" y="262" width="44" height="40"/>
+  <text class="num" x="502.0" y="282.0">17</text>
+  <rect class="cell" x="568" y="262" width="44" height="40"/>
+  <text class="num" x="590.0" y="282.0">31</text>
+  <text class="lbl" x="546.0" y="330">D</text>
+</svg>

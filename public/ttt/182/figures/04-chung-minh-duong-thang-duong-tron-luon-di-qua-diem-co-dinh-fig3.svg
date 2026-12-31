@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 225" width="360" height="225">
+
+  <style>
+    .line { stroke: #0284c7; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: #0284c7; stroke-width: 1.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dash { stroke: #0284c7; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; }
+    .fill-l { fill: #bae6fd; stroke: #0284c7; stroke-width: 1.5; }
+    .dot { fill: #0284c7; }
+    .lbl { font-family: 'Times New Roman', serif; font-size: 17px; fill: #0f172a; }
+    .lbl-i { font-family: 'Times New Roman', serif; font-style: italic; font-size: 17px; fill: #0f172a; }
+    .lbl-sm { font-family: 'Times New Roman', serif; font-size: 14px; fill: #0f172a; }
+    .num { font-family: Arial, sans-serif; font-size: 17px; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .q { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  </style>
+
+
+  <circle cx="120" cy="115" r="85" class="line"/>
+  <circle cx="245" cy="115" r="65" class="line"/>
+  <!-- Intersection A=(190,66), B=(190,164) -->
+  <!-- Diam AM: M=(50,164); Diam AN: N=(300,164) -->
+  <!-- Line d through A(190,66): C=(36,80), D=(296,56) -->
+  <line x1="15" y1="82" x2="335" y2="52" class="line"/>
+  <line x1="190" y1="66" x2="50" y2="164" class="thin"/>
+  <line x1="190" y1="66" x2="300" y2="164" class="thin"/>
+  <line x1="50" y1="164" x2="300" y2="164" class="thin"/>
+  <line x1="36" y1="80" x2="50" y2="164" class="thin"/>
+  <line x1="296" y1="56" x2="300" y2="164" class="thin"/>
+  <line x1="166" y1="68" x2="175" y2="164" class="thin"/>
+  <circle cx="120" cy="115" r="2.2" class="dot"/>
+  <circle cx="245" cy="115" r="2.2" class="dot"/>
+  <text x="18" y="75" class="lbl">d</text>
+  <text x="36" y="72" class="lbl">C</text>
+  <text x="158" y="60" class="lbl">I</text>
+  <text x="186" y="54" class="lbl">A</text>
+  <text x="292" y="48" class="lbl">D</text>
+  <text x="115" y="135" class="lbl">O</text>
+  <text x="235" y="135" class="lbl">O'</text>
+  <text x="35" y="180" class="lbl">M</text>
+  <text x="168" y="182" class="lbl">K</text>
+  <text x="188" y="182" class="lbl">B</text>
+  <text x="304" y="180" class="lbl">N</text>
+
+</svg>

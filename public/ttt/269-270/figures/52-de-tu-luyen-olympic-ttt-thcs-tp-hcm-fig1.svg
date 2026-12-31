@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 265" width="300" height="265">
+<rect x="0" y="0" width="300" height="265" fill="#ffffff"/>
+<path d="M 150,130 A 90,90 0 0 0 240,40 A 90,90 0 0 0 150,130 Z" fill="#f97316" fill-opacity="0.72" stroke="#0f172a" stroke-width="1.4"/>
+<path d="M 60,40 A 180,180 0 0 0 240,220 A 90,90 0 0 1 150,130 A 90,90 0 0 1 60,40 Z" fill="#f97316" fill-opacity="0.72" stroke="#0f172a" stroke-width="1.4"/>
+<rect x="60" y="40" width="180" height="180" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+<path d="M 60,40 A 90,90 0 0 0 240,40" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+<path d="M 240,40 A 90,90 0 0 0 240,220" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+<path d="M 60,40 A 180,180 0 0 0 240,220" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="60" y1="40" x2="240" y2="220" stroke="#0f172a" stroke-width="1.4"/>
+<text x="52" y="32" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">A</text>
+<text x="238" y="32" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">B</text>
+<text x="238" y="238" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">C</text>
+<text x="52" y="238" font-family="DejaVu Serif, Georgia, serif" font-style="italic" font-size="15" font-weight="bold" fill="#0f172a">D</text>
+<text x="150" y="30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#334155">4cm</text>
+<text x="36" y="135" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#334155">4cm</text>
+<text x="150" y="240" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#334155">4cm</text>
+</svg>

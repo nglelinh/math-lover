@@ -1,0 +1,38 @@
+---
+layout: default
+---
+
+{% assign issue_data = site.data.ttt_issues.issues | where: "issue", page.issue | first %}
+
+<nav class="ttt-breadcrumb">
+  <a href="{{ '/ttt/' | relative_url }}">Tạp chí Toán Tuổi Thơ</a> / <strong>Số {{ page.issue }} ({{ page.month }}/{{ page.year }})</strong>
+</nav>
+
+<header class="ttt-issue-header">
+  {% if issue_data and issue_data.cover %}
+  <img class="ttt-issue-cover" src="{{ issue_data.cover | relative_url }}" alt="Bìa Toán Tuổi Thơ Số {{ page.issue }}">
+  {% endif %}
+  <div>
+    <span class="ttt-issue-badge">Toán Tuổi Thơ 2 &middot; Năm thứ {{ page.volume }} &middot; Số {{ page.issue }} &middot; Tháng {{ page.month }}/{{ page.year }}</span>
+    <h1 style="margin: 6px 0 10px;">{{ page.title }}</h1>
+    {% if page.summary %}<p>{{ page.summary }}</p>{% endif %}
+    {% if issue_data and issue_data.articles %}
+    <h2 style="margin-top: 20px; font-size: 1.15rem;">Mục lục trong số này</h2>
+    <ul class="ttt-toc-list">
+      {% for art in issue_data.articles %}
+      <li class="ttt-toc-item">
+        <div>
+          <span class="ttt-toc-sec">{{ art.section }}</span>
+          <a class="ttt-toc-link" href="{{ art.url | relative_url }}">{{ art.title }}</a>
+        </div>
+        <span class="ttt-toc-pages">{{ art.pages }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+</header>
+
+<div class="ttt-body">
+  {{ content }}
+</div>

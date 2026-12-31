@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 190">
+  <rect width="295" height="190" fill="none"/>
+  <g stroke="#8b2635" stroke-width="1.4" fill="none" stroke-linejoin="round">
+    <circle cx="195.0" cy="102.0" r="68.0"/>
+    <line x1="25.0" y1="102.0" x2="263.0" y2="102.0"/>
+    <line x1="25.0" y1="102.0" x2="167.8" y2="39.7"/>
+    <line x1="25.0" y1="102.0" x2="233.7" y2="46.1"/>
+    <line x1="167.8" y1="39.7" x2="167.8" y2="102.0"/>
+    <line x1="167.8" y1="39.7" x2="195.0" y2="102.0"/>
+    <line x1="167.8" y1="39.7" x2="133.5" y2="72.9"/>
+    <line x1="167.8" y1="39.7" x2="233.7" y2="46.1"/>
+    <line x1="133.5" y1="72.9" x2="167.8" y2="102.0"/>
+    <line x1="133.5" y1="72.9" x2="263.0" y2="102.0"/>
+    <line x1="233.7" y1="46.1" x2="195.0" y2="102.0"/>
+    <line x1="195.0" y1="102.0" x2="198.3" y2="87.5"/>
+  </g>
+  <circle cx="195.0" cy="102.0" r="2.0" fill="#8b2635"/>
+  <g font-family="sans-serif" font-size="13" fill="#0f172a">
+    <text x="15.0" y="120.0">A</text>
+    <text x="162.8" y="29.7">B</text>
+    <text x="119.5" y="66.9">C</text>
+    <text x="239.7" y="44.1">D</text>
+    <text x="162.8" y="118.0">H</text>
+    <text x="191.0" y="118.0">O</text>
+    <text x="200.3" y="81.5">M</text>
+    <text x="270.0" y="106.0">N</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 305" width="300" height="305">
+  <style>
+    .l { stroke: #1a8db0; stroke-width: 1.4; fill: none; }
+    .lbl { font-family: "Times New Roman", serif; font-size: 14px; font-style: italic; fill: #111; }
+  </style>
+  <circle cx="150.0" cy="175.0" r="105.0" class="l"/>
+  <line x1="45.0" y1="175.0" x2="255.0" y2="175.0" class="l"/>
+  <line x1="45.0" y1="175.0" x2="165.0" y2="-14.5" class="l"/>
+  <line x1="255.0" y1="175.0" x2="165.0" y2="-14.5" class="l"/>
+  <line x1="45.0" y1="175.0" x2="216.3" y2="93.6" class="l"/>
+  <line x1="255.0" y1="175.0" x2="105.1" y2="80.1" class="l"/>
+  <line x1="165.0" y1="-14.5" x2="165.0" y2="278.9" class="l"/>
+  <line x1="165.0" y1="278.9" x2="81.9" y2="95.1" class="l"/>
+  <line x1="165.0" y1="71.1" x2="81.9" y2="254.9" class="l"/>
+  <line x1="81.9" y1="95.1" x2="81.9" y2="254.9" class="l"/>
+  <line x1="165.0" y1="278.9" x2="81.9" y2="175.0" class="l"/>
+  <line x1="165.0" y1="175.0" x2="81.9" y2="254.9" class="l"/>
+  <line x1="118.0" y1="141.0" x2="118.0" y2="246.2" class="l"/>
+  <text x="30.0" y="180.0" class="lbl">A</text>
+  <text x="261.0" y="180.0" class="lbl">B</text>
+  <text x="221.3" y="90.6" class="lbl">C</text>
+  <text x="92.1" y="76.1" class="lbl">D</text>
+  <text x="161.0" y="-20.5" class="lbl">E</text>
+  <text x="170.0" y="68.1" class="lbl">Q</text>
+  <text x="161.0" y="294.9" class="lbl">P</text>
+  <text x="151.0" y="134.0" class="lbl">H</text>
+  <text x="170.0" y="189.0" class="lbl">K</text>
+  <text x="122.0" y="170.0" class="lbl">M</text>
+  <text x="67.9" y="92.1" class="lbl">X</text>
+  <text x="67.9" y="266.9" class="lbl">Y</text>
+  <text x="69.9" y="189.0" class="lbl">J</text>
+  <text x="104.0" y="228.2" class="lbl">N</text>
+</svg>
